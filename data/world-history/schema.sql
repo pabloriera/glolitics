@@ -12,6 +12,16 @@ CREATE TABLE territory (
     CHECK (m49 IS NULL OR kind = 'modern-country-or-area')
 ) STRICT;
 
+CREATE TABLE territory_priority (
+    territory_id TEXT PRIMARY KEY REFERENCES territory(id),
+    surface_area_km2 REAL CHECK (surface_area_km2 > 0),
+    area_source_id TEXT NOT NULL REFERENCES source(id),
+    area_locator TEXT NOT NULL,
+    country_source_id TEXT REFERENCES source(id),
+    country_locator TEXT,
+    CHECK ((country_source_id IS NULL) = (country_locator IS NULL))
+) STRICT;
+
 CREATE TABLE territory_relation (
     id TEXT PRIMARY KEY,
     territory_id TEXT NOT NULL REFERENCES territory(id),
@@ -122,3 +132,16 @@ SELECT t.id AS territory_id, t.name, t.kind, t.region, t.m49, t.iso_alpha3,
 FROM territory t
 LEFT JOIN coverage_review r ON r.territory_id = t.id
 LEFT JOIN spans a ON a.territory_id = t.id;
+
+CREATE VIEW territory_research_queue AS
+SELECT row_number() OVER (
+           ORDER BY p.country_source_id IS NULL, p.surface_area_km2 DESC NULLS LAST, c.m49
+       ) AS research_priority,
+       c.territory_id, c.name, c.m49, c.region, c.status,
+       CASE WHEN p.country_source_id IS NULL THEN 'other-area' ELSE 'country' END AS priority_group,
+       p.surface_area_km2, s.url AS area_source_url, p.area_locator,
+       m.url AS country_source_url, p.country_locator
+FROM territory_priority p
+JOIN territory_coverage c ON c.territory_id = p.territory_id
+JOIN source s ON s.id = p.area_source_id
+LEFT JOIN source m ON m.id = p.country_source_id;

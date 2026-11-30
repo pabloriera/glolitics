@@ -7,6 +7,8 @@
 3. Verify the changes and commit them together with the relevant `todo.md` updates. Use a commit message that describes the change.
 4. Push the branch to `origin`, then merge it into `main` using the repository's merge process. Follow required reviews and checks. Verify that the change reached `main` on `origin`.
 
+Push each verified progress checkpoint on its work branch, including the updated data tables and evidence. Merge verified batches as they become ready so the published data and progress notes stay current.
+
 For the first commit in an empty repository, push the work branch first and initialize `main` from its verified commit.
 
 ## Controlled vocabulary and taxonomy
@@ -20,3 +22,5 @@ Review the taxonomy whenever a term is added, renamed, or retired. Put narrower 
 ## Worldwide history collection
 
 Use the [worldwide coverage goal and research procedure](docs/world-history.md) for new data batches. Record the geographic and historical scope, governing roles, accession, date precision, and sources. Preserve concurrent authorities and contested claims. Update the coverage register and `todo.md` after validating each batch, including gaps and sources to check next.
+
+Use the [surface-area research queue](docs/world-history.md#research-order) to select country batches. Give the largest countries priority for initial coverage and use the same order within follow-up work. Research linked historical authorities alongside the country batch that identifies them.

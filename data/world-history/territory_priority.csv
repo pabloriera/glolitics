@@ -1,0 +1,249 @@
+territory_id,surface_area_km2,area_source_id,area_locator,country_source_id,country_locator
+m49-643,17098246,world-un-dyb24-area,"Data sheet row 425, Russian Federation, Surface area (2024)",world-un-members,Russian Federation section #s-lg-box-33216532
+m49-124,9984670,world-un-dyb24-area,"Data sheet row 147, Canada, Surface area (2024)",world-un-members,Canada section #s-lg-box-33225664
+m49-840,9833516.8,world-un-dyb24-area,"Data sheet row 207, United States of America, Surface area (2024)",world-un-members,United States section #s-lg-box-33217194
+m49-156,9600000,world-un-dyb24-area,"Data sheet row 259, China, Surface area (2024)",world-un-members,China section #s-lg-box-33218222
+m49-076,8510417,world-un-dyb24-area,"Data sheet row 217, Brazil, Surface area (2024)",world-un-members,Brazil section #s-lg-box-33216134
+m49-036,7692024,world-un-dyb24-area,"Data sheet row 451, Australia, Surface area (2024)",world-un-members,Australia section #s-lg-box-33216075
+m49-356,3287263,world-un-dyb24-area,"Data sheet row 271, India, Surface area (2024)",world-un-members,India section #s-lg-box-33224189
+m49-032,2796427,world-un-dyb24-area,"Data sheet row 213, Argentina, Surface area (2024), footnote 68",world-un-members,Argentina section #s-lg-box-33216006
+m49-398,2724910,world-un-dyb24-area,"Data sheet row 285, Kazakhstan, Surface area (2024)",world-un-members,Kazakhstan section #s-lg-box-33224279
+m49-012,2381741,world-un-dyb24-area,"Data sheet row 9, Algeria, Surface area (2024)",world-un-members,Algeria section #s-lg-box-33216024
+m49-180,2345410,world-un-dyb24-area,"Data sheet row 35, Democratic Republic of the Congo, Surface area (2024)",world-un-members,Democratic Republic of the Congo section #s-lg-box-33225309
+m49-682,2206714,world-un-dyb24-area,"Data sheet row 315, Saudi Arabia, Surface area (2024)",world-un-members,Saudi Arabia section #s-lg-box-33216562
+m49-484,1964375,world-un-dyb24-area,"Data sheet row 179, Mexico, Surface area (2024)",world-un-members,Mexico section #s-lg-box-33224468
+m49-360,1892410.09,world-un-dyb24-area,"Data sheet row 273, Indonesia, Surface area (2024), footnote 97",world-un-members,Indonesia section #s-lg-box-33224203
+m49-729,1878000,world-wb-area,"SDN, 2024, AG.SRF.TOTL.K2. UN Demographic Yearbook Table 3 gives no figure for Sudan",world-un-members,Sudan section #s-lg-box-33216786
+m49-434,1676198,world-un-dyb24-area,"Data sheet row 65, Libya, Surface area (2024)",world-un-members,Libya section #s-lg-box-33224424
+m49-364,1630848,world-un-dyb24-area,"Data sheet row 275, Iran (Islamic Republic of), Surface area (2024)",world-un-members,Iran (Islamic Republic of) section #s-lg-box-33224193
+m49-496,1564116,world-un-dyb24-area,"Data sheet row 299, Mongolia, Surface area (2024)",world-un-members,Mongolia section #s-lg-box-33224620
+m49-604,1285215.6,world-un-dyb24-area,"Data sheet row 233, Peru, Surface area (2024)",world-un-members,Peru section #s-lg-box-33216394
+m49-148,1284000,world-un-dyb24-area,"Data sheet row 27, Chad, Surface area (2024)",world-un-members,Chad section #s-lg-box-33218210
+m49-562,1267000,world-un-dyb24-area,"Data sheet row 85, Niger, Surface area (2024)",world-un-members,Niger section #s-lg-box-33224776
+m49-024,1246700,world-un-dyb24-area,"Data sheet row 11, Angola, Surface area (2024)",world-un-members,Angola section #s-lg-box-33216036
+m49-466,1240192,world-un-dyb24-area,"Data sheet row 71, Mali, Surface area (2024)",world-un-members,Mali section #s-lg-box-33224542
+m49-710,1221037,world-un-dyb24-area,"Data sheet row 111, South Africa, Surface area (2024)",world-un-members,South Africa section #s-lg-box-33216771
+m49-170,1141748,world-un-dyb24-area,"Data sheet row 221, Colombia, Surface area (2024)",world-un-members,Colombia section #s-lg-box-33218319
+m49-231,1104300,world-un-dyb24-area,"Data sheet row 47, Ethiopia, Surface area (2024)",world-un-members,Ethiopia section #s-lg-box-33225416
+m49-068,1098581,world-un-dyb24-area,"Data sheet row 215, Bolivia (Plurinational State of), Surface area (2024), footnote 69",world-un-members,Bolivia (Plurinational State of) section #s-lg-box-33216128
+m49-478,1030700,world-un-dyb24-area,"Data sheet row 73, Mauritania, Surface area (2024)",world-un-members,Mauritania section #s-lg-box-33224604
+m49-818,1002000,world-un-dyb24-area,"Data sheet row 39, Egypt, Surface area (2024)",world-un-members,Egypt section #s-lg-box-33225359
+m49-834,947303,world-un-dyb24-area,"Data sheet row 121, United Republic of Tanzania, Surface area (2024)",world-un-members,United Republic of Tanzania section #s-lg-box-33217240
+m49-862,929690,world-un-dyb24-area,"Data sheet row 239, Venezuela (Bolivarian Republic of), Surface area (2024)",world-un-members,Venezuela (Bolivarian Republic of) section #s-lg-box-33217271
+m49-566,923768,world-un-dyb24-area,"Data sheet row 87, Nigeria, Surface area (2024)",world-un-members,Nigeria section #s-lg-box-33224792
+m49-516,825228.73113747,world-un-dyb24-area,"Data sheet row 83, Namibia, Surface area (2024)",world-un-members,Namibia section #s-lg-box-33224731
+m49-508,799380,world-un-dyb24-area,"Data sheet row 81, Mozambique, Surface area (2024)",world-un-members,Mozambique section #s-lg-box-33224652
+m49-586,796096,world-un-dyb24-area,"Data sheet row 307, Pakistan, Surface area (2024)",world-un-members,Pakistan section #s-lg-box-33216419
+m49-792,783562,world-un-dyb24-area,"Data sheet row 331, Türkiye, Surface area (2024)",world-un-members,Türkiye section #s-lg-box-33217063
+m49-152,756102,world-un-dyb24-area,"Data sheet row 219, Chile, Surface area (2024)",world-un-members,Chile section #s-lg-box-33218216
+m49-894,752612,world-un-dyb24-area,"Data sheet row 125, Zambia, Surface area (2024)",world-un-members,Zambia section #s-lg-box-33217332
+m49-104,676577,world-un-dyb24-area,"Data sheet row 301, Myanmar, Surface area (2024)",world-un-members,Myanmar section #s-lg-box-33224721
+m49-728,658841,world-un-dyb24-area,"Data sheet row 89, Republic of South Sudan, Surface area (2024)",world-un-members,South Sudan section #s-lg-box-33216777
+m49-004,652864,world-un-dyb24-area,"Data sheet row 243, Afghanistan, Surface area (2024)",world-un-members,Afghanistan section #s-lg-box-33216009
+m49-706,637657,world-un-dyb24-area,"Data sheet row 109, Somalia, Surface area (2024)",world-un-members,Somalia section #s-lg-box-33216770
+m49-140,622984,world-un-dyb24-area,"Data sheet row 25, Central African Republic, Surface area (2024)",world-un-members,Central African Republic section #s-lg-box-33218189
+m49-804,603500,world-un-dyb24-area,"Data sheet row 443, Ukraine, Surface area (2024)",world-un-members,Ukraine section #s-lg-box-33217184
+m49-404,591958,world-un-dyb24-area,"Data sheet row 59, Kenya, Surface area (2024)",world-un-members,Kenya section #s-lg-box-33224291
+m49-450,587041,world-un-dyb24-area,"Data sheet row 67, Madagascar, Surface area (2024)",world-un-members,Madagascar section #s-lg-box-33224470
+m49-072,581730,world-un-dyb24-area,"Data sheet row 15, Botswana, Surface area (2024)",world-un-members,Botswana section #s-lg-box-33216328
+m49-250,551500,world-un-dyb24-area,"Data sheet row 373, France, Surface area (2024)",world-un-members,France section #s-lg-box-33225472
+m49-887,527968,world-un-dyb24-area,"Data sheet row 341, Yemen, Surface area (2024)",world-un-members,Yemen section #s-lg-box-33217288
+m49-764,513140,world-un-dyb24-area,"Data sheet row 327, Thailand, Surface area (2024)",world-un-members,Thailand section #s-lg-box-33216869
+m49-724,506009,world-un-dyb24-area,"Data sheet row 435, Spain, Surface area (2024)",world-un-members,Spain section #s-lg-box-33216779
+m49-795,488100,world-un-dyb24-area,"Data sheet row 333, Turkmenistan, Surface area (2024)",world-un-members,Turkmenistan section #s-lg-box-33217055
+m49-120,475650,world-un-dyb24-area,"Data sheet row 23, Cameroon, Surface area (2024)",world-un-members,Cameroon section #s-lg-box-33218107
+m49-598,462840,world-un-dyb24-area,"Data sheet row 481, Papua New Guinea, Surface area (2024)",world-un-members,Papua New Guinea section #s-lg-box-33216496
+m49-860,448969,world-un-dyb24-area,"Data sheet row 337, Uzbekistan, Surface area (2024)",world-un-members,Uzbekistan section #s-lg-box-33217243
+m49-504,446550,world-un-dyb24-area,"Data sheet row 79, Morocco, Surface area (2024)",world-un-members,Morocco section #s-lg-box-33224633
+m49-752,438574,world-un-dyb24-area,"Data sheet row 439, Sweden, Surface area (2024)",world-un-members,Sweden section #s-lg-box-33216806
+m49-368,435052,world-un-dyb24-area,"Data sheet row 277, Iraq, Surface area (2024)",world-un-members,Iraq section #s-lg-box-33224200
+m49-600,406752,world-un-dyb24-area,"Data sheet row 231, Paraguay, Surface area (2024)",world-un-members,Paraguay section #s-lg-box-33216388
+m49-716,390757,world-un-dyb24-area,"Data sheet row 127, Zimbabwe, Surface area (2024)",world-un-members,Zimbabwe section #s-lg-box-33217353
+m49-392,377930,world-un-dyb24-area,"Data sheet row 281, Japan, Surface area (2024), footnote 105",world-un-members,Japan section #s-lg-box-33224244
+m49-276,357581,world-un-dyb24-area,"Data sheet row 375, Germany, Surface area (2024)",world-un-members,Germany section #s-lg-box-33225490
+m49-178,342000,world-un-dyb24-area,"Data sheet row 31, Congo, Surface area (2024)",world-un-members,Congo section #s-lg-box-33218340
+m49-246,336884,world-un-dyb24-area,"Data sheet row 371, Finland, Surface area (2024), footnote 134",world-un-members,Finland section #s-lg-box-33225465
+m49-704,331345,world-un-dyb24-area,"Data sheet row 339, Viet Nam, Surface area (2024)",world-un-members,Viet Nam section #s-lg-box-33217279
+m49-458,330621,world-un-dyb24-area,"Data sheet row 295, Malaysia, Surface area (2024)",world-un-members,Malaysia section #s-lg-box-33224488
+m49-578,323772,world-un-dyb24-area,"Data sheet row 415, Norway, Surface area (2024)",world-un-members,Norway section #s-lg-box-33224898
+m49-384,322462,world-un-dyb24-area,"Data sheet row 33, Côte d'Ivoire, Surface area (2024)",world-un-members,Côte d'Ivoire section #s-lg-box-33218343
+m49-616,312679,world-un-dyb24-area,"Data sheet row 417, Poland, Surface area (2024)",world-un-members,Poland section #s-lg-box-33216404
+m49-512,309980,world-un-dyb24-area,"Data sheet row 305, Oman, Surface area (2024)",world-un-members,Oman section #s-lg-box-33224905
+m49-380,302068,world-un-dyb24-area,"Data sheet row 393, Italy, Surface area (2024)",world-un-members,Italy section #s-lg-box-33224213
+m49-608,300000,world-un-dyb24-area,"Data sheet row 309, Philippines, Surface area (2024)",world-un-members,Philippines section #s-lg-box-33216396
+m49-854,272969,world-un-dyb24-area,"Data sheet row 17, Burkina Faso, Surface area (2024)",world-un-members,Burkina Faso section #s-lg-box-33216346
+m49-554,268164.31,world-un-dyb24-area,"Data sheet row 471, New Zealand, Surface area (2024)",world-un-members,New Zealand section #s-lg-box-33224766
+m49-266,267668,world-un-dyb24-area,"Data sheet row 49, Gabon, Surface area (2024)",world-un-members,Gabon section #s-lg-box-33225480
+m49-218,257215.295528,world-un-dyb24-area,"Data sheet row 223, Ecuador, Surface area (2024), footnote 73",world-un-members,Ecuador section #s-lg-box-33225356
+m49-324,245836,world-un-dyb24-area,"Data sheet row 55, Guinea, Surface area (2024)",world-un-members,Guinea section #s-lg-box-33225538
+m49-826,244376,world-un-dyb24-area,"Data sheet row 445, United Kingdom of Great Britain and Northern Ireland, Surface area (2024)",world-un-members,United Kingdom section #s-lg-box-33217190
+m49-800,241550,world-un-dyb24-area,"Data sheet row 119, Uganda, Surface area (2024)",world-un-members,Uganda section #s-lg-box-33217204
+m49-288,238537,world-un-dyb24-area,"Data sheet row 53, Ghana, Surface area (2024)",world-un-members,Ghana section #s-lg-box-33225493
+m49-642,238398,world-un-dyb24-area,"Data sheet row 423, Romania, Surface area (2024)",world-un-members,Romania section #s-lg-box-33216558
+m49-418,236800,world-un-dyb24-area,"Data sheet row 291, Lao People's Democratic Republic, Surface area (2024)",world-un-members,Lao People's Democratic Republic section #s-lg-box-33224381
+m49-328,214969,world-un-dyb24-area,"Data sheet row 229, Guyana, Surface area (2024)",world-un-members,Guyana section #s-lg-box-33225557
+m49-112,207600,world-un-dyb24-area,"Data sheet row 353, Belarus, Surface area (2024)",world-un-members,Belarus section #s-lg-box-33216110
+m49-686,196712,world-un-dyb24-area,"Data sheet row 103, Senegal, Surface area (2024)",world-un-members,Senegal section #s-lg-box-33216617
+m49-760,185180,world-un-dyb24-area,"Data sheet row 323, Syrian Arab Republic, Surface area (2024)",world-un-members,Syrian Arab Republic section #s-lg-box-33216814
+m49-116,181035,world-un-dyb24-area,"Data sheet row 257, Cambodia, Surface area (2024)",world-un-members,Cambodia section #s-lg-box-33218102
+m49-858,173626,world-un-dyb24-area,"Data sheet row 237, Uruguay, Surface area (2024)",world-un-members,Uruguay section #s-lg-box-33217198
+m49-740,163820,world-un-dyb24-area,"Data sheet row 235, Suriname, Surface area (2024)",world-un-members,Suriname section #s-lg-box-33216788
+m49-788,163610,world-un-dyb24-area,"Data sheet row 117, Tunisia, Surface area (2024)",world-un-members,Tunisia section #s-lg-box-33217047
+m49-050,148460,world-un-dyb24-area,"Data sheet row 251, Bangladesh, Surface area (2024)",world-un-members,Bangladesh section #s-lg-box-33216162
+m49-524,147181,world-un-dyb24-area,"Data sheet row 303, Nepal, Surface area (2024)",world-un-members,Nepal section #s-lg-box-33224770
+m49-762,141400,world-un-dyb24-area,"Data sheet row 325, Tajikistan, Surface area (2024)",world-un-members,Tajikistan section #s-lg-box-33216866
+m49-300,131957,world-un-dyb24-area,"Data sheet row 379, Greece, Surface area (2024)",world-un-members,Greece section #s-lg-box-33225498
+m49-558,130373.5,world-un-dyb24-area,"Data sheet row 183, Nicaragua, Surface area (2024)",world-un-members,Nicaragua section #s-lg-box-33224782
+m49-232,121144,world-un-dyb24-area,"Data sheet row 43, Eritrea, Surface area (2024)",world-un-members,Eritrea section #s-lg-box-33225398
+m49-408,120538,world-un-dyb24-area,"Data sheet row 267, Democratic People's Republic of Korea, Surface area (2024)",world-un-members,Democratic People's Republic of Korea section #s-lg-box-33225302
+m49-454,117726,world-un-dyb24-area,"Data sheet row 69, Malawi, Surface area (2024)",world-un-members,Malawi section #s-lg-box-33224474
+m49-204,114763,world-un-dyb24-area,"Data sheet row 13, Benin, Surface area (2024)",world-un-members,Benin section #s-lg-box-33216302
+m49-340,112492,world-un-dyb24-area,"Data sheet row 173, Honduras, Surface area (2024)",world-un-members,Honduras section #s-lg-box-33224160
+m49-430,111369,world-un-dyb24-area,"Data sheet row 63, Liberia, Surface area (2024)",world-un-members,Liberia section #s-lg-box-33224336
+m49-100,110372,world-un-dyb24-area,"Data sheet row 359, Bulgaria, Surface area (2024)",world-un-members,Bulgaria section #s-lg-box-33216341
+m49-192,109884,world-un-dyb24-area,"Data sheet row 153, Cuba, Surface area (2024)",world-un-members,Cuba section #s-lg-box-33218409
+m49-320,108889,world-un-dyb24-area,"Data sheet row 169, Guatemala, Surface area (2024)",world-un-members,Guatemala section #s-lg-box-33225536
+m49-352,103000,world-un-dyb24-area,"Data sheet row 387, Iceland, Surface area (2024)",world-un-members,Iceland section #s-lg-box-33224201
+m49-410,100459.8739415,world-un-dyb24-area,"Data sheet row 313, Republic of Korea, Surface area (2024)",world-un-members,Republic of Korea section #s-lg-box-33216536
+m49-348,93025,world-un-dyb24-area,"Data sheet row 385, Hungary, Surface area (2024)",world-un-members,Hungary section #s-lg-box-33224173
+m49-620,92225.2,world-un-dyb24-area,"Data sheet row 419, Portugal, Surface area (2024)",world-un-members,Portugal section #s-lg-box-33216510
+m49-400,89318,world-un-dyb24-area,"Data sheet row 283, Jordan, Surface area (2024)",world-un-members,Jordan section #s-lg-box-33224245
+m49-688,88444,world-un-dyb24-area,"Data sheet row 429, Serbia, Surface area (2024)",world-un-members,Serbia section #s-lg-box-33216618
+m49-031,86600,world-un-dyb24-area,"Data sheet row 247, Azerbaijan, Surface area (2024)",world-un-members,Azerbaijan section #s-lg-box-33216102
+m49-040,83878,world-un-dyb24-area,"Data sheet row 351, Austria, Surface area (2024)",world-un-members,Austria section #s-lg-box-33216095
+m49-203,78871.012617,world-un-dyb24-area,"Data sheet row 363, Czechia, Surface area (2024)",world-un-members,Czechia section #s-lg-box-33218488
+m49-591,75320,world-un-dyb24-area,"Data sheet row 185, Panama, Surface area (2024)",world-un-members,Panama section #s-lg-box-33216384
+m49-694,72300,world-un-dyb24-area,"Data sheet row 107, Sierra Leone, Surface area (2024)",world-un-members,Sierra Leone section #s-lg-box-33216630
+m49-784,71024,world-un-dyb24-area,"Data sheet row 335, United Arab Emirates, Surface area (2024), footnote 131",world-un-members,United Arab Emirates section #s-lg-box-33217232
+m49-372,69825,world-un-dyb24-area,"Data sheet row 389, Ireland, Surface area (2024)",world-un-members,Ireland section #s-lg-box-33224206
+m49-268,69700,world-un-dyb24-area,"Data sheet row 269, Georgia, Surface area (2024)",world-un-members,Georgia section #s-lg-box-33225487
+m49-144,65610,world-un-dyb24-area,"Data sheet row 319, Sri Lanka, Surface area (2024)",world-un-members,Sri Lanka section #s-lg-box-33216783
+m49-440,65286,world-un-dyb24-area,"Data sheet row 401, Lithuania, Surface area (2024)",world-un-members,Lithuania section #s-lg-box-33224453
+m49-428,64594,world-un-dyb24-area,"Data sheet row 397, Latvia, Surface area (2024)",world-un-members,Latvia section #s-lg-box-33224406
+m49-768,56785,world-un-dyb24-area,"Data sheet row 115, Togo, Surface area (2024)",world-un-members,Togo section #s-lg-box-33216941
+m49-191,56594,world-un-dyb24-area,"Data sheet row 361, Croatia, Surface area (2024)",world-un-members,Croatia section #s-lg-box-33218504
+m49-070,51209,world-un-dyb24-area,"Data sheet row 357, Bosnia and Herzegovina, Surface area (2024)",world-un-members,Bosnia and Herzegovina section #s-lg-box-33217432
+m49-188,51170,world-un-dyb24-area,"Data sheet row 151, Costa Rica, Surface area (2024)",world-un-members,Costa Rica section #s-lg-box-33218335
+m49-703,49035,world-un-dyb24-area,"Data sheet row 431, Slovakia, Surface area (2024)",world-un-members,Slovakia section #s-lg-box-33216741
+m49-214,48671,world-un-dyb24-area,"Data sheet row 159, Dominican Republic, Surface area (2024)",world-un-members,Dominican Republic section #s-lg-box-33225296
+m49-233,45399,world-un-dyb24-area,"Data sheet row 367, Estonia, Surface area (2024)",world-un-members,Estonia section #s-lg-box-33225402
+m49-208,42947,world-un-dyb24-area,"Data sheet row 365, Denmark, Surface area (2024)",world-un-members,Denmark section #s-lg-box-33225284
+m49-528,41543,world-un-dyb24-area,"Data sheet row 411, Netherlands (Kingdom of the), Surface area (2024)",world-un-members,Netherlands (Kingdom of the) section #s-lg-box-33224760
+m49-756,41291,world-un-dyb24-area,"Data sheet row 441, Switzerland, Surface area (2024)",world-un-members,Switzerland section #s-lg-box-33216810
+m49-064,38394,world-un-dyb24-area,"Data sheet row 253, Bhutan, Surface area (2024)",world-un-members,Bhutan section #s-lg-box-33216309
+m49-624,36125,world-un-dyb24-area,"Data sheet row 57, Guinea-Bissau, Surface area (2024)",world-un-members,Guinea-Bissau section #s-lg-box-33225553
+m49-498,33847,world-un-dyb24-area,"Data sheet row 421, Republic of Moldova, Surface area (2024)",world-un-members,Republic of Moldova section #s-lg-box-33216546
+m49-056,30528,world-un-dyb24-area,"Data sheet row 355, Belgium, Surface area (2024)",world-un-members,Belgium section #s-lg-box-33216120
+m49-426,30355,world-un-dyb24-area,"Data sheet row 61, Lesotho, Surface area (2024)",world-un-members,Lesotho section #s-lg-box-33224407
+m49-051,29743,world-un-dyb24-area,"Data sheet row 245, Armenia, Surface area (2024)",world-un-members,Armenia section #s-lg-box-33216089
+m49-090,28896,world-un-dyb24-area,"Data sheet row 487, Solomon Islands, Surface area (2024)",world-un-members,Solomon Islands section #s-lg-box-33216766
+m49-008,28748,world-un-dyb24-area,"Data sheet row 347, Albania, Surface area (2024)",world-un-members,Albania section #s-lg-box-33216018
+m49-226,28051,world-un-dyb24-area,"Data sheet row 41, Equatorial Guinea, Surface area (2024)",world-un-members,Equatorial Guinea section #s-lg-box-33225389
+m49-108,27834,world-un-dyb24-area,"Data sheet row 19, Burundi, Surface area (2024)",world-un-members,Burundi section #s-lg-box-33216349
+m49-332,27750,world-un-dyb24-area,"Data sheet row 171, Haiti, Surface area (2024)",world-un-members,Haiti section #s-lg-box-33224150
+m49-646,26338,world-un-dyb24-area,"Data sheet row 93, Rwanda, Surface area (2024)",world-un-members,Rwanda section #s-lg-box-33216551
+m49-807,25713,world-un-dyb24-area,"Data sheet row 413, North Macedonia, Surface area (2024)",world-un-members,North Macedonia section #s-lg-box-33224894
+m49-262,23200,world-un-dyb24-area,"Data sheet row 37, Djibouti, Surface area (2024)",world-un-members,Djibouti section #s-lg-box-33225315
+m49-084,22966,world-un-dyb24-area,"Data sheet row 141, Belize, Surface area (2024)",world-un-members,Belize section #s-lg-box-33216264
+m49-376,22072,world-un-dyb24-area,"Data sheet row 279, Israel, Surface area (2024)",world-un-members,Israel section #s-lg-box-33224210
+m49-222,21041,world-un-dyb24-area,"Data sheet row 161, El Salvador, Surface area (2024)",world-un-members,El Salvador section #s-lg-box-33225383
+m49-705,20273,world-un-dyb24-area,"Data sheet row 433, Slovenia, Surface area (2024)",world-un-members,Slovenia section #s-lg-box-33216745
+m49-242,18272,world-un-dyb24-area,"Data sheet row 455, Fiji, Surface area (2024)",world-un-members,Fiji section #s-lg-box-33225442
+m49-414,17818,world-un-dyb24-area,"Data sheet row 287, Kuwait, Surface area (2024)",world-un-members,Kuwait section #s-lg-box-33224314
+m49-748,17363,world-un-dyb24-area,"Data sheet row 45, Eswatini, Surface area (2024)",world-un-members,Eswatini section #s-lg-box-33225406
+m49-626,14954.43,world-un-dyb24-area,"Data sheet row 329, Timor-Leste, Surface area (2024)",world-un-members,Timor-Leste section #s-lg-box-33216931
+m49-044,13940,world-un-dyb24-area,"Data sheet row 137, Bahamas, Surface area (2024)",world-un-members,The Bahamas section #s-lg-box-33216354
+m49-499,13888,world-un-dyb24-area,"Data sheet row 409, Montenegro, Surface area (2024)",world-un-members,Montenegro section #s-lg-box-33224626
+m49-548,12189,world-un-dyb24-area,"Data sheet row 495, Vanuatu, Surface area (2024)",world-un-members,Vanuatu section #s-lg-box-33217276
+m49-634,11636.81,world-un-dyb24-area,"Data sheet row 311, Qatar, Surface area (2024)",world-un-members,Qatar section #s-lg-box-33216527
+m49-270,11295,world-un-dyb24-area,"Data sheet row 51, Gambia, Surface area (2024)",world-un-members,Gambia section #s-lg-box-33225484
+m49-388,10990.5,world-un-dyb24-area,"Data sheet row 175, Jamaica, Surface area (2024)",world-un-members,Jamaica section #s-lg-box-33224229
+m49-422,10452,world-un-dyb24-area,"Data sheet row 293, Lebanon, Surface area (2024)",world-un-members,Lebanon section #s-lg-box-33224333
+m49-196,9251,world-un-dyb24-area,"Data sheet row 265, Cyprus, Surface area (2024)",world-un-members,Cyprus section #s-lg-box-33218452
+m49-275,6020,world-un-dyb24-area,"Data sheet row 321, State of Palestine, Surface area (2024)",world-un-observers,State of Palestine section
+m49-096,5765,world-un-dyb24-area,"Data sheet row 255, Brunei Darussalam, Surface area (2024)",world-un-members,Brunei Darussalam section #s-lg-box-33216337
+m49-780,5127,world-un-dyb24-area,"Data sheet row 203, Trinidad and Tobago, Surface area (2024)",world-un-members,Trinidad and Tobago section #s-lg-box-33217036
+m49-132,4033,world-un-dyb24-area,"Data sheet row 21, Cabo Verde, Surface area (2024)",world-un-members,Cabo Verde section #s-lg-box-33218089
+m49-882,2841.76,world-un-dyb24-area,"Data sheet row 485, Samoa, Surface area (2024)",world-un-members,Samoa section #s-lg-box-33216592
+m49-442,2586,world-un-dyb24-area,"Data sheet row 403, Luxembourg, Surface area (2024)",world-un-members,Luxembourg section #s-lg-box-33224366
+m49-174,2235,world-un-dyb24-area,"Data sheet row 29, Comoros, Surface area (2024)",world-un-members,Comoros section #s-lg-box-33218328
+m49-480,1979,world-un-dyb24-area,"Data sheet row 75, Mauritius, Surface area (2024)",world-un-members,Mauritius section #s-lg-box-33224607
+m49-678,964,world-un-dyb24-area,"Data sheet row 101, Sao Tome and Principe, Surface area (2024)",world-un-members,Sao Tome and Principe section #s-lg-box-33216603
+m49-048,778.4,world-un-dyb24-area,"Data sheet row 249, Bahrain, Surface area (2024)",world-un-members,Bahrain section #s-lg-box-33216139
+m49-212,750,world-un-dyb24-area,"Data sheet row 157, Dominica, Surface area (2024)",world-un-members,Dominica section #s-lg-box-33225322
+m49-776,747,world-un-dyb24-area,"Data sheet row 491, Tonga, Surface area (2024)",world-un-members,Tonga section #s-lg-box-33216942
+m49-702,735.6,world-un-dyb24-area,"Data sheet row 317, Singapore, Surface area (2024), footnote 125",world-un-members,Singapore section #s-lg-box-33216633
+m49-296,726.34,world-un-dyb24-area,"Data sheet row 461, Kiribati, Surface area (2024), footnote 170",world-un-members,Kiribati section #s-lg-box-33224298
+m49-583,702,world-un-dyb24-area,"Data sheet row 465, Micronesia (Federated States of), Surface area (2024)",world-un-members,Micronesia (Federated States of) section #s-lg-box-33224612
+m49-662,616,world-un-dyb24-area,"Data sheet row 193, Saint Lucia, Surface area (2024)",world-un-members,Saint Lucia section #s-lg-box-33216577
+m49-020,468,world-un-dyb24-area,"Data sheet row 349, Andorra, Surface area (2024)",world-un-members,Andorra section #s-lg-box-33216031
+m49-585,459,world-un-dyb24-area,"Data sheet row 479, Palau, Surface area (2024)",world-un-members,Palau section #s-lg-box-33216450
+m49-690,457,world-un-dyb24-area,"Data sheet row 105, Seychelles, Surface area (2024)",world-un-members,Seychelles section #s-lg-box-33216624
+m49-028,442,world-un-dyb24-area,"Data sheet row 133, Antigua and Barbuda, Surface area (2024)",world-un-members,Antigua and Barbuda section #s-lg-box-33216044
+m49-052,431,world-un-dyb24-area,"Data sheet row 139, Barbados, Surface area (2024)",world-un-members,Barbados section #s-lg-box-33216210
+m49-670,389,world-un-dyb24-area,"Data sheet row 197, Saint Vincent and the Grenadines, Surface area (2024)",world-un-members,Saint Vincent and the Grenadines section #s-lg-box-33216584
+m49-308,345,world-un-dyb24-area,"Data sheet row 165, Grenada, Surface area (2024)",world-un-members,Grenada section #s-lg-box-33225505
+m49-470,315,world-un-dyb24-area,"Data sheet row 405, Malta, Surface area (2024)",world-un-members,Malta section #s-lg-box-33224546
+m49-462,300,world-un-dyb24-area,"Data sheet row 297, Maldives, Surface area (2024)",world-un-members,Maldives section #s-lg-box-33224529
+m49-659,261,world-un-dyb24-area,"Data sheet row 191, Saint Kitts and Nevis, Surface area (2024)",world-un-members,Saint Kitts and Nevis section #s-lg-box-33216565
+m49-417,199.949,world-un-dyb24-area,"Data sheet row 289, Kyrgyzstan, Surface area (2024)",world-un-members,Kyrgyzstan section #s-lg-box-33224317
+m49-584,181,world-un-dyb24-area,"Data sheet row 463, Marshall Islands, Surface area (2024)",world-un-members,Marshall Islands section #s-lg-box-33224552
+m49-438,160,world-un-dyb24-area,"Data sheet row 399, Liechtenstein, Surface area (2024)",world-un-members,Liechtenstein section #s-lg-box-33224443
+m49-674,61,world-un-dyb24-area,"Data sheet row 427, San Marino, Surface area (2024)",world-un-members,San Marino section #s-lg-box-33216594
+m49-798,26,world-un-dyb24-area,"Data sheet row 493, Tuvalu, Surface area (2024)",world-un-members,Tuvalu section #s-lg-box-33217059
+m49-520,21,world-un-dyb24-area,"Data sheet row 467, Nauru, Surface area (2024)",world-un-members,Naoero section #s-lg-box-33224750
+m49-492,2,world-un-dyb24-area,"Data sheet row 407, Monaco, Surface area (2024)",world-un-members,Monaco section #s-lg-box-33224617
+m49-336,0.44,world-un-dyb24-area,"Data sheet row 383, Holy See, Surface area (2024), footnote 144",world-un-observers,Holy See section
+m49-304,2166086,world-un-dyb24-area,"Data sheet row 163, Greenland, Surface area (2024)",,
+m49-732,266000,world-un-dyb24-area,"Data sheet row 123, Western Sahara, Surface area (2024)",,
+m49-254,83534,world-un-dyb24-area,"Data sheet row 227, French Guiana, Surface area (2024)",,
+m49-744,62422,world-un-dyb24-area,"Data sheet row 437, Svalbard and Jan Mayen Islands, Surface area (2024)",,
+m49-540,18576,world-un-dyb24-area,"Data sheet row 469, New Caledonia, Surface area (2024)",,
+m49-238,12173,world-un-dyb24-area,"Data sheet row 225, Falkland Islands (Malvinas), Surface area (2024)",,
+m49-630,8868,world-un-dyb24-area,"Data sheet row 187, Puerto Rico, Surface area (2024)",,
+m49-258,3687,world-un-dyb24-area,"Data sheet row 457, French Polynesia, Surface area (2024), footnote 169",,
+m49-638,2510.2,world-un-dyb24-area,"Data sheet row 91, Reunion, Surface area (2024)",,
+m49-312,1639.4,world-un-dyb24-area,"Data sheet row 167, Guadeloupe, Surface area (2024)",,
+m49-248,1583,world-un-dyb24-area,"Data sheet row 345, Åland Islands, Surface area (2024)",,
+m49-234,1393,world-un-dyb24-area,"Data sheet row 369, Faroe Islands, Surface area (2024)",,
+m49-344,1115,world-un-dyb24-area,"Data sheet row 261, China, Hong Kong SAR, Surface area (2024)",,
+m49-474,1090.47,world-un-dyb24-area,"Data sheet row 177, Martinique, Surface area (2024)",,
+m49-796,948.23,world-un-dyb24-area,"Data sheet row 205, Turks and Caicos Islands, Surface area (2024), footnote 64",,
+m49-833,572,world-un-dyb24-area,"Data sheet row 391, Isle of Man, Surface area (2024)",,
+m49-316,541,world-un-dyb24-area,"Data sheet row 459, Guam, Surface area (2024)",,
+m49-580,457,world-un-dyb24-area,"Data sheet row 477, Northern Mariana Islands, Surface area (2024)",,
+m49-531,444,world-un-dyb24-area,"Data sheet row 155, Curaçao, Surface area (2024)",,
+m49-175,367.94,world-un-dyb24-area,"Data sheet row 77, Mayotte, Surface area (2024)",,
+m49-850,347,world-un-dyb24-area,"Data sheet row 209, United States Virgin Islands, Surface area (2024)",,
+m49-136,264,world-un-dyb24-area,"Data sheet row 149, Cayman Islands, Surface area (2024)",,
+m49-570,260,world-un-dyb24-area,"Data sheet row 473, Niue, Surface area (2024)",,
+m49-666,242,world-un-dyb24-area,"Data sheet row 195, Saint Pierre and Miquelon, Surface area (2024)",,
+m49-184,236,world-un-dyb24-area,"Data sheet row 453, Cook Islands, Surface area (2024), footnote 168",,
+m49-016,199,world-un-dyb24-area,"Data sheet row 449, American Samoa, Surface area (2024)",,
+m49-533,180,world-un-dyb24-area,"Data sheet row 135, Aruba, Surface area (2024)",,
+m49-092,151,world-un-dyb24-area,"Data sheet row 145, British Virgin Islands, Surface area (2024)",,
+m49-876,142,world-un-dyb24-area,"Data sheet row 497, Wallis and Futuna Islands, Surface area (2024)",,
+m49-832,116,world-un-dyb24-area,"Data sheet row 395, Jersey, Surface area (2024)",,
+m49-500,103,world-un-dyb24-area,"Data sheet row 181, Montserrat, Surface area (2024)",,
+m49-660,91,world-un-dyb24-area,"Data sheet row 131, Anguilla, Surface area (2024)",,
+m49-831,64,world-un-dyb24-area,"Data sheet row 381, Guernsey, Surface area (2024)",,
+m49-060,54,world-un-dyb24-area,"Data sheet row 143, Bermuda, Surface area (2024)",,
+m49-663,53,world-un-dyb24-area,"Data sheet row 199, Saint-Martin (French part), Surface area (2024)",,
+m49-574,36,world-un-dyb24-area,"Data sheet row 475, Norfolk Island, Surface area (2024)",,
+m49-534,34,world-un-dyb24-area,"Data sheet row 201, Sint Maarten (Dutch part), Surface area (2024)",,
+m49-446,33,world-un-dyb24-area,"Data sheet row 263, China, Macao SAR, Surface area (2024), footnote 90",,
+m49-652,21.9,world-un-dyb24-area,"Data sheet row 189, Saint Barthélemy, Surface area (2024)",,
+m49-772,12,world-un-dyb24-area,"Data sheet row 489, Tokelau, Surface area (2024)",,
+m49-292,6,world-un-dyb24-area,"Data sheet row 377, Gibraltar, Surface area (2024)",,
+m49-612,5,world-un-dyb24-area,"Data sheet row 483, Pitcairn, Surface area (2024)",,
+m49-010,,world-un-dyb24-area,Table 3 has no separate surface-area figure matching the M49 scope of Antarctica,,
+m49-074,,world-un-dyb24-area,Table 3 has no separate surface-area figure matching the M49 scope of Bouvet Island,,
+m49-086,,world-un-dyb24-area,Table 3 has no separate surface-area figure matching the M49 scope of British Indian Ocean Territory,,
+m49-162,,world-un-dyb24-area,Table 3 has no separate surface-area figure matching the M49 scope of Christmas Island,,
+m49-166,,world-un-dyb24-area,Table 3 has no separate surface-area figure matching the M49 scope of Cocos (Keeling) Islands,,
+m49-239,,world-un-dyb24-area,Table 3 has no separate surface-area figure matching the M49 scope of South Georgia and the South Sandwich Islands,,
+m49-260,,world-un-dyb24-area,Table 3 has no separate surface-area figure matching the M49 scope of French Southern Territories,,
+m49-334,,world-un-dyb24-area,Table 3 has no separate surface-area figure matching the M49 scope of Heard Island and McDonald Islands,,
+m49-535,,world-un-dyb24-area,"Table 3 has no separate surface-area figure matching the M49 scope of Bonaire, Sint Eustatius and Saba",,
+m49-581,,world-un-dyb24-area,Table 3 has no separate surface-area figure matching the M49 scope of United States Minor Outlying Islands,,
+m49-654,,world-un-dyb24-area,"Table 3 has no separate surface-area figure matching the M49 scope of Saint Helena. It lists Saint Helena excluding dependencies, Ascension and Tristan da Cunha separately",,

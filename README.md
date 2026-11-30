@@ -11,6 +11,7 @@ Every published fact must lead back to its evidence. The database will preserve 
 The first dataset covers U.S. presidential elections from 1789 through 2024 and all 47 presidencies. It includes founding events from 1774, early elector-selection returns, historical vote counts, and a party platform catalog. The expansion plan describes parliamentary coalitions, non-electoral transitions, and additional jurisdictions.
 
 - [Worldwide coverage goal, collection procedure, and database](docs/world-history.md)
+- [Largest-first country research queue](docs/world-history.md#research-order) and [ranked area data](data/world-history/territory_priority.csv)
 - [Build and query the U.S. presidential history database](docs/us-history.md)
 - [Relational data model](docs/data-model.md)
 - [U.S. pilot and worldwide collection plan](docs/collection-plan.md)

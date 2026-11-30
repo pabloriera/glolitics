@@ -15,6 +15,7 @@ TABLES = (
     "source",
     "political_actor",
     "territory",
+    "territory_priority",
     "territory_relation",
     "authority_tenure",
     "authority_evidence",
@@ -81,6 +82,17 @@ def verify(db):
     check(not db.execute("PRAGMA foreign_key_check").fetchall(), "Missing source, actor, or territory")
     check(db.execute("SELECT count(*) FROM territory WHERE m49 IS NOT NULL").fetchone() == (248,),
           "The current UN M49 inventory must contain 248 countries or areas")
+    check(not db.execute("""
+        SELECT id FROM territory WHERE m49 IS NOT NULL
+        EXCEPT SELECT territory_id FROM territory_priority
+    """).fetchall() and not db.execute("""
+        SELECT p.territory_id FROM territory_priority p JOIN territory t ON t.id = p.territory_id
+        WHERE t.m49 IS NULL
+    """).fetchall(), "The research queue must cover the modern M49 inventory")
+    check(db.execute("""
+        SELECT territory_id FROM territory_research_queue ORDER BY research_priority LIMIT 5
+    """).fetchall() == [("m49-643",), ("m49-124",), ("m49-840",), ("m49-156",), ("m49-076",)],
+          "The largest country priorities changed")
     check(db.execute("SELECT count(*) FROM authority_tenure WHERE territory_id = 'm49-840'").fetchone() == (47,),
           "U.S. presidential terms are missing")
     check(db.execute("SELECT count(*) FROM election").fetchone() == (60,), "U.S. election history is missing")

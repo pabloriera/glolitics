@@ -27,11 +27,27 @@ Policy research follows the same evidence standard. Record dated acts such as a 
 
 ## Collection and review
 
-1. Start with the [UN Statistics Division M49 countries and areas](https://unstats.un.org/unsd/methodology/m49/overview/) for a modern research queue. Add separate identifiers for historical, Indigenous, subnational, or disputed territories and for places omitted by that statistical inventory. Research treaty-based administration and uninhabited areas using evidence appropriate to their governance. Use geography, language, and chronology to schedule batches across regions. Preserve each name and the source's geographic frame.
+1. Start with the [UN Statistics Division M49 countries and areas](https://unstats.un.org/unsd/methodology/m49/overview/) and the [research order](#research-order). Add separate identifiers for historical, Indigenous, subnational, or disputed territories and for places omitted by that statistical inventory. Research treaty-based administration and uninhabited areas using evidence appropriate to their governance. Preserve each name and the source's geographic frame.
 2. For each batch, document the place, time interval, languages searched, and publications checked. Start with known periods, then follow earlier names, predecessor polities, and local histories backward. Include sacred, hereditary, military, collective, and customary authorities when their governing role is documented.
 3. Use Wikipedia, Wikidata and local-language encyclopedias to locate names, alternate spellings, chronology, and citations. Follow the references to archives, inscriptions, gazettes, parliamentary records, museums, universities, and specialist works. Cite the specific edition, page or passage that supports the claim. A reference that has yet to be checked remains a research lead. Examples consulted for this batch include [List of English monarchs](https://en.wikipedia.org/wiki/List_of_English_monarchs), [Hatshepsut](https://en.wikipedia.org/wiki/Hatshepsut), and [Mansa Musa](https://en.wikipedia.org/wiki/Mansa_Musa).
 4. Record each tenure at the precision available. Keep the original name and date forms where interpretation matters. Qualify approximations and alternatives, and distinguish an unknown end from a documented ongoing tenure. For conflicting sources, retain each claim and its evidence and record the review decision. Check whether sources share the same underlying chronology before treating them as corroboration.
-5. Publish narrow verified batches. Check result, tenure, and provenance queries, record coverage gaps and likely sources for the next batch, and update [todo.md](../todo.md). A review should distinguish incomplete research, conflicting evidence, and the point beyond which the reviewed sources provide no reliable attribution.
+5. Publish narrow verified batches. Check result, tenure, and provenance queries, record coverage gaps and likely sources for the next batch, and update [todo.md](../todo.md). Push each verified checkpoint with its data and evidence and merge batches as they pass review. A review should distinguish incomplete research, conflicting evidence, and the point beyond which the reviewed sources provide no reliable attribution.
+
+## Research order
+
+The queue orders countries by **total surface area in square kilometers**, largest first. For scheduling, the country group includes the 193 UN member states and the two permanent observer states. The remaining M49 areas follow in descending order where figures are available. Equal areas are ordered by M49 code. Historical polities and subnational authorities can be researched alongside the modern jurisdiction that brings them into scope. The area figures are a statistical reference for prioritizing work. Governing authority and territorial claims require separate evidence. [UN member states](https://research.un.org/en/unmembers/currentmembers) · [UN observer states](https://research.un.org/en/unmembers/observers)
+
+The published CSV covers all 248 M49 entries. It uses the 2024 UN Demographic Yearbook surface-area column and the World Bank's 2024 value for Sudan, whose Yearbook value is blank. The 11 areas without matching figures follow the measured areas and retain their own coverage entries. The ranking begins with Russia, Canada, the United States, China, and Brazil. [Ranked CSV](../data/world-history/territory_priority.csv) · [UN Yearbook Table 3](https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2024/table03.pdf) · [World Bank indicator](https://data.worldbank.org/indicator/AG.SRF.TOTL.K2)
+
+Select the largest country still awaiting an initial review. Keep partial country histories in the follow-up queue in size order, including earlier periods and linked polities. The query below lists the first ten pending initial reviews.
+
+```sql
+SELECT research_priority, name, surface_area_km2, status, area_source_url
+FROM territory_research_queue
+WHERE priority_group = 'country' AND status = 'unreviewed'
+ORDER BY research_priority
+LIMIT 10;
+```
 
 ## Current build
 
@@ -41,7 +57,7 @@ Run from the repository root with Python 3 and SQLite 3.37 or later.
 python3 scripts/build_world_history.py
 ```
 
-The build works offline. It creates `build/world-history.sqlite3` from the existing U.S. database inputs and the [worldwide data and schema](../data/world-history/). U.S. election, party-platform, and presidency queries remain available. The U.S. presidency records distinguish the route into office for each continuous numbered presidency, including contingent elections and constitutional successions. Later reelections within those presidencies are in the election history. The previous U.S.-only build remains documented in [U.S. presidential history](us-history.md).
+The data pushed to GitHub includes UTF-8 CSV tables for authorities, elections, territories, source metadata, field evidence, and coverage, plus the SQL schemas. The offline build assembles those inputs into the local `build/world-history.sqlite3` file. U.S. election, party-platform, and presidency queries remain available. The U.S. presidency records distinguish the route into office for each continuous numbered presidency, including contingent elections and constitutional successions. Later reelections within those presidencies are in the election history. [Worldwide data and schema](../data/world-history/) · [U.S. data](../data/us-history/) · [U.S. presidential history](us-history.md)
 
 The first batch adds the 248 M49 entries in the retrieved inventory and historical authority records from England and Great Britain, ancient Egypt, the Mali Empire, Japan, the Inca Empire, Tonga, and the Māori Kīngitanga. A modern country's row indicates a place to review. Separate historical records include a link to a present-day geographic reference where supported. `territory_coverage` shows the status and outer bounds of direct records by territory. The outer bounds describe the records present and may span gaps. Links to historical records are available in `territory_relation`.
 

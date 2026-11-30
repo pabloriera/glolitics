@@ -103,3 +103,9 @@
 - [ ] Reconcile uncertain accession, election and ministry handover dates in both national chronologies using government gazettes and electoral sources.
 - [ ] Extend India’s prehistoric and early historical source review, regional and princely-state authorities, and overlapping claims and governing institutions.
 - [ ] Extend Sri Lanka’s Tamil and other medieval polities, colonial councils and dependencies, and other contemporary or disputed authority, using original records and relevant languages.
+
+## Country and area research priorities
+
+- [x] Source comparable surface-area figures for the modern coverage inventory and identify the areas with a source gap.
+- [x] Publish and verify the largest-first research queue.
+- [x] Document data formats and push each verified progress checkpoint with its data.
