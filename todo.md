@@ -281,3 +281,13 @@
 - [ ] Verify early khan successions and banner boundaries in the Khalkha, Oirat and Qing periods.
 - [ ] Extend frontier and local authority in Khovd, Uriankhai and the western provinces. Verify the 1932 uprisings and later provincial administrations.
 - [ ] Retrieve referendum and election returns, verify party or coalition affiliations by tenure, and resolve gaps in cabinet and subnational offices.
+
+## Peru authority history
+
+- [x] Review Inca and regional rulers, the viceregal administration, independence and republican governments using Spanish-language and international sources.
+- [x] Record sourced tenures, territorial transitions, concurrent authorities, and documented policy acts.
+- [x] Verify and publish the data, coverage notes and regenerated README summary.
+
+- [ ] Verify early Inca and Vilcabamba successions, local Andean offices, authority in the Amazonian frontier and changing provincial borders.
+- [ ] Extend records on the last royalist strongholds, Indigenous uprisings, the Tacna and Tarapacá administrations, and local authority during the internal conflict.
+- [ ] Reconcile the 2026 published turnout with the signed electoral tally, retrieve earlier election returns, and verify cabinet, regional and party successions.

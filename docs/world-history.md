@@ -101,6 +101,8 @@ The [Iran batch](iran-history.md) adds dynastic and regency records, regional an
 
 The [Mongolia batch](mongolia-history.md) adds the khagans, regional khanates, Qing administration, overlapping governments in 1921, and republican executive, legislative and party authorities through 2026.
 
+The [Peru batch](peru-history.md) adds Inca and Vilcabamba rulers, viceregal authorities, the independence and confederation governments, rival authorities during the War of the Pacific, and republican and regional executives through 2026.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

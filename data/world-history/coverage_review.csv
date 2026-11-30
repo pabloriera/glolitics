@@ -3,13 +3,11 @@ hist-ancient-egypt,partial,"Regency and royal authority in a segment of the Eigh
 hist-commonwealth,partial,"Both Lords Protector are recorded. Add other governing bodies, authority scope, and exact end dates."
 hist-england,partial,"Selected early entries and a crown chronology for 1066–1707. Earlier reigns, disputed and acting authority, and exact boundary dates need review."
 hist-great-britain,partial,Anne recorded from 1707 to 1714. Extend the chronology through the union with Ireland.
-hist-inca-empire,partial,"One emperor. Extend with regional, chronological and contested succession evidence."
 hist-japan,partial,"Two examples of formal authority. Add the remaining shoguns, imperial reigns and other governing authorities."
 hist-mali-empire,partial,One reign with alternative accession years. Collect earlier and later rulers and additional geographic evidence.
 hist-republican-england,partial,Parliament recorded for 1649–1653. Research parliamentary transitions before and after the Protectorate.
 m49-392,research-started,Linked shogunal and imperial samples. The wider history and modern offices remain open.
 m49-466,research-started,Linked Mali Empire sample. The modern polity and other historic administrations need direct research.
-m49-604,research-started,Linked Inca Empire sample through an example in present-day Peru. Other Inca areas and later polities remain open.
 m49-818,research-started,Linked ancient Egyptian sample. The modern polity and other ancient dynasties need direct research.
 m49-826,research-started,"Linked samples for England, the Commonwealth and Great Britain. The present-day United Kingdom and the other constituent histories need direct records."
 m49-840,partial,"U.S. federal presidencies and election history are loaded. State, territorial, Indigenous and earlier institutions require separate coverage."
@@ -468,3 +466,25 @@ hist-mn-dauria-panmongol-claim,partial,"The congress and its nominee are recorde
 hist-mn-western-khovd-ja-lama,partial,"The later western authority is recorded. Verify the earlier 1912–1914 role in and around Khovd, the fortified settlement and exact geographic reach."
 hist-mn-peoples-republic,partial,"Heads of state, prime ministers, the legislature and documented party leadership. Verify cabinet and party appointments, the Soviet military presence, and oversight in local and provincial government."
 m49-496,partial,"Reviewed from 1526 through the November 2026 presidential succession. Linked Northern Yuan, Khalkha, Dzungar and Qing authorities, changing administrative frontiers, independence and overlapping 1919–1921 regimes, the People’s Republic and modern executive offices. Verify early khan chronologies, provincial and banner rosters, minority and borderland authority, election returns, and dated affiliations. See docs/mongolia-history.md."
+hist-inca-empire,partial,"Selected imperial and rival authorities through the 1530s, with the later Vilcabamba court separately recorded. Verify local dynasties, suyus and provincial authority, the Huayna Capac succession and the varying dates given in chronicles."
+m49-604,partial,"Initial review from 1526 through November 2026. Linked Inca and Vilcabamba authorities, the colonial administration, rebellions, independence and confederated governments, including overlapping War of the Pacific authorities. Recorded the republican executive and selected cabinet offices. Verify provincial and customary authority, administrative borders, cabinet successions and affiliations. Reconcile the 2026 runoff turnout with the signed tally. See docs/peru-history.md."
+hist-pe-vilcabamba,partial,Selected successor kings from Manco Inca to Túpac Amaru. The exact dates of succession and transition to separate authority remain under review.
+hist-pe-new-castile,partial,"Three governing authorities from conquest to the first viceroy. Verify the earlier royal commission, demarcation with New Toledo, and the timing and location of actual control."
+hist-pe-viceroyalty,partial,"Viceregal officials and interim Audiencia presidents through the end of royal government. Verify the tenures of regional authorities, overlapping royalist military offices and changing jurisdiction."
+hist-pe-real-felipe-royalists,research-started,Final royalist holdout after Ayacucho. Corroborate the full tenure chronology and distinguish the fortress from the adjoining town and port.
+hist-pe-tupac-amaru-uprising,partial,"Named authorities and continued resistance after the capture of the initial rebel leaders. Check competing authority, the territorial scope of the successors, and regional alliances."
+hist-pe-war-independence,partial,"Provisional military authority, the Protectorate, and the First Peruvian Republic through the formation of the confederation. Rival claimants and royalist strongholds have separate entries."
+hist-pe-trujillo-1823,partial,Verified continuation of the rival government in 1823. Establish the extent of practical authority in northern Peru and constituent decrees.
+hist-pe-north-peruvian-state,partial,"Protector, local executive, rival declarations of independence and disintegration during the restoration. Verify de facto departmental jurisdictions in 1838–1839."
+hist-pe-south-peruvian-state,partial,"The Protectorate, provisional leadership and 1839 agreement ending the government. Verify constituent governors and the assembly seat chronology."
+hist-pe-peru-bolivian-confederation,partial,Supreme Protector and the three constituent states. Verify the dates and effect of the 1837 Pact of Tacna and later claims of continued authority.
+hist-pe-chilean-occupation-lima,partial,"Selected Chilean military administration of Lima and Callao from 1881 to 1883. Verify earlier occupation officers, zones, and distinct administration in occupied southern provinces."
+hist-pe-la-magdalena-government,partial,"The provisional government and its successors outside occupied Lima. Verify transfers among La Magdalena, Cajamarca and Arequipa and the reach of resistance authority."
+hist-pe-iglesias-northern-government,partial,A separate 1883 presidency elected in northern Peru and later expanded into Lima. Verify the preceding northern government and how its authority expanded.
+hist-pe-tacna-chilean-administration,research-started,The administration and 1929 boundary settlement are identified. Verify the succession of Chilean administrators and the local authorities before reintegration.
+hist-pe-congress-constitutional-claims,partial,"Claims after the 1992 dissolution of Congress and the 2019 suspension dispute. Compare separate decrees, contemporary legal arguments and the reported bounds."
+hist-pe-cusco-regional-government,partial,"Verified modern regional governor from 2023. Review earlier governments, council tenures, changes in administrative boundaries and contemporary election returns."
+hist-pe-ayacucho-regional-government,partial,"Verified modern regional governor from 2023. Review earlier governments, council tenures, changes in administrative boundaries and contemporary election returns."
+hist-pe-loreto-regional-government,partial,"Verified modern regional governor from 2023. Review earlier governments, council tenures, changes in administrative boundaries and contemporary election returns."
+hist-pe-tarapaca-before-1883,research-started,"The 1883 cession is sourced. Verify Peruvian provincial offices, limits before the war, and the chronology of occupation prior to cession."
+hist-pe-pampas-committees,partial,"Collective authorities in selected areas of the Pampas basin during the internal conflict. Verify individual committees, municipal and military officeholders, and the intervals supported in each community."

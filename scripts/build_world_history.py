@@ -773,6 +773,37 @@ def verify(db):
         ("mn-republic-first-great-hural", "1924-11", "adopted-in-role"),
         ("mn-republic-constitutional-hural", "1992-01-13", "adopted-in-role"),
     ], "Mongolia's constitutional adoptions need the dates supported by their assembly records")
+    check(db.execute("""
+        SELECT id, end_min_year, end_max_year, end_display, end_status
+        FROM authority_tenure WHERE id = 'pe-huayna-capac'
+    """).fetchone() == ("pe-huayna-capac", 1524, 1527, "1524, 1525 or c. 1527", "alternative-years"),
+          "The alternative Inca succession dates must preserve both sides of the 1526 cutoff")
+    check(db.execute("""
+        SELECT id, territory_id, authority_basis
+        FROM authority_tenure
+        WHERE id IN ('pe-head-lizardo-montero-flores-15-nov-1881',
+                     'pe-head-miguel-iglesias-pino-de-arce-1-jan-1883', 'pe-lynch-occupation')
+          AND start_min_year <= 1883 AND end_max_year >= 1883
+        ORDER BY id
+    """).fetchall() == [
+        ("pe-head-lizardo-montero-flores-15-nov-1881", "hist-pe-la-magdalena-government",
+         "documented-officeholding"),
+        ("pe-head-miguel-iglesias-pino-de-arce-1-jan-1883", "hist-pe-iglesias-northern-government",
+         "documented-officeholding"),
+        ("pe-lynch-occupation", "hist-pe-chilean-occupation-lima", "effective-control"),
+    ], "Peru's wartime governments and the Chilean occupation need separate scopes")
+    check(db.execute("""
+        SELECT id, role_type, accession, start_display, end_display
+        FROM authority_tenure
+        WHERE territory_id = 'm49-604' AND id IN ('pe-head-jose-maria-balcazar-18-feb-2026',
+                     'pe-pm-galarreta', 'pe-president-keiko-fujimori')
+        ORDER BY id
+    """).fetchall() == [
+        ("pe-head-jose-maria-balcazar-18-feb-2026", "president", "constitutional-succession",
+         "18 Feb 2026", "28 Jul 2026"),
+        ("pe-pm-galarreta", "head-of-government", "not-coded", "28 Jul 2026", None),
+        ("pe-president-keiko-fujimori", "elected-president", "direct-election", "28 Jul 2026", None),
+    ], "Peru's 2026 succession must preserve the accession method and separate cabinet office")
 
 
 def build(output):
