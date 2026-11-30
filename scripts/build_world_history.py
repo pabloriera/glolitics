@@ -384,6 +384,44 @@ def verify(db):
         WHERE observation_id = 'au-australia-act-proclamation-1986'
     """).fetchone() == ("Elizabeth II", "1986-03-02", "proclaimed-in-role"),
           "The Australia Act proclamation lost its link to the sovereign's tenure")
+    check(db.execute("""
+        SELECT DISTINCT territory_id, authority_holder
+        FROM authority_with_source
+        WHERE territory_id IN ('hist-ar-confederacion-argentina-1852', 'hist-ar-estado-de-buenos-aires',
+                               'hist-ar-ranquel-pampas', 'hist-ar-salinas-grandes-confederation')
+          AND tenure_id IN ('ar-federal-justo-jose-de-urquiza-5-mar-1854', 'ar-ba-state-valentin-alsina-5-may-1857',
+                            'ar-ranquel-mariano-rosas', 'ar-salinas-calfucura')
+          AND start_min_year <= 1858 AND end_max_year >= 1858
+        ORDER BY territory_id
+    """).fetchall() == [
+        ("hist-ar-confederacion-argentina-1852", "Justo José de Urquiza"),
+        ("hist-ar-estado-de-buenos-aires", "Valentín Alsina"),
+        ("hist-ar-ranquel-pampas", "Mariano Rosas"),
+        ("hist-ar-salinas-grandes-confederation", "Juan Calfucurá"),
+    ], "Concurrent Argentine, Buenos Aires, and Indigenous authorities were lost")
+    check(db.execute("""
+        SELECT id, start_display, end_display, capacity, accession
+        FROM authority_tenure
+        WHERE id IN ('ar-national-eduardo-camano-30-dec-2001', 'ar-national-eduardo-duhalde-2-jan-2002')
+        ORDER BY id
+    """).fetchall() == [
+        ("ar-national-eduardo-camano-30-dec-2001", "30 Dec 2001", "1 Jan 2002", "acting", "not-coded"),
+        ("ar-national-eduardo-duhalde-2-jan-2002", "2 Jan 2002", "25 May 2003", "substantive",
+         "parliamentary-election"),
+    ], "Argentina's interim exercise and legislative selection were conflated")
+    check(db.execute("""
+        SELECT authority_holder, statement_date, relationship FROM authority_policy_with_source
+        WHERE observation_id = 'ar-1853-constitution-promulgation'
+    """).fetchone() == ("Justo José de Urquiza", "1853-05-25", "promulgated-in-role"),
+          "The 1853 Constitution's promulgation lost its link to the provisional director")
+    check(db.execute("""
+        SELECT id, authority_basis, capacity FROM authority_tenure
+        WHERE id IN ('ar-flk-argentine-constitutional-claim', 'ar-flk-colin-martin-reynolds-2025')
+        ORDER BY id
+    """).fetchall() == [
+        ("ar-flk-argentine-constitutional-claim", "claim-to-authority", "claimant"),
+        ("ar-flk-colin-martin-reynolds-2025", "documented-officeholding", "substantive"),
+    ], "The Falkland Islands (Malvinas) claim and administration were conflated")
 
 
 def build(output):

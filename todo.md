@@ -155,3 +155,13 @@
 - [ ] Extend First Nations authority within the full window, including 1526–1787, through community-led sources, oral histories, and relevant languages.
 - [ ] Review federal election results and party and coalition changes, acting federal offices, and the state and territorial executive chronologies.
 - [ ] Verify changing territorial extents, including the Pacific and Indian Ocean administrations, and extend source coverage for overlapping authorities.
+
+## Argentina authority history
+
+- [x] Review Spanish-language and specialist sources for national, colonial, regional, and Indigenous governing authorities within the current window.
+- [x] Record sourced tenures, transitions, disputed and concurrent authorities, and coverage gaps.
+- [x] Verify the SQLite build and publish the CSV data and coverage notes.
+
+- [ ] Extend evidence for 1526–1535 and for early, parallel and later Indigenous governments using community sources, Mapudungun and archival evidence.
+- [ ] Review the remaining colonial, provincial and military institutions, including the Montevideo authorities, federal pact delegations, and island administrations.
+- [ ] Document election results, party and coalition changes, acting duties, and exact appointment and withdrawal dates.

@@ -79,6 +79,8 @@ The [China batch](china-history.md) adds state, cabinet, and party offices, conc
 
 The [Australia batch](australia-history.md) adds the federal executive, the colonies that formed the Commonwealth, First Nations governing authorities, and the wartime occupation and later transfer of Christmas Island.
 
+The [Argentina batch](argentina-history.md) adds colonial and national offices, overlapping provincial and Indigenous authorities, and separate records for the Falkland Islands (Malvinas) administration and sovereignty claim.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
