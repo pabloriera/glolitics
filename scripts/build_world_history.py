@@ -804,6 +804,36 @@ def verify(db):
         ("pe-pm-galarreta", "head-of-government", "not-coded", "28 Jul 2026", None),
         ("pe-president-keiko-fujimori", "elected-president", "direct-election", "28 Jul 2026", None),
     ], "Peru's 2026 succession must preserve the accession method and separate cabinet office")
+    check(db.execute("""
+        SELECT id, authority_basis, start_display, end_display
+        FROM authority_tenure
+        WHERE territory_id = 'hist-ly-aozou-strip'
+          AND id IN ('ly-aozou-libyan-claim', 'ly-aozou-libyan-control', 'td-aozou-chadian-administration')
+        ORDER BY id
+    """).fetchall() == [
+        ("ly-aozou-libyan-claim", "claim-to-authority", "1975", "1994"),
+        ("ly-aozou-libyan-control", "effective-control", "Nov 1972 or 1973", "30 May 1994"),
+        ("td-aozou-chadian-administration", "documented-officeholding", "30 May 1994", None),
+    ], "Aouzou's occupation, sovereignty claim and administrative handover need distinct records")
+    check(db.execute("""
+        SELECT territory_id, role_type, accession, start_display, end_display
+        FROM authority_tenure
+        WHERE id IN ('td-deby-cmt-chair-president', 'td-deby-transition-president', 'td-deby-elected-2024')
+        ORDER BY start_min_year
+    """).fetchall() == [
+        ("hist-td-military-transition", "military-council-chair", "not-coded", "21 Apr 2021", "10 Oct 2022"),
+        ("m49-148", "president", "not-coded", "10 Oct 2022", "23 May 2024"),
+        ("m49-148", "elected-president", "direct-election", "23 May 2024", None),
+    ], "Chad's military, transitional and elected leadership phases need distinct tenures")
+    check(db.execute("""
+        SELECT DISTINCT tenure_id, statement_date, relationship
+        FROM authority_policy_with_source
+        WHERE observation_id IN ('td-constitutional-commission-vote-2025', 'td-constitution-revision-2025')
+        ORDER BY statement_date
+    """).fetchall() == [
+        ("td-chad-congress-constitutional-vote", "2025-10-03", "voted-in-role"),
+        ("td-deby-elected-2024", "2025-10-08", "promulgated-in-role"),
+    ], "Chad's constitutional revision needs its parliamentary vote and presidential promulgation")
 
 
 def build(output):

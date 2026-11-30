@@ -103,6 +103,8 @@ The [Mongolia batch](mongolia-history.md) adds the khagans, regional khanates, Q
 
 The [Peru batch](peru-history.md) adds Inca and Vilcabamba rulers, viceregal authorities, the independence and confederation governments, rival authorities during the War of the Pacific, and republican and regional executives through 2026.
 
+The [Chad batch](chad-history.md) adds Kanem–Bornu, Bagirmi, Wadai and regional customary authorities, French territorial governors, civil-war administrations, the Aouzou handover, and the military, transitional and elected executives through 2026.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

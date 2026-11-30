@@ -291,3 +291,13 @@
 - [ ] Verify early Inca and Vilcabamba successions, local Andean offices, authority in the Amazonian frontier and changing provincial borders.
 - [ ] Extend records on the last royalist strongholds, Indigenous uprisings, the Tacna and Tarapacá administrations, and local authority during the internal conflict.
 - [ ] Reconcile the 2026 published turnout with the signed electoral tally, retrieve earlier election returns, and verify cabinet, regional and party successions.
+
+## Chad authority history
+
+- [x] Review precolonial, regional, colonial and republican authorities using French, Arabic and international sources.
+- [x] Record sourced tenures, territorial transitions, concurrent authorities and documented policy acts.
+- [x] Verify and publish the data, coverage notes and regenerated README summary.
+
+- [ ] Verify earlier Kanem–Bornu, Bagirmi and Wadai successions, tributary jurisdictions, and customary authority in Dar Tama, Dar Sila and the Tibesti.
+- [ ] Corroborate prefectural appointments, changes in Borkou–Ennedi–Tibesti, provincial boundaries, and the staged administration and withdrawal from Aouzou.
+- [ ] Retrieve official election returns and gazettes. Verify further transitional and local offices, party affiliations, and constitutional instruments.
