@@ -95,6 +95,7 @@ Each indented entry is narrower than its immediate parent. Entries use stable ID
     - `abolition-of-serfdom`
 - `policy-observation`
   - `platform-position`
+  - `policy-proposal`
   - `legislative-vote`
   - `enacted-policy`
   - `treaty-signing`

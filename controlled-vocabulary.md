@@ -55,6 +55,7 @@ This register defines the approved terms for the Glolitics project. The register
 | `abolition-of-serfdom` | Abolition of serfdom | Serf emancipation | A policy topic covering the legal termination of serf dependence. Record personal status, land allotment, and redemption provisions where the sources distinguish them. |
 | `policy-observation` | Policy observation | | A dated claim, commitment, or action by an actor on a particular issue, tied to an identifiable source. |
 | `platform-position` | Platform position | Manifesto pledge | A policy observation taken from an actor's published platform or election program. |
+| `policy-proposal` | Policy proposal | Proposed measure | A dated proposal to introduce, change, or repeal a policy. Record who proposed it, the venue, and the source. Record any later adoption or implementation as separate observations. |
 | `legislative-vote` | Legislative vote | Recorded vote | A policy observation tied to how an actor voted on a particular legislative measure. |
 | `enacted-policy` | Enacted policy | | A policy observation tied to a measure formally brought into force or adopted by the competent authority, with its legal status and effective date recorded when known. |
 | `treaty-signing` | Treaty signing | | A policy observation tied to a dated act of signing a treaty or accepting signatures in an official capacity. Record the actor, version, and occasion, and distinguish the act from ratification and entry into force. |

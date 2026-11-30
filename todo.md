@@ -249,3 +249,14 @@
 - [ ] Verify early successions, local and customary offices, and changing territorial jurisdiction in Sennar, Darfur, Nubia, Kordofan and the Red Sea region.
 - [ ] Extend provincial authority and wartime administration, including Abyei, Halaib, Al-Fashaga, the Nuba Mountains, and the Blue Nile region. Check the dates and reach of modern appointments.
 - [ ] Add verified election returns and dated party and coalition affiliations. Review South Sudan independently in its country batch.
+
+## Libya authority history
+
+- [x] Review national, regional, Ottoman, and colonial authorities from 1526 onward with Arabic and Italian sources.
+- [x] Record sourced tenures, concurrent authorities, and changes in territory and institutions.
+- [x] Add the policy proposal concept and record the House speaker’s fuel subsidy proposal with its source and office.
+- [x] Verify and publish the data, coverage notes, and regenerated README summary.
+
+- [ ] Verify early and customary governance in Jabal Nafusa, the Fezzan oases, Cyrenaica and the Saharan borderlands using local and archival records.
+- [ ] Extend provincial, wartime and district offices, including changes in Aouzou, Ghat, Ghadames, Sirte and Benghazi.
+- [ ] Verify election returns, affiliations, legislative succession and the powers and geographic jurisdiction claimed or exercised by rival contemporary institutions.

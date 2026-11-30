@@ -673,6 +673,35 @@ def verify(db):
         ("sd-council-2019-hemti", "2020-10-03", "signed-in-role"),
         ("sd-council-burhan-first", "2020-10-03", "witnessed-in-role"),
     ], "The Juba agreement lost the distinction between Sudan's signatory and witness")
+    check(db.execute("""
+        SELECT DISTINCT tenure_id, territory_id, authority_basis
+        FROM authority_with_source
+        WHERE tenure_id IN ('ly-jamahiriya-effective-guide', 'ly-ntc-benghazi-jalil',
+                            'ly-qaddafi-loyalist-claim', 'ly-sirte-islamic-state')
+        ORDER BY tenure_id
+    """).fetchall() == [
+        ("ly-jamahiriya-effective-guide", "m49-434", "effective-control"),
+        ("ly-ntc-benghazi-jalil", "hist-ly-benghazi-ntc", "effective-control"),
+        ("ly-qaddafi-loyalist-claim", "hist-ly-jamahiriya-remnant", "claim-to-authority"),
+        ("ly-sirte-islamic-state", "hist-ly-sirte-islamic-state", "effective-control"),
+    ], "Libya's authority records lost the distinction between national, local and claimant roles")
+    check(db.execute("""
+        SELECT id, start_display, end_display, accession
+        FROM authority_tenure WHERE id IN ('ly-eastern-hor-abdulnabi', 'ly-eastern-hor-saleh')
+        ORDER BY id
+    """).fetchall() == [
+        ("ly-eastern-hor-abdulnabi", "6 Oct 2026", None, "parliamentary-election"),
+        ("ly-eastern-hor-saleh", "5 Aug 2014", "6 Oct 2026", "not-coded"),
+    ], "Libya's 2026 parliamentary succession lost its documented date")
+    check(db.execute("""
+        SELECT tenure_id, kind, statement_date, relationship
+        FROM authority_policy_with_source
+        WHERE observation_id IN ('ly-federal-amendment-1963', 'ly-hor-cash-proposal-2026')
+        ORDER BY observation_id
+    """).fetchall() == [
+        ("ly-king-idris-federal", "enacted-policy", "1963-04-25", "promulgated-in-role"),
+        ("ly-eastern-hor-abdulnabi", "policy-proposal", "2026-11-04", "proposed-in-role"),
+    ], "Libya's constitutional act and policy proposal lost their distinct evidence")
 
 
 def build(output):

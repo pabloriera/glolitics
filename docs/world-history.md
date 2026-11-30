@@ -95,6 +95,8 @@ The [Indonesia batch](indonesia-history.md) adds sultanates and other regional g
 
 The [Sudan batch](sudan-history.md) adds Sennar, Darfur and other regional authorities, Egyptian-Ottoman and Mahdist governments, the Anglo-Egyptian condominium, national and autonomous governments around the 2011 partition, and contemporary rival and disputed authorities.
 
+The [Libya batch](libya-history.md) adds early Tripoli, Ottoman and regional authorities, Italian and Allied administrations, the federal and unitary monarchy, and national and rival institutions through 2026.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
