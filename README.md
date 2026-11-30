@@ -8,6 +8,8 @@ Glolitics is building a worldwide historical database of who governed each docum
 
 Every published fact must lead back to its evidence. The database will preserve source wording, original ballot labels, changes in party and coalition names, and uncertainty when sources are incomplete or disagree.
 
+The current research pass prioritizes covering territories worldwide from 1526 onward, starting with the largest countries. Earlier records remain available as supplemental history.
+
 The first dataset covers U.S. presidential elections from 1789 through 2024 and all 47 presidencies. It includes founding events from 1774, early elector-selection returns, historical vote counts, and a party platform catalog. The expansion plan describes parliamentary coalitions, non-electoral transitions, and additional jurisdictions.
 
 - [Worldwide coverage goal, collection procedure, and database](docs/world-history.md)

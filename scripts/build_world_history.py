@@ -350,6 +350,20 @@ def verify(db):
         FROM authority_policy_with_source WHERE observation_id = 'cn-qing-abdication-1912'
     """).fetchone() == ("hist-qing", "Puyi", "1912-02-12", "abdication-of-incumbent"),
           "The Qing abdication lost its link to the incumbent's tenure")
+    check(db.execute("""
+        SELECT c.territory_id FROM territory_coverage_current_window c
+        WHERE c.window_start_year = 1526 AND c.direct_tenure_count > 0
+          AND ((c.territory_id = 'hist-shang' AND c.direct_window_tenure_count = 0)
+               OR (c.territory_id = 'hist-ming'
+                   AND c.direct_window_tenure_count < c.direct_tenure_count
+                   AND c.direct_window_tenure_count > (
+                       SELECT count(*) FROM authority_tenure a
+                       WHERE a.territory_id = c.territory_id AND a.start_min_year >= c.window_start_year
+                         AND a.authority_basis <> 'claim-to-authority'
+                   )))
+        ORDER BY c.territory_id
+    """).fetchall() == [("hist-ming",), ("hist-shang",)],
+          "The current coverage window missed a crossing tenure or counted supplemental history")
 
 
 def build(output):

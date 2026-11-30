@@ -47,12 +47,13 @@
 
 ## Worldwide collection queue
 
-- [ ] Extend England before 1066 and complete the Protectorate, Great Britain, and present-day United Kingdom chronologies.
-- [ ] Build chronological sources for the historical Mali Empire, Inca Empire, ancient Egypt, and Japan samples.
-- [ ] Add further verified authority batches across Oceania, Asia, Africa, Europe, and the Americas while retaining the regional coverage inventory.
+- [ ] Complete the Protectorate, Great Britain, and present-day United Kingdom chronologies in the current window.
+- [ ] Extend the in-window Inca and Japan records using specialist chronologies and local sources.
+- [ ] Add further verified authority batches across Oceania, Asia, Africa, Europe, and the Americas from 1526 onward.
 - [ ] Expand coverage beyond M49 to documented historical, Indigenous, territorial, and subnational authorities.
 - [ ] Add independently evidenced territorial extents, competing chronologies and field revisions, and historical policy observations.
-- [ ] Review every entry in the coverage register to its documented source limit and record remaining gaps and follow-up leads.
+- [ ] Review every entry in the coverage inventory for the window from 1526 onward. Publish documented bounds, verified evidence, remaining gaps, and follow-up leads.
+- [ ] After the current pass, extend research before 1526, including early England, the Mali and Inca empires, ancient Egypt, and Japan.
 
 ## Germany and Myanmar authority histories
 
@@ -138,3 +139,9 @@
 - [ ] Review Southern Ming authorities, late Qing constitutional offices, Republican provincial and wartime governments, and their changing geographic scope.
 - [ ] Verify further election, party, military, and local institutions against Chinese-language sources and link results to the relevant offices.
 - [ ] Extend the Hong Kong and Macao chronologies with Chinese, English, and Portuguese sources, including acting offices and wartime authorities.
+
+## Territory-first collection from 1526
+
+- [x] Set the current research window and largest-first initial review policy in the project instructions.
+- [x] Expose in-window direct records alongside the public coverage register and verify the updated queue query.
+- [x] Publish the updated workflow and coverage queries.

@@ -1,10 +1,10 @@
 # Worldwide governing history
 
-## Completion goal
+## Current research window
 
-Build a source-traceable record of who exercised, held, or claimed governing authority over every identifiable territory, extending backward as far as the surviving evidence supports. Cover modern countries and territories, historical polities, and local or cross-border authorities where the sources establish a scope. For each review, publish the periods reached, sources searched, known alternatives, and intervals the available evidence leaves unresolved.
+Build a source-traceable record of who exercised, held, or claimed governing authority over every identifiable territory. The current pass covers the last 500 years, with **1526 as the fixed starting year**. Prioritize a first review across territories. Include modern countries and areas, historical polities, and local or cross-border authorities active in the window where the sources establish a scope. Preserve the full documented dates of a tenure that crosses 1526.
 
-The goal is complete when every entry in the evolving coverage register has been reviewed to its documented source limit. A review must identify the authorities and territorial extent that can be supported, preserve competing claims and uncertain boundaries, and leave a trail another researcher can reproduce. An uncovered interval remains a research gap. The register is expected to grow as research identifies territories or polities absent from the current inventory.
+This pass is complete when every entry in the evolving coverage inventory has been reviewed for the window. Publish the supported periods, authorities and territorial extent, verify the provenance and queries, and record unresolved intervals and sources to check next. A pre-1526 polity can be assessed as outside the window when the sources establish its bounds. The register grows as research identifies additional territories or polities. Existing earlier records remain available as supplemental history for future work.
 
 ## What to record
 
@@ -28,7 +28,7 @@ Policy research follows the same evidence standard. Record dated acts such as a 
 ## Collection and review
 
 1. Start with the [UN Statistics Division M49 countries and areas](https://unstats.un.org/unsd/methodology/m49/overview/) and the [research order](#research-order). Add separate identifiers for historical, Indigenous, subnational, or disputed territories and for places omitted by that statistical inventory. Research treaty-based administration and uninhabited areas using evidence appropriate to their governance. Preserve each name and the source's geographic frame.
-2. For each batch, document the place, time interval, languages searched, and publications checked. Start with known periods, then follow earlier names, predecessor polities, and local histories backward. Include sacred, hereditary, military, collective, and customary authorities when their governing role is documented.
+2. For each batch, document the place, time interval, languages searched, and publications checked. Start with known periods, then follow earlier names, predecessor polities, and local histories within the current window. Include sacred, hereditary, military, collective, and customary authorities when their governing role is documented.
 3. Use Wikipedia, Wikidata and local-language encyclopedias to locate names, alternate spellings, chronology, and citations. Follow the references to archives, inscriptions, gazettes, parliamentary records, museums, universities, and specialist works. Cite the specific edition, page or passage that supports the claim. A reference that has yet to be checked remains a research lead. Examples consulted for this batch include [List of English monarchs](https://en.wikipedia.org/wiki/List_of_English_monarchs), [Hatshepsut](https://en.wikipedia.org/wiki/Hatshepsut), and [Mansa Musa](https://en.wikipedia.org/wiki/Mansa_Musa).
 4. Record each tenure at the precision available. Keep the original name and date forms where interpretation matters. Qualify approximations and alternatives, and distinguish an unknown end from a documented ongoing tenure. For conflicting sources, retain each claim and its evidence and record the review decision. Check whether sources share the same underlying chronology before treating them as corroboration.
 5. Publish narrow verified batches. Check result, tenure, and provenance queries, record coverage gaps and likely sources for the next batch, and update [todo.md](../todo.md). Push each verified checkpoint with its data and evidence and merge batches as they pass review. A review should distinguish incomplete research, conflicting evidence, and the point beyond which the reviewed sources provide no reliable attribution.
@@ -39,12 +39,12 @@ The queue orders countries by **total surface area in square kilometers**, large
 
 The published CSV covers all 248 M49 entries. It uses the 2024 UN Demographic Yearbook surface-area column and the World Bank's 2024 value for Sudan, whose Yearbook value is blank. The 11 areas without matching figures follow the measured areas and retain their own coverage entries. The ranking begins with Russia, Canada, the United States, China, and Brazil. [Ranked CSV](../data/world-history/territory_priority.csv) · [UN Yearbook Table 3](https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2024/table03.pdf) · [World Bank indicator](https://data.worldbank.org/indicator/AG.SRF.TOTL.K2)
 
-Select the largest country still awaiting an initial review. Keep partial country histories in the follow-up queue in size order, including earlier periods and linked polities. The query below lists the first ten pending initial reviews.
+Select the largest country still awaiting an initial review. Include countries whose prior work only identified samples or sources. Keep partial country histories and their linked polities in the in-window follow-up queue in size order. The query below lists the first ten pending initial reviews.
 
 ```sql
 SELECT research_priority, name, surface_area_km2, status, area_source_url
 FROM territory_research_queue
-WHERE priority_group = 'country' AND status = 'unreviewed'
+WHERE priority_group = 'country' AND status IN ('unreviewed', 'research-started')
 ORDER BY research_priority
 LIMIT 10;
 ```
@@ -60,6 +60,10 @@ python3 scripts/build_world_history.py
 The data pushed to GitHub includes UTF-8 CSV tables for authorities, elections, territories, source metadata, field evidence, and coverage, plus the SQL schemas. The offline build assembles those inputs into the local `build/world-history.sqlite3` file. U.S. election, party-platform, and presidency queries remain available. The U.S. presidency records distinguish the route into office for each continuous numbered presidency, including contingent elections and constitutional successions. Later reelections within those presidencies are in the election history. [Worldwide data and schema](../data/world-history/) · [U.S. data](../data/us-history/) · [U.S. presidential history](us-history.md)
 
 The first batch adds the 248 M49 entries in the retrieved inventory and historical authority records from England and Great Britain, ancient Egypt, the Mali Empire, Japan, the Inca Empire, Tonga, and the Māori Kīngitanga. A modern country's row indicates a place to review. Separate historical records include a link to a present-day geographic reference where supported. `territory_coverage` shows the status and outer bounds of direct records by territory. The outer bounds describe the records present and may span gaps. Links to historical records are available in `territory_relation`.
+
+The [coverage register](../data/world-history/coverage_review.csv) records review status and research gaps. For the current pass, describe the periods and governing institutions reviewed since 1526 in the research note. Use `reviewed-through-source-limit` once the window has been assessed, the evidence verified, and the remaining gaps or out-of-window bounds documented.
+
+`territory_coverage_current_window` adds a direct tenure count for the current pass. It includes documented officeholding and exercised authority with a dated end in or after 1526, evidence of ongoing authority, or a dated start in or after 1526 when the end is unknown. Uncertain ends count when a published alternative reaches the window. A zero count can indicate a gap, unresolved dates, claims only, or coverage under linked polities. Consult the research note and territory relationships alongside this count.
 
 The [Germany and Myanmar batch](germany-myanmar.md) adds federal and historical German officeholders, precolonial Burmese monarchs, and national civilian, military, and opposition authority records in Myanmar. The [Brazil batch](brazil-history.md) adds colonial and autonomous authorities, regents, the republican head-of-state chronology, and a documented policy action linked to a tenure. The [South Africa batch](south-africa-history.md) covers earlier Indigenous and colonial authorities, overlapping wartime institutions, and constitutional and territorial changes leading to the 1994 transition.
 

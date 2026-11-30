@@ -133,6 +133,19 @@ FROM territory t
 LEFT JOIN coverage_review r ON r.territory_id = t.id
 LEFT JOIN spans a ON a.territory_id = t.id;
 
+CREATE VIEW territory_coverage_current_window AS
+WITH direct_records AS (
+    SELECT territory_id, count(*) AS tenure_count
+    FROM authority_tenure
+    WHERE authority_basis <> 'claim-to-authority'
+      AND (end_max_year >= 1526 OR end_status = 'ongoing'
+           OR (end_status = 'unknown' AND start_min_year >= 1526))
+    GROUP BY territory_id
+)
+SELECT c.*, 1526 AS window_start_year, coalesce(a.tenure_count, 0) AS direct_window_tenure_count
+FROM territory_coverage c
+LEFT JOIN direct_records a ON a.territory_id = c.territory_id;
+
 CREATE VIEW territory_research_queue AS
 SELECT row_number() OVER (
            ORDER BY p.country_source_id IS NULL, p.surface_area_km2 DESC NULLS LAST, c.m49
