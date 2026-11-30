@@ -178,3 +178,13 @@
 - [x] Update the README and existing build and provenance documentation, then verify every existing data table retained its records.
 - [x] Publish the consolidated database.
 - [ ] Set the GitHub default branch to main. GitHub currently advertises docs/project-organization and returned HTTP 403 for the integration’s repository settings update.
+
+## Kazakhstan authority history
+
+- [x] Review Kazakh, Russian, and specialist sources for republic, Soviet, regional, and khanate authority within the current window.
+- [x] Record sourced tenures and institutions, preserving disputed dates and concurrent authority.
+- [x] Verify and publish the CSV data, coverage notes, and example queries.
+
+- [ ] Resolve the early khanate succession and review territorial authority from 1526 to 1537 and between later named records.
+- [ ] Extend Dzungar, Qing, Kokand, imperial, and Civil War regional government and locally evidenced extents.
+- [ ] Review electoral and party changes, local Soviet authority, and appointments and powers under the 2026 constitution.

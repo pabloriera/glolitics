@@ -499,6 +499,27 @@ def verify(db):
         ("ar-flk-argentine-constitutional-claim", "claim-to-authority", "claimant"),
         ("ar-flk-colin-martin-reynolds-2025", "documented-officeholding", "substantive"),
     ], "The Falkland Islands (Malvinas) claim and administration were conflated")
+    check(db.execute("""
+        SELECT end_min_year, end_max_year, end_status FROM authority_tenure
+        WHERE id = 'kz-khan-tauke-khan'
+    """).fetchone() == (1715, 1718, "alternative-years"), "Tauke's alternative end dates were lost")
+    check(db.execute("""
+        SELECT role_type, accession, start_display, end_display
+        FROM authority_tenure
+        WHERE id IN ('kz-rep-tokayev-succession-2019', 'kz-rep-tokayev-election-2019',
+                     'kz-rep-tokayev-election-2022')
+        ORDER BY start_min_year, id DESC
+    """).fetchall() == [
+        ("president", "succession-after-resignation", "20 Mar 2019", "12 Jun 2019"),
+        ("elected-president", "presidential-election", "12 Jun 2019", "26 Nov 2022"),
+        ("elected-president", "presidential-election", "26 Nov 2022", None),
+    ], "Tokayev's succession and separate elected terms were conflated")
+    check(db.execute("""
+        SELECT territory_id, authority_holder, statement_date, relationship
+        FROM authority_policy_with_source
+        WHERE observation_id = 'kz-independence-law-1991'
+    """).fetchone() == ("m49-398", "Nursultan Nazarbayev", "1991-12-16", "signed-in-role"),
+          "Kazakhstan's independence law lost its link to the signing president")
 
 
 def build(output):

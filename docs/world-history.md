@@ -81,6 +81,8 @@ The [Australia batch](australia-history.md) adds the federal executive, the colo
 
 The [Argentina batch](argentina-history.md) adds colonial and national offices, overlapping provincial and Indigenous authorities, and separate records for the Falkland Islands (Malvinas) administration and sovereignty claim.
 
+The [Kazakhstan batch](kazakhstan-history.md) adds khans and regional authorities, Alash-Orda, Soviet party and state offices, and the presidents and prime ministers of the republic.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
