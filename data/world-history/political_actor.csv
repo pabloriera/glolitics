@@ -1,0 +1,48 @@
+id,name,kind,source_id,locator
+world-william-ii,William II,person,world-royal,Chronology entry: William II (Known as William Rufus) (r. 1087-1100)
+world-henry-i,Henry I,person,world-royal,Chronology entry: Henry I 'Beauclerc' (r. 1100-1135)
+world-henry-ii,Henry II,person,world-royal,Chronology entry: Henry II 'Curtmantle' (r. 1154-1189)
+world-richard-i,Richard I,person,world-royal,Chronology entry: Richard I Coeur de Lion ('The Lionheart') (r.1189-1199)
+world-john,John,person,world-royal,Chronology entry: John Lackland (r. 1199-1216)
+world-henry-iii,Henry III,person,world-royal,Chronology entry: Henry III (r. 1216-1272)
+world-edward-i,Edward I,person,world-royal,Chronology entry: Edward I 'Longshanks' (r. 1272-1307)
+world-edward-ii,Edward II,person,world-royal,Chronology entry: Edward II (r. 1307-1327)
+world-edward-iii,Edward III,person,world-royal,Chronology entry: Edward III (r. 1327-1377)
+world-richard-ii,Richard II,person,world-royal,Chronology entry: Richard II (r. 1377-1399)
+world-henry-iv,Henry IV,person,world-royal,Chronology entry: Henry IV (r.1399-1413)
+world-henry-v,Henry V,person,world-royal,Chronology entry: Henry V (r. 1413-1422)
+world-henry-vi,Henry VI,person,world-royal,Chronology entry: Henry VI (r.1422-1461 and 1470-1471)
+world-edward-iv,Edward IV,person,world-royal,Chronology entry: Edward IV (r. 1461-1470 and 1471-1483)
+world-richard-iii,Richard III,person,world-royal,Chronology entry: Richard III (r. 1483-1485)
+world-henry-vii,Henry VII,person,world-royal,Chronology entry: Henry VII (r. 1485-1509)
+world-henry-viii,Henry VIII,person,world-royal,Chronology entry: Henry VIII (r.1509-1547)
+world-edward-vi,Edward VI,person,world-royal,Chronology entry: Edward VI (r.1547-1553)
+world-mary-i,Mary I,person,world-royal,Chronology entry: Mary I (r.1553-1558)
+world-elizabeth-i,Elizabeth I,person,world-royal,Chronology entry: Elizabeth I (r.1558-1603)
+world-james-i,James I,person,world-royal,Chronology entry: James I (r. 1603-1625)
+world-charles-i,Charles I,person,world-royal,Chronology entry: Charles I (r. 1625-1649)
+world-charles-ii,Charles II,person,world-royal,Chronology entry: Charles II (r. 1660-1685)
+world-james-ii,James II,person,world-royal,Chronology entry: James II (r.1685-1688)
+world-athelstan,Athelstan,person,world-athelstan,Reign and paragraph on taking York in 927–928
+world-harold-ii,Harold II,person,world-harold-brit,"Biographical entry, election by the nobility and death at Hastings"
+world-edgar-theling,Edgar Ætheling,person,world-edgar,October–December 1066 heading and account of his claim and submission
+world-william-i,William I,person,world-william-brit,"Opening biography, conquest and kingship until his death"
+world-stephen,Stephen,person,world-matilda,"Paragraphs on Stephen's election, coronation, and reign"
+world-empress-matilda,Empress Matilda,person,world-matilda,Paragraphs on the invasion of 1139 and the disputed throne
+world-edward-v,Edward V,person,world-royal,Chronology entry: Edward V (Apr-Jun 1483)
+world-lady-jane-grey,Lady Jane Grey,person,world-royal,Chronology entry: Lady Jane Grey (r. 10-19 July 1553)
+world-parliament-rump-parliament,Parliament (Rump Parliament),collective,world-protectors,"First paragraph, Commonwealth under Parliament and dissolution of the Rump in 1653"
+world-oliver-cromwell,Oliver Cromwell,person,world-protectors,"First paragraph, installation and death"
+world-richard-cromwell,Richard Cromwell,person,world-protectors,"First paragraph, Richard Cromwell and the end of the Protectorate"
+world-william-iii,William III,person,world-william-mary,"Opening, joint monarchy and death of Mary"
+world-mary-ii,Mary II,person,world-william-mary,"Opening, joint monarchy and Mary's dates"
+world-anne,Anne,person,world-anne,Heading and paragraph about the union in 1707
+world-hatshepsut,Hatshepsut,person,world-hatshepsut-brit,Coregency chronology and account of her regency
+world-thutmose-iii,Thutmose III,person,world-hatshepsut-brit,Account of Thutmose III's succession and Hatshepsut's regency
+world-mansa-musa,Mansa Musa,person,world-musa,"Opening, alternate accession years and possible death dates"
+world-tokugawa-ieyasu,Tokugawa Ieyasu,person,world-shogun-details,"Mastery of Japan, appointment in 1603 and retirement two years later"
+world-meiji,Meiji,person,world-meiji-brit,Opening and account of accession after his father's death
+world-pachacuti-inca-yupanqui,Pachacuti Inca Yupanqui,person,world-inca,"Opening, reign dated 1438–71"
+world-george-tupou-i,George Tupou I,person,world-tonga,Paragraph beginning “Between 1799 and 1852”
+world-potatau,Pōtatau Te Wherowhero,person,world-potatau,"English and Māori accounts of his selection in 1858, death and succession"
+world-tawhiao,Tāwhiao,person,world-almanac,Heading and opening paragraph on proclamation

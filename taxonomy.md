@@ -6,6 +6,7 @@ Each indented entry is narrower than its immediate parent. Entries use stable ID
   - `feature`
   - `standalone-step`
 - `jurisdiction`
+  - `historical-polity`
 - `political-actor`
   - `person`
   - `political-party`
@@ -37,7 +38,26 @@ Each indented entry is narrower than its immediate parent. Entries use stable ID
 - `political-tenure`
   - `governing-period`
   - `officeholding`
+  - `authority-tenure`
 - `governing-role`
+  - `authority-holder`
+    - `individual-authority-holder`
+      - `monarch`
+        - `king`
+        - `queen-regnant`
+        - `emperor`
+        - `pharaoh`
+      - `president`
+        - `elected-president`
+      - `regent`
+      - `shogun`
+      - `lord-protector`
+    - `collective-authority`
+- `accession`
+- `claim-to-authority`
+- `joint-rule`
+- `territorial-extent`
+- `coverage-review`
 - `effective-control`
 - `legal-authority`
 - `policy-topic`

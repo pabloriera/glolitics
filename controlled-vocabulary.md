@@ -57,5 +57,25 @@ This register defines the approved terms for the Glolitics project. The register
 | `field-evidence` | Field evidence | | A link from an asserted value to a source version and a locator precise enough to verify that value. |
 | `provenance` | Provenance | Data lineage | The sources, activities, and people or organizations involved in producing, reviewing, or revising a value. |
 | `coverage-gap` | Coverage gap | | Missing data for a documented target jurisdiction, period, office, or type of record. |
+| `authority-holder` | Authority holder | Ruler, governing authority | The governing role of a person or group with documented officeholding, exercised authority, or a claim over a defined scope and time. |
+| `individual-authority-holder` | Individual authority holder | | An authority holder whose role is held by an identifiable person. |
+| `collective-authority` | Collective authority | | An authority holder constituted by an identifiable group, such as a council, assembly, or military command. |
+| `monarch` | Monarch | | An individual authority holder in a sovereign royal office established by the relevant political tradition. Record the source title and route to office separately. |
+| `king` | King | | A monarch with the title king or its documented translation. |
+| `queen-regnant` | Queen regnant | | A monarch who holds royal office in her own right and is styled queen. |
+| `emperor` | Emperor | | A monarch with the title emperor or its documented translation. Preserve the original title where possible. |
+| `pharaoh` | Pharaoh | | A monarch holding ancient Egyptian kingship. |
+| `president` | President | | An individual authority holder with a presidential office. The role can begin by election, appointment, or succession. |
+| `elected-president` | Elected president | | A president whose accession to the recorded tenure was through a documented electoral process, including an electoral body where applicable. |
+| `regent` | Regent | | An individual exercising governing duties on behalf of a sovereign or while the sovereign cannot exercise those duties. A collective regency is recorded as a collective authority. |
+| `shogun` | Shogun | | An individual holding the historically documented Japanese shogunal office. Preserve its relationship to imperial authority by period. |
+| `lord-protector` | Lord Protector | | An individual holding the office of Lord Protector, with the specific constitutional or historical scope recorded. |
+| `historical-polity` | Historical polity | | A historically documented political community or governing entity with a time-specific geographic scope, such as a kingdom, empire, or city-state. |
+| `authority-tenure` | Authority tenure | | A political tenure linking an authority holder, governing role, territorial scope, and interval where the evidence supports them. |
+| `accession` | Accession | Taking office | The process or event by which an authority holder enters a particular governing role. |
+| `claim-to-authority` | Claim to authority | | A documented assertion of entitlement or power over a stated jurisdiction, office, area, or institution. |
+| `joint-rule` | Joint rule | Co-rule | A governing arrangement in which multiple authorities share a stated role or scope during an overlapping interval. |
+| `territorial-extent` | Territorial extent | | A geographic description of the territory where an authority held, exercised, or claimed power during a stated period. |
+| `coverage-review` | Coverage review | | A recorded assessment of sources searched, intervals evidenced, unresolved gaps, and the research limit reached for a territory or collection scope. |
 
 Add one row per concept. When you retire a concept, mark it as retired in its scope note and give the replacement concept ID if there is one. See the [W3C SKOS Primer on labels](https://www.w3.org/TR/skos-primer/#seclabel) and [scope notes](https://www.w3.org/TR/skos-primer/#secdocumentation).

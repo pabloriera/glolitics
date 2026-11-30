@@ -1,5 +1,7 @@
 # U.S. pilot and worldwide collection plan
 
+The [worldwide governing history plan](world-history.md) expands this pilot to historical territories and all forms of authority. The [U.S. dataset](us-history.md) extends the initial example across the full presidential timeline.
+
 Start with the 2020 U.S. presidential election and the presidential tenure that followed. The first import will cover the complete national popular-vote summary as published, the official electoral-vote totals, the relevant party identities and ballot labels, the presidential transition and tenure, and one documented policy position. The examples below are a source-checked subset for testing the design. A New York example exercises party-line reporting before broader subnational collection.
 
 ## Source register for the pilot

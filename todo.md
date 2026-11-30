@@ -37,3 +37,19 @@
 - [ ] Research early congressional officeholders and the successive Continental and Confederation Congresses.
 - [ ] Expand to congressional and state elections and dated terms of office.
 - [ ] Resolve historical party identities and dated affiliations, then code policy positions from the platform catalog and legislation.
+
+## Worldwide authority and historical coverage
+
+- [x] Record the worldwide completion goal and research procedure.
+- [x] Define authority holders, accession, historical territories, and uncertain dates in the vocabulary and model.
+- [x] Seed the worldwide coverage register and load sourced historical authority examples across regions.
+- [x] Build and verify the cross-territory SQLite dataset and preserve access to the U.S. dataset.
+
+## Worldwide collection queue
+
+- [ ] Extend England before 1066 and complete the Protectorate, Great Britain, and present-day United Kingdom chronologies.
+- [ ] Build chronological sources for the historical Mali Empire, Inca Empire, ancient Egypt, and Japan samples.
+- [ ] Add further verified authority batches across Oceania, Asia, Africa, Europe, and the Americas while retaining the regional coverage inventory.
+- [ ] Expand coverage beyond M49 to documented historical, Indigenous, territorial, and subnational authorities.
+- [ ] Add independently evidenced territorial extents, competing chronologies and field revisions, and historical policy observations.
+- [ ] Review every entry in the coverage register to its documented source limit and record remaining gaps and follow-up leads.

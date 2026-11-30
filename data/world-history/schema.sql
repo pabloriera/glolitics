@@ -1,0 +1,103 @@
+PRAGMA foreign_keys = ON;
+
+CREATE TABLE territory (
+    id TEXT PRIMARY KEY,
+    name TEXT NOT NULL,
+    kind TEXT NOT NULL CHECK (kind IN ('modern-country-or-area', 'historical-polity')),
+    region TEXT,
+    m49 TEXT UNIQUE CHECK (m49 IS NULL OR m49 GLOB '[0-9][0-9][0-9]'),
+    iso_alpha3 TEXT UNIQUE CHECK (iso_alpha3 IS NULL OR iso_alpha3 GLOB '[A-Z][A-Z][A-Z]'),
+    source_id TEXT NOT NULL REFERENCES source(id),
+    locator TEXT NOT NULL,
+    CHECK (m49 IS NULL OR kind = 'modern-country-or-area')
+) STRICT;
+
+CREATE TABLE territory_relation (
+    id TEXT PRIMARY KEY,
+    territory_id TEXT NOT NULL REFERENCES territory(id),
+    related_id TEXT NOT NULL REFERENCES territory(id),
+    relation_type TEXT NOT NULL CHECK (relation_type IN ('modern-geographic-reference', 'union-successor')),
+    event_year INTEGER CHECK (event_year <> 0),
+    description TEXT NOT NULL,
+    source_id TEXT NOT NULL REFERENCES source(id),
+    locator TEXT NOT NULL,
+    CHECK (territory_id <> related_id)
+) STRICT;
+
+CREATE TABLE authority_tenure (
+    id TEXT PRIMARY KEY,
+    territory_id TEXT NOT NULL REFERENCES territory(id),
+    actor_id TEXT NOT NULL REFERENCES political_actor(id),
+    role_type TEXT NOT NULL,
+    role_label TEXT NOT NULL,
+    authority_basis TEXT NOT NULL CHECK (authority_basis IN ('documented-officeholding', 'effective-control', 'claim-to-authority')),
+    capacity TEXT NOT NULL CHECK (capacity IN ('substantive', 'joint', 'acting', 'claimant', 'regency')),
+    accession TEXT NOT NULL,
+    start_min_year INTEGER CHECK (start_min_year <> 0),
+    start_max_year INTEGER CHECK (start_max_year <> 0),
+    start_display TEXT,
+    start_certainty TEXT NOT NULL CHECK (start_certainty IN ('recorded', 'approximate', 'alternative-years', 'unknown')),
+    end_min_year INTEGER CHECK (end_min_year <> 0),
+    end_max_year INTEGER CHECK (end_max_year <> 0),
+    end_display TEXT,
+    end_status TEXT NOT NULL CHECK (end_status IN ('recorded', 'approximate', 'alternative-years', 'ongoing', 'unknown')),
+    notes TEXT,
+    CHECK (start_min_year <= start_max_year),
+    CHECK (end_min_year <= end_max_year),
+    CHECK (start_max_year <= end_max_year),
+    CHECK ((start_certainty = 'unknown' AND start_min_year IS NULL AND start_max_year IS NULL)
+        OR (start_certainty <> 'unknown' AND start_min_year IS NOT NULL AND start_max_year IS NOT NULL AND start_display IS NOT NULL)),
+    CHECK ((end_status IN ('unknown', 'ongoing') AND end_min_year IS NULL AND end_max_year IS NULL)
+        OR (end_status NOT IN ('unknown', 'ongoing') AND end_min_year IS NOT NULL AND end_max_year IS NOT NULL AND end_display IS NOT NULL))
+) STRICT;
+
+CREATE INDEX authority_territory_time ON authority_tenure(territory_id, start_min_year, end_max_year);
+
+CREATE TABLE authority_evidence (
+    tenure_id TEXT NOT NULL REFERENCES authority_tenure(id),
+    field TEXT NOT NULL CHECK (field IN ('role-and-scope', 'start', 'end', 'accession', 'capacity', 'notes')),
+    source_id TEXT NOT NULL REFERENCES source(id),
+    locator TEXT NOT NULL,
+    PRIMARY KEY (tenure_id, field, source_id, locator)
+) STRICT;
+
+CREATE TABLE coverage_review (
+    territory_id TEXT PRIMARY KEY REFERENCES territory(id),
+    status TEXT NOT NULL CHECK (status IN ('research-started', 'partial', 'reviewed-through-source-limit')),
+    research_note TEXT NOT NULL
+) STRICT;
+
+CREATE TABLE us_electoral_accession (
+    presidency_number INTEGER PRIMARY KEY REFERENCES officeholding(presidency_number),
+    cycle_year INTEGER NOT NULL UNIQUE REFERENCES election(cycle_year)
+) STRICT;
+
+CREATE VIEW authority_with_source AS
+SELECT a.id AS tenure_id, a.territory_id, t.name AS territory, a.actor_id,
+       p.name AS authority_holder, p.kind AS actor_kind, a.role_type, a.role_label,
+       a.authority_basis, a.capacity, a.accession, a.start_min_year, a.start_max_year,
+       a.start_display, a.start_certainty, a.end_min_year, a.end_max_year, a.end_display,
+       a.end_status, a.notes, s.url AS source_url, e.locator
+FROM authority_tenure a
+JOIN territory t ON t.id = a.territory_id
+JOIN political_actor p ON p.id = a.actor_id
+JOIN authority_evidence e ON e.tenure_id = a.id AND e.field = 'role-and-scope'
+JOIN source s ON s.id = e.source_id;
+
+CREATE VIEW territory_coverage AS
+WITH spans AS (
+    SELECT territory_id, count(*) AS tenure_count, min(start_min_year) AS earliest_start_year,
+           max(coalesce(end_max_year, start_max_year)) AS latest_recorded_year,
+           max(end_status = 'ongoing') AS has_ongoing_tenure
+    FROM authority_tenure
+    WHERE authority_basis <> 'claim-to-authority'
+    GROUP BY territory_id
+)
+SELECT t.id AS territory_id, t.name, t.kind, t.region, t.m49, t.iso_alpha3,
+       coalesce(r.status, 'unreviewed') AS status,
+       coalesce(a.tenure_count, 0) AS direct_tenure_count, a.earliest_start_year,
+       a.latest_recorded_year, coalesce(a.has_ongoing_tenure, 0) AS has_ongoing_tenure,
+       r.research_note
+FROM territory t
+LEFT JOIN coverage_review r ON r.territory_id = t.id
+LEFT JOIN spans a ON a.territory_id = t.id;

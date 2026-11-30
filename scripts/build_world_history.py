@@ -1,0 +1,155 @@
+"""Build the worldwide authority dataset, including the U.S. results, from checked-in data."""
+
+from __future__ import annotations
+
+import argparse
+import sqlite3
+from contextlib import closing
+from pathlib import Path
+from tempfile import TemporaryDirectory
+
+from build_us_history import ROOT, build as build_us_history, records
+
+DATA = ROOT / "data" / "world-history"
+TABLES = (
+    "source",
+    "political_actor",
+    "territory",
+    "territory_relation",
+    "authority_tenure",
+    "authority_evidence",
+    "coverage_review",
+    "us_electoral_accession",
+)
+
+
+def add_us_presidencies(db):
+    db.execute("""
+        INSERT INTO authority_tenure
+        SELECT 'us-presidency-' || o.presidency_number, 'm49-840', o.actor_id,
+               CASE WHEN e.cycle_year IS NULL THEN 'president' ELSE 'elected-president' END,
+               'President of the United States', 'documented-officeholding', 'substantive',
+               CASE
+                   WHEN s.basis = 'death in office' THEN 'succession-after-death'
+                   WHEN s.basis = 'resignation' THEN 'succession-after-resignation'
+                   WHEN e.selection_method = 'House contingent election' THEN 'contingent-election'
+                   WHEN e.cycle_year IS NOT NULL THEN 'presidential-election'
+                   ELSE 'not-coded'
+               END,
+               CAST(substr(o.start_date, 1, 4) AS INTEGER), CAST(substr(o.start_date, 1, 4) AS INTEGER),
+               o.start_date, 'recorded',
+               CAST(substr(o.end_date, 1, 4) AS INTEGER), CAST(substr(o.end_date, 1, 4) AS INTEGER),
+               o.end_date, o.end_status, NULL
+        FROM officeholding o
+        LEFT JOIN presidential_succession s ON s.incoming_presidency = o.presidency_number
+        LEFT JOIN us_electoral_accession m ON m.presidency_number = o.presidency_number
+        LEFT JOIN election e ON e.cycle_year = m.cycle_year
+    """)
+    db.execute("""
+        INSERT INTO authority_evidence
+        SELECT 'us-presidency-' || presidency_number, 'role-and-scope', source_id, locator
+        FROM officeholding
+        UNION ALL
+        SELECT 'us-presidency-' || presidency_number, 'start', source_id, 'Inauguration Date'
+        FROM officeholding
+        UNION ALL
+        SELECT 'us-presidency-' || presidency_number, 'end', source_id, 'Date Ended'
+        FROM officeholding WHERE end_status <> 'ongoing'
+        UNION ALL
+        SELECT 'us-presidency-' || o.presidency_number, 'end', h.source_id, h.locator
+        FROM officeholding o
+        JOIN office_chronology h ON h.presidency_number = o.presidency_number
+        WHERE o.end_status = 'ongoing' AND h.service_as_reported LIKE '%present%'
+        UNION ALL
+        SELECT 'us-presidency-' || incoming_presidency, 'accession', source_id, locator
+        FROM presidential_succession
+        UNION ALL
+        SELECT 'us-presidency-' || m.presidency_number, 'accession', e.source_id, e.locator
+        FROM us_electoral_accession m
+        JOIN election e ON e.cycle_year = m.cycle_year
+    """)
+
+
+def verify(db):
+    def check(condition, message):
+        if not condition:
+            raise ValueError(message)
+
+    check(db.execute("PRAGMA integrity_check").fetchall() == [("ok",)], "SQLite integrity check failed")
+    check(not db.execute("PRAGMA foreign_key_check").fetchall(), "Missing source, actor, or territory")
+    check(db.execute("SELECT count(*) FROM territory WHERE m49 IS NOT NULL").fetchone() == (248,),
+          "The current UN M49 inventory must contain 248 countries or areas")
+    check(db.execute("SELECT count(*) FROM authority_tenure WHERE territory_id = 'm49-840'").fetchone() == (47,),
+          "U.S. presidential terms are missing")
+    check(db.execute("SELECT count(*) FROM election").fetchone() == (60,), "U.S. election history is missing")
+    check(db.execute("""
+        SELECT role_type, count(*) FROM authority_tenure WHERE territory_id = 'm49-840'
+        GROUP BY role_type ORDER BY role_type
+    """).fetchall() == [("elected-president", 38), ("president", 9)], "U.S. accession coverage changed")
+    check(not db.execute("""
+        SELECT m.presidency_number FROM us_electoral_accession m
+        JOIN presidential_succession s ON s.incoming_presidency = m.presidency_number
+    """).fetchall(), "A U.S. accession is classified as both electoral and a succession")
+    check(not db.execute("""
+        SELECT id
+        FROM authority_tenure a
+        WHERE NOT EXISTS (SELECT 1 FROM authority_evidence WHERE tenure_id = a.id AND field = 'role-and-scope')
+           OR (a.start_certainty <> 'unknown' AND NOT EXISTS
+               (SELECT 1 FROM authority_evidence WHERE tenure_id = a.id AND field = 'start'))
+           OR (a.end_status <> 'unknown' AND NOT EXISTS
+               (SELECT 1 FROM authority_evidence WHERE tenure_id = a.id AND field = 'end'))
+           OR (a.accession <> 'not-coded' AND NOT EXISTS
+               (SELECT 1 FROM authority_evidence WHERE tenure_id = a.id AND field = 'accession'))
+    """).fetchall(), "An authority tenure is missing field evidence")
+    check(not db.execute("""
+        SELECT id FROM authority_tenure a
+        WHERE NOT EXISTS (SELECT 1 FROM coverage_review WHERE territory_id = a.territory_id)
+    """).fetchall(), "An authority tenure's territory lacks a coverage review")
+    pairs = db.execute("""
+        SELECT authority_holder, capacity FROM authority_with_source
+        WHERE territory_id = 'hist-ancient-egypt' AND start_min_year <= -1470 AND end_max_year >= -1470
+        ORDER BY authority_holder
+    """).fetchall()
+    check(pairs == [("Hatshepsut", "joint"), ("Thutmose III", "joint")], "BCE co-rule query failed")
+    check(db.execute("""
+        SELECT start_min_year, start_max_year, start_certainty, end_status FROM authority_tenure
+        WHERE id = 'mali-musa'
+    """).fetchone() == (1307, 1312, "alternative-years", "unknown"),
+          "Mansa Musa's alternative dates were lost")
+    check(db.execute("""
+        SELECT accession FROM authority_tenure WHERE id = 'us-presidency-38'
+    """).fetchone() == ("succession-after-resignation",), "Ford's non-electoral accession was lost")
+    check(db.execute("""
+        SELECT count(*) FROM authority_with_source
+        WHERE territory_id = 'hist-england' AND capacity = 'joint'
+          AND start_min_year <= 1690 AND end_max_year >= 1690
+    """).fetchone() == (2,), "William and Mary's joint reign was lost")
+
+
+def build(output):
+    output.parent.mkdir(parents=True, exist_ok=True)
+    with TemporaryDirectory(dir=output.parent) as directory:
+        temporary = Path(directory) / "world-history.sqlite3"
+        build_us_history(temporary)
+        with closing(sqlite3.connect(temporary)) as db, db:
+            db.executescript((DATA / "schema.sql").read_text(encoding="utf-8"))
+            for table in TABLES:
+                columns = [row[1] for row in db.execute(f"PRAGMA table_info({table})")]
+                parameters = ", ".join("?" for _ in columns)
+                db.executemany(f"INSERT INTO {table} VALUES ({parameters})",
+                               records(DATA / f"{table}.csv", columns))
+            add_us_presidencies(db)
+            verify(db)
+        temporary.replace(output)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--output", type=Path, default=ROOT / "build" / "world-history.sqlite3")
+    args = parser.parse_args()
+    build(args.output)
+    print(f"Built and verified {args.output}")
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,26 @@
+id,url,publisher,title,retrieved_at,sha256
+world-un,https://unstats.un.org/unsd/methodology/m49/overview/,United Nations Statistics Division,M49 Standard: Countries or areas,2026-11-30T16:53:00+00:00,b9048114f6e7f2abda83bf03d4263c9d7cd1bd7230e3d0461025ee7839a7a1fb
+world-royal,https://www.royal.uk/kings-and-queens-1066,The Royal Household,Kings and Queens from 1066,2026-11-30T16:52:57+00:00,d975efed03d646d2c878fb660f00c7af1e9a2aaccb97995718e311cd5ad82bf9
+world-harold-brit,https://www.britannica.com/biography/Harold-II,Encyclopaedia Britannica,Harold II,2026-11-30T16:53:25+00:00,edb8657ff62dc9813bdb04f5d66a541e679991541fd73fe8f23434451d2cd474
+world-edgar,https://www.royal.uk/edgar-atheling-r-oct-dec-1066,The Royal Household,Edgar Atheling,2026-11-30T16:54:26+00:00,7e4c0dfbd54312519db78a86b6a08fb271045edbefc7145991f9cc17110c5290
+world-william-brit,https://www.britannica.com/biography/William-I-king-of-England,Encyclopaedia Britannica,William I,2026-11-30T16:53:26+00:00,643f73438465ff9a2d847b87d68ead90e1a15f20e8135e39c6b3b764b8eb334f
+world-matilda,https://www.royal.uk/stephen-and-matilda,The Royal Household,Stephen and Matilda,2026-11-30T16:53:51+00:00,8c078afeae4e2c9be8f8975a3a98c7ba137a230aa7fcac8df2fa8794277900d4
+world-william-mary,https://www.royal.uk/william-and-mary,The Royal Household,William and Mary,2026-11-30T16:53:51+00:00,e21d0d12970b3fd58c3bf5cdceba98478e344942b519d2dd4c50109681adb725
+world-joint-parl,https://www.parliament.uk/about/living-heritage/evolutionofparliament/parliamentaryauthority/revolution/overview/billofrights/,UK Parliament,The Convention and Bill of Rights,2026-11-30T16:53:25+00:00,52047d626958bf561e35e5d2b5ad1da00e9a216ab56e30bb480152590c9e9306
+world-union,https://www.parliament.uk/about/living-heritage/evolutionofparliament/legislativescrutiny/act-of-union-1707/,UK Parliament,Act of Union 1707,2026-11-30T16:52:57+00:00,47c483ce30c6f1993616ee0c8a9865b1d63f87bb7569b3ee799d58128ab98c27
+world-anne,https://www.royal.uk/queen-anne,The Royal Household,Anne,2026-11-30T16:53:51+00:00,a4a0c2989623523b4b978a6d97f5302853b862e613fc0377df55373b1de1b8fd
+world-protectors,https://www.britannica.com/event/Protectorate-English-government,Encyclopaedia Britannica,Protectorate,2026-11-30T16:54:26+00:00,15e32f890542748b7bb09068631d80bcc86099bf0e3d4dfa12453e3bc3d398a7
+world-athelstan,https://www.royal.uk/athelstan-r924-939,The Royal Household,Athelstan,2026-11-30T16:54:26+00:00,86e95f39aa47ff017e1d5a1742a8e5d868a2268d7c542c9b2a35469e9fcc72c4
+world-hatshepsut-brit,https://www.britannica.com/biography/Hatshepsut,Encyclopaedia Britannica,Hatshepsut,2026-11-30T16:53:25+00:00,f054a36c7c5ad43fbcb4f3974f819cf2c0f451166469b6e685584db809a79118
+world-thutmose,https://www.britannica.com/biography/Thutmose-III,Encyclopaedia Britannica,Thutmose III,2026-11-30T16:53:51+00:00,83c46fa7c1abb0ebbf3057a8b457ed35483844294a5d94321c1d68af4387e397
+world-hatshepsut-met,https://www.metmuseum.org/art/collection/search/544450,The Metropolitan Museum of Art,Seated Statue of Hatshepsut,2026-11-30T16:53:26+00:00,09e1aaf6043ca20cda6f21e917d403668de5a5c1d3123048cbf33d3ba3a0599d
+world-musa,https://www.britannica.com/biography/Musa-I-of-Mali,Encyclopaedia Britannica,Mūsā I of Mali,2026-11-30T16:52:58+00:00,a4a917a8fac162719cb9d0560f424f403785bddc166c76f8a2a9bb4f77a77ed6
+world-wh-mali,https://whc.unesco.org/en/list/119/,UNESCO World Heritage Centre,Timbuktu,2026-11-30T16:53:51+00:00,03d32e9378dc56fa13f10b0d72351ce5742d6a087329f806aeb58853b7848503
+world-shogun-details,https://www.britannica.com/biography/Tokugawa-Ieyasu/Mastery-of-Japan,Encyclopaedia Britannica,Tokugawa Ieyasu: Mastery of Japan,2026-11-30T16:54:26+00:00,98bbe09f6947963923791963cc76c3fb3ae97741640df59be3676baa01f59518
+world-meiji-brit,https://www.britannica.com/biography/Meiji,Encyclopaedia Britannica,Meiji,2026-11-30T16:53:25+00:00,2613509c78695b757547aec741251d6b4fdac22628937effd990e1bec2a7bd87
+world-inca,https://www.britannica.com/biography/Pachacuti-Inca-Yupanqui,Encyclopaedia Britannica,Pachacuti Inca Yupanqui,2026-11-30T16:52:58+00:00,d88b639e2e44ddbd8979e08df6ed3978806332587559765828c23db2b1631252
+world-machu,https://whc.unesco.org/en/list/274/,UNESCO World Heritage Centre,Historic Sanctuary of Machu Picchu,2026-11-30T16:53:26+00:00,4d98f3f7fe01d5e741d57db2df66ace20d7d4c67a08b936fc9571a30967c30f4
+world-tonga,https://www.britannica.com/place/Tonga/History,Encyclopaedia Britannica,History of Tonga,2026-11-30T17:01:02+00:00,17dc838b0a204b9523f240af0797f2a31f17de2066e03af24ee7ea97599f3ace
+world-potatau,https://nzhistory.govt.nz/people/potatau-te-wherowhero,Manatū Taonga Ministry for Culture and Heritage,Pōtatau Te Wherowhero,2026-11-30T17:01:02+00:00,ade6f03ca258e47694d906d4cdb9f981bc3bc5d7d04bdbeec6f12751faa80434
+world-teara,https://teara.govt.nz/en/kingitanga-the-maori-king-movement,Te Ara Encyclopedia of New Zealand,Kīngitanga — the Māori King movement,2026-11-30T17:01:12+00:00,c2d7af78ff0eebe97ffeeed66add91a063ed3b1680a9348e35a2493ac5d044b4
+world-almanac,https://teara.govt.nz/en/kingitanga-the-maori-king-movement/page-3,Te Ara Encyclopedia of New Zealand,"Tāwhiao, 1860–1894",2026-11-30T17:01:12+00:00,e5af1e3e64a2742d97d12f3ddfca7aa1173e9c2caedb76fc3fd47b1d77619a38

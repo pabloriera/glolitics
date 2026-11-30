@@ -16,3 +16,7 @@ Maintain [controlled-vocabulary.md](controlled-vocabulary.md) as the source for 
 Before adding or changing a term, read the [W3C SKOS Primer, section 2](https://www.w3.org/TR/skos-primer/#secsimple) for guidance on concepts, preferred and alternative labels, scope notes, and semantic relationships. Check whether the concept already exists. Give each concept a stable ID, one preferred label per language, and a short scope note. Record synonyms and spelling variants as alternative labels.
 
 Review the taxonomy whenever a term is added, renamed, or retired. Put narrower concepts under their immediate broader concept, keep the hierarchy free of cycles, and resolve every taxonomy ID against the vocabulary. Keep the ID when changing a preferred label. If a term is retired, mark it as retired and record its replacement when one exists. Commit related vocabulary and taxonomy changes together.
+
+## Worldwide history collection
+
+Use the [worldwide coverage goal and research procedure](docs/world-history.md) for new data batches. Record the geographic and historical scope, governing roles, accession, date precision, and sources. Preserve concurrent authorities and contested claims. Update the coverage register and `todo.md` after validating each batch, including gaps and sources to check next.

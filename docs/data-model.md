@@ -1,14 +1,15 @@
 # Relational data model
 
-This is the logical schema for worldwide coverage. The first [U.S. presidential history database](us-history.md) implements a subset tailored to its sources. Each row below specifies the unit of record and its principal fields. The evidence model versions the domain records in the first four sections. The source and ingestion tables are the audit records that support those revisions. Use stable internal IDs and foreign keys. References to an actor, jurisdiction, office, or contest use its ID. Keep original names and classifications alongside reviewed mappings. The [controlled vocabulary](../controlled-vocabulary.md) defines the terms used here.
+This is the logical schema for worldwide coverage. The [worldwide SQLite database](world-history.md) implements territorial and authority histories and includes the [U.S. presidential history database](us-history.md). Each row below specifies the unit of record and its principal fields. The evidence model versions the domain records in the first four sections. The source and ingestion tables are the audit records that support those revisions. Use stable internal IDs and foreign keys. References to an actor, jurisdiction, office, or contest use its ID. Keep original names and classifications alongside reviewed mappings. The [controlled vocabulary](../controlled-vocabulary.md) defines the terms used here.
 
 ## Jurisdictions and political actors
 
 | Table | Grain and principal fields |
 | --- | --- |
-| `jurisdiction` | One political or administrative jurisdiction. ID and kind (e.g., country, territory, state, district). |
+| `jurisdiction` | One documented scope of governance or electoral administration, including historical polities and present-day units. Use a stable ID and a type appropriate to the sources. |
 | `jurisdiction_name` | One name for a jurisdiction, with language, name role, and validity interval when known. |
-| `jurisdiction_relation` | One dated relation between jurisdictions, such as administrative containment. Include the relationship type and viewpoint when contested. |
+| `jurisdiction_relation` | One relationship between jurisdictions, such as administrative containment, succession after a union, or a modern geographic reference. Include date, relationship type, and viewpoint when supported. |
+| `jurisdiction_extent` | One sourced statement of territorial extent for an interval, possibly a list of places, geographic description, or dated geometry. Qualify effective control, claimed reach, and uncertainties. |
 | `jurisdiction_identifier` | One external code assignment with scheme, code, and validity interval. Use UN M49 or ISO identifiers where applicable. Keep historical and contested mappings explicit. |
 | `political_actor` | One person or group, with a kind such as person, political party, coalition, or military authority. |
 | `actor_name` | One name for an actor, with language, name role (e.g., official name, alias), and validity interval when known. |
@@ -41,6 +42,7 @@ A result can belong to a person or a joint entry even when the same candidate ha
 
 | Table | Grain and principal fields |
 | --- | --- |
+| `authority_tenure` | One person or collective actor in a governing role over a territorial scope and interval. Include role type, source title, authority basis, capacity, and accession mechanism where established. The office link is optional. Each asserted boundary, role and accession has an evidence locator. |
 | `office` | One institutionally defined office, with jurisdiction, title, function, and validity interval when known. |
 | `transition_event` | One event relevant to transfer or assertion of authority, with jurisdiction, effective date or interval, and mechanism. Examples include inauguration, appointment, succession, coup, or resignation. Link to an election outcome when sourced. |
 | `governing_period` | One defined interval of executive or equivalent rule in a jurisdiction. Include the official name if one exists, the scope of authority, the status (e.g., legal authority, effective control, or claim), interval, and optional start and end transition IDs. |
@@ -48,9 +50,9 @@ A result can belong to a person or a joint entry even when the same candidate ha
 | `officeholding` | One actor's tenure in one office, with the actual service interval, capacity (e.g., substantive or acting), authority status, and known start and end transition IDs. |
 | `period_officeholding` | One association between an officeholding and a governing period. A single officeholder can serve across cabinet changes. |
 
-A governing period answers who exercised or claimed authority in a defined scope. An officeholding answers who served in a specific office and for how long. A party's officeholder affiliation and its participation in a government require separate evidence. A council can be a governing actor with members recorded through dated actor relationships where supported. Record a military authority's role and accession mechanism independently. Competing claims, territorial control, and overlapping acting and substantive roles can coexist and must be labeled. Political regime classifications, if added later, require a separate assessment with its own method and evidence.
+An authority tenure records a particular authority holder and scope. It can represent a monarch, regent, nominated or elected officeholder, council, or other actor. Role and accession are independent fields so, for example, presidents can take office by election or succession. A governing period answers who exercised or claimed authority in a defined scope. An officeholding answers who served in a specific office and for how long. A party's officeholder affiliation and its participation in a government require separate evidence. A council can be a governing actor with members recorded through dated actor relationships where supported. Record a military authority's role and accession mechanism independently. Competing claims, territorial control, and overlapping acting and substantive roles can coexist and must be labeled. Political regime classifications, if added later, require a separate assessment with its own method and evidence.
 
-For all dated facts, store the precision actually supported (day, month, year, or unknown). Use an inclusive start and exclusive end for intervals with known boundaries. Represent ongoing and unknown ends as distinct states. Preserve the reported local date and record an exact time and time zone only when established. Use a labeled date range where the source gives uncertain bounds. Preserve ambiguous source terms such as “mandate” in the evidence and use the governing period or officeholding for actual tenure. Derive durations only at supported precision. Keep election, certification, transition, and officeholding dates separate.
+For all dated facts, store the precision actually supported (day, month, year, or unknown). Use an inclusive start and exclusive end for intervals with known boundaries. Represent ongoing and unknown ends as distinct states. Preserve the reported local date and record an exact time and time zone only when established. Use a labeled date range where the source gives uncertain bounds. Preserve ambiguous source terms such as “mandate” in the evidence and use the governing period or officeholding for actual tenure. Derive durations only at supported precision. Keep election, certification, transition, and officeholding dates separate. Retain the source calendar and conversion method when normalizing regnal or other historical dates. Keep approximate anchors or explicit alternative dates and allow overlaps. A date range for a tenure carries no implied precision for its territorial extent.
 
 ## Policy profiles
 
@@ -61,7 +63,7 @@ For all dated facts, store the precision actually supported (day, month, year, o
 | `policy_observation` | One actor's position or action on one issue, as evidenced by one statement, document passage, or action. Include jurisdiction, date or period, subject actor, action or proposition, observation kind, and any target value or target date. Optionally link an enacted action to the relevant governing period. |
 | `policy_coding` | One versioned interpretation of a policy observation, with method version, coder, coded value, rationale, and review status. Keep separately coded interpretations when appropriate. |
 
-Distinguish platform commitments, recorded votes, enacted measures, and researcher assessments. Compare positions at the issue and date level and show the underlying evidence. Code observations with explicit rules and a review step before deriving composite scores. Record disagreement and document changes to a codebook. [Manifesto Project's manifestoR documentation](https://github.com/ManifestoProject/manifestoR)
+Distinguish platform commitments, recorded votes, treaties, decrees, fiscal records, enacted measures, and researcher assessments. Record historical acts in context with their stated purpose and observed effects separately. Compare positions at the issue and date level and show the underlying evidence. Code observations with explicit rules and a review step before deriving composite scores. Record disagreement and document changes to a codebook. [Manifesto Project's manifestoR documentation](https://github.com/ManifestoProject/manifestoR)
 
 ## Sources, evidence, and corrections
 

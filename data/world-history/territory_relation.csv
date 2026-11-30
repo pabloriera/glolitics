@@ -1,0 +1,13 @@
+id,territory_id,related_id,relation_type,event_year,description,source_id,locator
+england-union,hist-england,hist-great-britain,union-successor,1707,England and Scotland formed the Kingdom of Great Britain on 1 May 1707.,world-union,"Opening, Acts of Union and 1 May date"
+england-uk-ref,hist-england,m49-826,modern-geographic-reference,,England is a geographic reference for the present-day United Kingdom.,world-union,Opening and description of the United Kingdom
+gb-uk-ref,hist-great-britain,m49-826,modern-geographic-reference,,The historic Kingdom of Great Britain is relevant to research on the present-day United Kingdom.,world-union,Acts of Union and creation of Great Britain
+protectorate-uk-ref,hist-commonwealth,m49-826,modern-geographic-reference,,England and Scotland are geographic anchors for this record. The Protectorate also included Ireland.,world-protectors,"Opening, scope of the Protectorate"
+republican-england-uk-ref,hist-republican-england,m49-826,modern-geographic-reference,,England is the geographic anchor for this record.,world-protectors,"Opening, English government and parliamentary rule"
+egypt-ref,hist-ancient-egypt,m49-818,modern-geographic-reference,,Thebes and Karnak are geographic anchors in present-day Egypt.,world-hatshepsut-met,Object details and setting of the statue
+mali-ref,hist-mali-empire,m49-466,modern-geographic-reference,,Timbuktu in present-day Mali is a geographic anchor for this record.,world-wh-mali,Mali location and description of Djingareyber Mosque
+japan-ref,hist-japan,m49-392,modern-geographic-reference,,Present-day Japan provides a geographic reference for the historical scope.,world-meiji-brit,Opening and reign of the emperor of Japan
+inca-ref,hist-inca-empire,m49-604,modern-geographic-reference,,Machu Picchu in present-day Peru is a geographic anchor for the wider Inca Empire.,world-machu,Peru location and Inca Empire summary
+protectorate-ireland-ref,hist-commonwealth,m49-372,modern-geographic-reference,,Ireland provides one geographic reference for the Protectorate’s wider scope.,world-protectors,"Opening, scope of the Protectorate"
+tonga-ref,hist-tonga-kingdom,m49-776,modern-geographic-reference,,Present-day Tonga is the geographic reference for this monarchy and its changing nineteenth-century scope.,world-tonga,Paragraph on unification during the reign
+kingitanga-ref,hist-kingitanga,m49-554,modern-geographic-reference,,Waikato is a geographic reference within present-day New Zealand. This record concerns the movement and participating iwi.,world-teara,"Overview, Waikato seat and federation of iwi"
