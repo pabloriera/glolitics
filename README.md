@@ -13,26 +13,26 @@ Every published fact must lead back to its evidence. The database will preserve 
 ## Published coverage
 
 <!-- coverage-summary:start -->
-**23 of 195 countries** and **3 of 53 other modern areas** have direct governing records in the current window. **0 countries** have been reviewed through their documented source limits.
+**24 of 195 countries** and **3 of 53 other modern areas** have direct governing records in the current window. **0 countries** have been reviewed through their documented source limits.
 
 | Metric | From 1526 onward | All published history |
 | --- | ---: | ---: |
 | Dated record bounds | 1526 CE to 2026 CE | 1479 BCE to 2026 CE |
-| Authority tenures and claims | 3,799 | 3,987 |
-| Scopes with governing tenures | 356 | 382 |
-| Distinct authority holders | 2,960 | 3,131 |
-| Distinct collective governing bodies | 74 | 74 |
-| Ongoing governing tenures | 67 | 67 |
-| Claims to authority | 79 | 81 |
-| Cited source versions | 802 | 845 |
-| Average governing tenure | 4.4 years (2,372 tenures) | 4.5 years (2,421 tenures) |
-| Average collective governing tenure | 2.2 years (49 tenures) | 2.2 years (49 tenures) |
+| Authority tenures and claims | 4,021 | 4,209 |
+| Scopes with governing tenures | 376 | 402 |
+| Distinct authority holders | 3,134 | 3,305 |
+| Distinct collective governing bodies | 77 | 77 |
+| Ongoing governing tenures | 69 | 69 |
+| Claims to authority | 81 | 83 |
+| Cited source versions | 830 | 873 |
+| Average governing tenure | 4.3 years (2,472 tenures) | 4.5 years (2,521 tenures) |
+| Average collective governing tenure | 2.1 years (51 tenures) | 2.1 years (51 tenures) |
 
 | Region | Countries with direct governing records | Countries in the inventory | Dated records in the current window |
 | --- | ---: | ---: | ---: |
 | Africa | 5 | 54 | 1526 CE to 2026 CE |
 | Americas | 5 | 35 | 1526 CE to 2026 CE |
-| Asia | 8 | 48 | 1526 CE to 2026 CE |
+| Asia | 9 | 48 | 1526 CE to 2026 CE |
 | Europe | 2 | 44 | 1526 CE to 2025 CE |
 | Oceania | 3 | 14 | 1788 CE to 2025 CE |
 

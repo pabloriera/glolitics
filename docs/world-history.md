@@ -99,6 +99,8 @@ The [Libya batch](libya-history.md) adds early Tripoli, Ottoman and regional aut
 
 The [Iran batch](iran-history.md) adds dynastic and regency records, regional and foreign administrations, the constitutional monarchy, and the offices and councils of the Islamic Republic through 2026.
 
+The [Mongolia batch](mongolia-history.md) adds the khagans, regional khanates, Qing administration, overlapping governments in 1921, and republican executive, legislative and party authorities through 2026.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

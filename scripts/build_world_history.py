@@ -739,6 +739,40 @@ def verify(db):
         FROM authority_policy_with_source WHERE observation_id = 'ir-oil-implementation-1951'
     """).fetchone() == ("ir-pahlavi-mohammad-reza", "1951-05-01", "assented-in-role"),
           "Iran's 1951 oil implementation law lost the date or authority responsible for royal assent")
+    check(db.execute("""
+        SELECT id, territory_id, authority_basis, start_display, end_display
+        FROM authority_tenure
+        WHERE id IN ('mn-bogd-khan-bogd-khan-15-feb-1921', 'mn-ungern-military',
+                     'mn-altanbulag-provisional')
+        ORDER BY id
+    """).fetchall() == [
+        ("mn-altanbulag-provisional", "hist-mn-altanbulag-government", "documented-officeholding",
+         "13 Mar 1921", "10 Jul 1921"),
+        ("mn-bogd-khan-bogd-khan-15-feb-1921", "hist-mn-bogd-state", "documented-officeholding",
+         "15 Feb 1921", "20 May 1924"),
+        ("mn-ungern-military", "hist-mn-ungern-administration", "effective-control",
+         "4 Feb 1921", "6 Jul 1921"),
+    ], "Mongolia's concurrent governments and military authority in 1921 need distinct scopes")
+    check(db.execute("""
+        SELECT id, role_type, capacity, accession, start_display, end_status
+        FROM authority_tenure
+        WHERE territory_id = 'm49-496' AND id IN ('mn-acting-president-byambatsogt', 'mn-modern-pm-uchral')
+        ORDER BY id
+    """).fetchall() == [
+        ("mn-acting-president-byambatsogt", "president", "acting", "constitutional-succession",
+         "19 Nov 2026", "ongoing"),
+        ("mn-modern-pm-uchral", "head-of-government", "substantive", "parliamentary-election",
+         "31 Mar 2026", "ongoing"),
+    ], "Mongolia's acting presidency and prime ministership need separate dates and accessions")
+    check(db.execute("""
+        SELECT DISTINCT tenure_id, statement_date, relationship
+        FROM authority_policy_with_source
+        WHERE observation_id IN ('mn-first-constitution', 'mn-1992-constitution')
+        ORDER BY statement_date
+    """).fetchall() == [
+        ("mn-republic-first-great-hural", "1924-11", "adopted-in-role"),
+        ("mn-republic-constitutional-hural", "1992-01-13", "adopted-in-role"),
+    ], "Mongolia's constitutional adoptions need the dates supported by their assembly records")
 
 
 def build(output):

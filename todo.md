@@ -271,3 +271,13 @@
 - [ ] Verify early local successions and administrative boundaries in Ardalan, Gilan, Mazandaran, Luristan, Baluchistan and the Gulf.
 - [ ] Extend district, tribal, occupation and disputed-island records. Verify the extent of Azerbaijani, Kurdish and other concurrent administrations.
 - [ ] Add official election returns, changing party and coalition affiliations, acting intervals and dated records for other republican governing bodies.
+
+## Mongolia authority history
+
+- [x] Review Mongol khanates, Qing and regional administration, and modern governments using Mongolian-language and international sources.
+- [x] Record sourced tenures, territorial transitions, collective institutions and concurrent authority.
+- [x] Verify and publish the data, coverage notes and regenerated README summary.
+
+- [ ] Verify early khan successions and banner boundaries in the Khalkha, Oirat and Qing periods.
+- [ ] Extend frontier and local authority in Khovd, Uriankhai and the western provinces. Verify the 1932 uprisings and later provincial administrations.
+- [ ] Retrieve referendum and election returns, verify party or coalition affiliations by tenure, and resolve gaps in cabinet and subnational offices.
