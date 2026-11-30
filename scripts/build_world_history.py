@@ -834,6 +834,35 @@ def verify(db):
         ("td-chad-congress-constitutional-vote", "2025-10-03", "voted-in-role"),
         ("td-deby-elected-2024", "2025-10-08", "promulgated-in-role"),
     ], "Chad's constitutional revision needs its parliamentary vote and presidential promulgation")
+    check(db.execute("""
+        SELECT id, territory_id, role_type, start_display, end_display
+        FROM authority_tenure
+        WHERE id IN ('ne-diori-autonomous', 'ne-diori-independent-council', 'ne-diori-president')
+        ORDER BY start_min_year, id
+    """).fetchall() == [
+        ("ne-diori-autonomous", "hist-ne-autonomous-niger", "head-of-government", "18 Dec 1958", "2 Aug 1960"),
+        ("ne-diori-independent-council", "m49-562", "head-of-state", "2 Aug 1960", "9 Nov 1960"),
+        ("ne-diori-president", "m49-562", "president", "9 Nov 1960", "15 Apr 1974"),
+    ], "Niger's autonomous government, independence and first presidency need separate tenures")
+    check(db.execute("""
+        SELECT id, authority_basis, capacity
+        FROM authority_tenure
+        WHERE id IN ('ne-bazoum-president', 'ne-bazoum-claim', 'ne-cnsp-takeover')
+        ORDER BY id
+    """).fetchall() == [
+        ("ne-bazoum-claim", "claim-to-authority", "claimant"),
+        ("ne-bazoum-president", "documented-officeholding", "substantive"),
+        ("ne-cnsp-takeover", "effective-control", "substantive"),
+    ], "Niger's elected authority, claim to restoration and military takeover need distinct bases")
+    check(db.execute("""
+        SELECT DISTINCT tenure_id, topic, statement_date, relationship
+        FROM authority_policy_with_source
+        WHERE observation_id IN ('ne-refoundation-charter', 'ne-dosso-marriage-costs')
+        ORDER BY statement_date
+    """).fetchall() == [
+        ("ne-tiani-cnsp-chair", "constitutional-reform", "2025-03-26", "promulgated-in-role"),
+        ("ne-dosso-current-zarmakoy", "social-policy", "2026-09-30", "issued-in-role"),
+    ], "The national charter and the Dosso customary decision need their issuing offices")
 
 
 def build(output):

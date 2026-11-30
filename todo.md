@@ -301,3 +301,13 @@
 - [ ] Verify earlier Kanem–Bornu, Bagirmi and Wadai successions, tributary jurisdictions, and customary authority in Dar Tama, Dar Sila and the Tibesti.
 - [ ] Corroborate prefectural appointments, changes in Borkou–Ennedi–Tibesti, provincial boundaries, and the staged administration and withdrawal from Aouzou.
 - [ ] Retrieve official election returns and gazettes. Verify further transitional and local offices, party affiliations, and constitutional instruments.
+
+## Niger authority history
+
+- [x] Review precolonial, customary, colonial and republican authorities using local, French, Arabic and international sources.
+- [x] Record sourced tenures, institutional transitions, overlapping jurisdictions and documented policy acts.
+- [x] Verify and publish the data, coverage notes and regenerated README summary.
+
+- [ ] Verify earlier Dendi successions, Aïr’s contested chronology, confederation leadership and the extent of Hausa and Lake Chad jurisdictions.
+- [ ] Corroborate customary and provincial successions, colonial circle administrations and the implementation of the Benin and Burkina Faso boundary decisions.
+- [ ] Retrieve full election returns and confirm party and coalition affiliations, regional appointment dates and post-charter institutional powers.

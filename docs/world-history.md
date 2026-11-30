@@ -105,6 +105,8 @@ The [Peru batch](peru-history.md) adds Inca and Vilcabamba rulers, viceregal aut
 
 The [Chad batch](chad-history.md) adds Kanem–Bornu, Bagirmi, Wadai and regional customary authorities, French territorial governors, civil-war administrations, the Aouzou handover, and the military, transitional and elected executives through 2026.
 
+The [Niger batch](niger-history.md) adds Songhai and its successors, Hausa and customary authorities, the Niger and French West African administrations, river boundary disputes, and the national transitions through 2026.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
