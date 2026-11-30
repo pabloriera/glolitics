@@ -15,6 +15,8 @@ Each indented entry is narrower than its immediate parent. Entries use stable ID
 - `ballot-line`
 - `political-event`
   - `election`
+    - `contingent-election`
+  - `elector-selection`
   - `transition-event`
 - `contest`
 - `contest-stage`

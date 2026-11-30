@@ -1,0 +1,6 @@
+id,event_date,label,summary,source_id,locator
+us-first-continental-congress,1774-09-05,First Continental Congress convenes,Colonial delegates meet in Philadelphia.,state-continental-congress,Paragraph beginning ‘The Congress first met’
+us-second-continental-congress,1775-05-10,Second Continental Congress convenes,The Continental Congress later acts as the de facto national government during the Revolution.,state-continental-congress,"Paragraphs beginning ‘On October 21’, ‘By the time Congress met again’, and ‘As British authority crumbled’"
+us-declaration,1776-07-04,Declaration of Independence adopted,The Continental Congress declares independence from Great Britain.,nara-declaration,"Transcription, heading and final paragraph"
+us-articles-adopted,1777-11-15,Articles of Confederation adopted,The Continental Congress adopts the Articles.,nara-articles,Introduction to the Articles
+us-articles-in-force,1781-03-01,Articles of Confederation take effect,The Congress of the Confederation comes into being after Maryland's ratification.,nara-articles,Paragraph beginning ‘By 1779’

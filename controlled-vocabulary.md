@@ -17,6 +17,8 @@ This register defines the approved terms for the Glolitics project. The register
 | `affiliation` | Affiliation | | A documented association between an actor and a party or group for a specific role or period. Ballot sponsorship and formal membership have different relationship types. |
 | `political-event` | Political event | | A dated or date-bounded occurrence relevant to political selection or governing authority. |
 | `election` | Election | | An electoral event or cycle containing one or more contests. |
+| `elector-selection` | Elector selection | | A vote or appointment that selects a presidential elector in a specified jurisdiction. |
+| `contingent-election` | Contingent election | | The selection of a U.S. president by the House or vice president by the Senate when the Electoral College produces no required majority. |
 | `transition-event` | Transition event | | A political event that transfers or asserts governing authority or changes who holds an office. |
 | `contest` | Contest | Race | An electoral competition to select an officeholder, joint ticket, or representatives for a defined body. |
 | `contest-stage` | Contest stage | | A distinct phase of a contest that selects or counts support under a particular process. |

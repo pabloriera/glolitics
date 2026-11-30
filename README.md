@@ -8,8 +8,9 @@ Glolitics is a project to build a worldwide historical database of governments a
 
 Every published fact must lead back to its evidence. The database will preserve source wording, original ballot labels, changes in party and coalition names, and uncertainty when sources are incomplete or disagree.
 
-The first release is scoped to the 2020 U.S. presidential election and the resulting presidential tenure. The worked examples and expansion plan show how to extend coverage to parliamentary coalitions, non-electoral transitions, and additional jurisdictions.
+The first dataset covers U.S. presidential elections from 1789 through 2024 and all 47 presidencies. It includes founding events from 1774, early elector-selection returns, historical vote counts, and a party platform catalog. The expansion plan describes parliamentary coalitions, non-electoral transitions, and additional jurisdictions.
 
+- [Build and query the U.S. presidential history database](docs/us-history.md)
 - [Relational data model](docs/data-model.md)
 - [U.S. pilot and worldwide collection plan](docs/collection-plan.md)
 - [Controlled vocabulary](controlled-vocabulary.md) and [taxonomy](taxonomy.md)

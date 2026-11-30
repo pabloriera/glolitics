@@ -17,7 +17,23 @@
 
 ## U.S. pilot implementation
 
-- [ ] Implement the relational schema and its provenance constraints.
-- [ ] Import and reconcile the complete 2020 U.S. presidential result series and source the governing period and policy example.
-- [ ] Verify the pilot queries, reimport behavior, and traceability of corrections.
+- [x] Implement the U.S. SQLite schema with source and record constraints.
+- [ ] Implement field-level revision and correction ingestion for the worldwide model.
+- [x] Import the 2020 U.S. presidential results and source the presidential tenure and policy example. Preserve the two published state reconciliation differences.
+- [x] Verify the pilot election, presidency, and policy queries and repeat the SQLite build.
+- [ ] Verify ingestion and traceability of competing and corrected source editions.
 - [ ] Confirm source inventories for the parliamentary and non-electoral pilots.
+
+## U.S. presidential history
+
+- [x] Identify and compare sources from the first presidential election through the latest completed cycle.
+- [x] Collect and normalize historical elections, results, party labels, and presidential tenures with citations.
+- [x] Build the SQLite database and verify historical coverage, reported totals, chronology, and source links.
+- [x] Document coverage and remaining U.S. research.
+
+## U.S. coverage expansion
+
+- [ ] Check historical popular-vote gaps against official state canvasses and the U.S. House Clerk’s federal election statistics.
+- [ ] Research early congressional officeholders and the successive Continental and Confederation Congresses.
+- [ ] Expand to congressional and state elections and dated terms of office.
+- [ ] Resolve historical party identities and dated affiliations, then code policy positions from the platform catalog and legislation.

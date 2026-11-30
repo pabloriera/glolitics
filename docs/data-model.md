@@ -1,6 +1,6 @@
 # Relational data model
 
-This is a logical schema for implementation after the U.S. pilot design is reviewed. Each row below specifies the unit of record and its principal fields. The evidence model versions the domain records in the first four sections. The source and ingestion tables are the audit records that support those revisions. Use stable internal IDs and foreign keys. References to an actor, jurisdiction, office, or contest use its ID. Keep original names and classifications alongside reviewed mappings. The [controlled vocabulary](../controlled-vocabulary.md) defines the terms used here.
+This is the logical schema for worldwide coverage. The first [U.S. presidential history database](us-history.md) implements a subset tailored to its sources. Each row below specifies the unit of record and its principal fields. The evidence model versions the domain records in the first four sections. The source and ingestion tables are the audit records that support those revisions. Use stable internal IDs and foreign keys. References to an actor, jurisdiction, office, or contest use its ID. Keep original names and classifications alongside reviewed mappings. The [controlled vocabulary](../controlled-vocabulary.md) defines the terms used here.
 
 ## Jurisdictions and political actors
 
