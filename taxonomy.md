@@ -86,6 +86,7 @@ Each indented entry is narrower than its immediate parent. Entries use stable ID
       - `minimum-wage`
   - `social-policy`
     - `abolition-of-slavery`
+    - `abolition-of-serfdom`
 - `policy-observation`
   - `platform-position`
   - `legislative-vote`

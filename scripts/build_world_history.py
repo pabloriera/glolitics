@@ -276,6 +276,30 @@ def verify(db):
         FROM authority_policy_with_source WHERE observation_id = 'in-sikkim-accession-1975'
     """).fetchone() == ("Fakhruddin Ali Ahmed", "1975-05-16", "assented-in-role"),
           "The Sikkim accession amendment is missing its connection to the recorded assent")
+    check(db.execute("""
+        SELECT capacity, accession, role_label FROM authority_tenure
+        WHERE id = 'ru-president-vladimir-putin-31-dec-1999'
+    """).fetchone() == ("acting", "succession-after-resignation", "Acting President of the Russian Federation"),
+          "Russia's 1999 acting succession was conflated with elected office")
+    check(db.execute("""
+        SELECT territory_id, actor_id, capacity, start_display
+        FROM authority_tenure WHERE id IN ('ru-tsar-peter-joint', 'ru-imperial-peter-i')
+        ORDER BY start_min_year
+    """).fetchall() == [
+        ("hist-russian-tsardom", "world-ru-peter-i", "joint", "23 May/2 Jun 1682"),
+        ("hist-russian-empire", "world-ru-peter-i", "substantive", "22 Oct/2 Nov 1721"),
+    ], "Peter's joint rule or imperial transition was lost")
+    check(db.execute("""
+        SELECT territory_id FROM authority_with_source
+        WHERE actor_id = 'world-ru-alexei-rykov' AND capacity = 'substantive'
+        ORDER BY territory_id
+    """).fetchall() == [("hist-russian-sfsr",), ("hist-soviet-union",)],
+          "Union and Russian republican government were conflated")
+    check(db.execute("""
+        SELECT authority_holder, topic, statement_date, relationship
+        FROM authority_policy_with_source WHERE observation_id = 'ru-emancipation-manifesto-1861'
+    """).fetchone() == ("Alexander II", "abolition-of-serfdom", "1861-03-03", "signed-in-role"),
+          "The emancipation legislation is missing its link to Alexander II's imperial tenure")
 
 
 def build(output):

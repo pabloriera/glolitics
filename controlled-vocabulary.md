@@ -50,6 +50,7 @@ This register defines the approved terms for the Glolitics project. The register
 | `minimum-wage` | Minimum wage | | The legally or institutionally established wage floor in a stated jurisdiction and covered scope. |
 | `social-policy` | Social policy | | Policy topics primarily concerning social protection, public services, and social rights. |
 | `abolition-of-slavery` | Abolition of slavery | | A policy topic covering measures that end the legal institution of slavery within a defined jurisdiction. Record the legal action, scope, and implementation separately when evidence permits. |
+| `abolition-of-serfdom` | Abolition of serfdom | Serf emancipation | A policy topic covering the legal termination of serf dependence. Record personal status, land allotment, and redemption provisions where the sources distinguish them. |
 | `policy-observation` | Policy observation | | A dated claim, commitment, or action by an actor on a particular issue, tied to an identifiable source. |
 | `platform-position` | Platform position | Manifesto pledge | A policy observation taken from an actor's published platform or election program. |
 | `legislative-vote` | Legislative vote | Recorded vote | A policy observation tied to how an actor voted on a particular legislative measure. |

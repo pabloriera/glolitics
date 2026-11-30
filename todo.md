@@ -109,3 +109,12 @@
 - [x] Source comparable surface-area figures for the modern coverage inventory and identify the areas with a source gap.
 - [x] Publish and verify the largest-first research queue.
 - [x] Document data formats and push each verified progress checkpoint with its data.
+
+## Russia authority history
+
+- [x] Review sources for modern national executives and linked historical authority.
+- [x] Record sourced dates, scopes, succession and concurrent authority.
+- [x] Verify and publish the resulting data and coverage notes.
+
+- [ ] Research Russian and Soviet party and electoral records, cabinet and parliamentary offices, and governing authority during the Civil War.
+- [ ] Extend the regional and Indigenous history, medieval and early modern jurisdictions, and time-bounded territorial extents.

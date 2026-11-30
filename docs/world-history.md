@@ -67,6 +67,8 @@ The [Aotearoa New Zealand and Samoa batch](aotearoa-samoa-history.md) records co
 
 The [India and Sri Lanka batch](india-sri-lanka-history.md) adds ancient and medieval kingdoms, Company and Crown administration, modern executives, and the constitutional handovers and concurrent authority documented in both countries.
 
+The [Russia batch](russia-history.md) begins the largest-first queue with modern presidents and government chairs, Soviet and imperial authorities, and linked medieval polities.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
