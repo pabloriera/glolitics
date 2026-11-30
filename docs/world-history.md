@@ -83,6 +83,8 @@ The [Argentina batch](argentina-history.md) adds colonial and national offices, 
 
 The [Kazakhstan batch](kazakhstan-history.md) adds khans and regional authorities, Alash-Orda, Soviet party and state offices, and the presidents and prime ministers of the republic.
 
+The [Algeria batch](algeria-history.md) adds the Algiers regency, regional and Saharan authorities, the French administration, and the overlapping authorities and national offices of the republic.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

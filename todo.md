@@ -188,3 +188,13 @@
 - [ ] Resolve the early khanate succession and review territorial authority from 1526 to 1537 and between later named records.
 - [ ] Extend Dzungar, Qing, Kokand, imperial, and Civil War regional government and locally evidenced extents.
 - [ ] Review electoral and party changes, local Soviet authority, and appointments and powers under the 2026 constitution.
+
+## Algeria authority history
+
+- [x] Review Arabic, French, and specialist sources for republican, colonial, and earlier governing authorities within the current window.
+- [x] Record sourced tenures and overlapping jurisdictions, preserving uncertainty and different routes into office.
+- [x] Verify and publish the data, coverage notes, and regenerated README summary.
+
+- [ ] Verify named governing tenures in Kuku, Aït Abbas, Tlemcen, and the M’Zab using local, Arabic, Amazigh, and archival sources.
+- [ ] Extend the imperial and colonial regional histories, including the boundaries of western, eastern, and Saharan authorities and the actual scope of rival and interim offices.
+- [ ] Review republican election results, party and coalition dates, provincial authorities, acting delegations, and late colonial transfers.

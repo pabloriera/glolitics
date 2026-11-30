@@ -520,6 +520,27 @@ def verify(db):
         WHERE observation_id = 'kz-independence-law-1991'
     """).fetchone() == ("m49-398", "Nursultan Nazarbayev", "1991-12-16", "signed-in-role"),
           "Kazakhstan's independence law lost its link to the signing president")
+    check(db.execute("""
+        SELECT DISTINCT territory_id, authority_holder, start_display, end_display
+        FROM authority_with_source
+        WHERE tenure_id IN ('dz-fouchet-high-commissioner-1962', 'dz-fares-evian-1962',
+                            'dz-gpra-benyoucef-benkhedda')
+        ORDER BY territory_id
+    """).fetchall() == [
+        ("hist-dz-evian-provisional-executive", "Abderrahmane Farès", "7 Apr 1962", "3 Jul 1962"),
+        ("hist-dz-french-algeria", "Christian Fouchet", "19 Mar 1962", "3 Jul 1962"),
+        ("hist-dz-gpra", "Benyoucef Benkhedda", "29 Aug 1961", "27 Sep 1962"),
+    ], "Algeria's concurrent authorities during the 1962 transition were lost")
+    check(db.execute("""
+        SELECT start_min_year, start_max_year, start_certainty, end_min_year, end_max_year, end_status
+        FROM authority_tenure WHERE id = 'dz-ahaggar-moussa-ag-amastane'
+    """).fetchone() == (1904, 1905, "alternative-years", 1920, 1921, "alternative-years"),
+          "The alternative Ahaggar dates were lost")
+    check(db.execute("""
+        SELECT tenure_id, authority_holder, statement_date, relationship
+        FROM authority_policy_with_source WHERE observation_id = 'dz-constitution-1963'
+    """).fetchone() == ("dz-ben-bella-government", "Ahmed Ben Bella", "1963-09-10", "promulgated-in-role"),
+          "The 1963 constitution lost its link to Ben Bella's head-of-government tenure")
 
 
 def build(output):
