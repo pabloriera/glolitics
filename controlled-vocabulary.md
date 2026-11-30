@@ -54,6 +54,7 @@ This register defines the approved terms for the Glolitics project. The register
 | `platform-position` | Platform position | Manifesto pledge | A policy observation taken from an actor's published platform or election program. |
 | `legislative-vote` | Legislative vote | Recorded vote | A policy observation tied to how an actor voted on a particular legislative measure. |
 | `enacted-policy` | Enacted policy | | A policy observation tied to a measure formally brought into force or adopted by the competent authority, with its legal status and effective date recorded when known. |
+| `treaty-signing` | Treaty signing | | A policy observation tied to a dated act of signing a treaty or accepting signatures in an official capacity. Record the actor, version, and occasion, and distinguish the act from ratification and entry into force. |
 | `policy-coding` | Policy coding | | An interpretation of a policy observation using stated categories and a versioned method. |
 | `source` | Source | | An identifiable publication or dataset from which evidence is collected. |
 | `source-version` | Source version | Source edition | A specific captured edition of a source. |
@@ -70,12 +71,15 @@ This register defines the approved terms for the Glolitics project. The register
 | `pharaoh` | Pharaoh | | A monarch holding ancient Egyptian kingship. |
 | `president` | President | | An individual authority holder with a presidential office. The role can begin by election, appointment, or succession. |
 | `elected-president` | Elected president | | A president whose accession to the recorded tenure was through a documented electoral process, including an electoral body where applicable. |
+| `head-of-state` | Head of state | | An individual holding a constitutional or customary role as head of state. Use the specific office label, and record the extent of the holder’s functions and whether the office is shared where evidenced. |
 | `head-of-government` | Head of government | | An individual authority holder who leads a government in an institutional role such as chancellor or prime minister. Record the source title and territorial scope. |
 | `military-council-chair` | Military council chair | | An individual authority holder who chairs or leads a military governing council. The council may also have its own collective authority record. |
 | `state-counsellor` | State counsellor | State counselor | A political office styled State Counsellor that carries a documented governing role. Record the scope, as the actual authority depends on the institutional arrangement. |
 | `party-leadership-role` | Party leadership role | | A party office with independently documented governing authority in the specific tenure and scope. |
 | `colonial-governor` | Colonial governor | | An individual authority holder who governs a documented colonial jurisdiction. Preserve the institutional title, geographic remit, and governing power evidenced for the specific period. |
+| `dominion-governor` | Dominion governor | | A Crown-appointed governor of a dominion. Record the titled office and the dates of any continuation from a colonial governorship or transition to a governor-generalship. |
 | `governor-general` | Governor-general | | An individual who holds the documented office of governor-general or temporarily exercises that office’s functions. Preserve the relationship to the sovereign and elected executive where sourced. |
+| `territorial-administrator` | Territorial administrator | Administering commissioner | An individual charged with governing a territory under an administrative arrangement such as a military occupation, mandate, or trusteeship. Record the exact title and the authority responsible for the appointment where evidenced. |
 | `council-chair` | Council chair | | An individual authority holder who leads a documented governing council or analogous executive body. |
 | `chief` | Chief | | An individual whose documented governing title is chief or an equivalent title within the source’s political tradition. |
 | `community-leader` | Community leader | | An individual whose authority in a documented community or coalition is established by the evidence for a specific place, function, and interval. |

@@ -83,3 +83,13 @@
 - [ ] Cross-check interim prime ministers and fill remaining head-of-government, cabinet, provincial, and local authority records.
 - [ ] Research earlier and concurrent Indigenous polities and record dated territorial evidence for the Zulu Kingdom, Boer republics, and the Cape.
 - [ ] Verify interim leadership in the former apartheid-era administrations and trace their provincial and local successors.
+
+## Aotearoa New Zealand and Samoa authority histories
+
+- [x] Review national, historical, and Indigenous authority sources for both countries.
+- [x] Add sourced tenures and distinguish territorial, constitutional, and disputed successions.
+- [x] Verify the database, policy links and coverage notes.
+
+- [ ] Reconcile conflicting New Zealand ministry handover dates and extend acting, cabinet, and territorial records from gazettes and parliamentary sources.
+- [ ] Extend Samoan authority histories with the appellate judgment, appointing instruments, mandate and trusteeship records, and Samoan-language and oral histories of local and chiefly authority.
+- [ ] Research the changing scope of the Kīngitanga, the Kauhanganui, and earlier and concurrent iwi and hapū authority.

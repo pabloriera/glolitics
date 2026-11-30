@@ -200,6 +200,32 @@ def verify(db):
         FROM authority_policy_with_source WHERE observation_id = 'sa-interim-constitutional-assent-1994'
     """).fetchone() == ("Frederik Willem de Klerk", "constitutional-reform", "1994-01-25", "assented-in-role"),
           "The interim constitution is missing its connection to the date and office of assent")
+    check(db.execute("""
+        SELECT actor_id, territory_id, start_display, end_display
+        FROM authority_tenure WHERE id IN ('nz-ministry-joseph-ward-1-colony', 'nz-ministry-joseph-ward-1')
+        ORDER BY start_min_year
+    """).fetchall() == [
+        ("world-nz-joseph-ward", "hist-colony-new-zealand", "6 Aug 1906", "25 Sep 1907"),
+        ("world-nz-joseph-ward", "m49-554", "26 Sep 1907", "12 Mar 1912"),
+    ], "Ward's first ministry must keep one identity across the Dominion transition")
+    check(db.execute("""
+        SELECT start_min_year, start_max_year, start_certainty, capacity
+        FROM authority_tenure WHERE id = 'kingitanga-te-wherowhero-tawhiao-acting'
+    """).fetchone() == (1903, 1910, "approximate", "acting"),
+          "Kīngitanga temporary authority lost its uncertainty or capacity")
+    check(db.execute("""
+        SELECT authority_basis, capacity, start_display, end_display
+        FROM authority_tenure WHERE id IN ('ws-fiame-naomi-pm', 'ws-tuilaepa-caretaker-claim')
+        ORDER BY id
+    """).fetchall() == [
+        ("documented-officeholding", "substantive", "24 May 2021", "16 Sep 2025"),
+        ("claim-to-authority", "claimant", "24 May 2021", "25 Jul 2021"),
+    ], "Samoa's 2021 effective accession and competing caretaker claim must remain distinct")
+    check(db.execute("""
+        SELECT authority_holder, territory_id, statement_date, relationship
+        FROM authority_policy_with_source WHERE observation_id = 'nz-waitangi-first-signing'
+    """).fetchone() == ("William Hobson", "hist-nz-nsw-dependency", "1840-02-06", "accepted-signatures-in-role"),
+          "The Waitangi signing is missing its connection to Hobson's role")
 
 
 def build(output):

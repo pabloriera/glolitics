@@ -47,6 +47,8 @@ The first batch adds the 248 M49 entries in the retrieved inventory and historic
 
 The [Germany and Myanmar batch](germany-myanmar.md) adds federal and historical German officeholders, precolonial Burmese monarchs, and national civilian, military, and opposition authority records in Myanmar. The [Brazil batch](brazil-history.md) adds colonial and autonomous authorities, regents, the republican head-of-state chronology, and a documented policy action linked to a tenure. The [South Africa batch](south-africa-history.md) covers earlier Indigenous and colonial authorities, overlapping wartime institutions, and constitutional and territorial changes leading to the 1994 transition.
 
+The [Aotearoa New Zealand and Samoa batch](aotearoa-samoa-history.md) records colonial and national officeholders, the Māori Kīngitanga, chiefly and collective Samoan authorities, and the competing claims during Samoa’s 2021 transition.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

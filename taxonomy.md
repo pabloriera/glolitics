@@ -50,13 +50,16 @@ Each indented entry is narrower than its immediate parent. Entries use stable ID
         - `pharaoh`
       - `president`
         - `elected-president`
+      - `head-of-state`
       - `head-of-government`
       - `council-chair`
         - `military-council-chair`
       - `state-counsellor`
       - `party-leadership-role`
       - `colonial-governor`
+      - `dominion-governor`
       - `governor-general`
+      - `territorial-administrator`
       - `chief`
       - `community-leader`
       - `quilombo-leader`
@@ -87,6 +90,7 @@ Each indented entry is narrower than its immediate parent. Entries use stable ID
   - `platform-position`
   - `legislative-vote`
   - `enacted-policy`
+  - `treaty-signing`
 - `policy-coding`
 - `source`
 - `source-version`
