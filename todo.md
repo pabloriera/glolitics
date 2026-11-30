@@ -118,3 +118,13 @@
 
 - [ ] Research Russian and Soviet party and electoral records, cabinet and parliamentary offices, and governing authority during the Civil War.
 - [ ] Extend the regional and Indigenous history, medieval and early modern jurisdictions, and time-bounded territorial extents.
+
+## Canada authority history
+
+- [x] Review federal, territorial, colonial, and Indigenous authority sources, including relevant languages.
+- [x] Record sourced successions, concurrent roles, and jurisdiction changes.
+- [x] Verify and publish the authority records and coverage updates.
+
+- [ ] Extend Canadian federal election, coalition, and ministry evidence with election returns and period-specific party records.
+- [ ] Review earlier Indigenous polities and dates with community sources, oral history, archaeological evidence, and original-language records.
+- [ ] Extend provincial and territorial authority, colonial appointments, boundary changes, and independently documented concurrent authorities.

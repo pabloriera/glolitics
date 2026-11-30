@@ -300,6 +300,33 @@ def verify(db):
         FROM authority_policy_with_source WHERE observation_id = 'ru-emancipation-manifesto-1861'
     """).fetchone() == ("Alexander II", "abolition-of-serfdom", "1861-03-03", "signed-in-role"),
           "The emancipation legislation is missing its link to Alexander II's imperial tenure")
+    check(db.execute("""
+        SELECT territory_id, start_display, end_display FROM authority_with_source
+        WHERE actor_id = 'world-ca-charles-stanley-monck' ORDER BY start_min_year
+    """).fetchall() == [
+        ("hist-province-canada", "28 Nov 1861", "30 Jun 1867"),
+        ("m49-124", "1 Jul 1867", "2 Feb 1869"),
+    ], "Monck's transition from colonial to federal service was lost")
+    check(db.execute("""
+        SELECT start_display, end_display FROM authority_tenure
+        WHERE id IN ('ca-prime-minister-ministry-9', 'ca-prime-minister-ministry-10') ORDER BY start_min_year
+    """).fetchall() == [("10 Oct 1911", "16 Dec 1917"), ("17 Dec 1917", "9 Jul 1920")],
+          "Borden's two federal ministries were conflated")
+    check(db.execute("""
+        SELECT role_type, start_display, end_display FROM authority_tenure
+        WHERE id = 'ca-newfoundland-commission'
+    """).fetchone() == ("collective-authority", "16 Feb 1934", "31 Mar 1949"),
+          "Newfoundland's appointed Commission of Government was lost")
+    check(db.execute("""
+        SELECT start_certainty, end_status, role_type FROM authority_tenure
+        WHERE id = 'ca-haudenosaunee-grand-council'
+    """).fetchone() == ("unknown", "ongoing", "collective-authority"),
+          "The Haudenosaunee Grand Council must preserve its undated origin and continuing scope")
+    check(db.execute("""
+        SELECT authority_holder, statement_date, relationship FROM authority_policy_with_source
+        WHERE observation_id = 'ca-constitution-proclaimed-1982'
+    """).fetchone() == ("Elizabeth II", "1982-04-17", "proclaimed-in-role"),
+          "The Canadian constitutional proclamation lost its link to the sovereign")
 
 
 def build(output):

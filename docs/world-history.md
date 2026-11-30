@@ -69,6 +69,8 @@ The [India and Sri Lanka batch](india-sri-lanka-history.md) adds ancient and med
 
 The [Russia batch](russia-history.md) begins the largest-first queue with modern presidents and government chairs, Soviet and imperial authorities, and linked medieval polities.
 
+The [Canada batch](canada-history.md) adds federal ministries, Crown representatives, colonial administrations, Indigenous governing authorities, and territorial changes including Newfoundland’s entry into Canada.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

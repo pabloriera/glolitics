@@ -305,3 +305,17 @@ hist-russian-empire,Russian Empire,historical-polity,Europe,,,ru-empire-style,22
 hist-russia-provisional-1917,Russia under the Provisional Government,historical-polity,Europe,,,ru-1917-style,"Abdication and Provisional Government decrees, republican proclamation and end"
 hist-russian-sfsr,Soviet Russia / Russian SFSR,historical-polity,Europe,,,ru-sfsr-style,"Proclamations of Soviet Russia and the 1918 constitution, and subsequent constitutional styles"
 hist-soviet-union,Union of Soviet Socialist Republics,historical-polity,Europe,,,ru-ussr-style,"Founding declarations and treaty, 29–30 December 1922"
+hist-new-france-canada,Canada in New France (Saint Lawrence colony),historical-polity,Americas,,,ca-nf-tal,Réorganisation administrative de la Nouvelle-France and divisions of governmental authority
+hist-british-military-quebec,British military administration at Québec,historical-polity,Americas,,,ca-nf-murray,Section on military government of Québec and 1764 transition to civil government
+hist-province-quebec-1763,Province of Quebec (1763–1791),historical-polity,Americas,,,ca-qb-style,"1763 Royal Proclamation, 1764 civil government and division in 1791"
+hist-lower-canada,Lower Canada / Bas-Canada,historical-polity,Americas,,,ca-lc-style,Opening entries on creation and political union
+hist-upper-canada,Upper Canada / Haut-Canada,historical-polity,Americas,,,ca-uc-style,Opening entries on creation and political union
+hist-province-canada,Province of Canada / Province du Canada,historical-polity,Americas,,,ca-prov-style,10 February 1841 union and 1 July 1867 Confederation
+hist-newfoundland-dominion,Dominion of Newfoundland,historical-polity,Americas,,,ca-nl-uk,"Schedule, Terms of Union, preceding government and territorial scope"
+hist-ruperts-land,Rupert’s Land under the Hudson’s Bay Company,historical-polity,Americas,,,ca-simpson-fr,"Charter and 1821 merger, departments and governing positions"
+hist-red-river-provisional,Provisional Government at Red River,historical-polity,Americas,,,ca-riel-fr,"Rivière-Rouge, the provisional government and the Manitoba negotiations"
+hist-haudenosaunee-confederacy,Haudenosaunee Confederacy,historical-polity,Americas,,,ca-haude-people,"Confederacy’s account of its founding, nations and Grand Council"
+hist-membertou-community,Membertou’s Mi’kmaw community near Port Royal,historical-polity,Americas,,,ca-membertou-fr,Pouvoirs d’un sagamo et de Membertou and the Port Royal setting
+hist-tionontati-wendat,Tionontati / Huron-Petun community at Michilimackinac,historical-polity,Americas,,,ca-kondiaronk,Opening on Kondiaronk’s hereditary chiefship and political setting
+hist-nunavut-territorial-government,Nunavut territorial government,historical-polity,Americas,,,ca-nunavut-statute,"Nunavut Act sections 3, 5, 11 and 12 on territorial and governing institutions"
+hist-stadacone,Stadaconé,historical-polity,Americas,,,ca-donnacona,Opening and narrative of leadership at Stadaconé

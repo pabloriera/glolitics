@@ -1,0 +1,30 @@
+# Canada authority history
+
+The first Canada batch adds 141 authority records across 15 scopes. The federal records start at Confederation in 1867. Linked records document earlier and concurrent authorities, including named leadership at Stadaconé in the 1530s. [Coverage register](../data/world-history/coverage_review.csv)
+
+## Federal government and territorial changes
+
+- ParlInfo supplies the dates for the first 30 federal ministries, from John A. Macdonald in 1867 to Mark Carney in 2025. Notes preserve parliamentary party affiliations where their recorded dates overlap a ministry. Robert Borden’s Conservative and Unionist ministries have separate records. The ministry dates describe time in office. [Library of Parliament](https://lop.parl.ca/sites/ParlInfo/default/en_CA/People/primeMinisters) · [Current prime minister](https://www.pm.gc.ca/fr)
+- The federal governor-general chronology includes acting administrators and changes in office style. The official biography confirms Louise Arbour was sworn in on 8 June 2026. Charles Stanley Monck appears in the preceding Province of Canada and the federal government. Sovereigns have their own tenures, including Elizabeth II’s proclamation of the Constitution Act, 1982, linked to her tenure. [Governors general](https://www.archontology.org/nations/canada/can_gg/) · [Louise Arbour](https://www.gg.ca/en/governor-general/governor-general-louise-arbour) · [Constitutional proclamation](https://www.britannica.com/topic/Canada-Act)
+- The 1870 Order in Council records the admission of Rupert’s Land and the North-Western Territory. The history includes the Hudson’s Bay Company’s departmental administration under George Simpson and Louis Riel’s provisional government at Red River. These records concern the separate areas and functions evidenced for each authority. The recorded end of Riel’s exercise of authority is approximate and follows the documentation of his departure from Upper Fort Garry in August 1870. [Order in Council](https://www.justice.gc.ca/eng/rp-pr/csj-sjc/constitution/lawreg-loireg/p1t31.html) · [George Simpson](https://www.biographi.ca/fr/bio/simpson_george_8F.html) · [Louis Riel](https://www.biographi.ca/fr/bio/riel_louis_1844_1885_11F.html)
+- Newfoundland’s appointed Commission of Government began on 16 February 1934. Frederick C. Alderdice’s premiership and subsequent commission office appear separately. The terms of union took effect immediately before the expiration of 31 March 1949. Nunavut’s Executive Council records territorial governance from the creation of Nunavut on 1 April 1999. [Alderdice biography](https://www.biographi.ca/en/bio/alderdice_frederick_charles_munro_16E.html) · [Newfoundland terms of union](https://www.legislation.gov.uk/ukpga/Geo6/12-13-14/22/enacted) · [Nunavut Act](https://laws-lois.justice.gc.ca/eng/acts/N-28.6/page-1.html)
+
+## Earlier and concurrent authority
+
+- The Saint Lawrence colony in New France includes Samuel de Champlain’s documented appointments, governors, the intendant Jean Talon, and the Conseil souverain. The 1760 capitulation and the 1763 cession are distinct events. James Murray’s military governorship of the Québec district is followed by his role in the civil Province of Quebec. [Champlain](https://www.biographi.ca/fr/bio/champlain_samuel_de_1F.html) · [Talon and the Conseil souverain](https://www.biographi.ca/fr/bio/talon_jean_1F.html) · [Murray](https://www.biographi.ca/en/bio/murray_james_4E.html) · [Province of Quebec](https://www.archontology.org/nations/canada/province_quebec/01_polity.php)
+- Upper Canada and Lower Canada have separate governor and administrator records until they unite in 1841. The Province of Canada includes the joint ministries of Louis-Hippolyte La Fontaine and Robert Baldwin. The Constitution Act, 1867, records the division into Ontario and Quebec at Confederation. [Province of Canada](https://www.archontology.org/nations/canada/province_canada/01_polity.php) · [La Fontaine](https://www.biographi.ca/fr/bio/la_fontaine_louis_hippolyte_9F.html) · [Baldwin](https://www.biographi.ca/en/bio/baldwin_robert_8E.html) · [Loi constitutionnelle de 1867](https://laws-lois.justice.gc.ca/fra/Const/page-1.html)
+- The Stadaconé sources attest Donnacona as chief in 1534 and record Agona’s later authority. Donnacona’s accession date remains unknown. Other records document Membertou’s local Mi’kmaw authority near Port Royal and Kondiaronk’s hereditary chiefship at Michilimackinac. [Donnacona and Agona](https://www.biographi.ca/fr/bio/donnacona_1F.html) · [Membertou](https://www.biographi.ca/fr/bio/membertou_1F.html) · [Kondiaronk](https://www.biographi.ca/fr/bio/kondiaronk_2F.html)
+- The Haudenosaunee Grand Council has its own record. The Confederacy’s account places its founding in time immemorial, so the record has an unknown start. The sources distinguish the Grand Council’s responsibility for common affairs from each nation’s internal government. Modern geographic links reflect the Confederacy’s cross-border scope. [Haudenosaunee founding account](https://www.haudenosauneeconfederacy.com/who-we-are/) · [Governing roles](https://www.haudenosauneeconfederacy.com/government/)
+
+## Research bounds
+
+The federal executive chronology covers the reviewed offices. Further work includes election results, provincial and territorial governments, acting colonial appointments, detailed treaty and boundary evidence, and earlier and concurrent Indigenous authorities using community sources, oral histories, and archives. The batch uses English and French sources and retains source titles and names where they clarify the governing role. Further research in Indigenous languages, including Inuktut for Nunavut, remains open. [Research notes by scope](../data/world-history/coverage_review.csv)
+
+The query below shows Monck’s transition at Confederation with a shared actor identifier and sources for both roles.
+
+```sql
+SELECT territory, authority_holder, role_label, start_display, end_display, source_url
+FROM authority_with_source
+WHERE actor_id = 'world-ca-charles-stanley-monck'
+ORDER BY start_min_year;
+```
