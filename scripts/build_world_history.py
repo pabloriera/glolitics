@@ -364,6 +364,26 @@ def verify(db):
         ORDER BY c.territory_id
     """).fetchall() == [("hist-ming",), ("hist-shang",)],
           "The current coverage window missed a crossing tenure or counted supplemental history")
+    check(db.execute("""
+        SELECT DISTINCT territory_id, authority_holder, authority_basis
+        FROM authority_with_source
+        WHERE territory_id IN ('hist-au-victoria-colony', 'hist-au-wurundjeri')
+          AND start_min_year <= 1880 AND end_max_year >= 1880
+          AND actor_id IN ('world-au-george-augustus-constantine-phipps', 'world-au-william-barak')
+        ORDER BY territory_id
+    """).fetchall() == [
+        ("hist-au-victoria-colony", "George Augustus Constantine Phipps", "documented-officeholding"),
+        ("hist-au-wurundjeri", "William Barak", "effective-control"),
+    ], "Victoria's colonial governor and Wurundjeri authority must retain distinct scopes")
+    check(db.execute("""
+        SELECT count(*) FROM territory_relation
+        WHERE related_id = 'm49-036' AND event_year = 1901 AND relation_type = 'union-successor'
+    """).fetchone() == (6,), "Australia's six Federation links are incomplete")
+    check(db.execute("""
+        SELECT authority_holder, statement_date, relationship FROM authority_policy_with_source
+        WHERE observation_id = 'au-australia-act-proclamation-1986'
+    """).fetchone() == ("Elizabeth II", "1986-03-02", "proclaimed-in-role"),
+          "The Australia Act proclamation lost its link to the sovereign's tenure")
 
 
 def build(output):

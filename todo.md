@@ -145,3 +145,13 @@
 - [x] Set the current research window and largest-first initial review policy in the project instructions.
 - [x] Expose in-window direct records alongside the public coverage register and verify the updated queue query.
 - [x] Publish the updated workflow and coverage queries.
+
+## Australia authority history
+
+- [x] Review initial sources for federal, colonial, territorial, and First Nations authority within the current window.
+- [x] Record sourced officeholders, governing institutions, transitions, and overlaps.
+- [x] Verify and publish the CSV data, coverage notes, and example queries.
+
+- [ ] Extend First Nations authority within the full window, including 1526–1787, through community-led sources, oral histories, and relevant languages.
+- [ ] Review federal election results and party and coalition changes, acting federal offices, and the state and territorial executive chronologies.
+- [ ] Verify changing territorial extents, including the Pacific and Indian Ocean administrations, and extend source coverage for overlapping authorities.

@@ -77,6 +77,8 @@ The [Canada batch](canada-history.md) adds federal ministries, Crown representat
 
 The [China batch](china-history.md) adds state, cabinet, and party offices, concurrent Republican governments, Ming and Qing monarchs and regents, and the Hong Kong and Macao handovers. Supplemental records document selected earlier dynasties and concurrent polities.
 
+The [Australia batch](australia-history.md) adds the federal executive, the colonies that formed the Commonwealth, First Nations governing authorities, and the wartime occupation and later transfer of Christmas Island.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
