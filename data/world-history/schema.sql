@@ -16,7 +16,9 @@ CREATE TABLE territory_relation (
     id TEXT PRIMARY KEY,
     territory_id TEXT NOT NULL REFERENCES territory(id),
     related_id TEXT NOT NULL REFERENCES territory(id),
-    relation_type TEXT NOT NULL CHECK (relation_type IN ('modern-geographic-reference', 'union-successor')),
+    relation_type TEXT NOT NULL CHECK (relation_type IN (
+        'modern-geographic-reference', 'union-successor', 'territorial-accession'
+    )),
     event_year INTEGER CHECK (event_year <> 0),
     description TEXT NOT NULL,
     source_id TEXT NOT NULL REFERENCES source(id),

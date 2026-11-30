@@ -67,15 +67,24 @@ This register defines the approved terms for the Glolitics project. The register
 | `pharaoh` | Pharaoh | | A monarch holding ancient Egyptian kingship. |
 | `president` | President | | An individual authority holder with a presidential office. The role can begin by election, appointment, or succession. |
 | `elected-president` | Elected president | | A president whose accession to the recorded tenure was through a documented electoral process, including an electoral body where applicable. |
+| `head-of-government` | Head of government | | An individual authority holder who leads a government in an institutional role such as chancellor or prime minister. Record the source title and territorial scope. |
+| `military-council-chair` | Military council chair | | An individual authority holder who chairs or leads a military governing council. The council may also have its own collective authority record. |
+| `state-counsellor` | State counsellor | State counselor | A political office styled State Counsellor that carries a documented governing role. Record the scope, as the actual authority depends on the institutional arrangement. |
+| `party-leadership-role` | Party leadership role | | A party office with independently documented governing authority in the specific tenure and scope. |
 | `regent` | Regent | | An individual exercising governing duties on behalf of a sovereign or while the sovereign cannot exercise those duties. A collective regency is recorded as a collective authority. |
 | `shogun` | Shogun | | An individual holding the historically documented Japanese shogunal office. Preserve its relationship to imperial authority by period. |
 | `lord-protector` | Lord Protector | | An individual holding the office of Lord Protector, with the specific constitutional or historical scope recorded. |
 | `historical-polity` | Historical polity | | A historically documented political community or governing entity with a time-specific geographic scope, such as a kingdom, empire, or city-state. |
 | `authority-tenure` | Authority tenure | | A political tenure linking an authority holder, governing role, territorial scope, and interval where the evidence supports them. |
 | `accession` | Accession | Taking office | The process or event by which an authority holder enters a particular governing role. |
+| `parliamentary-election` | Parliamentary election of an officeholder | | Accession through selection of an officeholder by a legislature. Keep the legislature's own election and the officeholder's inauguration as separate events. |
+| `constructive-vote-of-no-confidence` | Constructive vote of no confidence | | Accession through a legislative vote that replaces the incumbent with a specified successor in the same procedure. |
+| `military-coup` | Military coup | Military takeover | Accession through the armed forces' seizure of governing authority outside the established transfer procedure. Record the asserted legal basis separately when a source documents one. |
+| `delegation-of-duties` | Delegation of duties | | Assumption of specified authority through a documented assignment of office functions. The person holding the title may retain it during the delegation. |
 | `claim-to-authority` | Claim to authority | | A documented assertion of entitlement or power over a stated jurisdiction, office, area, or institution. |
 | `joint-rule` | Joint rule | Co-rule | A governing arrangement in which multiple authorities share a stated role or scope during an overlapping interval. |
 | `territorial-extent` | Territorial extent | | A geographic description of the territory where an authority held, exercised, or claimed power during a stated period. |
+| `territorial-accession` | Territorial accession | | A documented change in which a political territory joins the legal or administrative scope of another polity. |
 | `coverage-review` | Coverage review | | A recorded assessment of sources searched, intervals evidenced, unresolved gaps, and the research limit reached for a territory or collection scope. |
 
 Add one row per concept. When you retire a concept, mark it as retired in its scope note and give the replacement concept ID if there is one. See the [W3C SKOS Primer on labels](https://www.w3.org/TR/skos-primer/#seclabel) and [scope notes](https://www.w3.org/TR/skos-primer/#secdocumentation).

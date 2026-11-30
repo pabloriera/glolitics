@@ -124,6 +124,41 @@ def verify(db):
         WHERE territory_id = 'hist-england' AND capacity = 'joint'
           AND start_min_year <= 1690 AND end_max_year >= 1690
     """).fetchone() == (2,), "William and Mary's joint reign was lost")
+    check(db.execute("""
+        SELECT actor_id, territory_id, start_display, end_display
+        FROM authority_tenure
+        WHERE id IN ('de-chancellor-kohl-west', 'de-chancellor-kohl-reunified')
+        ORDER BY id
+    """).fetchall() == [
+        ("world-de-kohl", "m49-276", "3 October 1990", "1998"),
+        ("world-de-kohl", "hist-west-germany", "1 October 1982", "3 October 1990"),
+    ], "Kohl's continuation across reunification was lost")
+    check(db.execute("""
+        SELECT authority_basis, start_display, end_display FROM authority_tenure WHERE id = 'mm-sac'
+    """).fetchone() == ("effective-control", "February 2021", "31 July 2025"),
+          "The State Administration Council interval was lost")
+    check(db.execute("""
+        SELECT authority_basis, capacity FROM authority_tenure WHERE id = 'mm-nug'
+    """).fetchone() == ("claim-to-authority", "claimant"), "The NUG's separate authority claim was lost")
+    check(db.execute("""
+        SELECT id, authority_basis, start_display, end_display
+        FROM authority_tenure
+        WHERE id IN ('mm-min-acting-presidency', 'mm-myint-swe-2021')
+        ORDER BY id
+    """).fetchall() == [
+        ("mm-min-acting-presidency", "effective-control", "22 July 2024", None),
+        ("mm-myint-swe-2021", "documented-officeholding", "1 February 2021", "7 August 2025"),
+    ], "Myanmar's acting duties and reported title were conflated")
+    check(db.execute("""
+        SELECT a.start_display, s.url
+        FROM authority_tenure a
+        JOIN authority_evidence e ON e.tenure_id = a.id AND e.field = 'accession'
+        JOIN source s ON s.id = e.source_id
+        WHERE a.id = 'mm-min-presidency'
+    """).fetchone() == (
+        "10 April 2026",
+        "https://www.aljazeera.com/news/2026/4/3/myanmars-coup-leader-elected-president-by-pro-military-parliament",
+    ), "Myanmar's presidential selection and inauguration evidence were conflated")
 
 
 def build(output):

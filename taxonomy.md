@@ -49,14 +49,23 @@ Each indented entry is narrower than its immediate parent. Entries use stable ID
         - `pharaoh`
       - `president`
         - `elected-president`
+      - `head-of-government`
+      - `military-council-chair`
+      - `state-counsellor`
+      - `party-leadership-role`
       - `regent`
       - `shogun`
       - `lord-protector`
     - `collective-authority`
 - `accession`
+  - `parliamentary-election`
+  - `constructive-vote-of-no-confidence`
+  - `military-coup`
+  - `delegation-of-duties`
 - `claim-to-authority`
 - `joint-rule`
 - `territorial-extent`
+- `territorial-accession`
 - `coverage-review`
 - `effective-control`
 - `legal-authority`

@@ -22,7 +22,7 @@
 - [x] Import the 2020 U.S. presidential results and source the presidential tenure and policy example. Preserve the two published state reconciliation differences.
 - [x] Verify the pilot election, presidency, and policy queries and repeat the SQLite build.
 - [ ] Verify ingestion and traceability of competing and corrected source editions.
-- [ ] Confirm source inventories for the parliamentary and non-electoral pilots.
+- [x] Confirm source inventories for the parliamentary and non-electoral pilots.
 
 ## U.S. presidential history
 
@@ -53,3 +53,13 @@
 - [ ] Expand coverage beyond M49 to documented historical, Indigenous, territorial, and subnational authorities.
 - [ ] Add independently evidenced territorial extents, competing chronologies and field revisions, and historical policy observations.
 - [ ] Review every entry in the coverage register to its documented source limit and record remaining gaps and follow-up leads.
+
+## Germany and Myanmar authority histories
+
+- [x] Review parliamentary, military, civilian, and opposition authority sources.
+- [x] Add sourced authority tenures and document disputed roles and research gaps.
+- [x] Verify the database and update the coverage register and source notes.
+
+- [ ] Source acting federal chancellors, transitional GDR officeholders, and German Empire chancellors after Bismarck.
+- [ ] Verify Myanmar's interim national offices and locate local administrative evidence for areas under competing control.
+- [ ] Extend the Burmese dynasty chronology and account for colonial and other historical jurisdictions.
