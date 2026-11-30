@@ -198,3 +198,13 @@
 - [ ] Verify named governing tenures in Kuku, Aït Abbas, Tlemcen, and the M’Zab using local, Arabic, Amazigh, and archival sources.
 - [ ] Extend the imperial and colonial regional histories, including the boundaries of western, eastern, and Saharan authorities and the actual scope of rival and interim offices.
 - [ ] Review republican election results, party and coalition dates, provincial authorities, acting delegations, and late colonial transfers.
+
+## Democratic Republic of the Congo authority history
+
+- [x] Review national, colonial, and regional authority sources from 1526 onward, including French official sources and local reporting.
+- [x] Record sourced offices, contested and concurrent authorities, and historical changes in jurisdiction.
+- [x] Verify and publish the data, coverage notes, and regenerated README summary.
+
+- [ ] Verify early reigns and changing jurisdictions using Kongo, Luba, Lunda, and Kuba oral histories, Portuguese archives, and museum collections.
+- [ ] Extend province-level and customary authority, including named periods for competing eastern administrations and local custody of records.
+- [ ] Review official election returns, dated party and coalition affiliations, and acting and contested appointments.

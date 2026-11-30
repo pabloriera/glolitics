@@ -541,6 +541,28 @@ def verify(db):
         FROM authority_policy_with_source WHERE observation_id = 'dz-constitution-1963'
     """).fetchone() == ("dz-ben-bella-government", "Ahmed Ben Bella", "1963-09-10", "promulgated-in-role"),
           "The 1963 constitution lost its link to Ben Bella's head-of-government tenure")
+    check(db.execute("""
+        SELECT DISTINCT tenure_id, territory_id, authority_basis, capacity
+        FROM authority_with_source
+        WHERE tenure_id IN ('cd-commissioners', 'cd-gizenga-stanleyville-head',
+                            'cd-kalonji-mulopwe', 'cd-katanga-acting-kibwe')
+        ORDER BY tenure_id
+    """).fetchall() == [
+        ("cd-commissioners", "m49-180", "effective-control", "substantive"),
+        ("cd-gizenga-stanleyville-head", "hist-cd-free-republic", "claim-to-authority", "claimant"),
+        ("cd-kalonji-mulopwe", "hist-cd-south-kasai", "documented-officeholding", "substantive"),
+        ("cd-katanga-acting-kibwe", "hist-cd-katanga-secession", "documented-officeholding", "acting"),
+    ], "The Congo Crisis records lost distinct scopes or bases of authority")
+    check(db.execute("""
+        SELECT start_min_year, start_max_year, end_min_year, end_max_year, end_status
+        FROM authority_tenure_current_window WHERE id = 'cd-kongo-afonso-i'
+    """).fetchone() == (1506, 1509, 1542, 1543, "alternative-years"),
+          "Afonso I's reign lost its original start or alternative end years")
+    check(db.execute("""
+        SELECT tenure_id, authority_holder, statement_date, relationship
+        FROM authority_policy_with_source WHERE observation_id = 'cd-constitution-2006'
+    """).fetchone() == ("cd-kabila-transition", "Joseph Kabila", "2006-02-18", "promulgated-in-role"),
+          "The 2006 constitution lost its link to Kabila's presidential tenure")
 
 
 def build(output):

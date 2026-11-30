@@ -85,6 +85,8 @@ The [Kazakhstan batch](kazakhstan-history.md) adds khans and regional authoritie
 
 The [Algeria batch](algeria-history.md) adds the Algiers regency, regional and Saharan authorities, the French administration, and the overlapping authorities and national offices of the republic.
 
+The [Democratic Republic of the Congo batch](dr-congo-history.md) adds Kongo and other earlier kingdoms, the association and colonial administrations, the national executive, and concurrent authorities during the Congo Crisis and Second Congo War.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
