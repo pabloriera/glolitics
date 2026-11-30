@@ -93,3 +93,13 @@
 - [ ] Reconcile conflicting New Zealand ministry handover dates and extend acting, cabinet, and territorial records from gazettes and parliamentary sources.
 - [ ] Extend Samoan authority histories with the appellate judgment, appointing instruments, mandate and trusteeship records, and Samoan-language and oral histories of local and chiefly authority.
 - [ ] Research the changing scope of the Kīngitanga, the Kauhanganui, and earlier and concurrent iwi and hapū authority.
+
+## India and Sri Lanka authority histories
+
+- [x] Review sources for national executives, earlier governing institutions, and territorial transitions.
+- [x] Record supported authority tenures, dates, and source evidence for both countries and linked historical scopes.
+- [x] Verify the database, coverage notes, and historical queries.
+
+- [ ] Reconcile uncertain accession, election and ministry handover dates in both national chronologies using government gazettes and electoral sources.
+- [ ] Extend India’s prehistoric and early historical source review, regional and princely-state authorities, and overlapping claims and governing institutions.
+- [ ] Extend Sri Lanka’s Tamil and other medieval polities, colonial councils and dependencies, and other contemporary or disputed authority, using original records and relevant languages.

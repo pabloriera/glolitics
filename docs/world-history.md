@@ -49,6 +49,8 @@ The [Germany and Myanmar batch](germany-myanmar.md) adds federal and historical 
 
 The [Aotearoa New Zealand and Samoa batch](aotearoa-samoa-history.md) records colonial and national officeholders, the Māori Kīngitanga, chiefly and collective Samoan authorities, and the competing claims during Samoa’s 2021 transition.
 
+The [India and Sri Lanka batch](india-sri-lanka-history.md) adds ancient and medieval kingdoms, Company and Crown administration, modern executives, and the constitutional handovers and concurrent authority documented in both countries.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

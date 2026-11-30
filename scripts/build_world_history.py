@@ -226,6 +226,44 @@ def verify(db):
         FROM authority_policy_with_source WHERE observation_id = 'nz-waitangi-first-signing'
     """).fetchone() == ("William Hobson", "hist-nz-nsw-dependency", "1840-02-06", "accepted-signatures-in-role"),
           "The Waitangi signing is missing its connection to Hobson's role")
+    check(db.execute("""
+        SELECT start_min_year, start_max_year, start_certainty, end_min_year, end_max_year, end_status
+        FROM authority_tenure WHERE id = 'in-maurya-ashoka'
+    """).fetchone() == (-273, -265, "alternative-years", -238, -232, "alternative-years"),
+          "Ashoka's alternative chronologies or BCE bounds were lost")
+    check(db.execute("""
+        SELECT actor_id, territory_id, start_display, end_display
+        FROM authority_tenure WHERE id IN ('in-pm-nehru-dominion', 'in-pm-jawaharlal-nehru-1950')
+        ORDER BY start_min_year
+    """).fetchall() == [
+        ("world-in-jawaharlal-nehru", "hist-dominion-india", "15 Aug 1947", "25 Jan 1950"),
+        ("world-in-jawaharlal-nehru", "m49-356", "26 Jan 1950", "27 May 1964"),
+    ], "Nehru's continuity in office across the republican transition was lost")
+    check(db.execute("""
+        SELECT authority_basis, role_label, start_display, end_display
+        FROM authority_tenure WHERE id IN ('lk-pm-mahinda-2018', 'lk-wickremesinghe-2018-claim')
+        ORDER BY authority_basis
+    """).fetchall() == [
+        ("claim-to-authority", "Prime Minister (claimed continuation)", "26 Oct 2018", "16 Dec 2018"),
+        ("documented-officeholding", "Prime Minister (disputed appointment)", "26 Oct 2018", "15 Dec 2018"),
+    ], "Sri Lanka's 2018 appointment and competing claim must remain separately queryable")
+    check(db.execute("""
+        SELECT capacity, accession, start_display, end_display
+        FROM authority_tenure
+        WHERE id IN ('lk-wickremesinghe-july-2022-delegation',
+                     'lk-arch-pres-ranil-wickremesinghe-15-jul-2022',
+                     'lk-arch-pres-ranil-wickremesinghe-21-jul-2022')
+        ORDER BY id LIKE '%delegation' DESC, id
+    """).fetchall() == [
+        ("acting", "delegation-of-duties", "13 Jul 2022", "15 Jul 2022"),
+        ("acting", "not-coded", "15 Jul 2022", "21 Jul 2022"),
+        ("substantive", "parliamentary-election", "21 Jul 2022", "23 Sep 2024"),
+    ], "Delegation, acting service in the vacancy, and parliamentary accession must remain distinct")
+    check(db.execute("""
+        SELECT authority_holder, statement_date, relationship
+        FROM authority_policy_with_source WHERE observation_id = 'in-sikkim-accession-1975'
+    """).fetchone() == ("Fakhruddin Ali Ahmed", "1975-05-16", "assented-in-role"),
+          "The Sikkim accession amendment is missing its connection to the recorded assent")
 
 
 def build(output):
