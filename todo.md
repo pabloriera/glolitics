@@ -128,3 +128,13 @@
 - [ ] Extend Canadian federal election, coalition, and ministry evidence with election returns and period-specific party records.
 - [ ] Review earlier Indigenous polities and dates with community sources, oral history, archaeological evidence, and original-language records.
 - [ ] Extend provincial and territorial authority, colonial appointments, boundary changes, and independently documented concurrent authorities.
+
+## China authority history
+
+- [x] Review sources for modern national authority, earlier governments, and imperial and pre-imperial polities.
+- [x] Record sourced successions, concurrent roles, historical scopes, and uncertainty.
+- [x] Verify and publish the authority records and coverage updates.
+
+- [ ] Review Southern Ming authorities, late Qing constitutional offices, Republican provincial and wartime governments, and their changing geographic scope.
+- [ ] Verify further election, party, military, and local institutions against Chinese-language sources and link results to the relevant offices.
+- [ ] Extend the Hong Kong and Macao chronologies with Chinese, English, and Portuguese sources, including acting offices and wartime authorities.

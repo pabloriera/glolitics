@@ -327,6 +327,29 @@ def verify(db):
         WHERE observation_id = 'ca-constitution-proclaimed-1982'
     """).fetchone() == ("Elizabeth II", "1982-04-17", "proclaimed-in-role"),
           "The Canadian constitutional proclamation lost its link to the sovereign")
+    check(db.execute("""
+        SELECT role_type, start_display FROM authority_tenure
+        WHERE actor_id = 'world-cn-xi-jinping' ORDER BY start_min_year
+    """).fetchall() == [
+        ("party-leadership-role", "15 Nov 2012"), ("president", "14 Mar 2013"),
+    ], "China's party and state offices were conflated")
+    check(db.execute("""
+        SELECT end_min_year, end_max_year, end_status FROM authority_tenure
+        WHERE id = 'cn-shang-di-xin'
+    """).fetchone() == (-1112, -1046, "alternative-years"),
+          "The alternative Shang chronologies were lost")
+    check(db.execute("""
+        SELECT DISTINCT territory_id FROM authority_with_source
+        WHERE territory_id IN ('hist-cao-wei', 'hist-shu-han', 'hist-eastern-wu')
+          AND start_min_year <= 230 AND end_max_year >= 230
+        ORDER BY territory_id
+    """).fetchall() == [("hist-cao-wei",), ("hist-eastern-wu",), ("hist-shu-han",)],
+          "Concurrent Three Kingdoms authorities were lost")
+    check(db.execute("""
+        SELECT territory_id, authority_holder, statement_date, relationship
+        FROM authority_policy_with_source WHERE observation_id = 'cn-qing-abdication-1912'
+    """).fetchone() == ("hist-qing", "Puyi", "1912-02-12", "abdication-of-incumbent"),
+          "The Qing abdication lost its link to the incumbent's tenure")
 
 
 def build(output):

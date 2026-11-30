@@ -71,6 +71,8 @@ The [Russia batch](russia-history.md) begins the largest-first queue with modern
 
 The [Canada batch](canada-history.md) adds federal ministries, Crown representatives, colonial administrations, Indigenous governing authorities, and territorial changes including Newfoundland’s entry into Canada.
 
+The [China batch](china-history.md) adds state, cabinet, and party offices, concurrent Republican governments, Ming and Qing monarchs and regents, and the Hong Kong and Macao handovers. Supplemental records document selected earlier dynasties and concurrent polities.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
