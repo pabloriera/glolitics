@@ -165,3 +165,9 @@
 - [ ] Extend evidence for 1526–1535 and for early, parallel and later Indigenous governments using community sources, Mapudungun and archival evidence.
 - [ ] Review the remaining colonial, provincial and military institutions, including the Montevideo authorities, federal pact delegations, and island administrations.
 - [ ] Document election results, party and coalition changes, acting duties, and exact appointment and withdrawal dates.
+
+## README coverage summary
+
+- [x] Describe the current scope and define the published coverage metrics.
+- [x] Generate the README summary from the verified database and document how to keep it current.
+- [x] Verify and publish the summary and project instructions.

@@ -26,3 +26,5 @@ Use the [worldwide coverage goal and research procedure](docs/world-history.md) 
 For the current pass, prioritize initial reviews across territories from 1526 onward. Keep original dates for tenures that cross 1526. Earlier records already published remain available as supplemental history.
 
 Use the [surface-area research queue](docs/world-history.md#research-order) to select the largest country still awaiting an initial review. Research linked historical authorities alongside the country batch that identifies them. Use the same size order for in-window follow-up work.
+
+Maintain [README.md](README.md) with the current research scope and the published coverage summary. For each data batch, build the database with `python3 scripts/build_world_history.py`, run `python3 scripts/update_readme_coverage.py`, and commit the resulting README with the data. Use `python3 scripts/update_readme_coverage.py --check` to verify the summary before publishing.
