@@ -63,3 +63,13 @@
 - [ ] Source acting federal chancellors, transitional GDR officeholders, and German Empire chancellors after Bismarck.
 - [ ] Verify Myanmar's interim national offices and locate local administrative evidence for areas under competing control.
 - [ ] Extend the Burmese dynasty chronology and account for colonial and other historical jurisdictions.
+
+## Brazil authority history
+
+- [x] Review Portuguese-language sources for imperial, republican, and earlier authority.
+- [x] Add sourced tenures with separate records for regencies, acting offices, and collective rule where documented.
+- [x] Validate the database and record remaining gaps in the coverage register.
+
+- [ ] Review remaining brief acting mandates and link sourced Brazilian elections to the corresponding tenures.
+- [ ] Extend colonial governor and captaincy records and research independent Indigenous, quilombo, and regional authorities.
+- [ ] Add dated territorial extents and imperial cabinet offices with their own evidence.

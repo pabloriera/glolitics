@@ -18,6 +18,8 @@ TABLES = (
     "territory_relation",
     "authority_tenure",
     "authority_evidence",
+    "policy_observation",
+    "authority_policy_link",
     "coverage_review",
     "us_electoral_accession",
 )
@@ -159,6 +161,21 @@ def verify(db):
         "10 April 2026",
         "https://www.aljazeera.com/news/2026/4/3/myanmars-coup-leader-elected-president-by-pro-military-parliament",
     ), "Myanmar's presidential selection and inauguration evidence were conflated")
+    check(db.execute("""
+        SELECT a.start_display, a.end_display, a.capacity
+        FROM authority_tenure a WHERE a.id = 'br-junta-1969'
+    """).fetchone() == ("31 Aug 1969", "30 Oct 1969", "joint"),
+          "Brazil's 1969 joint military authority was lost")
+    check(db.execute("""
+        SELECT tenure_id, authority_holder, topic, statement_date, relationship
+        FROM authority_policy_with_source WHERE observation_id = 'br-lei-aurea-1888'
+    """).fetchone() == (
+        "br-regent-isabel-3", "Isabel", "abolition-of-slavery", "1888-05-13", "sanctioned-in-role",
+    ), "The abolition law is missing its connection to Isabel's regency")
+    check(db.execute("""
+        SELECT start_min_year, start_certainty, end_max_year
+        FROM authority_tenure WHERE id = 'br-palmares-ganga-zumba'
+    """).fetchone() == (None, "unknown", 1678), "Palmares' uncertain chronology was lost")
 
 
 def build(output):

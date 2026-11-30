@@ -20,6 +20,7 @@ This register defines the approved terms for the Glolitics project. The register
 | `elector-selection` | Elector selection | | A vote or appointment that selects a presidential elector in a specified jurisdiction. |
 | `contingent-election` | Contingent election | | The selection of a U.S. president by the House or vice president by the Senate when the Electoral College produces no required majority. |
 | `transition-event` | Transition event | | A political event that transfers or asserts governing authority or changes who holds an office. |
+| `regime-transition` | Regime transition | | A documented change in the governing order that links successive constitutional or institutional regimes. A territorial extent requires separate evidence. |
 | `contest` | Contest | Race | An electoral competition to select an officeholder, joint ticket, or representatives for a defined body. |
 | `contest-stage` | Contest stage | | A distinct phase of a contest that selects or counts support under a particular process. |
 | `election-round` | Election round | Round of voting | A contest stage in which a defined electorate votes, including runoff rounds. |
@@ -47,6 +48,7 @@ This register defines the approved terms for the Glolitics project. The register
 | `labor-policy` | Labor policy | Employment policy | Economic policies covering employment, wages, and workplace conditions. |
 | `minimum-wage` | Minimum wage | | The legally or institutionally established wage floor in a stated jurisdiction and covered scope. |
 | `social-policy` | Social policy | | Policy topics primarily concerning social protection, public services, and social rights. |
+| `abolition-of-slavery` | Abolition of slavery | | A policy topic covering measures that end the legal institution of slavery within a defined jurisdiction. Record the legal action, scope, and implementation separately when evidence permits. |
 | `policy-observation` | Policy observation | | A dated claim, commitment, or action by an actor on a particular issue, tied to an identifiable source. |
 | `platform-position` | Platform position | Manifesto pledge | A policy observation taken from an actor's published platform or election program. |
 | `legislative-vote` | Legislative vote | Recorded vote | A policy observation tied to how an actor voted on a particular legislative measure. |
@@ -71,6 +73,8 @@ This register defines the approved terms for the Glolitics project. The register
 | `military-council-chair` | Military council chair | | An individual authority holder who chairs or leads a military governing council. The council may also have its own collective authority record. |
 | `state-counsellor` | State counsellor | State counselor | A political office styled State Counsellor that carries a documented governing role. Record the scope, as the actual authority depends on the institutional arrangement. |
 | `party-leadership-role` | Party leadership role | | A party office with independently documented governing authority in the specific tenure and scope. |
+| `colonial-governor` | Colonial governor | | An individual authority holder who governs a documented colonial jurisdiction. Preserve the institutional title, geographic remit, and governing power evidenced for the specific period. |
+| `quilombo-leader` | Quilombo leader | | An individual documented as exercising authority within a quilombo, an Afro-Brazilian community historically associated with resistance to slavery. Record the specific community and scope. |
 | `regent` | Regent | | An individual exercising governing duties on behalf of a sovereign or while the sovereign cannot exercise those duties. A collective regency is recorded as a collective authority. |
 | `shogun` | Shogun | | An individual holding the historically documented Japanese shogunal office. Preserve its relationship to imperial authority by period. |
 | `lord-protector` | Lord Protector | | An individual holding the office of Lord Protector, with the specific constitutional or historical scope recorded. |

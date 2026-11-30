@@ -19,6 +19,7 @@ Each indented entry is narrower than its immediate parent. Entries use stable ID
     - `contingent-election`
   - `elector-selection`
   - `transition-event`
+    - `regime-transition`
 - `contest`
 - `contest-stage`
   - `election-round`
@@ -53,6 +54,8 @@ Each indented entry is narrower than its immediate parent. Entries use stable ID
       - `military-council-chair`
       - `state-counsellor`
       - `party-leadership-role`
+      - `colonial-governor`
+      - `quilombo-leader`
       - `regent`
       - `shogun`
       - `lord-protector`
@@ -74,6 +77,7 @@ Each indented entry is narrower than its immediate parent. Entries use stable ID
     - `labor-policy`
       - `minimum-wage`
   - `social-policy`
+    - `abolition-of-slavery`
 - `policy-observation`
   - `platform-position`
   - `legislative-vote`

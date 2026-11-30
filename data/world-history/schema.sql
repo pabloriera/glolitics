@@ -17,7 +17,7 @@ CREATE TABLE territory_relation (
     territory_id TEXT NOT NULL REFERENCES territory(id),
     related_id TEXT NOT NULL REFERENCES territory(id),
     relation_type TEXT NOT NULL CHECK (relation_type IN (
-        'modern-geographic-reference', 'union-successor', 'territorial-accession'
+        'modern-geographic-reference', 'union-successor', 'territorial-accession', 'regime-transition'
     )),
     event_year INTEGER CHECK (event_year <> 0),
     description TEXT NOT NULL,
@@ -63,6 +63,15 @@ CREATE TABLE authority_evidence (
     PRIMARY KEY (tenure_id, field, source_id, locator)
 ) STRICT;
 
+CREATE TABLE authority_policy_link (
+    tenure_id TEXT NOT NULL REFERENCES authority_tenure(id),
+    observation_id TEXT NOT NULL REFERENCES policy_observation(id),
+    relationship TEXT NOT NULL,
+    source_id TEXT NOT NULL REFERENCES source(id),
+    locator TEXT NOT NULL,
+    PRIMARY KEY (tenure_id, observation_id, relationship)
+) STRICT;
+
 CREATE TABLE coverage_review (
     territory_id TEXT PRIMARY KEY REFERENCES territory(id),
     status TEXT NOT NULL CHECK (status IN ('research-started', 'partial', 'reviewed-through-source-limit')),
@@ -85,6 +94,16 @@ JOIN territory t ON t.id = a.territory_id
 JOIN political_actor p ON p.id = a.actor_id
 JOIN authority_evidence e ON e.tenure_id = a.id AND e.field = 'role-and-scope'
 JOIN source s ON s.id = e.source_id;
+
+CREATE VIEW authority_policy_with_source AS
+SELECT a.id AS tenure_id, a.territory_id, p.name AS authority_holder, a.role_label,
+       o.id AS observation_id, o.topic, o.kind, o.statement_date, o.summary,
+       l.relationship, s.url AS source_url, l.locator
+FROM authority_policy_link l
+JOIN authority_tenure a ON a.id = l.tenure_id
+JOIN political_actor p ON p.id = a.actor_id
+JOIN policy_observation o ON o.id = l.observation_id
+JOIN source s ON s.id = l.source_id;
 
 CREATE VIEW territory_coverage AS
 WITH spans AS (

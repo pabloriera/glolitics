@@ -8,7 +8,7 @@ This is the logical schema for worldwide coverage. The [worldwide SQLite databas
 | --- | --- |
 | `jurisdiction` | One documented scope of governance or electoral administration, including historical polities and present-day units. Use a stable ID and a type appropriate to the sources. |
 | `jurisdiction_name` | One name for a jurisdiction, with language, name role, and validity interval when known. |
-| `jurisdiction_relation` | One relationship between jurisdictions, such as administrative containment, succession after a union, territorial accession, or a modern geographic reference. Include date, relationship type, and viewpoint when supported. |
+| `jurisdiction_relation` | One relationship between jurisdictions, such as administrative containment, succession after a union, territorial accession, regime transition, or a modern geographic reference. Include date, relationship type, and viewpoint when supported. |
 | `jurisdiction_extent` | One sourced statement of territorial extent for an interval, possibly a list of places, geographic description, or dated geometry. Qualify effective control, claimed reach, and uncertainties. |
 | `jurisdiction_identifier` | One external code assignment with scheme, code, and validity interval. Use UN M49 or ISO identifiers where applicable. Keep historical and contested mappings explicit. |
 | `political_actor` | One person or group, with a kind such as person, political party, coalition, or military authority. |
@@ -61,6 +61,7 @@ For all dated facts, store the precision actually supported (day, month, year, o
 | `policy_topic` | One stable issue ID drawn from the taxonomy. Start with economic and social policy and their documented subtopics. |
 | `coding_method` | One versioned codebook, with publisher, scope, available categories, definitions, and reference. |
 | `policy_observation` | One actor's position or action on one issue, as evidenced by one statement, document passage, or action. Include jurisdiction, date or period, subject actor, action or proposition, observation kind, and any target value or target date. Optionally link an enacted action to the relevant governing period. |
+| `authority_policy_link` | One sourced connection between a policy observation and the tenure in which an actor exercised a particular institutional function, such as sanctioning a law while serving as regent. Record the function and the evidence locator. |
 | `policy_coding` | One versioned interpretation of a policy observation, with method version, coder, coded value, rationale, and review status. Keep separately coded interpretations when appropriate. |
 
 Distinguish platform commitments, recorded votes, treaties, decrees, fiscal records, enacted measures, and researcher assessments. Record historical acts in context with their stated purpose and observed effects separately. Compare positions at the issue and date level and show the underlying evidence. Code observations with explicit rules and a review step before deriving composite scores. Record disagreement and document changes to a codebook. [Manifesto Project's manifestoR documentation](https://github.com/ManifestoProject/manifestoR)
