@@ -228,3 +228,13 @@
 - [ ] Trace Indigenous and municipal authorities using the codices, cabildo records, local archives and editions in the relevant languages.
 - [ ] Verify regional boundaries and offices under the empire, republic and competing revolutionary governments, including the borderlands and Soconusco.
 - [ ] Extend the electoral series, dated party affiliations, early acting periods and constitutionally disputed successions.
+
+## Indonesia authority history
+
+- [x] Review national, colonial, and regional authorities from 1526 onward, including Indonesian and Dutch-language sources.
+- [x] Record sourced offices, concurrent authority, and jurisdiction changes across the archipelago.
+- [x] Verify and publish the data, coverage notes, and regenerated README summary.
+
+- [ ] Verify early ruler successions and the geographic reach and dates of local and customary authorities across the archipelago.
+- [ ] Extend the regional and wartime histories, including Cirebon, Lombok, Minangkabau, Bencoolen, West New Guinea, and local administrations under Japanese occupation.
+- [ ] Verify electoral returns, dated party and coalition affiliations, and further acting appointments. Review Timor-Leste independently in its country batch.

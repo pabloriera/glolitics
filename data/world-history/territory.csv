@@ -482,3 +482,56 @@ hist-mx-tenochtitlan-local,Indigenous government of Mexico-Tenochtitlan after co
 hist-mx-tlaxcala-local,Indigenous cabildo of Tlaxcala,historical-polity,Americas,,,mx-tlaxcala-lienzo,"First paragraph, mid-sixteenth-century Tlaxcalan cabildo and its commission of the Lienzo"
 hist-mx-maya-yucatan-local,Maya polities of the Yucatán Peninsula,historical-polity,Americas,,,mx-brit-mayans,"Maya civilisation, postclassic and contact-period history"
 hist-mx-yaqui-local,Yaqui authorities in Sonora,historical-polity,Americas,,,mx-brit-yaqui,"Yaqui people, settlements, resistance and Mexican state relations"
+hist-id-voc,Dutch East India Company government in the archipelago,historical-polity,Asia,,,id-voc-brit,"Charter and territorial administration, Batavia and the 1799 transfer to the Dutch state"
+hist-id-dutch-east-indies,Netherlands East Indies / Nederlands-Indië,historical-polity,Asia,,,id-ws,"Opening chronology and Governors-general roster, civil administration until the Japanese conquest"
+hist-id-british-java,British administration of Java and dependencies (1811–1816),historical-polity,Asia,,,id-brit-raffles,Raffles’s appointment as lieutenant governor of Java and return of the island to the Netherlands
+hist-id-netherlands-indies-return,Dutch authority during the Indonesian independence war,historical-polity,Asia,,,id-ws,"Allied transfer, Netherlands Indies Civil Administration, and Lieutenant Governors-general and High Commissioners"
+hist-id-republic-1945,Republic of Indonesia during independence and federation (1945–1950),historical-polity,Asia,,,id-arch-republic_of_indonesia-00_1945_50_s,Sukarno’s presidency and notes on temporary delegation and constituent-republic government
+hist-id-pdri,Emergency Government of the Republic of Indonesia / PDRI,historical-polity,Asia,,,id-arch-republic_of_indonesia-00_1945_50_s,"Note 2 on the emergency government under Syafruddin Prawiranegara, originally based in Halaban"
+hist-id-republik-indonesia-serikat,United States of Indonesia / Republik Indonesia Serikat,historical-polity,Asia,,,id-arch-rusi-01_polity,Transfer of sovereignty in December 1949 and transition to a unitary state in August 1950
+hist-id-japanese-java,Japanese military administration in Java,historical-polity,Asia,,,id-ws,"Japanese Military governors, Java and the 16th Army"
+hist-id-japanese-sumatra,Japanese military administration in Sumatra,historical-polity,Asia,,,id-ws,"Japanese Military governors, Sumatra and the 25th Army"
+hist-id-japanese-navy,Japanese naval administration of eastern Indonesia,historical-polity,Asia,,,id-ws,"Japanese Military governors and Navy Civil Administration, Makassar"
+hist-id-allied-postwar,Allied postwar military authority in Indonesia,historical-polity,Asia,,,id-ws,"Allied Military Governors, British and Australian commands and transfer chronology"
+hist-id-bencoolen,British East India Company administration at Bencoolen,historical-polity,Asia,,,id-ws,"Bencoolen, British residency, and transfer to the Dutch in 1825"
+hist-id-east-indonesia,State of East Indonesia / Negara Indonesia Timur,historical-polity,Asia,,,id-ws-federal,"Indonesia Timur, presidents and prime ministers"
+hist-id-pasundan,State of Pasundan / Negara Pasundan,historical-polity,Asia,,,id-ws-federal,"Pasundan, Wali Negara, Prime ministers and Federal Commissioner"
+hist-id-east-java-state,State of East Java / Negara Jawa Timur,historical-polity,Asia,,,id-ws-federal,"Jawa Timur, Provisional Representative Council and Wali Negara"
+hist-id-madura-state,State of Madura / Negara Madura,historical-polity,Asia,,,id-ws-federal,"Madura, Wali Negara and federal union chronology"
+hist-id-south-sumatra-state,State of South Sumatra / Negara Sumatera Selatan,historical-polity,Asia,,,id-ws-federal,"Sumatera Selatan, council chair, Wali Negara and federal commissioner"
+hist-id-west-borneo-federal,Special Region of West Borneo / Daerah Istimewa Kalimantan Barat,historical-polity,Asia,,,id-ws-federal,"Kalimantan Barat, council, executive and federal resident"
+hist-id-south-moluccas,Republic of the South Moluccas / Republik Maluku Selatan,historical-polity,Asia,,,id-arch-southern_moluccas-01_polity,Proclamation at Ambon and movement of government to Seram
+hist-id-darul-islam,Islamic State of Indonesia / Negara Islam Indonesia,historical-polity,Asia,,,id-arch-islamic_state_of_indonesia-00_1949_62_s,Imam of the Islamic State and its chronology
+hist-id-prri,Revolutionary Government of the Republic of Indonesia / PRRI,historical-polity,Asia,,,id-ws,Opening chronology on the rival PRRI government in 1958 and the proclamation of the later union in 1960
+hist-id-republik-persatuan,United Republic of Indonesia / Republik Persatuan Indonesia,historical-polity,Asia,,,id-arch-united_indonesia-01_polity,"Proclamation of 8 February 1960, component areas, and August 1961 surrender"
+hist-id-netherlands-new-guinea,Netherlands New Guinea / Nederlands-Nieuw-Guinea,historical-polity,Asia,,,id-ws,"Netherlands New Guinea chronology, Resident, Governors and New Guinea Council"
+hist-id-untea,United Nations Temporary Executive Authority in West New Guinea,historical-polity,Asia,,,id-ny-agreement,"UNTS no. 6311, articles II and V–XII on temporary administration and transfer"
+hist-id-west-papua-claims,West Papua self-government claims and movements,historical-polity,Asia,,,id-ws,West Papua in Exile Governments roster and proclamation chronology
+hist-id-timur-timur,Indonesian administration in East Timor / Timur Timur,historical-polity,Asia,,,id-ws-timor,"President of the Provisional Government and Governors of Timur Timur, 1975–1999"
+hist-id-aceh,Sultanate of Aceh Darussalam / Kesultanan Aceh,historical-polity,Asia,,,id-ws-princely1,"Aceh, sultanate chronology, sultans, sultanas and regents"
+hist-id-demak,Sultanate of Demak / Kesultanan Demak,historical-polity,Asia,,,id-demak-journal,"Abstract and discussion of the reign of Sultan Trenggana, demise and successor"
+hist-id-banten,Sultanate of Banten / Kesultanan Banten,historical-polity,Asia,,,id-ws-princely1,"Banten, sultanate chronology, Dutch protectorate and kings"
+hist-id-mataram,Sultanate of Mataram on Java / Kesultanan Mataram,historical-polity,Asia,,,id-brit-mataram,Founding and expansion under Sultan Agung and the partition of Mataram
+hist-id-surakarta,Surakarta court and special territory / Kasunanan Surakarta,historical-polity,Asia,,,id-ws-princely1,"Mataram successor states, Surakarta dynastic succession and end of the special area"
+hist-id-yogyakarta-sultanate,Sultanate of Yogyakarta / Kasultanan Ngayogyakarta Hadiningrat,historical-polity,Asia,,,id-ws-princely1,"Mataram successor states and Yogyakarta succession, Giyanti division and regencies"
+hist-id-yogyakarta-special-region,Special Region of Yogyakarta / Daerah Istimewa Yogyakarta,historical-polity,Asia,,,id-lawn-2012,"Law No. 13 of 2012, special status and regional government, supplemented by the governor registry"
+hist-id-ternate,Sultanate of Ternate / Kesultanan Ternate,historical-polity,Asia,,,id-ternate-baabullah,Succession of Sultan Baabullah and role in the Ternate sultanate in 1570–1583
+hist-id-portuguese-ternate,Portuguese settlements on Ternate,historical-polity,Asia,,,id-ws,Spice Islands chronology and Moluccas Portuguese Captains at Ternate
+hist-id-tidore,Sultanate of Tidore / Kesultanan Tidore,historical-polity,Asia,,,id-ws-princely2,"Tidore, sultans, regents, Dutch and Spanish relationships"
+hist-id-gowa,Sultanate of Gowa / Kesultanan Gowa,historical-polity,Asia,,,id-ws-princely2,"Gowa, sultanate chronology, Makassar, and local rulers and regents"
+hist-id-bone,Sultanate of Bone / Kesultanan Bone,historical-polity,Asia,,,id-ws-princely2,"Bone, status changes and roster of Arumponi and Council of Nobles"
+hist-id-siak,Sultanate of Siak Sri Indrapura,historical-polity,Asia,,,id-ws-princely1,"Siak Sri Indrapura, Sultans and Heads roster"
+hist-id-palembang,Sultanate of Palembang Darussalam,historical-polity,Asia,,,id-ws-princely1,"Palembang, Sultans and Susuhunan roster"
+hist-id-riau-lingga,Sultanate of Riau-Lingga / Kesultanan Riau-Lingga,historical-polity,Asia,,,id-ws-princely1,"Lingga-Riau, Sultans and Heads roster"
+hist-id-banjar,Sultanate of Banjar / Kesultanan Banjar,historical-polity,Asia,,,id-ws-princely2,"Banjarmasin, Sultans roster and Dutch intervention"
+hist-id-pontianak,Sultanate of Pontianak / Kesultanan Kadriyah,historical-polity,Asia,,,id-ws-princely2,"Pontianak, establishment, Sultans roster and prefectural changes"
+hist-id-kutai,Sultanate of Kutai Kartanegara,historical-polity,Asia,,,id-ws-princely2,"Kutai Kerta Negara, chronology and rulers"
+hist-id-bima,Sultanate of Bima / Kesultanan Bima,historical-polity,Asia,,,id-ws-princely2,"Bima, sultanate chronology and royal roster"
+hist-id-klungkung,Kingdom of Klungkung / Kerajaan Klungkung,historical-polity,Asia,,,id-ws-princely1,"Klungkung, royal succession, Dutch protectorate and separately dated abolition and restoration"
+hist-id-larantuka,Kingdom of Larantuka on Flores / Kerajaan Larantuka,historical-polity,Asia,,,id-ws-princely2,"Larantuka, Rajas roster and relationship to Portuguese and Dutch authority"
+hist-id-cirebon,Cirebon and its successor palaces,historical-polity,Asia,,,id-ws-princely1,"Cirebon, protectorate and distinct palace rosters"
+hist-id-lombok,Sasak and other authorities of Lombok,historical-polity,Asia,,,id-ws-princely2,Lombok and Mataram entries and their territorial and treaty chronology
+hist-id-minangkabau,Minangkabau court and customary government,historical-polity,Asia,,,id-ws-princely1,"Minangkabau, Suroasso and royal lines"
+hist-id-fakfak,Rajas and local authorities of western New Guinea,historical-polity,Asia,,,id-ws-princely2,"Fatagar, Rumbati and neighbouring historical rosters"
+hist-id-badung,"Badung, Pamecutan and Kesiman authorities",historical-polity,Asia,,,id-ws-princely1,"Badung, division into separate courts and later restoration"
+hist-id-tallo,Tallo and associated Makassar authority,historical-polity,Asia,,,id-brit-makassar,"Historical Makassar, Gowa and local rule"

@@ -618,6 +618,31 @@ def verify(db):
     """).fetchone() == ("mx-carranza-constitutionalist-venustiano-carranza-20-aug-1914",
                         "1917-02-05", "promulgated-in-role"),
           "The 1917 constitution lost its link to Carranza's pre-constitutional office")
+    check(db.execute("""
+        SELECT DISTINCT tenure_id, territory_id, capacity
+        FROM authority_with_source
+        WHERE tenure_id IN ('id-pdri-chair', 'id-pres-assaat-constituent', 'id-pres-sukarno-federal')
+        ORDER BY tenure_id
+    """).fetchall() == [
+        ("id-pdri-chair", "hist-id-pdri", "acting"),
+        ("id-pres-assaat-constituent", "hist-id-republic-1945", "acting"),
+        ("id-pres-sukarno-federal", "hist-id-republik-indonesia-serikat", "substantive"),
+    ], "Indonesia's emergency, constituent republic and federal offices lost their separate scopes")
+    check(db.execute("""
+        SELECT id, authority_basis, start_min_year, end_max_year
+        FROM authority_tenure_current_window
+        WHERE id IN ('id-demak-trenggana', 'id-rms-soumokil', 'id-rms-soumokil-claim')
+        ORDER BY id
+    """).fetchall() == [
+        ("id-demak-trenggana", "documented-officeholding", 1521, 1546),
+        ("id-rms-soumokil", "effective-control", 1950, 1952),
+        ("id-rms-soumokil-claim", "claim-to-authority", 1952, 1963),
+    ], "Indonesia lost the Demak tenure crossing 1526 or the distinction between South Moluccan control and claim")
+    check(db.execute("""
+        SELECT tenure_id, statement_date, relationship
+        FROM authority_policy_with_source WHERE observation_id = 'id-unitary-constitution-1950'
+    """).fetchone() == ("id-pres-sukarno-federal", "1950-08-15", "signed-in-role"),
+          "Indonesia's unitary constitution lost its link to Sukarno's federal presidency")
 
 
 def build(output):

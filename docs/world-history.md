@@ -91,6 +91,8 @@ The [Saudi Arabia batch](saudi-arabia-history.md) adds the royal and cabinet suc
 
 The [Mexico batch](mexico-history.md) adds colonial and viceregal officeholders, the national executive and rival governments, and selected Indigenous, provincial and cross-border authorities.
 
+The [Indonesia batch](indonesia-history.md) adds sultanates and other regional governments, colonial and wartime administrations, overlapping republican and federal executives, and the United Nations administration of West New Guinea.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
