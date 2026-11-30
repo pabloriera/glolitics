@@ -45,7 +45,7 @@ The build works offline. It creates `build/world-history.sqlite3` from the exist
 
 The first batch adds the 248 M49 entries in the retrieved inventory and historical authority records from England and Great Britain, ancient Egypt, the Mali Empire, Japan, the Inca Empire, Tonga, and the Māori Kīngitanga. A modern country's row indicates a place to review. Separate historical records include a link to a present-day geographic reference where supported. `territory_coverage` shows the status and outer bounds of direct records by territory. The outer bounds describe the records present and may span gaps. Links to historical records are available in `territory_relation`.
 
-The [Germany and Myanmar batch](germany-myanmar.md) adds federal and historical German officeholders, precolonial Burmese monarchs, and national civilian, military, and opposition authority records in Myanmar. The [Brazil batch](brazil-history.md) adds colonial and autonomous authorities, regents, the republican head-of-state chronology, and a documented policy action linked to a tenure.
+The [Germany and Myanmar batch](germany-myanmar.md) adds federal and historical German officeholders, precolonial Burmese monarchs, and national civilian, military, and opposition authority records in Myanmar. The [Brazil batch](brazil-history.md) adds colonial and autonomous authorities, regents, the republican head-of-state chronology, and a documented policy action linked to a tenure. The [South Africa batch](south-africa-history.md) covers earlier Indigenous and colonial authorities, overlapping wartime institutions, and constitutional and territorial changes leading to the 1994 transition.
 
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 

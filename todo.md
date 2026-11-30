@@ -73,3 +73,13 @@
 - [ ] Review remaining brief acting mandates and link sourced Brazilian elections to the corresponding tenures.
 - [ ] Extend colonial governor and captaincy records and research independent Indigenous, quilombo, and regional authorities.
 - [ ] Add dated territorial extents and imperial cabinet offices with their own evidence.
+
+## South Africa authority history
+
+- [x] Review national, colonial, and independent southern African authority sources.
+- [x] Add sourced tenures, overlapping offices, and dated changes in territorial scope.
+- [x] Verify the database and record research limits and pending South African sources.
+
+- [ ] Cross-check interim prime ministers and fill remaining head-of-government, cabinet, provincial, and local authority records.
+- [ ] Research earlier and concurrent Indigenous polities and record dated territorial evidence for the Zulu Kingdom, Boer republics, and the Cape.
+- [ ] Verify interim leadership in the former apartheid-era administrations and trace their provincial and local successors.

@@ -176,6 +176,30 @@ def verify(db):
         SELECT start_min_year, start_certainty, end_max_year
         FROM authority_tenure WHERE id = 'br-palmares-ganga-zumba'
     """).fetchone() == (None, "unknown", 1678), "Palmares' uncertain chronology was lost")
+    check(db.execute("""
+        SELECT a.actor_id, a.territory_id, a.start_display, a.end_display
+        FROM authority_tenure a
+        WHERE a.id IN ('sa-arch-republic-frederik-willem-de-klerk-20-sep-1989', 'sa-de-klerk-transitional')
+        ORDER BY a.start_min_year
+    """).fetchall() == [
+        ("world-sa-frederik-willem-de-klerk", "hist-south-africa-pre-1994", "20 Sep 1989", "27 Apr 1994"),
+        ("world-sa-frederik-willem-de-klerk", "m49-710", "27 Apr 1994", "10 May 1994"),
+    ], "South Africa's constitutional transition or continuation in office was lost")
+    check(db.execute("""
+        SELECT count(*) FROM territory_relation
+        WHERE related_id = 'm49-710' AND event_year = 1994 AND relation_type = 'territorial-accession'
+          AND territory_id IN ('hist-bophuthatswana', 'hist-ciskei', 'hist-transkei', 'hist-venda')
+    """).fetchone() == (4,), "South Africa's 1994 territorial links are incomplete")
+    check(db.execute("""
+        SELECT authority_basis, capacity, start_display, end_display
+        FROM authority_tenure WHERE id = 'sa-zar-schalk-burger'
+    """).fetchone() == ("effective-control", "acting", "10 Sep 1900", "31 May 1902"),
+          "The South African Republic's wartime delegation was lost")
+    check(db.execute("""
+        SELECT authority_holder, topic, statement_date, relationship
+        FROM authority_policy_with_source WHERE observation_id = 'sa-interim-constitutional-assent-1994'
+    """).fetchone() == ("Frederik Willem de Klerk", "constitutional-reform", "1994-01-25", "assented-in-role"),
+          "The interim constitution is missing its connection to the date and office of assent")
 
 
 def build(output):

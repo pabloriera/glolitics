@@ -44,6 +44,7 @@ This register defines the approved terms for the Glolitics project. The register
 | `effective-control` | Effective control | De facto control | The documented exercise of authority over a stated jurisdiction, area, or institution in practice. |
 | `legal-authority` | Legal authority | De jure authority | Authority grounded in an identified legal instrument or institutional determination, with its jurisdiction and viewpoint stated when contested. |
 | `policy-topic` | Policy topic | Policy issue | A subject used to classify political positions and actions. |
+| `constitutional-reform` | Constitutional reform | | A policy topic covering formal constitutional enactment, amendment, or replacement. Preserve the distinction between approval, assent, and commencement. |
 | `economic-policy` | Economic policy | | Policy topics primarily concerning economic activity, work, public finance, and distribution of resources. |
 | `labor-policy` | Labor policy | Employment policy | Economic policies covering employment, wages, and workplace conditions. |
 | `minimum-wage` | Minimum wage | | The legally or institutionally established wage floor in a stated jurisdiction and covered scope. |
@@ -74,6 +75,10 @@ This register defines the approved terms for the Glolitics project. The register
 | `state-counsellor` | State counsellor | State counselor | A political office styled State Counsellor that carries a documented governing role. Record the scope, as the actual authority depends on the institutional arrangement. |
 | `party-leadership-role` | Party leadership role | | A party office with independently documented governing authority in the specific tenure and scope. |
 | `colonial-governor` | Colonial governor | | An individual authority holder who governs a documented colonial jurisdiction. Preserve the institutional title, geographic remit, and governing power evidenced for the specific period. |
+| `governor-general` | Governor-general | | An individual who holds the documented office of governor-general or temporarily exercises that office’s functions. Preserve the relationship to the sovereign and elected executive where sourced. |
+| `council-chair` | Council chair | | An individual authority holder who leads a documented governing council or analogous executive body. |
+| `chief` | Chief | | An individual whose documented governing title is chief or an equivalent title within the source’s political tradition. |
+| `community-leader` | Community leader | | An individual whose authority in a documented community or coalition is established by the evidence for a specific place, function, and interval. |
 | `quilombo-leader` | Quilombo leader | | An individual documented as exercising authority within a quilombo, an Afro-Brazilian community historically associated with resistance to slavery. Record the specific community and scope. |
 | `regent` | Regent | | An individual exercising governing duties on behalf of a sovereign or while the sovereign cannot exercise those duties. A collective regency is recorded as a collective authority. |
 | `shogun` | Shogun | | An individual holding the historically documented Japanese shogunal office. Preserve its relationship to imperial authority by period. |
