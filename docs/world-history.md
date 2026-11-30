@@ -93,6 +93,8 @@ The [Mexico batch](mexico-history.md) adds colonial and viceregal officeholders,
 
 The [Indonesia batch](indonesia-history.md) adds sultanates and other regional governments, colonial and wartime administrations, overlapping republican and federal executives, and the United Nations administration of West New Guinea.
 
+The [Sudan batch](sudan-history.md) adds Sennar, Darfur and other regional authorities, Egyptian-Ottoman and Mahdist governments, the Anglo-Egyptian condominium, national and autonomous governments around the 2011 partition, and contemporary rival and disputed authorities.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

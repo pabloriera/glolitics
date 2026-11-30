@@ -238,3 +238,14 @@
 - [ ] Verify early ruler successions and the geographic reach and dates of local and customary authorities across the archipelago.
 - [ ] Extend the regional and wartime histories, including Cirebon, Lombok, Minangkabau, Bencoolen, West New Guinea, and local administrations under Japanese occupation.
 - [ ] Verify electoral returns, dated party and coalition affiliations, and further acting appointments. Review Timor-Leste independently in its country batch.
+
+## Sudan authority history
+
+- [x] Review national, colonial, and regional authorities from 1526 onward, including Arabic-language sources.
+- [x] Record sourced tenures, concurrent governments, and changes in territory and governing institutions.
+- [x] Add vocabulary and taxonomy entries for council members, paramount chiefs, election by a governing council, and peace agreements.
+- [x] Verify and publish the data, coverage notes, and regenerated README summary.
+
+- [ ] Verify early successions, local and customary offices, and changing territorial jurisdiction in Sennar, Darfur, Nubia, Kordofan and the Red Sea region.
+- [ ] Extend provincial authority and wartime administration, including Abyei, Halaib, Al-Fashaga, the Nuba Mountains, and the Blue Nile region. Check the dates and reach of modern appointments.
+- [ ] Add verified election returns and dated party and coalition affiliations. Review South Sudan independently in its country batch.

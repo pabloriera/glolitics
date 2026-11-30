@@ -46,6 +46,7 @@ This register defines the approved terms for the Glolitics project. The register
 | `policy-topic` | Policy topic | Policy issue | A subject used to classify political positions and actions. |
 | `constitutional-reform` | Constitutional reform | | A policy topic covering formal constitutional enactment, amendment, or replacement. Preserve the distinction between approval, assent, and commencement. |
 | `diplomatic-recognition` | Diplomatic recognition | | A policy topic covering an authority's formal recognition of another polity, government, or claim of sovereignty. Identify the recognizing authority, what it recognized, and the instrument and date when evidenced. |
+| `peace-agreement` | Peace agreement | Peace accord | A policy topic covering an agreement to end or resolve an armed conflict. Record each actor’s role and the dates of signature, entry into force, and implementation when evidenced. |
 | `economic-policy` | Economic policy | | Policy topics primarily concerning economic activity, work, public finance, and distribution of resources. |
 | `labor-policy` | Labor policy | Employment policy | Economic policies covering employment, wages, and workplace conditions. |
 | `minimum-wage` | Minimum wage | | The legally or institutionally established wage floor in a stated jurisdiction and covered scope. |
@@ -83,7 +84,9 @@ This register defines the approved terms for the Glolitics project. The register
 | `governor-general` | Governor-general | | An individual who holds the documented office of governor-general or temporarily exercises that office’s functions. Preserve the relationship to the sovereign and elected executive where sourced. |
 | `territorial-administrator` | Territorial administrator | Administering commissioner | An individual charged with governing a territory under an administrative arrangement such as a military occupation, mandate, or trusteeship. Record the exact title and the authority responsible for the appointment where evidenced. |
 | `council-chair` | Council chair | | An individual authority holder who leads a documented governing council or analogous executive body. |
+| `council-member` | Council member | Member of a governing council | An individual authority holder who participates in a documented governing council through an identified membership or deputy role. Record the council’s authority and the individual’s dates and capacity separately. |
 | `chief` | Chief | | An individual whose documented governing title is chief or an equivalent title within the source’s political tradition. |
+| `paramount-chief` | Paramount chief | | A chief whose documented jurisdiction encompasses multiple chiefdoms or subordinate authorities within a specified governing tradition. Preserve the original title and the scope described by the source. |
 | `community-leader` | Community leader | | An individual whose authority in a documented community or coalition is established by the evidence for a specific place, function, and interval. |
 | `quilombo-leader` | Quilombo leader | | An individual documented as exercising authority within a quilombo, an Afro-Brazilian community historically associated with resistance to slavery. Record the specific community and scope. |
 | `regent` | Regent | | An individual exercising governing duties on behalf of a sovereign or while the sovereign cannot exercise those duties. A collective regency is recorded as a collective authority. |
@@ -94,6 +97,7 @@ This register defines the approved terms for the Glolitics project. The register
 | `accession` | Accession | Taking office | The process or event by which an authority holder enters a particular governing role. |
 | `constitutional-succession` | Constitutional succession | | Accession under a provision authorizing a designated officer to assume a governing role after a vacancy or disruption. Record the succession provision, the triggering event, and the capacity in which the successor served where evidenced. |
 | `parliamentary-election` | Parliamentary election of an officeholder | | Accession through selection of an officeholder by a legislature. Keep the legislature's own election and the officeholder's inauguration as separate events. |
+| `election-by-council` | Election by a governing council | Council election | Accession through a documented election conducted by a governing council for a specified office. Keep the council’s membership and the officeholder’s term dates when evidenced. |
 | `constructive-vote-of-no-confidence` | Constructive vote of no confidence | | Accession through a legislative vote that replaces the incumbent with a specified successor in the same procedure. |
 | `military-coup` | Military coup | Military takeover | Accession through the armed forces' seizure of governing authority outside the established transfer procedure. Record the asserted legal basis separately when a source documents one. |
 | `delegation-of-duties` | Delegation of duties | | Assumption of specified authority through a documented assignment of office functions. The person holding the title may retain it during the delegation. |

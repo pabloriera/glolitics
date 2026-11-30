@@ -643,6 +643,36 @@ def verify(db):
         FROM authority_policy_with_source WHERE observation_id = 'id-unitary-constitution-1950'
     """).fetchone() == ("id-pres-sukarno-federal", "1950-08-15", "signed-in-role"),
           "Indonesia's unitary constitution lost its link to Sukarno's federal presidency")
+    check(db.execute("""
+        SELECT DISTINCT tenure_id, territory_id, authority_basis
+        FROM authority_with_source
+        WHERE tenure_id IN ('sd-council-burhan-second', 'sd-tasis-dagalo-claim',
+                            'sd-tasis-dagalo-nyala', 'sd-halaib-egypt-control', 'sd-halaib-sudan-claim')
+        ORDER BY tenure_id
+    """).fetchall() == [
+        ("sd-council-burhan-second", "m49-729", "documented-officeholding"),
+        ("sd-halaib-egypt-control", "hist-sd-halaib", "effective-control"),
+        ("sd-halaib-sudan-claim", "hist-sd-halaib", "claim-to-authority"),
+        ("sd-tasis-dagalo-claim", "hist-sd-tasis-claim", "claim-to-authority"),
+        ("sd-tasis-dagalo-nyala", "hist-sd-tasis-nyala", "effective-control"),
+    ], "Sudan's overlapping authority records lost their scope or basis")
+    check(db.execute("""
+        SELECT before.territory_id, after.territory_id, before.end_display
+        FROM authority_tenure AS before
+        JOIN authority_tenure AS after ON after.actor_id = before.actor_id
+                                      AND after.start_display = before.end_display
+        WHERE before.id = 'sd-bashir-united-republic' AND after.id = 'sd-bashir-after-partition'
+    """).fetchone() == ("hist-sd-republic-1956-2011", "m49-729", "9 Jul 2011"),
+          "Sudan's 2011 partition lost its boundary within Bashir's presidency")
+    check(db.execute("""
+        SELECT tenure_id, statement_date, relationship
+        FROM authority_policy_with_source
+        WHERE observation_id IN ('sd-juba-peace-2020', 'sd-juba-peace-witness-2020')
+        ORDER BY observation_id
+    """).fetchall() == [
+        ("sd-council-2019-hemti", "2020-10-03", "signed-in-role"),
+        ("sd-council-burhan-first", "2020-10-03", "witnessed-in-role"),
+    ], "The Juba agreement lost the distinction between Sudan's signatory and witness")
 
 
 def build(output):

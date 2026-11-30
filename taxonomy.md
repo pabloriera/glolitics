@@ -54,6 +54,7 @@ Each indented entry is narrower than its immediate parent. Entries use stable ID
       - `head-of-government`
       - `council-chair`
         - `military-council-chair`
+      - `council-member`
       - `state-counsellor`
       - `party-leadership-role`
       - `colonial-governor`
@@ -61,6 +62,7 @@ Each indented entry is narrower than its immediate parent. Entries use stable ID
       - `governor-general`
       - `territorial-administrator`
       - `chief`
+        - `paramount-chief`
       - `community-leader`
       - `quilombo-leader`
       - `regent`
@@ -70,6 +72,7 @@ Each indented entry is narrower than its immediate parent. Entries use stable ID
 - `accession`
   - `constitutional-succession`
   - `parliamentary-election`
+  - `election-by-council`
   - `constructive-vote-of-no-confidence`
   - `military-coup`
   - `delegation-of-duties`
@@ -83,6 +86,7 @@ Each indented entry is narrower than its immediate parent. Entries use stable ID
 - `policy-topic`
   - `constitutional-reform`
   - `diplomatic-recognition`
+  - `peace-agreement`
   - `economic-policy`
     - `labor-policy`
       - `minimum-wage`
