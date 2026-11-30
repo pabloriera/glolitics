@@ -7,6 +7,7 @@ Each indented entry is narrower than its immediate parent. Entries use stable ID
   - `standalone-step`
 - `jurisdiction`
   - `historical-polity`
+  - `subnational-jurisdiction`
 - `political-actor`
   - `person`
   - `political-party`
@@ -61,6 +62,7 @@ Each indented entry is narrower than its immediate parent. Entries use stable ID
       - `colonial-governor`
       - `dominion-governor`
       - `governor-general`
+      - `provincial-governor`
       - `territorial-administrator`
       - `chief`
         - `paramount-chief`
@@ -74,6 +76,7 @@ Each indented entry is narrower than its immediate parent. Entries use stable ID
   - `constitutional-succession`
   - `parliamentary-election`
   - `direct-election`
+  - `party-list-election`
   - `election-by-council`
   - `constructive-vote-of-no-confidence`
   - `military-coup`
@@ -87,6 +90,7 @@ Each indented entry is narrower than its immediate parent. Entries use stable ID
 - `legal-authority`
 - `policy-topic`
   - `constitutional-reform`
+  - `administrative-reform`
   - `diplomatic-recognition`
   - `peace-agreement`
   - `economic-policy`

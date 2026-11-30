@@ -2,7 +2,7 @@
 
 Glolitics is building a source-traceable database of who governed each documented territory and how. The current research pass prioritizes covering more territories **from 1526 onward**, working through countries from largest to smallest by surface area. Earlier records remain available as supplemental history.
 
-The database covers modern countries, historical polities, and individual and collective authorities. It should let a reader answer three questions for a country, territory, or region and a given date.
+The database covers modern countries, historical polities, subnational jurisdictions, and individual and collective authorities. It should let a reader answer three questions for a country, territory, or region and a given date.
 
 - **What happened at the polls?** Find the election date and year, what was contested, who competed, the parties or coalitions associated with the entries, and the complete published results at the selected reporting level.
 - **Who governed, and for how long?** Find political actors, monarchs, regents, councils, elected officeholders, and other authorities. Record the lands and institutions they governed, how they came to power, and where their authority overlapped or was disputed.
@@ -13,24 +13,24 @@ Every published fact must lead back to its evidence. The database will preserve 
 ## Published coverage
 
 <!-- coverage-summary:start -->
-**27 of 195 countries** and **3 of 53 other modern areas** have direct governing records in the current window. **0 countries** have been reviewed through their documented source limits.
+**28 of 195 countries** and **3 of 53 other modern areas** have direct governing records in the current window. **0 countries** have been reviewed through their documented source limits.
 
 | Metric | From 1526 onward | All published history |
 | --- | ---: | ---: |
 | Dated record bounds | 1526 CE to 2026 CE | 1479 BCE to 2026 CE |
-| Authority tenures and claims | 4,811 | 5,008 |
-| Scopes with governing tenures | 433 | 465 |
-| Distinct authority holders | 3,735 | 3,914 |
-| Distinct collective governing bodies | 94 | 94 |
-| Ongoing governing tenures | 79 | 79 |
-| Claims to authority | 97 | 99 |
-| Cited source versions | 921 | 973 |
-| Average governing tenure | 4.0 years (2,951 tenures) | 4.2 years (3,000 tenures) |
-| Average collective governing tenure | 2.1 years (65 tenures) | 2.1 years (65 tenures) |
+| Authority tenures and claims | 5,252 | 5,449 |
+| Scopes with governing tenures | 470 | 502 |
+| Distinct authority holders | 4,116 | 4,295 |
+| Distinct collective governing bodies | 113 | 113 |
+| Ongoing governing tenures | 101 | 101 |
+| Claims to authority | 111 | 113 |
+| Cited source versions | 942 | 994 |
+| Average governing tenure | 3.9 years (3,128 tenures) | 4.1 years (3,177 tenures) |
+| Average collective governing tenure | 1.8 years (80 tenures) | 1.8 years (80 tenures) |
 
 | Region | Countries with direct governing records | Countries in the inventory | Dated records in the current window |
 | --- | ---: | ---: | ---: |
-| Africa | 7 | 54 | 1526 CE to 2026 CE |
+| Africa | 8 | 54 | 1526 CE to 2026 CE |
 | Americas | 6 | 35 | 1526 CE to 2026 CE |
 | Asia | 9 | 48 | 1526 CE to 2026 CE |
 | Europe | 2 | 44 | 1526 CE to 2025 CE |

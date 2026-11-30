@@ -107,6 +107,8 @@ The [Chad batch](chad-history.md) adds Kanem–Bornu, Bagirmi, Wadai and regiona
 
 The [Niger batch](niger-history.md) adds Songhai and its successors, Hausa and customary authorities, the Niger and French West African administrations, river boundary disputes, and the national transitions through 2026.
 
+The [Angola batch](angola-history.md) adds royal and customary authorities, concurrent Portuguese and Dutch jurisdictions, the Alvor transition and rival governments, the republic, Cabinda, and all 21 current provincial governorships.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

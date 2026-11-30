@@ -863,6 +863,37 @@ def verify(db):
         ("ne-tiani-cnsp-chair", "constitutional-reform", "2025-03-26", "promulgated-in-role"),
         ("ne-dosso-current-zarmakoy", "social-policy", "2026-09-30", "issued-in-role"),
     ], "The national charter and the Dosso customary decision need their issuing offices")
+    check(db.execute("""
+        SELECT a.territory_id, a.authority_basis, a.capacity
+        FROM authority_tenure_current_window a
+        WHERE a.id IN ('ao-massangano-junta', 'ao-dutch-director-hendrick-van-redinckhoven-jan-1645',
+                       'ao-neto-president', 'ao-rival-council', 'ao-cabinda-claim-ranque')
+        ORDER BY a.id
+    """).fetchall() == [
+        ("hist-ao-cabinda-exile-claims", "claim-to-authority", "claimant"),
+        ("hist-ao-dutch-coastal-angola", "effective-control", "joint"),
+        ("hist-ao-massangano", "documented-officeholding", "substantive"),
+        ("m49-024", "documented-officeholding", "substantive"),
+        ("hist-ao-rival-fnla-unita", "claim-to-authority", "claimant"),
+    ], "Angola's overlapping authorities need their own jurisdiction and authority basis")
+    check(db.execute("""
+        SELECT a.start_display, a.end_display, a.accession
+        FROM authority_tenure a
+        WHERE a.territory_id = 'm49-024' AND a.role_type = 'elected-president'
+        ORDER BY a.start_min_year
+    """).fetchall() == [
+        ("26 Sep 2012", "26 Sep 2017", "party-list-election"),
+        ("26 Sep 2017", "15 Sep 2022", "party-list-election"),
+        ("15 Sep 2022", None, "party-list-election"),
+    ], "Angola's elected presidential terms need their office dates and constitutional route to office")
+    check(db.execute("""
+        SELECT count(*), count(DISTINCT t.id)
+        FROM authority_tenure a
+        JOIN territory t ON t.id = a.territory_id
+        JOIN territory_relation r ON r.territory_id = t.id
+        WHERE t.kind = 'subnational-jurisdiction' AND r.related_id = 'm49-024'
+          AND a.role_type = 'provincial-governor' AND a.end_status = 'ongoing'
+    """).fetchone() == (21, 21), "Each Angolan province needs one current governor")
 
 
 def build(output):

@@ -210,7 +210,7 @@ GROUP BY report_id;
 CREATE TABLE territory (
     id TEXT PRIMARY KEY,
     name TEXT NOT NULL,
-    kind TEXT NOT NULL CHECK (kind IN ('modern-country-or-area', 'historical-polity')),
+    kind TEXT NOT NULL CHECK (kind IN ('modern-country-or-area', 'historical-polity', 'subnational-jurisdiction')),
     region TEXT,
     m49 TEXT UNIQUE CHECK (m49 IS NULL OR m49 GLOB '[0-9][0-9][0-9]'),
     iso_alpha3 TEXT UNIQUE CHECK (iso_alpha3 IS NULL OR iso_alpha3 GLOB '[A-Z][A-Z][A-Z]'),

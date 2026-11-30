@@ -311,3 +311,13 @@
 - [ ] Verify earlier Dendi successions, Aïr’s contested chronology, confederation leadership and the extent of Hausa and Lake Chad jurisdictions.
 - [ ] Corroborate customary and provincial successions, colonial circle administrations and the implementation of the Benin and Burkina Faso boundary decisions.
 - [ ] Retrieve full election returns and confirm party and coalition affiliations, regional appointment dates and post-charter institutional powers.
+
+## Angola authority history
+
+- [x] Review regional rulers, Portuguese administration, independence and republican institutions using Angolan, Portuguese and international sources.
+- [x] Record sourced tenures, territorial transitions, rival and collective authorities, and documented policy acts.
+- [x] Verify the SQLite queries, data provenance, coverage notes and regenerated README summary for publication.
+
+- [ ] Verify early Ndongo and Matamba successions, later Kongo and Ovimbundu customary offices, and individual Chokwe and other eastern jurisdictions.
+- [ ] Verify colonial district and port rosters, the Cabinda protectorate instruments, and local continuity across the 1975 and 2024 boundary changes.
+- [ ] Reconcile reach, dates and actors of the competing authorities during the civil war. Retrieve full election returns, party affiliations and post-Luena government rosters.
