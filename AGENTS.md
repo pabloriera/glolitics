@@ -1,0 +1,18 @@
+# Project instructions
+
+## Git workflow
+
+1. Start every feature or standalone step on a new branch from the latest `main`. Use a branch name that describes the work.
+2. Add the work to [todo.md](todo.md) at the start. Break it into checkboxes and check them off as you finish and verify each item. Keep unfinished items open and record any blockers beside them. Preserve completed items as the progress history.
+3. Verify the changes and commit them together with the relevant `todo.md` updates. Use a commit message that describes the change.
+4. Push the branch to `origin`, then merge it into `main` using the repository's merge process. Follow required reviews and checks. Verify that the change reached `main` on `origin`.
+
+For the first commit in an empty repository, push the work branch first and initialize `main` from its verified commit.
+
+## Controlled vocabulary and taxonomy
+
+Maintain [controlled-vocabulary.md](controlled-vocabulary.md) as the source for approved terms and [taxonomy.md](taxonomy.md) as the source for their broader and narrower relationships. Use the preferred labels consistently in project documentation and use the stable concept IDs in the taxonomy.
+
+Before adding or changing a term, read the [W3C SKOS Primer, section 2](https://www.w3.org/TR/skos-primer/#secsimple) for guidance on concepts, preferred and alternative labels, scope notes, and semantic relationships. Check whether the concept already exists. Give each concept a stable ID, one preferred label per language, and a short scope note. Record synonyms and spelling variants as alternative labels.
+
+Review the taxonomy whenever a term is added, renamed, or retired. Put narrower concepts under their immediate broader concept, keep the hierarchy free of cycles, and resolve every taxonomy ID against the vocabulary. Keep the ID when changing a preferred label. If a term is retired, mark it as retired and record its replacement when one exists. Commit related vocabulary and taxonomy changes together.
