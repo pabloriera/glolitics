@@ -81,6 +81,7 @@ Each indented entry is narrower than its immediate parent. Entries use stable ID
 - `legal-authority`
 - `policy-topic`
   - `constitutional-reform`
+  - `diplomatic-recognition`
   - `economic-policy`
     - `labor-policy`
       - `minimum-wage`

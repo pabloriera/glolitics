@@ -208,3 +208,13 @@
 - [ ] Verify early reigns and changing jurisdictions using Kongo, Luba, Lunda, and Kuba oral histories, Portuguese archives, and museum collections.
 - [ ] Extend province-level and customary authority, including named periods for competing eastern administrations and local custody of records.
 - [ ] Review official election returns, dated party and coalition affiliations, and acting and contested appointments.
+
+## Saudi Arabia authority history
+
+- [x] Review Arabian Peninsula authorities from 1526 onward, including Arabic and Turkish publications and changing jurisdictions.
+- [x] Record sourced ruler and government tenures, including concurrent and disputed authority.
+- [x] Verify and publish the data, coverage notes, and regenerated README summary.
+
+- [ ] Check the original unification gazette and early provincial appointments, including date conventions in Gregorian and Hijri calendars.
+- [ ] Review municipal, consultative, and customary offices, earlier local boundaries, and the later Idrisi revolt and settlement.
+- [ ] Extend the record for border zones and islands, with citations for treaty entry into force, transfers and local administration.

@@ -45,6 +45,7 @@ This register defines the approved terms for the Glolitics project. The register
 | `legal-authority` | Legal authority | De jure authority | Authority grounded in an identified legal instrument or institutional determination, with its jurisdiction and viewpoint stated when contested. |
 | `policy-topic` | Policy topic | Policy issue | A subject used to classify political positions and actions. |
 | `constitutional-reform` | Constitutional reform | | A policy topic covering formal constitutional enactment, amendment, or replacement. Preserve the distinction between approval, assent, and commencement. |
+| `diplomatic-recognition` | Diplomatic recognition | | A policy topic covering an authority's formal recognition of another polity, government, or claim of sovereignty. Identify the recognizing authority, what it recognized, and the instrument and date when evidenced. |
 | `economic-policy` | Economic policy | | Policy topics primarily concerning economic activity, work, public finance, and distribution of resources. |
 | `labor-policy` | Labor policy | Employment policy | Economic policies covering employment, wages, and workplace conditions. |
 | `minimum-wage` | Minimum wage | | The legally or institutionally established wage floor in a stated jurisdiction and covered scope. |

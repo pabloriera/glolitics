@@ -87,6 +87,8 @@ The [Algeria batch](algeria-history.md) adds the Algiers regency, regional and S
 
 The [Democratic Republic of the Congo batch](dr-congo-history.md) adds Kongo and other earlier kingdoms, the association and colonial administrations, the national executive, and concurrent authorities during the Congo Crisis and Second Congo War.
 
+The [Saudi Arabia batch](saudi-arabia-history.md) adds the royal and cabinet succession, Meccan and Ottoman authorities, the Hejaz and Nejd transitions, and regional authorities in Al-Ahsa, Ha’il, Asir and Najran.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

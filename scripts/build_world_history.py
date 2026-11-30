@@ -563,6 +563,35 @@ def verify(db):
         FROM authority_policy_with_source WHERE observation_id = 'cd-constitution-2006'
     """).fetchone() == ("cd-kabila-transition", "Joseph Kabila", "2006-02-18", "promulgated-in-role"),
           "The 2006 constitution lost its link to Kabila's presidential tenure")
+    check(db.execute("""
+        SELECT DISTINCT tenure_id, territory_id, authority_basis, capacity
+        FROM authority_with_source
+        WHERE tenure_id IN ('sa-fahreddin-medina', 'sa-king-hejaz-hussein',
+                            'sa-sharif-ali-haidar', 'sa-sharif-hasan-joint')
+        ORDER BY tenure_id
+    """).fetchall() == [
+        ("sa-fahreddin-medina", "hist-sa-ottoman-hejaz", "effective-control", "substantive"),
+        ("sa-king-hejaz-hussein", "hist-sa-kingdom-of-hejaz", "documented-officeholding", "substantive"),
+        ("sa-sharif-ali-haidar", "hist-sa-meccan-sharifate", "claim-to-authority", "claimant"),
+        ("sa-sharif-hasan-joint", "hist-sa-meccan-sharifate", "documented-officeholding", "joint"),
+    ], "The Hejaz records lost distinct jurisdictions, joint tenure or competing claims")
+    check(db.execute("""
+        SELECT start_display, end_display
+        FROM authority_tenure_current_window WHERE id = 'sa-sharif-abu-numayy-ii'
+    """).fetchone() == ("Sep 1525", "Feb 1583"), "Abu Numayy II's tenure lost its original bounds")
+    check(db.execute("""
+        SELECT role_type, start_display, end_display FROM authority_tenure
+        WHERE id IN ('sa-king-ibn-saud', 'sa-king-salman', 'sa-pm-mohammed') ORDER BY id
+    """).fetchall() == [
+        ("king", "22 or 23 Sep 1932", "9 Nov 1953"),
+        ("king", "23 Jan 2015", None),
+        ("head-of-government", "27 Sep 2022", None),
+    ], "Saudi records lost the unification date alternatives or concurrent current offices")
+    check(db.execute("""
+        SELECT tenure_id, topic, statement_date, relationship
+        FROM authority_policy_with_source WHERE observation_id = 'sa-treaty-of-jeddah'
+    """).fetchone() == ("sa-faisal-dual-viceroy", "diplomatic-recognition", "1927-05-20", "signed-in-role"),
+          "The Treaty of Jeddah lost Faisal's viceroyal role or signature date")
 
 
 def build(output):
