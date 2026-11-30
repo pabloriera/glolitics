@@ -23,6 +23,8 @@ Review the taxonomy whenever a term is added, renamed, or retired. Put narrower 
 
 Use the [worldwide coverage goal and research procedure](docs/world-history.md) for new data batches. Record the geographic and historical scope, governing roles, accession, date precision, and sources. Preserve concurrent authorities and contested claims. Update the coverage register and `todo.md` after validating each batch, including gaps and sources to check next.
 
+Keep all published CSV tables and schema in [data/world-history](data/world-history/). Use the shared source register, actor table, and SQLite build for every country.
+
 For the current pass, prioritize initial reviews across territories from 1526 onward. Keep original dates for tenures that cross 1526. Earlier records already published remain available as supplemental history.
 
 Use the [surface-area research queue](docs/world-history.md#research-order) to select the largest country still awaiting an initial review. Research linked historical authorities alongside the country batch that identifies them. Use the same size order for in-window follow-up work.

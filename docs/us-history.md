@@ -1,22 +1,22 @@
 # United States presidential history
 
-The first U.S. dataset covers the federal presidency across its full history. The data starts with a short founding timeline in 1774, includes elector selections from the 1788–1789 cycle, and reaches the 2024 presidential election and the presidency that began in 2025.
+The worldwide database includes the federal presidency across its full history. The data starts with a short founding timeline in 1774, includes elector selections from the 1788–1789 cycle, and reaches the 2024 presidential election and the presidency that began in 2025.
 
 ## Build and query
 
 Run from the repository root with Python 3 and SQLite 3.37 or later. Python's standard-library SQLite driver is sufficient.
 
 ```sh
-python3 scripts/build_us_history.py
+python3 scripts/build_world_history.py
 ```
 
-This builds `build/us-history.sqlite3` from the versioned [CSV tables and schema](../data/us-history/) and checks the resulting database. The build works offline. Use `--output path/to/file.sqlite3` to select a different destination.
+This builds `build/world-history.sqlite3` from the shared [CSV tables and schema](../data/world-history/) and checks the resulting database. The build works offline. Use `--output path/to/file.sqlite3` to select a different destination.
 
 ```sh
 python3 - <<'PY'
 import sqlite3
 
-with sqlite3.connect("build/us-history.sqlite3") as db:
+with sqlite3.connect("build/world-history.sqlite3") as db:
     for row in db.execute("""
         SELECT source_label, party_label, votes, source_url, row_locator
         FROM result_with_source
@@ -53,7 +53,7 @@ Each imported report or fact row resolves to a source URL and a table, page, row
 
 ## Refreshing or extending the collection
 
-Run `python3 scripts/collect_us_history.py /path/to/snapshots` to normalize source snapshots, then run the offline build. The collector requires `lxml` and expects PDF text generated with `pdftotext -layout`. Keep source snapshots outside the checkout. The input directory layout is as follows.
+Run `python3 scripts/collect_us_history.py /path/to/snapshots --output /path/to/staging` to normalize source snapshots into a fresh staging directory. Review the staged rows and merge the changed records into the shared CSV tables before building. The collector requires `lxml` and expects PDF text generated with `pdftotext -layout`. Keep source snapshots outside the checkout.
 
 | Path | Snapshot |
 | --- | --- |
@@ -65,6 +65,6 @@ Run `python3 scripts/collect_us_history.py /path/to/snapshots` to normalize sour
 | `continental`, `declaration`, `articles` | Office of the Historian and National Archives founding documents |
 | `platform-2020`, `platform-chronology` | Archived 2020 platform and the APP national party platform catalog |
 
-Use the URLs in the [source register](../data/us-history/source.csv). Preserve the retrieval time on each snapshot when copying it. For an exact refresh of the current release, verify snapshot checksums against the register before rebuilding. For newer source editions, review changed raw values, result totals, and citations in a work branch before replacing the released CSVs.
+Use the URLs in the [source register](../data/world-history/source.csv). Preserve the retrieval time on each snapshot when copying it. For an exact refresh of the current release, verify snapshot checksums against the register before rebuilding. For newer source editions, review changed raw values, result totals, and citations in a work branch before publishing.
 
 The remaining U.S. collection is tracked in [todo.md](../todo.md). Priorities include historical minor-candidate returns, documented party identities and policy coding, congressional and state offices, and wider pre-constitutional coverage. The [worldwide collection plan](collection-plan.md) describes the next cross-country tests.

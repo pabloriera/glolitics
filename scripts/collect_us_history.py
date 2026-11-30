@@ -12,7 +12,6 @@ from pathlib import Path
 
 from lxml import html
 
-ROOT = Path(__file__).resolve().parents[1]
 YEARS = (1789, *range(1792, 2025, 4))
 NARA = "https://www.archives.gov/electoral-college/"
 APP = "https://www.presidency.ucsb.edu/statistics/elections/"
@@ -549,7 +548,7 @@ class History:
     def write(self, output):
         output.mkdir(parents=True, exist_ok=True)
         for table, rows in sorted(self.tables.items()):
-            with (output / f"{table}.csv").open("w", encoding="utf-8", newline="") as file:
+            with (output / f"{table}.csv").open("x", encoding="utf-8", newline="") as file:
                 header = COLUMNS[table].split()
                 if any(len(row) != len(header) for row in rows):
                     raise ValueError(f"{table}: incorrect column count")
@@ -580,8 +579,10 @@ COLUMNS = {
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("snapshots", type=Path)
-    parser.add_argument("--output", type=Path, default=ROOT / "data" / "us-history")
+    parser.add_argument("--output", type=Path, required=True, help="directory for staged CSVs")
     args = parser.parse_args()
+    if args.output.exists() and (not args.output.is_dir() or any(args.output.iterdir())):
+        parser.error("--output must be a new or empty staging directory")
     history = History(args.snapshots)
     for year in YEARS:
         history.electoral_college(year)

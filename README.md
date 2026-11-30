@@ -39,15 +39,13 @@ Every published fact must lead back to its evidence. The database will preserve 
 Date bounds are the earliest and latest dated tenure boundaries and can span gaps. Ongoing tenures have open ends. Direct coverage counts records assigned to the modern jurisdiction. Regional date bounds include linked historical polities. A governing body can have several tenures. The averages use completed governing tenures with two unambiguous day-level dates and retain the full elapsed duration of a tenure that crosses the cutoff.
 <!-- coverage-summary:end -->
 
-The data and citations are published as UTF-8 CSV files. Build the queryable SQLite database offline with `python3 scripts/build_world_history.py`. The [coverage register](data/world-history/coverage_review.csv) records periods reviewed, remaining gaps, and sources to check.
+The [shared data folder](data/world-history/) holds the UTF-8 CSV tables, citations, and schema. Run `python3 scripts/build_world_history.py` to build `build/world-history.sqlite3` offline. The [coverage register](data/world-history/coverage_review.csv) records periods reviewed, remaining gaps, and sources to check.
 
-## Election pilot
-
-The first dataset covers U.S. presidential elections from 1789 through 2024 and all 47 presidencies. It includes founding events from 1774, early elector-selection returns, historical vote counts, and a party platform catalog. The expansion plan describes parliamentary coalitions, non-electoral transitions, and additional jurisdictions.
+The published election series contains U.S. presidential election results from 1789 through 2024. The United States authority records include all 47 presidencies, founding events from 1774, early elector-selection returns, and linked sources for party platforms.
 
 - [Worldwide coverage goal, collection procedure, and database](docs/world-history.md)
 - [Largest-first country research queue](docs/world-history.md#research-order) and [ranked area data](data/world-history/territory_priority.csv)
-- [Build and query the U.S. presidential history database](docs/us-history.md)
+- [United States election and presidency queries](docs/us-history.md)
 - [Relational data model](docs/data-model.md)
 - [U.S. pilot and worldwide collection plan](docs/collection-plan.md)
 - [Controlled vocabulary](controlled-vocabulary.md) and [taxonomy](taxonomy.md)

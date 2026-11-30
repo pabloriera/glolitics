@@ -7,7 +7,7 @@ from datetime import datetime
 from pathlib import Path
 from statistics import mean
 
-from build_us_history import ROOT
+from build_world_history import ROOT
 
 START = "<!-- coverage-summary:start -->"
 END = "<!-- coverage-summary:end -->"

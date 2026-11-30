@@ -1,4 +1,49 @@
 id,name,kind,source_id,locator
+us-president-adams,John Adams,person,house-presidents,President 2 row
+us-president-arthur,Chester A. Arthur,person,house-presidents,President 21 row
+us-president-bharrison,Benjamin Harrison,person,house-presidents,President 23 row
+us-president-biden,Joseph R. Biden Jr.,person,house-presidents,President 46 row
+us-president-buchanan,James Buchanan,person,house-presidents,President 15 row
+us-president-bush,George H.W. Bush,person,house-presidents,President 41 row
+us-president-carter,James Earl “Jimmy” Carter,person,house-presidents,President 39 row
+us-president-cleveland,Grover Cleveland,person,house-presidents,President 22 row
+us-president-clinton,William J. Clinton,person,house-presidents,President 42 row
+us-president-coolidge,Calvin Coolidge,person,house-presidents,President 30 row
+us-president-eisenhower,Dwight D. Eisenhower,person,house-presidents,President 34 row
+us-president-fdroosevelt,Franklin D. Roosevelt,person,house-presidents,President 32 row
+us-president-fillmore,Millard Fillmore,person,house-presidents,President 13 row
+us-president-ford,Gerald R. Ford,person,house-presidents,President 38 row
+us-president-garfield,James A. Garfield,person,house-presidents,President 20 row
+us-president-grant,Ulysses S. Grant,person,house-presidents,President 18 row
+us-president-gwbush,George W. Bush,person,house-presidents,President 43 row
+us-president-harding,Warren G. Harding,person,house-presidents,President 29 row
+us-president-harrison,William Henry Harrison,person,house-presidents,President 9 row
+us-president-hayes,Rutherford B. Hayes,person,house-presidents,President 19 row
+us-president-hoover,Herbert Hoover,person,house-presidents,President 31 row
+us-president-jackson,Andrew Jackson,person,house-presidents,President 7 row
+us-president-jefferson,Thomas Jefferson,person,house-presidents,President 3 row
+us-president-johnson,Andrew Johnson,person,house-presidents,President 17 row
+us-president-jqadams,John Quincy Adams,person,house-presidents,President 6 row
+us-president-kennedy,John F. Kennedy,person,house-presidents,President 35 row
+us-president-lbjohnson,Lyndon B. Johnson,person,house-presidents,President 36 row
+us-president-lincoln,Abraham Lincoln,person,house-presidents,President 16 row
+us-president-madison,James Madison,person,house-presidents,President 4 row
+us-president-mckinley,William McKinley,person,house-presidents,President 25 row
+us-president-monroe,James Monroe,person,house-presidents,President 5 row
+us-president-nixon,Richard M. Nixon,person,house-presidents,President 37 row
+us-president-obama,Barack Obama,person,house-presidents,President 44 row
+us-president-pierce,Franklin Pierce,person,house-presidents,President 14 row
+us-president-polk,James K. Polk,person,house-presidents,President 11 row
+us-president-reagan,Ronald Reagan,person,house-presidents,President 40 row
+us-president-roosevelt,Theodore Roosevelt,person,house-presidents,President 26 row
+us-president-taft,William H. Taft,person,house-presidents,President 27 row
+us-president-taylor,Zachary Taylor,person,house-presidents,President 12 row
+us-president-truman,Harry S. Truman,person,house-presidents,President 33 row
+us-president-trump,Donald J. Trump,person,house-presidents,President 45 row
+us-president-tyler,John Tyler,person,house-presidents,President 10 row
+us-president-vanburen,Martin Van Buren,person,house-presidents,President 8 row
+us-president-washington,George Washington,person,house-presidents,President 1 row
+us-president-wilson,Woodrow Wilson,person,house-presidents,President 28 row
 world-william-ii,William II,person,world-royal,Chronology entry: William II (Known as William Rufus) (r. 1087-1100)
 world-henry-i,Henry I,person,world-royal,Chronology entry: Henry I 'Beauclerc' (r. 1100-1135)
 world-henry-ii,Henry II,person,world-royal,Chronology entry: Henry II 'Curtmantle' (r. 1154-1189)

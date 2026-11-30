@@ -171,3 +171,10 @@
 - [x] Describe the current scope and define the published coverage metrics.
 - [x] Generate the README summary from the verified database and document how to keep it current.
 - [x] Verify and publish the summary and project instructions.
+
+## Shared database and default branch
+
+- [x] Consolidate the checked-in data and schema into one directory and build one SQLite database.
+- [x] Update the README and existing build and provenance documentation, then verify every existing data table retained its records.
+- [x] Publish the consolidated database.
+- [ ] Set the GitHub default branch to main. GitHub currently advertises docs/project-organization and returned HTTP 403 for the integration’s repository settings update.
