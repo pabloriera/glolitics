@@ -13,25 +13,25 @@ Every published fact must lead back to its evidence. The database will preserve 
 ## Published coverage
 
 <!-- coverage-summary:start -->
-**18 of 195 countries** and **3 of 53 other modern areas** have direct governing records in the current window. **0 countries** have been reviewed through their documented source limits.
+**19 of 195 countries** and **3 of 53 other modern areas** have direct governing records in the current window. **0 countries** have been reviewed through their documented source limits.
 
 | Metric | From 1526 onward | All published history |
 | --- | ---: | ---: |
 | Dated record bounds | 1526 CE to 2026 CE | 1479 BCE to 2026 CE |
-| Authority tenures and claims | 2,110 | 2,298 |
-| Scopes with governing tenures | 181 | 207 |
-| Distinct authority holders | 1,613 | 1,784 |
-| Distinct collective governing bodies | 28 | 28 |
-| Ongoing governing tenures | 44 | 44 |
-| Claims to authority | 33 | 35 |
-| Cited source versions | 573 | 616 |
-| Average governing tenure | 4.3 years (1,418 tenures) | 4.6 years (1,467 tenures) |
-| Average collective governing tenure | 0.5 years (19 tenures) | 0.5 years (19 tenures) |
+| Authority tenures and claims | 2,455 | 2,643 |
+| Scopes with governing tenures | 210 | 236 |
+| Distinct authority holders | 1,882 | 2,053 |
+| Distinct collective governing bodies | 43 | 43 |
+| Ongoing governing tenures | 45 | 45 |
+| Claims to authority | 40 | 42 |
+| Cited source versions | 611 | 654 |
+| Average governing tenure | 4.0 years (1,680 tenures) | 4.3 years (1,729 tenures) |
+| Average collective governing tenure | 0.8 years (29 tenures) | 0.8 years (29 tenures) |
 
 | Region | Countries with direct governing records | Countries in the inventory | Dated records in the current window |
 | --- | ---: | ---: | ---: |
 | Africa | 3 | 54 | 1526 CE to 2025 CE |
-| Americas | 4 | 35 | 1536 CE to 2026 CE |
+| Americas | 5 | 35 | 1526 CE to 2026 CE |
 | Asia | 6 | 48 | 1526 CE to 2026 CE |
 | Europe | 2 | 44 | 1526 CE to 2025 CE |
 | Oceania | 3 | 14 | 1788 CE to 2025 CE |

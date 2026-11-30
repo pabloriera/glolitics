@@ -218,3 +218,13 @@
 - [ ] Check the original unification gazette and early provincial appointments, including date conventions in Gregorian and Hijri calendars.
 - [ ] Review municipal, consultative, and customary offices, earlier local boundaries, and the later Idrisi revolt and settlement.
 - [ ] Extend the record for border zones and islands, with citations for treaty entry into force, transfers and local administration.
+
+## Mexico authority history
+
+- [x] Review national, viceregal, Indigenous, and regional authorities from 1526 onward, including Spanish-language sources.
+- [x] Record verified executive and governing tenures, changing jurisdictions, and concurrent claims.
+- [x] Verify and publish the data, coverage notes, and regenerated README summary.
+
+- [ ] Trace Indigenous and municipal authorities using the codices, cabildo records, local archives and editions in the relevant languages.
+- [ ] Verify regional boundaries and offices under the empire, republic and competing revolutionary governments, including the borderlands and Soconusco.
+- [ ] Extend the electoral series, dated party affiliations, early acting periods and constitutionally disputed successions.

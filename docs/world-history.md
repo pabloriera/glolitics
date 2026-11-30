@@ -89,6 +89,8 @@ The [Democratic Republic of the Congo batch](dr-congo-history.md) adds Kongo and
 
 The [Saudi Arabia batch](saudi-arabia-history.md) adds the royal and cabinet succession, Meccan and Ottoman authorities, the Hejaz and Nejd transitions, and regional authorities in Al-Ahsa, Ha’il, Asir and Najran.
 
+The [Mexico batch](mexico-history.md) adds colonial and viceregal officeholders, the national executive and rival governments, and selected Indigenous, provincial and cross-border authorities.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

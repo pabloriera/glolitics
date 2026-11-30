@@ -592,6 +592,32 @@ def verify(db):
         FROM authority_policy_with_source WHERE observation_id = 'sa-treaty-of-jeddah'
     """).fetchone() == ("sa-faisal-dual-viceroy", "diplomatic-recognition", "1927-05-20", "signed-in-role"),
           "The Treaty of Jeddah lost Faisal's viceroyal role or signature date")
+    check(db.execute("""
+        SELECT DISTINCT tenure_id, territory_id, authority_basis
+        FROM authority_with_source
+        WHERE tenure_id IN ('mx-republic-benito-juarez-15-jun-1861',
+                            'mx-second-imperial-emperor-maximiliano-de-habsburgo-29-may-1864',
+                            'mx-carranza-constitutionalist-venustiano-carranza-20-aug-1914',
+                            'mx-convention-roque-gonzalez-garza-16-jan-1915')
+        ORDER BY tenure_id
+    """).fetchall() == [
+        ("mx-carranza-constitutionalist-venustiano-carranza-20-aug-1914", "hist-mx-constitutionalist-executive",
+         "documented-officeholding"),
+        ("mx-convention-roque-gonzalez-garza-16-jan-1915", "hist-mx-aguascalientes-convention", "effective-control"),
+        ("mx-republic-benito-juarez-15-jun-1861", "m49-484", "documented-officeholding"),
+        ("mx-second-imperial-emperor-maximiliano-de-habsburgo-29-may-1864", "hist-mx-second-mexican-empire",
+         "documented-officeholding"),
+    ], "Mexico's simultaneous republican, imperial or revolutionary offices lost their separate scopes")
+    check(db.execute("""
+        SELECT start_min_year, end_max_year FROM authority_tenure_current_window
+        WHERE id = 'mx-purepecha-tangaxoan'
+    """).fetchone() == (1521, 1529), "The Purépecha reign crossing 1526 lost its source chronology")
+    check(db.execute("""
+        SELECT tenure_id, statement_date, relationship
+        FROM authority_policy_with_source WHERE observation_id = 'mx-1917-constitution'
+    """).fetchone() == ("mx-carranza-constitutionalist-venustiano-carranza-20-aug-1914",
+                        "1917-02-05", "promulgated-in-role"),
+          "The 1917 constitution lost its link to Carranza's pre-constitutional office")
 
 
 def build(output):

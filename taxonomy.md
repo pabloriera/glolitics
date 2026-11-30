@@ -68,6 +68,7 @@ Each indented entry is narrower than its immediate parent. Entries use stable ID
       - `lord-protector`
     - `collective-authority`
 - `accession`
+  - `constitutional-succession`
   - `parliamentary-election`
   - `constructive-vote-of-no-confidence`
   - `military-coup`

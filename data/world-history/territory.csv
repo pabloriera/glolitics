@@ -450,3 +450,35 @@ hist-sa-al-murrah,Bani al-Murrah authority,historical-polity,Africa,,,sa-ws-stat
 hist-sa-saudi-iraqi-neutral-zone,Saudi–Iraqi Neutral Zone,historical-polity,Africa,,,sa-iraq-lon,"Treaty no. 28158, pp. 84–85 and annexed agreed minutes, section I, pp. 89–90"
 hist-sa-saudi-kuwaiti-neutral-zone,Saudi–Kuwaiti Neutral Zone and Partitioned Zone,historical-polity,Africa,,,sa-kuwait-pz,Sections on oil production and the Partitioned Neutral Zone
 hist-sa-tiran-sanafir,Tiran and Sanafir,historical-polity,Africa,,,sa-tiran-history,"Sections on territorial claim, Egyptian and Israeli control and the transfer agreement"
+hist-mx-governorship-new-spain,Spanish governorship and Audiencias of early New Spain,historical-polity,Americas,,,mx-ws,"New Spain, Royal Governors and Captains General, interim officeholders and first two Audiencias"
+hist-mx-viceroyalty-new-spain,Viceroyalty of New Spain / Virreinato de Nueva España,historical-polity,Americas,,,mx-brit-news,"Establishment in 1535, capital, territorial extent and independence"
+hist-mx-spanish-veracruz,Spanish authority in Veracruz after Mexican independence,historical-polity,Americas,,,mx-ws,"New Spain, capital and superior political chiefs entries from September 1821"
+hist-mx-insurgent-governments,Mexican independence insurgent governments,historical-polity,Americas,,,mx-arch-01_polity_1813_15,"Chilpancingo declaration, Apatzingán decree and dissolution of the Supreme Government"
+hist-mx-first-mexican-empire,First Mexican Empire / Imperio Mexicano,historical-polity,Americas,,,mx-arch-01_polity_1821_23,"Plan of Iguala, Treaty of Córdoba, Declaration of Independence and March 1823 end of the imperial form of government"
+hist-mx-supreme-executive-power,Mexican provisional Supreme Executive Power (1823–1824),historical-polity,Americas,,,mx-arch-mex_1823_24,Supremo Poder Ejecutivo and footnotes on office and creation
+hist-mx-reform-war-conservative,Conservative executive during the Reform War,historical-polity,Americas,,,mx-arch-mex_1858_60,Heads of State 1858–1860 and associated notes
+hist-mx-second-mexican-empire,Second Mexican Empire / Segundo Imperio Mexicano,historical-polity,Americas,,,mx-arch-01_polity_1863_67,"Assembly of Notables, creation of the imperial form and surrender of the capital"
+hist-mx-aguascalientes-convention,Executive of the Revolutionary Convention of Aguascalientes,historical-polity,Americas,,,mx-arch-mex_1914_15,President of the convention and subsequent executive officeholders
+hist-mx-constitutionalist-executive,Constitutionalist executive before the 1917 Constitution,historical-polity,Americas,,,mx-arch-mex_1914_17,First Chief charged with the federal executive power in 1914–1917
+hist-mx-agua-prieta,Agua Prieta movement’s executive authority (1920),historical-polity,Americas,,,mx-arch-mex_1917_td,"Carranza and Adolfo de la Huerta, Jefe Supremo Interino and constitutional substitute entries"
+hist-mx-almonte-1862,Rival executive of Juan Nepomuceno Almonte (1862–1863),historical-polity,Americas,,,mx-arch-mex_1855_1914,"Jefe Supremo Interino in dissidence, Almonte entry"
+hist-mx-republic-of-yucatan,Yucatán regional executive and republic,historical-polity,Americas,,,mx-ws,"Yucatán, governor roster and separate periods of independence in the 1840s"
+hist-mx-chiapas-1821-1824,Chiapas provisional and provincial authorities (1821–1824),historical-polity,Americas,,,mx-ws,"Chiapas, political chiefs, opposing juntas and incorporation in 1824"
+hist-mx-republic-rio-grande,Northern federalist government / Republic of the Rio Grande,historical-polity,Americas,,,mx-ts-rio-grande,"Convention of 17 January 1840, chosen officers, claims and the end of the movement"
+hist-mx-chan-santa-cruz,Maasehual authorities and Chan Santa Cruz,historical-polity,Americas,,,mx-ws-states2,"Chan Santa Cruz chronology, capitals, governors and Patrons of the Cross"
+hist-mx-zapatista-autonomy,Zapatista autonomous governments in Chiapas,historical-polity,Americas,,,mx-2023-ezln,"November 2023 description of the territorial assemblies, local governments and coordinating structures"
+hist-mx-purepecha-tzintzuntzan,Purépecha authority at Tzintzuntzan,historical-polity,Americas,,,mx-purepecha-worldhistory,"Tarascan Civilization, map and chronology of rulers and the conquest"
+hist-mx-colonial-yucatan,Colonial authorities of Yucatán,historical-polity,Americas,,,mx-ws-province,Yucatán (Mérida)
+hist-mx-colonial-chiapas,Colonial province and intendancy of Chiapas,historical-polity,Americas,,,mx-ws-province,"Chiapas, Lieutenant governors and jurisdiction chronology"
+hist-mx-nueva-galicia,Nueva Galicia and the Guadalajara administration,historical-polity,Americas,,,mx-ws-province,"Nueva Galicia (Guadalajara), Governor-Presidents roster"
+hist-mx-nuevo-reino-de-leon,Nuevo Reino de León,historical-polity,Americas,,,mx-ws-province,"Nuevo León, Governors and Captain-generals"
+hist-mx-nueva-vizcaya,Nueva Vizcaya and the Durango intendancy,historical-polity,Americas,,,mx-ws-province,Nueva Vizcaya chronology and Governors
+hist-mx-provincias-internas,Northern Provincias Internas of New Spain,historical-polity,Americas,,,mx-ws-province,"Provincias Internas, divided and unified commandants-general rosters"
+hist-mx-nueva-navarra,Nueva Navarra and the Sonora administration,historical-polity,Americas,,,mx-ws-province,"Sinaloa and Sonora, Governors roster"
+hist-mx-nuevo-santander,Province of Nuevo Santander,historical-polity,Americas,,,mx-ws-province,"Nuevo Santander, history and Governors roster"
+hist-mx-republic-of-texas,Republic of Texas,historical-polity,Americas,,,mx-ts-texas,"Convention of 1836, independent republic and transition to statehood in 1846"
+hist-mx-mexican-cession,Territories transferred under the Treaty of Guadalupe Hidalgo,historical-polity,Americas,,,mx-guadalupe,"The Treaty of Guadalupe Hidalgo, explanatory text and articles V and VIII"
+hist-mx-tenochtitlan-local,Indigenous government of Mexico-Tenochtitlan after conquest,historical-polity,Americas,,,mx-brit-aztec,End of the Mexica imperial regime and its capital Tenochtitlan
+hist-mx-tlaxcala-local,Indigenous cabildo of Tlaxcala,historical-polity,Americas,,,mx-tlaxcala-lienzo,"First paragraph, mid-sixteenth-century Tlaxcalan cabildo and its commission of the Lienzo"
+hist-mx-maya-yucatan-local,Maya polities of the Yucatán Peninsula,historical-polity,Americas,,,mx-brit-mayans,"Maya civilisation, postclassic and contact-period history"
+hist-mx-yaqui-local,Yaqui authorities in Sonora,historical-polity,Americas,,,mx-brit-yaqui,"Yaqui people, settlements, resistance and Mexican state relations"

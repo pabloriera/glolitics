@@ -92,6 +92,7 @@ This register defines the approved terms for the Glolitics project. The register
 | `historical-polity` | Historical polity | | A historically documented political community or governing entity with a time-specific geographic scope, such as a kingdom, empire, or city-state. |
 | `authority-tenure` | Authority tenure | | A political tenure linking an authority holder, governing role, territorial scope, and interval where the evidence supports them. |
 | `accession` | Accession | Taking office | The process or event by which an authority holder enters a particular governing role. |
+| `constitutional-succession` | Constitutional succession | | Accession under a provision authorizing a designated officer to assume a governing role after a vacancy or disruption. Record the succession provision, the triggering event, and the capacity in which the successor served where evidenced. |
 | `parliamentary-election` | Parliamentary election of an officeholder | | Accession through selection of an officeholder by a legislature. Keep the legislature's own election and the officeholder's inauguration as separate events. |
 | `constructive-vote-of-no-confidence` | Constructive vote of no confidence | | Accession through a legislative vote that replaces the incumbent with a specified successor in the same procedure. |
 | `military-coup` | Military coup | Military takeover | Accession through the armed forces' seizure of governing authority outside the established transfer procedure. Record the asserted legal basis separately when a source documents one. |
