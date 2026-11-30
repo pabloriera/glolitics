@@ -97,6 +97,8 @@ The [Sudan batch](sudan-history.md) adds Sennar, Darfur and other regional autho
 
 The [Libya batch](libya-history.md) adds early Tripoli, Ottoman and regional authorities, Italian and Allied administrations, the federal and unitary monarchy, and national and rival institutions through 2026.
 
+The [Iran batch](iran-history.md) adds dynastic and regency records, regional and foreign administrations, the constitutional monarchy, and the offices and councils of the Islamic Republic through 2026.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

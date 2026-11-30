@@ -260,3 +260,14 @@
 - [ ] Verify early and customary governance in Jabal Nafusa, the Fezzan oases, Cyrenaica and the Saharan borderlands using local and archival records.
 - [ ] Extend provincial, wartime and district offices, including changes in Aouzou, Ghat, Ghadames, Sirte and Benghazi.
 - [ ] Verify election returns, affiliations, legislative succession and the powers and geographic jurisdiction claimed or exercised by rival contemporary institutions.
+
+## Iran authority history
+
+- [x] Review dynastic, regional and modern governing authorities from 1526 onward using Persian-language and international sources.
+- [x] Record sourced tenures, concurrent authorities, territorial transitions and selected documented policy acts.
+- [x] Define the Supreme Leader role and direct election in the vocabulary and taxonomy.
+- [x] Verify and publish the data, coverage notes and regenerated README summary.
+
+- [ ] Verify early local successions and administrative boundaries in Ardalan, Gilan, Mazandaran, Luristan, Baluchistan and the Gulf.
+- [ ] Extend district, tribal, occupation and disputed-island records. Verify the extent of Azerbaijani, Kurdish and other concurrent administrations.
+- [ ] Add official election returns, changing party and coalition affiliations, acting intervals and dated records for other republican governing bodies.

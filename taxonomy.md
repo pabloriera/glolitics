@@ -51,6 +51,7 @@ Each indented entry is narrower than its immediate parent. Entries use stable ID
       - `president`
         - `elected-president`
       - `head-of-state`
+        - `supreme-leader`
       - `head-of-government`
       - `council-chair`
         - `military-council-chair`
@@ -72,6 +73,7 @@ Each indented entry is narrower than its immediate parent. Entries use stable ID
 - `accession`
   - `constitutional-succession`
   - `parliamentary-election`
+  - `direct-election`
   - `election-by-council`
   - `constructive-vote-of-no-confidence`
   - `military-coup`

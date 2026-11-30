@@ -702,6 +702,43 @@ def verify(db):
         ("ly-king-idris-federal", "enacted-policy", "1963-04-25", "promulgated-in-role"),
         ("ly-eastern-hor-abdulnabi", "policy-proposal", "2026-11-04", "proposed-in-role"),
     ], "Libya's constitutional act and policy proposal lost their distinct evidence")
+    check(db.execute("""
+        SELECT DISTINCT tenure_id, territory_id, authority_basis
+        FROM authority_with_source
+        WHERE tenure_id IN ('ir-tahmasp-ii-in-opposition', 'ir-hotak-shah-ashraf-hotak-26-apr-1725',
+                            'ir-zand-ismail-iii', 'ir-zand-karim')
+        ORDER BY tenure_id
+    """).fetchall() == [
+        ("ir-hotak-shah-ashraf-hotak-26-apr-1725", "hist-ir-hotak-isfahan", "documented-officeholding"),
+        ("ir-tahmasp-ii-in-opposition", "hist-ir-safavid-restoration", "claim-to-authority"),
+        ("ir-zand-ismail-iii", "hist-ir-zand-iran", "documented-officeholding"),
+        ("ir-zand-karim", "hist-ir-zand-iran", "effective-control"),
+    ], "Iran's concurrent dynastic claims and different bases of authority were conflated")
+    check(db.execute("""
+        SELECT id, capacity, start_display, end_display
+        FROM authority_tenure
+        WHERE id IN ('ir-supreme-ali-khamenei', 'ir-interim-leadership-council-2026',
+                     'ir-supreme-mojtaba-khamenei')
+        ORDER BY start_min_year, start_display
+    """).fetchall() == [
+        ("ir-supreme-ali-khamenei", "substantive", "4 Jun 1989", "28 Feb 2026"),
+        ("ir-interim-leadership-council-2026", "acting", "1 Mar 2026", "8 Mar 2026"),
+        ("ir-supreme-mojtaba-khamenei", "substantive", "8 Mar 2026", None),
+    ], "Iran's 2026 leadership succession lost its interim council or its office dates")
+    check(db.execute("""
+        SELECT presidency.actor_id, council.actor_id
+        FROM authority_tenure AS presidency JOIN authority_tenure AS council
+             ON council.actor_id = presidency.actor_id
+        WHERE presidency.id = 'ir-president-pezeshkian'
+          AND council.id = 'ir-interim-leadership-2026-pezeshkian' AND council.capacity = 'joint'
+          AND presidency.end_status = 'ongoing'
+    """).fetchone() == ("world-ir-masoud-pezeshkian", "world-ir-masoud-pezeshkian"),
+          "Pezeshkian's continuing presidency and interim council membership must coexist")
+    check(db.execute("""
+        SELECT tenure_id, statement_date, relationship
+        FROM authority_policy_with_source WHERE observation_id = 'ir-oil-implementation-1951'
+    """).fetchone() == ("ir-pahlavi-mohammad-reza", "1951-05-01", "assented-in-role"),
+          "Iran's 1951 oil implementation law lost the date or authority responsible for royal assent")
 
 
 def build(output):
