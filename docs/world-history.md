@@ -135,6 +135,8 @@ The [Pakistan batch](pakistan-history.md) records Sindh dynasties, the Sikh and 
 
 The [Türkiye batch](turkiye-history.md) documents Ottoman sultans, regents and grand viziers, selected regional and occupation authorities, the concurrent Ottoman and Ankara governments, Hatay, and republican executives through November 2026.
 
+The [Chile batch](chile-history.md) covers Indigenous and colonial authorities, rival governments, the 1973–1990 military government, republican executives, and selected island and southern administrations.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

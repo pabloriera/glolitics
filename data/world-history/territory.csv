@@ -1210,3 +1210,23 @@ hist-tr-van-safavid,Safavid and local authority in the Van region,subnational-ju
 hist-tr-russian-occupied-provinces,Russian-administered Ottoman provinces during the First World War,subnational-jurisdiction,Asia,,,tr-ws,Russian Occupied Turkish (Western) Armenia
 hist-tr-edirne-occupation,Edirne and the eastern Thrace occupations,subnational-jurisdiction,Europe,,,tr-tdv-edirne,"Tarih, nineteenth-century wars, Balkan Wars, Greek occupation and return to Türkiye"
 hist-tr-ararat-claim,Proclaimed Republic of Ararat,historical-polity,Asia,,,tr-ws,"Kurdish regions, Ararat declaration and leaders"
+hist-cl-inca-frontier,Inca administration and tributary communities in present-day northern Chile,subnational-jurisdiction,Americas,,,cl-loc-indep,"Precolumbian Civilizations, tribute in northern Chile and the central frontier"
+hist-cl-spanish-chile,Governorate and Captaincy General of Chile / Reino de Chile,historical-polity,Americas,,,cl-ws,"Chile, Chronology, Governors and Captains-general"
+hist-cl-autonomous-government,Chilean juntas and supreme directors before the restoration,historical-polity,Americas,,,cl-ws,"Chile, Chronology and government lists for 1810–1814"
+hist-cl-royalist-restoration,Royalist government and Spanish restoration in Chile,historical-polity,Americas,,,cl-ws,"Governors and Captains-general in opposition and in Santiago, 1812–1817"
+hist-cl-santiago-provisional-1829,Santiago provisional government during the 1829–1830 civil war,subnational-jurisdiction,Americas,,,cl-arch-1826,"Footnote 6, local revolutionary authorities in Santiago"
+hist-cl-congressional-government-1891,Congressional government in the 1891 civil war,historical-polity,Americas,,,cl-arch-1891,"Delegation of Congress, junta and notes on Iquique"
+hist-cl-mapuche-authorities,Mapuche territorial authorities and confederated assemblies,historical-polity,Americas,,,cl-mapuche-treaties,Sections on Mapuche political organization and transcriptions of the parliaments and treaties
+hist-cl-araucania-monarchy-claim,Proclaimed Kingdom of Araucanía and Patagonia,historical-polity,Americas,,,cl-mapuche-treaties,Section on Antoine de Tounens and his proposed governing institutions
+hist-cl-chiloe-spanish,Spanish and royalist government of Chiloé / Chiloé under the Viceroyalty of Peru,historical-polity,Americas,,,cl-ws,"Chiloé, separate dependency and military governors and intendants"
+hist-cl-valdivia-port,"Valdivia, its colonial port and forts",subnational-jurisdiction,Americas,,,cl-valdivia-1,"Presentation, destruction of the first city and later refoundation and fortification"
+hist-cl-rapa-nui-ariki,Rapa Nui hereditary and elected island authorities,historical-polity,Americas,,,cl-mc-rapa,"Incorporation of Rapa Nui, Atamu Tekena and Council of Chiefs"
+hist-cl-rapa-nui-administration,Rapa Nui under Chilean administration,subnational-jurisdiction,Americas,,,cl-mc-rapa,"Incorporation of Rapa Nui, Chilean representatives and the 1888 agreement"
+hist-cl-magallanes,Magallanes and its regional governments,subnational-jurisdiction,Americas,,,cl-mc-bulnes,"Presentation, foundation of Fuerte Bulnes, resettlement at Punta Arenas, and Chilean administration of the strait"
+hist-cl-juan-fernandez,Juan Fernández Archipelago,subnational-jurisdiction,Americas,,,cl-ws,"Juan Fernández Islands, chronology and governors"
+hist-cl-arica-war-settlement,Arica during the War of the Pacific and boundary settlement,subnational-jurisdiction,Americas,,,cl-treaty-lima-ws,"Treaty of Lima, Article 2 and complementary protocol"
+hist-cl-chilean-antarctic-claim,Chilean Antarctic territorial claim,historical-polity,Americas,,,cl-ws,"Magallanes y Antártica Chilena, definition of the 1940 Antarctic claim"
+hist-cl-beagle-islands-settlement,Beagle Channel islands and maritime boundary settlement,historical-polity,Americas,,,cl-arg-treaty,"Treaty of Peace and Friendship, 29 November 1984, delimitation and navigation articles"
+hist-cl-yagan-channel,Yagán / Yámana territories south of Tierra del Fuego,historical-polity,Americas,,,cl-yagan-1,"Presentation, traditional communities and nineteenth-century contacts"
+hist-cl-selknam-tierra-del-fuego,Selk’nam territories of Tierra del Fuego,historical-polity,Americas,,,cl-mc-selknam,"Presentation, Selk’nam territories and nineteenth-century ranching and displacement"
+hist-cl-kawesqar-channels,Kawésqar communities of the western Patagonian channels,historical-polity,Americas,,,cl-mc-kawesqar,"Presentation, western channel communities and changing settlement and contacts"

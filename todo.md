@@ -441,3 +441,12 @@
 
 - [ ] Extend provincial and local successions, verify interim Ottoman and republican appointments, and document the reach of concurrent and disputed authorities with additional regional sources.
 - [ ] Import structured election returns and dated party and coalition affiliations.
+
+## Chile authority history
+
+- [x] Review Indigenous, colonial, transitional and republican authorities from 1526 onward.
+- [x] Record governing offices, overlapping authorities, territorial transfers and supported policy observations.
+- [x] Verify the database, coverage register and README summary for publication.
+
+- [ ] Verify the succession and reach of earlier Indigenous authorities, omitted local offices and the applications of the Chiloé, Rapa Nui and border agreements.
+- [ ] Extend historical election returns, dated party and coalition affiliations, and regional and municipal officeholders.

@@ -1240,6 +1240,37 @@ def verify(db):
     """).fetchall() == [("9 Jul 2018", "9 Jul 2018", "ongoing", "28 Nov 2026", "tr-incumbent")],
           "Türkiye's executive transition requires coinciding boundaries and a sourced incumbent")
 
+    check(db.execute("""
+        SELECT territory_id, authority_basis, start_display, end_display
+        FROM authority_tenure
+        WHERE id IN ('cl-congressional-junta-1891',
+                     'cl-president-early-jose-manuel-balmaceda-fernandez-18-sep-1886')
+        ORDER BY id
+    """).fetchall() == [
+        ("hist-cl-congressional-government-1891", "effective-control", "12 Apr 1891", "10 Nov 1891"),
+        ("m49-152", "documented-officeholding", "18 Sep 1886", "29 Aug 1891"),
+    ], "Chile's rival 1891 governments require separate scoped records")
+    check(db.execute("""
+        SELECT authority_basis, start_display, end_display
+        FROM authority_tenure
+        WHERE id IN ('cl-military-junta-1973', 'cl-military-junta-legislative', 'cl-pinochet-president')
+        ORDER BY id
+    """).fetchall() == [
+        ("effective-control", "11 Sep 1973", "27 Jun 1974"),
+        ("documented-officeholding", "27 Jun 1974", "11 Mar 1990"),
+        ("documented-officeholding", "17 Dec 1974", "11 Mar 1990"),
+    ], "Chile's junta and presidential authority must remain distinct across the 1974 transition")
+    check(db.execute("""
+        SELECT a.id, a.accession, a.start_display, e.field, e.source_id
+        FROM authority_tenure a JOIN authority_evidence e ON a.id = e.tenure_id
+        WHERE a.id = 'cl-president-kast-2026' AND e.field IN ('accession', 'start', 'end')
+        ORDER BY e.field
+    """).fetchall() == [
+        ("cl-president-kast-2026", "direct-election", "11 Mar 2026", "accession", "cl-servel-proclaimed"),
+        ("cl-president-kast-2026", "direct-election", "11 Mar 2026", "end", "cl-incumbent-1"),
+        ("cl-president-kast-2026", "direct-election", "11 Mar 2026", "start", "cl-servel-inaugurated"),
+    ], "Chile's election, inauguration and later incumbent observation require separate evidence")
+
 
 def build(output):
     output.parent.mkdir(parents=True, exist_ok=True)
