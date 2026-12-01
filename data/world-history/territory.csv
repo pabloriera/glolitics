@@ -1773,3 +1773,64 @@ hist-fr-strasbourg-1918,Strasbourg during the 1918 transition,historical-polity,
 hist-fr-alsace-cdz,CdZ-Gebiet Elsass (German civil administration in Alsace),historical-polity,Europe,,,fr-ws,"Alsace-Lorraine, Chief of Civil Administration in Alsace"
 hist-fr-lorraine-cdz,CdZ-Gebiet Lothringen (German civil administration in Lorraine),historical-polity,Europe,,,fr-ws,"Alsace-Lorraine, Chiefs of Civil Administration in Lorraine"
 hist-fr-vendee,Territories administered by the royalist council in the Vendée war,historical-polity,Europe,,,fr-ws,"Royalist Resistance, Grand Superior Council of Military Vendée"
+hist-ye-aden-tahirid,Late Tahirid authority in Aden,historical-polity,Asia,,,ye-tdv-tahirids,"Tâhirîler, Âmir b. Dâvûd’s rule at Aden and transfer to the Ottomans"
+hist-ye-ottoman-first,Early Ottoman administration in Yemen,historical-polity,Asia,,,ye-tdv,"Osmanlı Dönemi, first governors and early eyalet organization"
+hist-ye-sharaf-al-din,Sharaf al-Din Zaydi imamate and highland authorities,historical-polity,Asia,,,ye-tdv-zaidi,"Zeydiyye, Yemen’de Zeydîler, Sharaf al-Din and conflict with Ottomans"
+hist-ye-qasimi,Qasimi Zaydi state and successor imamates,historical-polity,Asia,,,ye-tdv,"Osmanlı Dönemi, emergence of the Qasimi line and Ottoman withdrawal"
+hist-ye-egypt-tihama,Egyptian administration in the Yemeni Tihama,historical-polity,Asia,,,ye-tdv,"Osmanlı Dönemi, Turkish-speaking rebel leader Türkçe Bilmez and the Egyptian expedition under Emin Bey"
+hist-ye-ottoman-second,Later Ottoman eyalet and vilayet of Yemen,historical-polity,Asia,,,ye-tdv,"Osmanlı Dönemi, 1849 return and 1872 vilayet"
+hist-ye-mutawakkilite,Mutawakkilite Kingdom of Yemen / المملكة المتوكلية اليمنية,historical-polity,Asia,,,ye-polity,"Style and ruler chronology, Imamate, 1926 state style and 1962 republican transition"
+hist-ye-royalist-1962,Yemeni royalist government and rival imamate after 1962,historical-polity,Asia,,,ye-ws,"Mutawakkilite Kingdom of Yemen in Exile, 1962–1970"
+hist-ye-yar,Yemen Arab Republic / الجمهورية العربية اليمنية,historical-polity,Asia,,,ye-republic-arch,Presidential tenure entries from 1962 through 22 May 1990
+hist-ye-british-aden,British Aden colony and residency,historical-polity,Asia,,,ye-brit-aden,"Aden, British occupation in 1839 and political changes through independence"
+hist-ye-federation,Federation of South Arabia / اتحاد الجنوب العربي,historical-polity,Asia,,,ye-ws,Federation of Arab Emirates of the South 1959 and Federation of South Arabia 1962
+hist-ye-state-aden,State of Aden / ولاية عدن,historical-polity,Asia,,,ye-ws,"Aden transitions, role within the Federation and Chief Ministers"
+hist-ye-south-yemen,Independent South Yemen / اليمن الجنوبي,historical-polity,Asia,,,ye-south-polity,"People’s Republic of South Yemen and People’s Democratic Republic of Yemen, 1967–1990"
+hist-ye-democratic-republic-1994,Democratic Republic of Yemen (1994 secession),historical-polity,Asia,,,ye-south-polity,May–July 1994 polity entry
+hist-ye-hudaydah-transitions,Al-Hudaydah between the Ottoman withdrawal and the imamate,historical-polity,Asia,,,ye-tdv,"Son Dönem, Ottoman surrender at Hudeyde, Idrisi authority and Imam Yahya’s 1925 takeover"
+hist-ye-lahj,Sultanate of Lahj (Abdali State) / سلطنة لحج,historical-polity,Asia,,,ye-ws-south,Lahj chronology and ruler roster
+hist-ye-fadli,Fadli Sultanate / سلطنة الفضلي,historical-polity,Asia,,,ye-ws-south,Fadli chronology and ruler roster
+hist-ye-lower-yafa,Lower Yafa Sultanate / سلطنة يافع بني عفيف,historical-polity,Asia,,,ye-ws-south,Lower Yafa chronology and ruler roster
+hist-ye-upper-yafa,Upper Yafa Sultanate / سلطنة يافع العليا,historical-polity,Asia,,,ye-ws-south,Upper Yafa chronology and ruler roster
+hist-ye-maflahi,Maflahi Sheikhdom / مشيخة المفلحي,historical-polity,Asia,,,ye-ws-south,Maflahi chronology and ruler roster
+hist-ye-shaib,Sha’ib Sheikhdom,historical-polity,Asia,,,ye-ws-south,Sha’ib chronology and ruler roster
+hist-ye-dubi,Dubi Sheikhdom,historical-polity,Asia,,,ye-ws-south,Dubi chronology and ruler roster
+hist-ye-hadrami-yafa,Hadrami Sheikhdom in Upper Yafa,historical-polity,Asia,,,ye-ws-south,Hadrami chronology and ruler roster
+hist-ye-mawsata,Mawsata in Upper Yafa,historical-polity,Asia,,,ye-ws-south,Mawsata chronology and ruler roster
+hist-ye-dali,Emirate of Dhala / إمارة الضالع,historical-polity,Asia,,,ye-ws-south,Dali chronology and ruler roster
+hist-ye-bayhan,Emirate of Bayhan / إمارة بيحان,historical-polity,Asia,,,ye-ws-south,Bayhan chronology and ruler roster
+hist-ye-alawi,Alawi Sheikhdom,historical-polity,Asia,,,ye-ws-south,Alawi chronology and ruler roster
+hist-ye-aqrabi,Aqrabi Sheikhdom,historical-polity,Asia,,,ye-ws-south,Aqrabi chronology and ruler roster
+hist-ye-awdhali,Awdhali Sultanate / سلطنة العوذلي,historical-polity,Asia,,,ye-ws-south,Awdhali chronology and ruler roster
+hist-ye-lower-awlaqi,Lower Awlaqi Sultanate / سلطنة العوالق السفلى,historical-polity,Asia,,,ye-ws-south,Lower Awlaqi chronology and ruler roster
+hist-ye-upper-awlaqi-sheikhdom,Upper Awlaqi Sheikhdom / مشيخة العوالق العليا,historical-polity,Asia,,,ye-ws-south,Upper Awlaqi Sheikhdom chronology and ruler roster
+hist-ye-upper-awlaqi-sultanate,Upper Awlaqi Sultanate / سلطنة العوالق العليا,historical-polity,Asia,,,ye-ws-south,Upper Awlaqi Sultanate chronology and ruler roster
+hist-ye-hawshabi,Hawshabi Sultanate,historical-polity,Asia,,,ye-ws-south,Hawshabi chronology and ruler roster
+hist-ye-dathina,State of Dathina / دولة دثينة,historical-polity,Asia,,,ye-ws-south,"Dathina, chairmen of the Council of State"
+hist-ye-baidah,Sultanate of al-Bayda / سلطنة البيضاء,historical-polity,Asia,,,ye-ws-south,"Baidah, sultanate and leaders from the al-Rassas house"
+hist-ye-eastern-aden-protectorate,Eastern Aden Protectorate,historical-polity,Asia,,,ye-ws-south,British Political Officers in Eastern Aden Protectorate and Residents Hadhramaut States
+hist-ye-western-aden-protectorate,Western Aden Protectorate,historical-polity,Asia,,,ye-ws-south,States of the Western Aden Protectorate and senior political advisers
+hist-ye-mahra-qishn-socotra,Mahri Sultanate of Qishn and Socotra / سلطنة المهرة,historical-polity,Asia,,,ye-ws-south,Mahra chronology and ruler roster
+hist-ye-kathiri-seiyun,Kathiri Sultanate of Seiyun / السلطنة الكثيرية,historical-polity,Asia,,,ye-ws-south,Say’un (Kathiri of Seiyun) chronology and ruler roster
+hist-ye-kathiri-shibam,Kathiri authority at Shibam,historical-polity,Asia,,,ye-ws-south,"Say’un, Sultans in Shibam chronology and ruler roster"
+hist-ye-tarim,Sultanate of Tarim / سلطنة تريم,historical-polity,Asia,,,ye-ws-south,Tarim chronology and ruler roster
+hist-ye-quayti,Qu’aiti Sultanate of Shihr and Mukalla / السلطنة القعيطية,historical-polity,Asia,,,ye-ws-south,Shihr and Mukalla (Qu’aiti) chronology and ruler roster
+hist-ye-wahidi-early,Early Wahidi Sultanate / السلطنة الواحدية,historical-polity,Asia,,,ye-ws-south,Wahidi before partition chronology and ruler roster
+hist-ye-wahidi-balhaf,Wahidi Sultanate of Balhaf,historical-polity,Asia,,,ye-ws-south,Wahidi Sultanate of Ba’l Haf chronology and ruler roster
+hist-ye-wahidi-azzan,Wahidi Sultanate of Azzan,historical-polity,Asia,,,ye-ws-south,Wahidi Sultanate of Azzan chronology and ruler roster
+hist-ye-wahidi-union,Wahidi Sultanate of Balhaf and Azzan,historical-polity,Asia,,,ye-ws-south,Wahidi Sultanate of Balhaf and Azzan chronology and ruler roster
+hist-ye-wahidi-bir-ali,Wahidi Sultanate of Bir Ali Amaqin,historical-polity,Asia,,,ye-ws-south,Wahidi Sultanate of Bi’r Ali Amaqin chronology and ruler roster
+hist-ye-wahidi-habban,Wahidi Sultanate of Habban,historical-polity,Asia,,,ye-ws-south,Wahidi Sultanate of Habban chronology and ruler roster
+hist-ye-hawra,Sheikhdom of al-Hawra,historical-polity,Asia,,,ye-ws-south,Al-Hawra chronology and ruler roster
+hist-ye-irqa,Sheikhdom of al-Irqa,historical-polity,Asia,,,ye-ws-south,Al-Irqa chronology and ruler roster
+ye-socotra,Socotra / سقطرى,subnational-jurisdiction,Asia,,,ye-brit-socotra,"Socotra, Mahra jurisdiction and incorporation into South Yemen"
+ye-kamaran,Kamaran Island / كمران,subnational-jurisdiction,Asia,,,ye-ws,Kamaran Island chronology and British officials
+ye-perim,Perim (Mayyun) / ميون,subnational-jurisdiction,Asia,,,ye-ws,Perim Island chronology and British administrators
+hist-ye-international-government,Internationally recognized Yemeni administration based in Aden,historical-polity,Asia,,,ye-commons,Presidential Leadership Council and the changes in southern control
+hist-ye-sanaa-authorities,San‘a-based Ansar Allah-led administration / سلطات صنعاء,historical-polity,Asia,,,ye-sanaa-arch,"Heads of State (Sanaʿa): 2015–2026, Supreme Revolutionary Committee and Supreme Political Council"
+hist-ye-stc,Southern Transitional Council jurisdiction and claims / المجلس الانتقالي الجنوبي,historical-polity,Asia,,,ye-commons,"Southern Transitional Council, formation and changes in control through 2026"
+ye-aden-city,Aden / عدن,subnational-jurisdiction,Asia,,,ye-commons,"STC, Aden and the 2026 reversal"
+ye-hadramawt,Hadhramaut Governorate / حضرموت,subnational-jurisdiction,Asia,,,ye-brit-hadramawt,Hadhramaut valley and coastal localities
+ye-al-mahra,Al-Mahra Governorate / المهرة,subnational-jurisdiction,Asia,,,ye-report-jan,"Recent Developments, STC advances in al-Mahra in December 2025"
+ye-taiz,Taiz Governorate / تعز,subnational-jurisdiction,Asia,,,ye-aden-oct,Taiz governorate and government-held Taiz city
+ye-al-bayda,Al-Bayda Governorate / البيضاء,subnational-jurisdiction,Asia,,,ye-bayda-governor,Governor takes the oath before the Presidential Leadership Council chair

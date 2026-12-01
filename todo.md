@@ -540,3 +540,12 @@
 
 - [ ] Follow early regional officeholders and local administration in departmental, municipal and provincial archives. Verify the changing jurisdiction of competing authorities to the locality level.
 - [ ] Extend certified French election results, cabinet coalitions, dated party affiliations and acting service around the October 2025 prime ministerial vacancy.
+
+## Yemen authority history
+
+- [x] Review Ottoman, imamate, southern sultanate, colonial and republican authorities from 1526 onward.
+- [x] Document regional successions, elections, unification, concurrent and disputed authority, and field-level provenance.
+- [x] Verify and publish the database, coverage register and README summary.
+
+- [ ] Verify early local rulers, British protectorate and Ottoman appointments, and locality-level boundaries of historical authorities.
+- [ ] Extend election series, political affiliations, cabinet accessions and rival district and governorate authority after 2015. Verify endpoints of STC administration outside Aden.

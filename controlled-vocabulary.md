@@ -73,9 +73,12 @@ This register defines the approved terms for the Glolitics project. The register
 | `collective-authority` | Collective authority | | An authority holder constituted by an identifiable group, such as a council, assembly, or military command. |
 | `monarch` | Monarch | | An individual authority holder in a sovereign royal office established by the relevant political tradition. Record the source title and route to office separately. |
 | `king` | King | | A monarch with the title king or its documented translation. |
+| `sultan` | Sultan | Sulṭān | A monarch styled sultan in the source. Record the jurisdiction and any protectorate, regency, or subordinate relationship affecting the office. |
+| `emir` | Emir | Amir, amīr | A monarch styled emir or amir in the source. Apply the term to governing authority over an emirate or equivalent jurisdiction. Record the powers and any subordinate relationships separately. |
 | `queen-regnant` | Queen regnant | | A monarch who holds royal office in her own right and is styled queen. |
 | `emperor` | Emperor | | A monarch with the title emperor or its documented translation. Preserve the original title where possible. |
 | `pharaoh` | Pharaoh | | A monarch holding ancient Egyptian kingship. |
+| `governing-imam` | Governing imam | Imam with governing authority | An individual whose title or claim as imam carried documented political authority over a place or community. Record the legal or customary basis, scope and whether the authority was exercised or claimed. |
 | `president` | President | | An individual authority holder with a presidential office. The role can begin by election, appointment, or succession. |
 | `elected-president` | Elected president | | A president whose accession to the recorded tenure was through a documented electoral process, including an electoral body where applicable. |
 | `vice-president` | Vice president | | An individual holding a vice-presidential office or its documented equivalent. Record the full title, rank, responsibilities, and territorial scope, including any documented power-sharing allocation. |

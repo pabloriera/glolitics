@@ -47,9 +47,12 @@ Each indented entry is narrower than its immediate parent. Entries use stable ID
     - `individual-authority-holder`
       - `monarch`
         - `king`
+        - `sultan`
+        - `emir`
         - `queen-regnant`
         - `emperor`
         - `pharaoh`
+      - `governing-imam`
       - `president`
         - `elected-president`
       - `vice-president`

@@ -157,6 +157,8 @@ The [Botswana batch](botswana-history.md) covers chiefly successions and paralle
 
 The [France batch](france-history.md) covers monarchs and regents, revolutionary governing bodies, national executives, concurrent wartime governments and occupations, selected regional successions, and official election returns.
 
+The [Yemen batch](yemen-history.md) covers Ottoman and Zaydi authorities, sultanates and protectorates, both republics and unification, and concurrent administrations and claims in San‘a, Aden and the southern governorates.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
