@@ -1230,3 +1230,28 @@ hist-cl-beagle-islands-settlement,Beagle Channel islands and maritime boundary s
 hist-cl-yagan-channel,Yagán / Yámana territories south of Tierra del Fuego,historical-polity,Americas,,,cl-yagan-1,"Presentation, traditional communities and nineteenth-century contacts"
 hist-cl-selknam-tierra-del-fuego,Selk’nam territories of Tierra del Fuego,historical-polity,Americas,,,cl-mc-selknam,"Presentation, Selk’nam territories and nineteenth-century ranching and displacement"
 hist-cl-kawesqar-channels,Kawésqar communities of the western Patagonian channels,historical-polity,Americas,,,cl-mc-kawesqar,"Presentation, western channel communities and changing settlement and contacts"
+hist-zm-northeastern-rhodesia,North-Eastern Rhodesia under chartered administration,historical-polity,Africa,,,zm-brit-colonial,"Colonial rule, the two northern territories and their unification in 1911"
+hist-zm-northwestern-rhodesia,Barotseland and North-Western Rhodesia under chartered administration,historical-polity,Africa,,,zm-brit-colonial,"Colonial rule, the two northern territories prior to unification in 1911"
+hist-zm-northern-rhodesia-company,Northern Rhodesia under British South Africa Company administration,historical-polity,Africa,,,zm-brit-colonial,"Colonial rule, 1911 unification and transfer to direct administration in 1924"
+hist-zm-northern-rhodesia-protectorate,Northern Rhodesia under the British Crown,historical-polity,Africa,,,zm-brit-colonial,"Colonial rule, Colonial Office administration, federation, and independence"
+hist-zm-central-african-federation,Federation of Rhodesia and Nyasaland / Central African Federation,historical-polity,Africa,,,zm-brit-federation,"Federal composition, governments and dissolution in 1963"
+hist-zm-barotseland,Bulozi / Barotseland and the Litunga,historical-polity,Africa,,,zm-ws-native,"Bulozi chronology and roster of Litungas, regents and Ngambelas"
+hist-zm-makololo,Makololo rule in the upper Zambezi region,historical-polity,Africa,,,zm-au-kololo,"Conquest of the Lozi, Sebetwane’s rule and the Lozi return to power"
+hist-zm-barotseland-protection,British resident and Barotseland protectorate administration,subnational-jurisdiction,Africa,,,zm-uk-lords-barotse,Debate on the Litunga and British protection through Northern Rhodesia
+hist-zm-bemba-chitimukulu,Bemba polity and Chitimukulu succession,historical-polity,Africa,,,zm-ws-native,"Bemba chronology, Citimukulu and caretaker chiefs"
+hist-zm-lunda-kazembe,Eastern Lunda polity of Mwata Kazembe,historical-polity,Africa,,,zm-brit-kazembe,"Kazembe, origins of the Lunda kingdom and territorial reach at its peak"
+hist-zm-jere-ngoni,Jere Ngoni paramountcy in eastern Zambia,historical-polity,Africa,,,zm-ws-native,"Jere-Ngoni, roster of Inkosi ya Makhosi"
+hist-zm-barotseland-self-determination-claim,Barotseland self-determination claim,historical-polity,Africa,,,zm-bnc-2012,Barotse National Council resolutions of 26–27 March 2012
+hist-zm-nkoya-kahare,Nkoya authority of Mwene Kahare,historical-polity,Africa,,,zm-ws-native,"Kahare, royal succession and office of Mwene or Myene Kahare"
+hist-zm-nkoya-mutondo,Nkoya authority of Mwene Mutondo,historical-polity,Africa,,,zm-ws-native,"Mutondo, history and royal succession"
+hist-zm-luchazi,Luchazi customary authority of Mwene Kalunga,historical-polity,Africa,,,zm-ws-native,"Luchazi, rulers of the Mwene wa Luchazi"
+hist-zm-kabulwebulwe,Mukamba / Kabulwebulwe customary authority,historical-polity,Africa,,,zm-ws-native,"Mukamba, traditional rulers and Kabulwebulwe succession"
+hist-zm-chewa-gawa-undi,Chewa customary jurisdiction of Kalonga Gawa Undi,historical-polity,Africa,,,zm-mukuni-2026,Court submissions describing selection in 2004 and authority among the Chewa across three countries
+hist-zm-bene-mukuni,Bene Mukuni customary jurisdiction near Livingstone,historical-polity,Africa,,,zm-mukuni-2026,"Chief Mukuni, Southern Province and application to recognize paramount status"
+hist-zm-northwestern-province,North-Western Province and customary council,subnational-jurisdiction,Africa,,,zm-hh-chiefs,Provincial Council of Chiefs and November 2026 Solwezi meeting
+hist-zm-kaonde,Kaonde territories and chiefdoms,historical-polity,Africa,,,zm-kaonde,"Origins, regional location and the chief’s role"
+hist-zm-nsenga,Nsenga territories of the Luangwa Valley,historical-polity,Africa,,,zm-nsenga,Geography and precolonial Nsenga communities
+hist-zm-luvale,Luvale territories in western Zambia,historical-polity,Africa,,,zm-luvale,"Geography, affinities and relations with other western communities"
+hist-zm-nalolo-litunga-la-mboela,Nalolo and the Litunga La Mboela,historical-polity,Africa,,,zm-queen-nalolo,"Nalolo district, Mbuyu Imwiko and her customary court"
+hist-zm-western-province,Western Province of Zambia,subnational-jurisdiction,Africa,,,zm-queen-nalolo-2026,"Provincial minister, administration and customary engagements in Western Province"
+hist-zm-muchinga-province,Muchinga Province of Zambia,subnational-jurisdiction,Africa,,,zm-muchinga,Appointment of a provincial minister and November 2026 engagement in the province

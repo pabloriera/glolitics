@@ -1271,6 +1271,33 @@ def verify(db):
         ("cl-president-kast-2026", "direct-election", "11 Mar 2026", "start", "cl-servel-inaugurated"),
     ], "Chile's election, inauguration and later incumbent observation require separate evidence")
 
+    check(db.execute("""
+        SELECT territory_id, authority_basis, capacity, start_display, end_display
+        FROM authority_tenure
+        WHERE id IN ('zm-ngoni-mpezeni-iv', 'zm-ngoni-mpezeni-v-claimed')
+        ORDER BY id
+    """).fetchall() == [
+        ("hist-zm-jere-ngoni", "documented-officeholding", "substantive", "19 Jun 1982", "30 May 2026"),
+        ("hist-zm-jere-ngoni", "claim-to-authority", "claimant", "28 Nov 2026", None),
+    ], "Zambia's disputed 2026 Ngoni nomination must remain a claim separately from officeholding")
+    check(db.execute("""
+        SELECT a.start_display, a.end_display, e.source_id
+        FROM authority_tenure a JOIN authority_evidence e ON e.tenure_id = a.id
+        WHERE a.id IN ('zm-president-hichilema-first', 'zm-president-hichilema-second')
+          AND e.field = 'accession'
+        ORDER BY a.id
+    """).fetchall() == [
+        ("24 Aug 2021", "1 Sep 2026", "zm-ecz-2021-pdf"),
+        ("1 Sep 2026", None, "zm-ecz-2026-pdf"),
+    ], "Hichilema's successive terms require separate Electoral Commission evidence")
+    check(db.execute("""
+        SELECT start_min_year, start_max_year, start_certainty, count(DISTINCT source_id)
+        FROM authority_tenure a JOIN authority_evidence e ON e.tenure_id = a.id
+        WHERE a.id = 'zm-litunga-lewanika-first' AND e.field = 'start'
+        GROUP BY a.id
+    """).fetchall() == [(1876, 1878, "alternative-years", 2)],
+          "Lewanika's alternative accession dates require both dated sources")
+
 
 def build(output):
     output.parent.mkdir(parents=True, exist_ok=True)

@@ -13,24 +13,24 @@ Every published fact must lead back to its evidence. The database will preserve 
 ## Published coverage
 
 <!-- coverage-summary:start -->
-**42 of 195 countries** and **3 of 53 other modern areas** have direct governing records in the current window. **0 countries** have been reviewed through their documented source limits.
+**43 of 195 countries** and **3 of 53 other modern areas** have direct governing records in the current window. **0 countries** have been reviewed through their documented source limits.
 
 | Metric | From 1526 onward | All published history |
 | --- | ---: | ---: |
 | Dated record bounds | 1526 CE to 2026 CE | 1479 BCE to 2026 CE |
-| Authority tenures and claims | 10,316 | 10,528 |
-| Scopes with governing tenures | 872 | 907 |
-| Distinct authority holders | 8,017 | 8,209 |
-| Distinct collective governing bodies | 350 | 350 |
-| Ongoing governing tenures | 141 | 141 |
-| Claims to authority | 218 | 221 |
-| Cited source versions | 1,477 | 1,531 |
-| Average governing tenure | 3.7 years (5,750 tenures) | 3.7 years (5,799 tenures) |
-| Average collective governing tenure | 5.5 years (249 tenures) | 5.5 years (249 tenures) |
+| Authority tenures and claims | 10,545 | 10,759 |
+| Scopes with governing tenures | 895 | 930 |
+| Distinct authority holders | 8,211 | 8,405 |
+| Distinct collective governing bodies | 357 | 358 |
+| Ongoing governing tenures | 148 | 148 |
+| Claims to authority | 221 | 224 |
+| Cited source versions | 1,528 | 1,584 |
+| Average governing tenure | 3.7 years (5,815 tenures) | 3.8 years (5,864 tenures) |
+| Average collective governing tenure | 5.5 years (251 tenures) | 5.5 years (251 tenures) |
 
 | Region | Countries with direct governing records | Countries in the inventory | Dated records in the current window |
 | --- | ---: | ---: | ---: |
-| Africa | 16 | 54 | 1526 CE to 2026 CE |
+| Africa | 17 | 54 | 1526 CE to 2026 CE |
 | Americas | 10 | 35 | 1526 CE to 2026 CE |
 | Asia | 11 | 48 | 1526 CE to 2026 CE |
 | Europe | 2 | 44 | 1526 CE to 2025 CE |

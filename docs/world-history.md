@@ -137,6 +137,8 @@ The [Türkiye batch](turkiye-history.md) documents Ottoman sultans, regents and 
 
 The [Chile batch](chile-history.md) covers Indigenous and colonial authorities, rival governments, the 1973–1990 military government, republican executives, and selected island and southern administrations.
 
+The [Zambia batch](zambia-history.md) covers customary authorities, Barotseland and the Makololo period, company and colonial administrations, the Central African Federation, and national and selected provincial authorities through 2026.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

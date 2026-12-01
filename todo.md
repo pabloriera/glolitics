@@ -450,3 +450,12 @@
 
 - [ ] Verify the succession and reach of earlier Indigenous authorities, omitted local offices and the applications of the Chiloé, Rapa Nui and border agreements.
 - [ ] Extend historical election returns, dated party and coalition affiliations, and regional and municipal officeholders.
+
+## Zambia authority history
+
+- [x] Review customary, chartered, colonial, federal and republican authorities from 1526 onward.
+- [x] Record governing offices, concurrent authorities, and supported policy and territorial changes.
+- [x] Verify the database, coverage register and README summary for publication.
+
+- [ ] Verify earlier local successions and boundaries with customary and National Archives records, including the reach of colonial Native Authorities and the treatment of the Barotseland Agreement.
+- [ ] Extend provincial, district and municipal chronologies, structured election returns and dated party and coalition affiliations.
