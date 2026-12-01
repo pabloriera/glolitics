@@ -1420,6 +1420,26 @@ def verify(db):
         ("Kawira Mwangaza", "ke-county-012-result-2022", None),
     ], "Meru's 2022 winner and the later governor's officeholding have distinct sources")
 
+    check(db.execute("""
+        SELECT a.authority_basis, count(DISTINCT a.territory_id)
+        FROM authority_tenure a
+        JOIN authority_attestation x ON x.tenure_id = a.id
+        WHERE a.territory_id LIKE 'hist-mg-iles-eparses-%'
+        GROUP BY a.authority_basis
+        ORDER BY a.authority_basis
+    """).fetchall() == [("claim-to-authority", 4), ("effective-control", 4)],
+          "The four Îles Éparses scopes require distinct evidence for the claim and the administering authority")
+    check(db.execute("""
+        SELECT o.statement_date, l.relationship, l.source_id
+        FROM authority_policy_link l
+        JOIN policy_observation o ON o.id = l.observation_id
+        WHERE l.tenure_id = 'mg-rajoelina-2023-president'
+        ORDER BY o.statement_date
+    """).fetchall() == [
+        ("2023-11-25", "reported-before-accession", "mg-2023-ceni"),
+        ("2023-12-01", "established-accession", "mg-hcc-2023-final"),
+    ], "Madagascar's 2023 provisional and final presidential results have distinct dates and sources")
+
 
 def build(output):
     output.parent.mkdir(parents=True, exist_ok=True)

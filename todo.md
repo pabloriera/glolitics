@@ -513,3 +513,12 @@
 
 - [ ] Verify early local successions, the extent of coastal and inland shared authority, and locality-level colonial and disputed control.
 - [ ] Gather the full election returns, dated party affiliations and historical county, deputy and local successions.
+
+## Madagascar authority history
+
+- [x] Review coastal and inland polities, colonial administrations and national successors from 1526 onward.
+- [x] Record dated provincial and concurrent authorities, election and transition evidence, and disputed jurisdiction.
+- [x] Verify and publish the database, coverage register and README summary.
+
+- [ ] Verify early local and customary successions, colonial and wartime authority by locality, and the administrative history of the four disputed islands.
+- [ ] Fill regional and national succession gaps, verify the dates of disputed changes, and extend election returns and dated party affiliations.

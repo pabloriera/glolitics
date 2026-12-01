@@ -151,6 +151,8 @@ The [Ukraine batch](ukraine-history.md) covers the divided Cossack Hetmanate, th
 
 The [Kenya batch](kenya-history.md) covers Swahili sultanates, customary leadership, company and colonial administration, the national succession and all 47 counties, with competing authorities at the coast and in border disputes.
 
+The [Madagascar batch](madagascar-history.md) covers regional monarchies, customary succession, coastal and colonial authority, rival national and provincial governments, official presidential returns and disputed Îles Éparses jurisdictions.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
