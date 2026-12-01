@@ -123,6 +123,8 @@ The [Egypt batch](egypt-history.md) records Ottoman and Mamluk authority, foreig
 
 The [Tanzania batch](tanzania-history.md) records Swahili coastal and inland authorities, German East Africa and Tanganyika, Zanzibar’s sultanate and revolutionary governments, and the two levels of executive authority after the 1964 union.
 
+The [Venezuela batch](venezuela-history.md) documents Indigenous and colonial authority, the confederal and republican transitions, and competing presidential and territorial claims, including Essequibo.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

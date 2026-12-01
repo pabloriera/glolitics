@@ -387,3 +387,12 @@
 
 - [ ] Extend early coastal and inland successions and verify geographic and governing scope for the local polities, including indirect-rule councils, before and after independence.
 - [ ] Verify frontier and island transfers and claims, including the Songwe and Kagera frontiers, and import complete national and Zanzibar election returns and dated party affiliations.
+
+## Venezuela authority history
+
+- [x] Review Indigenous, colonial, independence, and republican authority from 1526 onward.
+- [x] Record tenures, competing claims, territorial transitions, and documented policy actions.
+- [x] Verify and publish the data, coverage register, and README summary.
+
+- [ ] Trace local Indigenous successions, including Wayuu clan authorities, and verify provincial and municipal offices and boundaries.
+- [ ] Extend documented local administrations in Essequibo and on Isla de Aves, verify later developments in the disputes, and import structured election returns and dated party affiliations.

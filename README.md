@@ -13,25 +13,25 @@ Every published fact must lead back to its evidence. The database will preserve 
 ## Published coverage
 
 <!-- coverage-summary:start -->
-**35 of 195 countries** and **3 of 53 other modern areas** have direct governing records in the current window. **0 countries** have been reviewed through their documented source limits.
+**36 of 195 countries** and **3 of 53 other modern areas** have direct governing records in the current window. **0 countries** have been reviewed through their documented source limits.
 
 | Metric | From 1526 onward | All published history |
 | --- | ---: | ---: |
 | Dated record bounds | 1526 CE to 2026 CE | 1479 BCE to 2026 CE |
-| Authority tenures and claims | 7,234 | 7,437 |
-| Scopes with governing tenures | 647 | 681 |
-| Distinct authority holders | 5,558 | 5,742 |
-| Distinct collective governing bodies | 213 | 213 |
-| Ongoing governing tenures | 123 | 123 |
-| Claims to authority | 177 | 180 |
-| Cited source versions | 1,206 | 1,259 |
-| Average governing tenure | 3.8 years (4,097 tenures) | 3.9 years (4,146 tenures) |
-| Average collective governing tenure | 4.3 years (158 tenures) | 4.3 years (158 tenures) |
+| Authority tenures and claims | 7,553 | 7,756 |
+| Scopes with governing tenures | 674 | 708 |
+| Distinct authority holders | 5,780 | 5,964 |
+| Distinct collective governing bodies | 230 | 230 |
+| Ongoing governing tenures | 125 | 125 |
+| Claims to authority | 185 | 188 |
+| Cited source versions | 1,249 | 1,302 |
+| Average governing tenure | 3.7 years (4,344 tenures) | 3.8 years (4,393 tenures) |
+| Average collective governing tenure | 4.1 years (169 tenures) | 4.1 years (169 tenures) |
 
 | Region | Countries with direct governing records | Countries in the inventory | Dated records in the current window |
 | --- | ---: | ---: | ---: |
 | Africa | 13 | 54 | 1526 CE to 2026 CE |
-| Americas | 8 | 35 | 1526 CE to 2026 CE |
+| Americas | 9 | 35 | 1526 CE to 2026 CE |
 | Asia | 9 | 48 | 1526 CE to 2026 CE |
 | Europe | 2 | 44 | 1526 CE to 2025 CE |
 | Oceania | 3 | 14 | 1788 CE to 2025 CE |

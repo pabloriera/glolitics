@@ -998,3 +998,29 @@ hist-tz-machame,Machame Chagga polity,historical-polity,Africa,,,tz-ws-native,"C
 hist-tz-marangu,Marangu Chagga polity,historical-polity,Africa,,,tz-ws-native,"Chagga states, Marangu"
 hist-tz-kibosho,Kibosho Chagga polity,historical-polity,Africa,,,tz-ws-native,"Chagga states, Kibosho"
 hist-tz-ngoni-songea,Ngoni governing authority around Songea,historical-polity,Africa,,,tz-maji-museum,"Makumbusho ya Vita ya Majimaji, Kaburi la Nduna Songea Mbano"
+hist-ve-caracas-province,Provincia de Venezuela / Provincia de Caracas,historical-polity,Americas,,,ve-polar-caracas,"Antecedentes, colonial jurisdiction and changing capital"
+hist-ve-welser-concession,Welser concession in the Province of Venezuela / Klein-Venedig,historical-polity,Americas,,,ve-polar-welser,"Agreement of 27 March 1528, governors and the concession’s eventual lapse"
+hist-ve-teques-suruapay,Teques jurisdiction of Suruapay,historical-polity,Americas,,,ve-polar-guacaipuro,"Opening, Suruapo or Suruapay and six other communities under Guacaipuro"
+hist-ve-guacaipuro-alliance,Alliance of Indigenous caciques around Caracas and Los Teques,historical-polity,Americas,,,ve-polar-guacaipuro,Named caciques recognized Guacaipuro as jefe supremo
+hist-ve-taramaina,Taramaina local authority,historical-polity,Americas,,,ve-polar-guacaipuro,"Paramaconi, cacique de los taramainas"
+hist-ve-mariche,Mariche Indigenous authority,historical-polity,Americas,,,ve-polar-tamanaco,Tamanaco’s local leadership and the Caracas valley
+hist-ve-captaincy-general,Capitanía General de Venezuela,historical-polity,Americas,,,ve-polar-capitania2,Political and military unification in 1777 and differing judicial jurisdictions
+hist-ve-royalist-authority,"Spanish royalist authority in Venezuela, 1810–1823",historical-polity,Americas,,,ve-loc-4,Independence campaigns and royalist strongholds and reconquest
+hist-ve-puerto-cabello-royalist,Puerto Cabello under Spanish royalist control,subnational-jurisdiction,Americas,,,ve-ws,"Chronology, surrender of the last royalist mainland base"
+hist-ve-margarita,Margarita provincial and island authorities,historical-polity,Americas,,,ve-polar-nueva-esparta,"Province created 1525, colonial jurisdiction, island republicans and royalists"
+hist-ve-cumana,Cumaná and Nueva Andalucía provincial authority,historical-polity,Americas,,,ve-polar-cumana,"Colonial foundation, jurisdiction and 1810 pronunciamiento"
+hist-ve-guayana-province,Spanish Province of Guayana and the Angostura transition,historical-polity,Americas,,,ve-polar-guayana,Provincial government and change of authority at Angostura
+hist-ve-maracaibo-province,Provincia de Maracaibo / Mérida–La Grita,historical-polity,Americas,,,ve-polar-maracaibo,Unification in 1676 and provincial capital at Maracaibo
+hist-ve-barinas-province,Provincia o Comandancia de Barinas,historical-polity,Americas,,,ve-polar-barinas,Royal decree separating Barinas from Maracaibo and taking office of the first commander
+hist-ve-spanish-trinidad,Spanish Province of Trinidad,historical-polity,Americas,,,ve-ws-trinidad,"Trinidad, settlement, governor rosters, British conquest and formal cession"
+hist-ve-caracas-junta,Junta Suprema de Caracas and allied provinces,historical-polity,Americas,,,ve-loc-4,Formation of the local junta and 1810 displacement of royal authorities
+hist-ve-first-republic,First Republic and Supreme Executive Power of Venezuela,historical-polity,Americas,,,ve-arch-first,Supreme Executive Power and provisional executive
+hist-ve-second-republic,Second Republic of Venezuela,historical-polity,Americas,,,ve-arch-republics,Republican leadership in 1813–1814
+hist-ve-oriente-independence,Republican authority in eastern Venezuela under Mariño,historical-polity,Americas,,,ve-polar-nueva-esparta,Eastern state and the different position of Margarita under Arismendi
+hist-ve-third-republic,Republic of Venezuela re-established in 1816,historical-polity,Americas,,,ve-arch-republics,"Jefe Supremo and President of the Republic of Venezuela, 1816–1819"
+hist-ve-cariaco-provisional,Provisional executive created at Cariaco in 1817,historical-polity,Americas,,,ve-arch-republics,Note 2 on the 1817 Supremo Poder Ejecutivo Provisional
+hist-ve-orinoco-department,Departamento del Orinoco within Gran Colombia,historical-polity,Americas,,,ve-polar-cumana,"Cúcuta and creation of Orinoco, with Cumaná as capital"
+hist-ve-gran-colombia-regional-administration,Venezuelan departments within Gran Colombia,historical-polity,Americas,,,ve-arch-region,"Páez and scope of the Jefatura Superior across Orinoco, Venezuela and Zulia"
+hist-ve-manaure-cacicazgo,Manaure’s Indigenous jurisdiction around Coro and the Mitare River,historical-polity,Americas,,,ve-polar-manaure,Manaure and his political and religious authority near Coro
+hist-ve-essequibo,Essequibo / Guayana Esequiba disputed territory,historical-polity,Americas,,,ve-icj,"Case concerning the Arbitral Award of 3 October 1899, provisional measures and merits proceedings"
+hist-ve-isla-de-aves,Isla de Aves and disputed maritime effect,subnational-jurisdiction,Americas,,,ve-ws,"Aves Island, occupation and arbitration chronology"

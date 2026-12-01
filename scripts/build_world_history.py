@@ -1078,6 +1078,31 @@ def verify(db):
         ("claim-to-authority", "unknown", "unknown", 2012),
     ], "The two Lake Nyasa positions have dated evidence and unresolved intervals")
 
+    check(db.execute("""
+        SELECT id, authority_basis, end_display
+        FROM authority_tenure
+        WHERE id IN ('ve-welser-concession-contract', 've-welser-concession-exercise')
+        ORDER BY id
+    """).fetchall() == [
+        ("ve-welser-concession-contract", "documented-officeholding", "1557"),
+        ("ve-welser-concession-exercise", "effective-control", "c. 1546"),
+    ], "Welser contract litigation and exercise of provincial government require different end dates")
+    check(db.execute("""
+        SELECT a.id, a.authority_basis, d.attested_year
+        FROM authority_tenure a JOIN authority_attestation d ON d.tenure_id = a.id
+        WHERE a.territory_id = 'hist-ve-essequibo' AND d.attested_year = 2025
+        ORDER BY a.id
+    """).fetchall() == [
+        ("ve-essequibo-guyana-administration", "effective-control", 2025),
+        ("ve-essequibo-venezuela-claim", "claim-to-authority", 2025),
+    ], "Guyana's administration and Venezuela's claim in Essequibo must remain distinct")
+    check(db.execute("""
+        SELECT a.start_display, a.capacity, d.date_display
+        FROM authority_tenure a JOIN authority_attestation d ON d.tenure_id = a.id
+        WHERE a.id = 've-delcy-acting-president' AND d.source_id = 've-minci-current'
+    """).fetchone() == ("3 Jan 2026", "acting", "30 Nov 2026"),
+          "Rodríguez's assumption of functions and later attestation have separate dates")
+
 
 def build(output):
     output.parent.mkdir(parents=True, exist_ok=True)
