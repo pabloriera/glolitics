@@ -101,6 +101,8 @@ This register defines the approved terms for the Glolitics project. The register
 | `community-leader` | Community leader | | An individual whose authority in a documented community or coalition is established by the evidence for a specific place, function, and interval. |
 | `quilombo-leader` | Quilombo leader | | An individual documented as exercising authority within a quilombo, an Afro-Brazilian community historically associated with resistance to slavery. Record the specific community and scope. |
 | `regent` | Regent | | An individual exercising governing duties on behalf of a sovereign or while the sovereign cannot exercise those duties. A collective regency is recorded as a collective authority. |
+| `viceroy` | Viceroy | | An individual holding an office that exercises delegated royal authority. Record the source title and the holder’s powers, including any separate status as a co-ruler. |
+| `ruler-of-mueang` | Ruler of a mueang | Chao mueang | An individual with documented authority over a Southeast Asian town and its dependent territory or regional polity described as a mueang. Record the local title, remit and relationships with any surrounding or superior government. |
 | `shogun` | Shogun | | An individual holding the historically documented Japanese shogunal office. Preserve its relationship to imperial authority by period. |
 | `lord-protector` | Lord Protector | | An individual holding the office of Lord Protector, with the specific constitutional or historical scope recorded. |
 | `historical-polity` | Historical polity | | A historically documented political community or governing entity with a time-specific geographic scope, such as a kingdom, empire, or city-state. |

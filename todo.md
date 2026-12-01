@@ -549,3 +549,12 @@
 
 - [ ] Verify early local rulers, British protectorate and Ottoman appointments, and locality-level boundaries of historical authorities.
 - [ ] Extend election series, political affiliations, cabinet accessions and rival district and governorate authority after 2015. Verify endpoints of STC administration outside Aden.
+
+## Thailand authority history
+
+- [x] Review kingdoms, regional and customary authorities, and national governments from 1526 onward.
+- [x] Record non-electoral and electoral transitions, changing and contested jurisdiction, and field-level provenance.
+- [x] Verify and publish the database, coverage register and README summary.
+
+- [ ] Verify early Ayutthaya and Lan Na successions against the source chronicles, and extend local authority in the seven Patani divisions and northern mueang.
+- [ ] Extend early election returns and dated affiliations. Verify the final Bangkok result and accession and the disposition of the February 2026 parliamentary ballot case.

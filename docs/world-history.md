@@ -159,6 +159,8 @@ The [France batch](france-history.md) covers monarchs and regents, revolutionary
 
 The [Yemen batch](yemen-history.md) covers Ottoman and Zaydi authorities, sultanates and protectorates, both republics and unification, and concurrent administrations and claims in San‘a, Aden and the southern governorates.
 
+The [Thailand batch](thailand-history.md) covers Ayutthaya, Thonburi, northern and Malay regional authorities, the Chakri and constitutional governments, and party returns and parliamentary selections in the recent electoral cycles.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

@@ -75,6 +75,8 @@ Each indented entry is narrower than its immediate parent. Entries use stable ID
       - `community-leader`
       - `quilombo-leader`
       - `regent`
+      - `viceroy`
+      - `ruler-of-mueang`
       - `shogun`
       - `lord-protector`
     - `collective-authority`
