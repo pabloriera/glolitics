@@ -2047,3 +2047,27 @@ cm-native-foto,Foto,subnational-jurisdiction,Africa,,,cm-ws-native,#Foto; Foto r
 cm-native-fotouni,Fotouni,subnational-jurisdiction,Africa,,,cm-ws-native,#Fotouni; Fotouni roster
 cm-native-foyantcha,Foyantcha,subnational-jurisdiction,Africa,,,cm-ws-native,#Foyantcha; Foyantcha roster
 hist-cm-sao,Sao political communities around Lake Chad,historical-polity,Africa,,,cm-brit,Cameroon history; archaeological evidence for Sao political communities
+hist-pg-port-breton,Port-Breton / Nouvelle-France settlement,historical-polity,Oceania,,,pg-ws-correct,North Eastern New Guinea; Nouvelle-France at Port-Breton
+hist-pg-german-new-guinea,German New Guinea / Deutsch-Neuguinea,historical-polity,Oceania,,,pg-ws-correct,North Eastern New Guinea; German company and imperial offices
+hist-pg-new-guinea-mandate,"Territory of New Guinea under Australian military rule, mandate and trusteeship",historical-polity,Oceania,,,pg-un,New Guinea trust territory; agreement and administering authority reports
+hist-pg-british-new-guinea,British New Guinea,historical-polity,Oceania,,,pg-ws-correct,Papua section; British protectorate and colony
+hist-pg-territory-papua,Territory of Papua under Australian administration,historical-polity,Oceania,,,pg-act1949-text,Preamble and territorial administration provisions
+hist-pg-territory-union,Territory of Papua and New Guinea / Territory of Papua New Guinea,historical-polity,Oceania,,,pg-act1949-text,"Part III, sections 8–12; administrative union of Papua and New Guinea"
+hist-pg-angau,Australian military civil administration in Papua and New Guinea,historical-polity,Oceania,,,pg-ws-correct,Papua and North Eastern New Guinea; military and civil administration during the Second World War
+hist-pg-occupied-new-guinea,Japanese-occupied parts of mainland New Guinea and Papua,historical-polity,Oceania,,,pg-ws-correct,North Eastern New Guinea; Japanese occupation and military command
+hist-pg-occupied-rabaul,Japanese occupation authorities at Rabaul and New Britain,historical-polity,Oceania,,,pg-ws-correct,Chronology; occupation begins at Rabaul on 23 January 1942
+hist-pg-allied-mainland,Allied military sectors on mainland New Guinea,historical-polity,Oceania,,,pg-ws-correct,North Eastern New Guinea; U.S. military command alongside Australian civil administration
+hist-pg-papua-besena,Papua Besena independence claim,historical-polity,Oceania,,,pg-ws-correct,Chronology; Papua Besena declaration in March 1975
+hist-pg-kiriwina-chiefdoms,Kiriwina and Omarakana customary authority,historical-polity,Oceania,,,pg-mal-ocr,"Chapter II, Division V; highest-ranking Tabalu sub-clan and Omarakana"
+hist-pg-north-mekeo,North Mekeo village and tribal chiefdoms,historical-polity,Oceania,,,pg-anu-chiefdoms,Village and Tribal Chiefdoms; North Mekeo local structure
+pg-motu-koita,Motu Koita Assembly area,subnational-jurisdiction,Oceania,,,pg-motu-law,Sections 4–12; Application and establishment of the assembly
+pg-bougainville,Autonomous Region of Bougainville,subnational-jurisdiction,Oceania,,,pg-bpa-official,Part A; arrangements for an autonomous Bougainville government
+hist-pg-north-solomons-province,Bougainville / North Solomons Province and transitional government,historical-polity,Oceania,,,pg-ws-correct,"Bougainville section; district and provincial government, provincial administration and transition"
+hist-pg-north-solomons-claim,Republic of the North Solomons claim,historical-polity,Oceania,,,pg-ws-correct,Bougainville section; 1975 secession and suspension
+hist-pg-bougainville-interim-government,Republic of Bougainville claim and Bougainville Interim Government,historical-polity,Oceania,,,pg-abg-history,History; conflict and negotiations
+hist-pg-meekamui,Me’ekamui claimant authority in central Bougainville,historical-polity,Oceania,,,pg-ws-correct,Bougainville chronology; 2004 proclamation and conflict
+hist-pg-bougainville-japanese,Japanese-occupied parts of Bougainville and Buka,historical-polity,Oceania,,,pg-ws-correct,Bougainville chronology; Japanese occupation and commanders
+hist-pg-bougainville-allied,Allied sectors on Bougainville including Torokina,historical-polity,Oceania,,,pg-awm-final,"The Final Campaigns, chapters on Bougainville"
+hist-pg-tolai-villages,Tolai village authorities of the Gazelle Peninsula,historical-polity,Oceania,,,pg-tolai-community,Political organization and social control
+pg-central-province,Central Province,subnational-jurisdiction,Oceania,,,pg-pm-2022,Central provincial result and authority of the provincial governor
+pg-national-capital-district,National Capital District,subnational-jurisdiction,Oceania,,,pg-ncd-governor,Office of NCD governor and official district reporting

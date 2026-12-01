@@ -585,3 +585,12 @@
 
 - [ ] Verify early officeholders and changing jurisdictions, including nine customary scopes without dated officeholders in the consulted roster, the Sao at the cutoff, and Native Authority council appointments.
 - [ ] Extend local administrative records and earlier election returns, retrieve the original 1961 plebiscite totals, and confirm the appointment to the restored vice presidency and the effective scope of disputed authorities.
+
+## Papua New Guinea authority history
+
+- [x] Review customary and regional authorities and changing territorial scopes from 1526 onward.
+- [x] Record German, British, Australian, wartime and independent governments, concurrent authorities and electoral results.
+- [x] Verify the shared database, source evidence, coverage register, documented queries and README summary for publication.
+
+- [ ] Trace earlier village and clan authorities in Kiriwina, North Mekeo, Tolai communities, the Highlands and Bougainville. Extend district boundaries and officeholders across colonial, wartime and provincial administrations.
+- [ ] Verify the outcome of the scheduled Bougainville ratification vote, recover full earlier regional and Motu Koita results, and extend the pre-1972 national assembly returns and the incomplete 2007 and 2022 constituency counts.

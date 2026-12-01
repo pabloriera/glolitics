@@ -167,6 +167,8 @@ The [Turkmenistan batch](turkmenistan-history.md) covers local authorities at Me
 
 The [Cameroon batch](cameroon-history.md) covers customary jurisdictions, successive colonial and trusteeship offices, the federal and republican governments, electoral returns, and contested authority and boundary changes.
 
+The [Papua New Guinea batch](papua-new-guinea-history.md) covers customary government, treaty and trusteeship boundaries, wartime civil and military authority, the independent executive, constituency election returns, and Bougainville’s provincial, claimant and autonomous governments.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
