@@ -1211,6 +1211,35 @@ def verify(db):
          "hist-pk-east-bengal-east-pakistan", "substantive"),
     ], "The 1971 transition requires distinct presidential and wartime administration records")
 
+    check(db.execute("""
+        SELECT id, territory_id, authority_basis, start_display, end_display
+        FROM authority_tenure
+        WHERE id IN ('tr-ankara-assembly', 'tr-istanbul-allied-formal',
+                     'tr-ottoman-vizier-ahmed-tevfik-pasa-21-oct-1920')
+        ORDER BY id
+    """).fetchall() == [
+        ("tr-ankara-assembly", "hist-tr-ankara-government", "documented-officeholding", "23 Apr 1920", "29 Oct 1923"),
+        ("tr-istanbul-allied-formal", "hist-tr-istanbul-occupation", "effective-control", "16 Mar 1920", "Oct 1923"),
+        ("tr-ottoman-vizier-ahmed-tevfik-pasa-21-oct-1920", "hist-tr-ottoman-empire",
+         "documented-officeholding", "21 Oct 1920", "4 Nov 1922"),
+    ], "The Assembly, occupying authorities, and last Ottoman cabinet require separate records")
+    check(db.execute("""
+        SELECT territory_id, related_id, relation_type, event_year FROM territory_relation
+        WHERE id IN ('tr-alexandretta-hatay', 'tr-hatay-incorporation')
+        ORDER BY id
+    """).fetchall() == [
+        ("hist-tr-alexandretta-mandate", "hist-tr-hatay-state", "regime-transition", 1938),
+        ("hist-tr-hatay-state", "m49-792", "territorial-accession", 1939),
+    ], "Hatay's creation and incorporation require distinct territorial transitions")
+    check(db.execute("""
+        SELECT p.end_display, e.start_display, e.end_status, a.date_display, a.source_id
+        FROM authority_tenure p JOIN authority_tenure e ON e.territory_id = p.territory_id
+        JOIN authority_attestation a ON a.tenure_id = e.id
+        WHERE p.id = 'tr-republic-prime-minister-binali-yildirim-24-may-2016'
+          AND e.id = 'tr-erdogan-executive-presidency'
+    """).fetchall() == [("9 Jul 2018", "9 Jul 2018", "ongoing", "28 Nov 2026", "tr-incumbent")],
+          "Türkiye's executive transition requires coinciding boundaries and a sourced incumbent")
+
 
 def build(output):
     output.parent.mkdir(parents=True, exist_ok=True)

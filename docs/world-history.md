@@ -133,6 +133,8 @@ The [Mozambique batch](mozambique-history.md) covers inland kingdoms and coastal
 
 The [Pakistan batch](pakistan-history.md) records Sindh dynasties, the Sikh and Durrani governments, princely states, colonial and provincial administrations, the 1971 transition, and national offices and disputed Kashmir jurisdictions.
 
+The [Türkiye batch](turkiye-history.md) documents Ottoman sultans, regents and grand viziers, selected regional and occupation authorities, the concurrent Ottoman and Ankara governments, Hatay, and republican executives through November 2026.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

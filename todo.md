@@ -432,3 +432,12 @@
 
 - [ ] Verify early Sindh, Kalat, frontier and Himalayan successions and how boundaries and local powers changed under imperial and princely authority.
 - [ ] Extend local and provincial governorships, direct-rule intervals and Kashmir’s subnational jurisdictions, and assemble structured election returns and dated affiliations.
+
+## Türkiye authority history
+
+- [x] Review Ottoman, regional, occupation, transitional, and republican authorities from 1526 onward.
+- [x] Record governing tenures, territorial changes, overlapping administrations and supported policy actions.
+- [x] Verify the data, coverage register, and README summary for publication.
+
+- [ ] Extend provincial and local successions, verify interim Ottoman and republican appointments, and document the reach of concurrent and disputed authorities with additional regional sources.
+- [ ] Import structured election returns and dated party and coalition affiliations.
