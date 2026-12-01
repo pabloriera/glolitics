@@ -351,3 +351,12 @@
 - [ ] Verify the Adal, Harar, Jimma, Kaffa and Aussa successions, named customary authorities, local jurisdictions and differences among historical chronologies.
 - [ ] Verify regional authority and exact changes of control in Tigray, Al-Fashaga and the Eritrean frontier.
 - [ ] Import structured election returns and dated affiliations, and verify remaining provincial and local officeholders.
+
+## Bolivia authority history
+
+- [x] Review regional, Indigenous, colonial, and republican authorities from 1526 onward in Bolivian, Spanish-language, and international sources.
+- [x] Record and cite governing tenures, contested authority, territorial changes, and supported policy actions.
+- [x] Verify and publish the data, coverage notes, and README summary.
+
+- [ ] Verify earlier Indigenous successions and exact boundaries of colonial and republican offices. Trace local authority and administrative changes in the former Litoral, Acre and Chaco.
+- [ ] Verify regional and local successions, and obtain complete elections and dated party affiliations for structured import.

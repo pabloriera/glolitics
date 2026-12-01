@@ -115,6 +115,8 @@ The [Colombia batch](colombia-history.md) adds Indigenous and maroon authorities
 
 The [Ethiopia batch](ethiopia-history.md) covers imperial succession, regional and customary authority, overlapping occupation governments, the Eritrean federation, military and transitional authority, and the federal republic. It records where sources support a dated episode of authority and where dates or jurisdictions still need research.
 
+The [Bolivia batch](bolivia-history.md) traces Indigenous jurisdictions, colonial Charcas and its intendancies, independence-era and republican governments, and changes of authority in the Pacific littoral, Acre and the Chaco. It includes contemporary Guaraní self-government and documented accessions and policies.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

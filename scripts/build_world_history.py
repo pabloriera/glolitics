@@ -970,6 +970,37 @@ def verify(db):
         ("hist-et-tigray-region", None, None, "28 Nov 2026"),
     ], "A dated attestation of authority does not supply the tenure endpoints")
 
+    check(db.execute("""
+        SELECT a.authority_basis, a.capacity, a.start_display, a.end_display, e.date_display
+        FROM authority_tenure a
+        LEFT JOIN authority_attestation e ON a.id = e.tenure_id
+        WHERE a.id IN ('bo-lipes-chiri-claim', 'bo-lipes-juan-chiri', 'bo-lipes-pigsa-appointment')
+        ORDER BY a.id
+    """).fetchall() == [
+        ("claim-to-authority", "claimant", None, None, "1649"),
+        ("documented-officeholding", "substantive", "27 May 1641", "1649", None),
+        ("documented-officeholding", "substantive", "1649", None, None),
+    ], "The competing Lípez appointment, prior office and disputed claim must remain distinct")
+    check(db.execute("""
+        SELECT a.territory_id, a.authority_basis, a.start_display, a.end_display
+        FROM authority_tenure a
+        WHERE a.id IN ('bo-federal-war-junta', 'bo-national-severo-fernandez-alonso-19-aug-1896')
+        ORDER BY a.id
+    """).fetchall() == [
+        ("hist-bo-federal-war-la-paz", "effective-control", "12 Dec 1898", "25 Oct 1899"),
+        ("m49-068", "documented-officeholding", "19 Aug 1896", "12 Apr 1899"),
+    ], "The Federal War junta and national presidency must remain independently queryable")
+    check(db.execute("""
+        SELECT a.start_display, a.accession, e.field, e.source_id
+        FROM authority_tenure a JOIN authority_evidence e ON a.id = e.tenure_id
+        WHERE a.id = 'bo-rodrigo-paz-2025' AND
+              (e.field = 'start' OR (e.field = 'accession' AND e.source_id = 'bo-eu-2025-pdf'))
+        ORDER BY e.field
+    """).fetchall() == [
+        ("8 Nov 2025", "direct-election", "accession", "bo-eu-2025-pdf"),
+        ("8 Nov 2025", "direct-election", "start", "bo-paz-bio"),
+    ], "Bolivia's 2025 election and presidential accession need separate provenance")
+
 
 def build(output):
     output.parent.mkdir(parents=True, exist_ok=True)
