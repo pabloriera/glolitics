@@ -468,3 +468,12 @@
 
 - [ ] Verify local customary successions, earlier territorial extent, late colonial district offices, disputed border demarcation and dates of effective control.
 - [ ] Extend 2015–2020 state, county and municipal coverage, vice-presidential succession, election returns, and dated party and coalition affiliations.
+
+## Afghanistan authority history
+
+- [x] Review governing authority from 1526 onward across historical regions and the modern country.
+- [x] Record concurrent authorities, documented transitions and supported policy observations.
+- [x] Verify the database, coverage register and README summary for publication.
+
+- [ ] Verify early governor and clan successions, local rules of accession, historic geographic bounds and the reach of concurrent or contested authority.
+- [ ] Extend provincial and municipal successions, structured election returns, dated party and coalition affiliations, and recognition of authorities by date.

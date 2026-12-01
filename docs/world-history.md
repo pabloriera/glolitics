@@ -141,6 +141,8 @@ The [Zambia batch](zambia-history.md) covers customary authorities, Barotseland 
 
 The [South Sudan batch](south-sudan-history.md) covers Shilluk and Azande customary authority, Egyptian provinces, the Lado Enclave, rival wartime and autonomous administrations, national and state executives, and evidence for authority in disputed borderlands.
 
+The [Afghanistan batch](afghanistan-history.md) traces early regional and dynastic authority, northern khanates, competing nineteenth-century governments, national executives and rival claims, and a dated snapshot of all 34 provinces.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

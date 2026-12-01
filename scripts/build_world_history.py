@@ -1318,6 +1318,24 @@ def verify(db):
     """).fetchall() == [("claim-to-authority", 2026), ("effective-control", 2026)],
           "Ilemi Triangle claims and documented administration must remain separately queryable")
 
+    check(db.execute("""
+        SELECT count(*), count(DISTINCT a.territory_id),
+               count(*) FILTER (WHERE a.start_certainty = 'unknown' AND a.end_status = 'unknown')
+        FROM authority_tenure a
+        JOIN authority_attestation e ON a.id = e.tenure_id
+        WHERE e.source_id = 'af-afghanweb-governors' AND e.attested_year = 2021
+    """).fetchone() == (34, 34, 34),
+          "Afghanistan's 2021 provincial roster is a dated snapshot with unknown term bounds")
+    check(db.execute("""
+        SELECT id, authority_basis, start_display, end_display
+        FROM authority_tenure
+        WHERE id IN ('af-first-emirate-kabul', 'af-rabbani-remaining-government')
+        ORDER BY id
+    """).fetchall() == [
+        ("af-first-emirate-kabul", "effective-control", "27 Sep 1996", "7 Dec 2001"),
+        ("af-rabbani-remaining-government", "documented-officeholding", "27 Sep 1996", "22 Dec 2001"),
+    ], "Afghanistan's overlapping governments after the 1996 fall of Kabul require distinct records")
+
 
 def build(output):
     output.parent.mkdir(parents=True, exist_ok=True)
