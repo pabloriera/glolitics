@@ -12456,3 +12456,923 @@ world-tm-toyguly-tacmyradowic-nurmyradow,Toýguly Täçmyradowiç Nurmyradow,per
 world-tm-yklym-basimmyradowic-hojagulyyew,Yklym Bäşimmyradowiç Hojagulyýew,person,tm-gov-news-22,Presidential appointment decree dated 30 November 2026
 world-tm-parahat-bayramdurdyyewic-isangulyyew,Parahat Baýramdurdyýewiç Işangulyýew,person,tm-gov-news-23,Presidential dismissal decree dated 30 November 2026
 world-tm-serdar-annamyradowic-kakabayew,Serdar Annamyradowiç Kakabaýew,person,tm-gov-news-24,Presidential appointment decree dated 30 November 2026
+world-cm-aghem-mua-mbei,Mua Mbei,person,cm-ws-native,#Aghem; Aghem chiefdom roster; Paramount Chiefs (title Dengkeghem); .... – 1904 Mua Mbei (d. 1904)
+world-cm-aghem-abang-ndum,Abang Ndum,person,cm-ws-native,#Aghem; Aghem chiefdom roster; Paramount Chiefs (title Dengkeghem); 1904 – 1912 Abang Ndum (d. 1912)
+world-cm-aghem-amuh-mmbi,Amuh Mmbi,person,cm-ws-native,#Aghem; Aghem chiefdom roster; Paramount Chiefs (title Dengkeghem); 1912 – 1930 Amuh Mmbi (d. 1930)
+world-cm-aghem-bahmbi-i,Bahmbi I,person,cm-ws-native,#Aghem; Aghem chiefdom roster; Paramount Chiefs (title Dengkeghem); c.1937/43 – 20 Sep 1948 Bahmbi I (d. 1948)
+world-cm-aghem-wallang-mbong,Wallang Mbong,person,cm-ws-native,#Aghem; Aghem chiefdom roster; Paramount Chiefs (title Dengkeghem); 19.. – 22 Apr 1979 Wallang Mbong (d. 1979)
+world-cm-aghem-bahmbi-ii-alexander-kum-bah,Bahmbi II Alexander Kum Bah,person,cm-ws-native,#Aghem; Aghem chiefdom roster; Paramount Chiefs (title Dengkeghem); 1979 – 24 Aug 1991 Bahmbi II Alexander Kum Bah (d. 1991)
+world-cm-aghem-bahmbi-iii-mathias-njuh,Bahmbi III Mathias Njuh,person,cm-ws-native,#Aghem; Aghem chiefdom roster; Paramount Chiefs (title Dengkeghem); 16 Oct 1991 – 5 May 2025 Bahmbi III Mathias Njuh (b. 1946 - d. 2025)
+world-cm-awing-nkefo-o,Nkefo'o,person,cm-ws-native,#Awing; Awing roster; Chiefs (title Fon); .... – 1825 Nkefo'o
+world-cm-awing-alo-ndzafo-o-ii,Alo'ndzafo'o II,person,cm-ws-native,#Awing; Awing roster; Chiefs (title Fon); 1825 – 1858 Alo'ndzafo'o II
+world-cm-awing-akofo-o,Akofo'o,person,cm-ws-native,#Awing; Awing roster; Chiefs (title Fon); 1858 – 1870 Akofo'o
+world-cm-awing-regency-of-awing,Regency of Awing,governing-body,cm-ws-native,#Awing; Awing roster; Chiefs (title Fon); 1870 – 1879 Regency
+world-cm-awing-fozo-o-i,Fozo'o I,person,cm-ws-native,#Awing; Awing roster; Chiefs (title Fon); 1879 – 1911 Fozo'o I
+world-cm-awing-ayafo-o,Ayafo'o,person,cm-ws-native,#Awing; Awing roster; Chiefs (title Fon); 1911 – 1949 Ayafo'o
+world-cm-awing-ngongeh-iii,Ngongeh III,person,cm-ws-native,#Awing; Awing roster; Chiefs (title Fon); 5 Jan 1950 – 4 May 1998 Ngongeh III
+world-cm-awing-fozo-o-ii,Fozo'o II,person,cm-ws-native,#Awing; Awing roster; Chiefs (title Fon); 4 May 1998 –  Fozo'o II
+world-cm-babungo-nkafuan,Nkafuan,person,cm-ws-native,"#Babungo; Babungo (Bamungo, Vengo) roster; Chiefs (title Fon); c.1850 Nkafuan"
+world-cm-babungo-nyifuan,Nyifuan,person,cm-ws-native,"#Babungo; Babungo (Bamungo, Vengo) roster; Chiefs (title Fon); .... – c.1888 Nyifuan"
+world-cm-babungo-saingi-ii,Saingi II,person,cm-ws-native,"#Babungo; Babungo (Bamungo, Vengo) roster; Chiefs (title Fon); c.1888 – 1927 Saingi II (d. 1927)"
+world-cm-babungo-sake-ii,Sake II,person,cm-ws-native,"#Babungo; Babungo (Bamungo, Vengo) roster; Chiefs (title Fon); 1927 – 1955 Sake II (d. 1955)"
+world-cm-babungo-zofua-ii,Zofua II,person,cm-ws-native,"#Babungo; Babungo (Bamungo, Vengo) roster; Chiefs (title Fon); 1955 – 25 Apr 1999 Zofua II (d. 1999)"
+world-cm-babungo-ibrahim-ndofua-zofua-iii,Ibrahim Ndofua Zofua III,person,cm-ws-native,"#Babungo; Babungo (Bamungo, Vengo) roster; Chiefs (title Fon); Apr 1999 –  Ibrahim Ndofua Zofua III (b. 1975)"
+world-cm-bafaws-abel-mukete-i,Abel Mukete I,person,cm-ws-native,#Bafaws; Bafaw paramount chiefdom roster; Paramount Chiefs (title Nfon); .... – 1929 Abel Mukete I
+world-cm-bafaws-abel-mukete-ii,Abel Mukete II,person,cm-ws-native,#Bafaws; Bafaw paramount chiefdom roster; Paramount Chiefs (title Nfon); 1929 – 1968 Abel Mukete II
+world-cm-bafaws-victor-esenminsongo-mukete-iii,Victor Esenminsongo Mukete III,person,cm-ws-native,#Bafaws; Bafaw paramount chiefdom roster; Paramount Chiefs (title Nfon); 1968 – 4 Aug 2020 Victor Esenminsongo Mukete III (b. 1918 - d. 2020)
+world-cm-bafaws-victor-ekoko-iv-mukete,Victor Ekoko IV Mukete,person,cm-ws-native,#Bafaws; Bafaw paramount chiefdom roster; Paramount Chiefs (title Nfon); 4 Aug 2020 –  Victor Ekoko IV Mukete (b. 1967?)
+world-cm-bafut-ngwa-abi-fu-sulem,Ngwa Abi-Fu (Sulem),person,cm-ws-native,#Bafut; Bafut roster; Chiefs (title Fon); 1708 – 1752 Ngwa Abi-Fu (Sulem)
+world-cm-bafut-tumfong-njwabi,Tumfong (Njwabi),person,cm-ws-native,#Bafut; Bafut roster; Chiefs (title Fon); 1752 – 1799 Tumfong (Njwabi)
+world-cm-bafut-achirimbi-i,Achirimbi I,person,cm-ws-native,#Bafut; Bafut roster; Chiefs (title Fon); c.1852 – c.1884 Achirimbi I
+world-cm-bafut-abumbi-i,Abumbi I,person,cm-ws-native,#Bafut; Bafut roster; Chiefs (title Fon); c.1884 – Aug 1932 Abumbi I
+world-cm-bafut-achirimbi-ii,Achirimbi II,person,cm-ws-native,#Bafut; Bafut roster; Chiefs (title Fon); Aug 1932 – Dec 1968 Achirimbi II (d. 1968)
+world-cm-bafut-abumbi-ii,Abumbi II,person,cm-ws-native,#Bafut; Bafut roster; Chiefs (title Fon); Dec 1968 –  Abumbi II (b. 1951)
+world-cm-bakossi-upper-james-elung-ngwese,James Elung Ngwese,person,cm-ws-native,#Bakossi; Northern Bakossi (Upper Bakossi) roster; Paramount Chiefs (title Nfor); .... – 1957 James Elung Ngwese
+world-cm-bakossi-upper-joseph-ntungwe-esong-i,Joseph Ntungwe Esong I,person,cm-ws-native,#Bakossi; Northern Bakossi (Upper Bakossi) roster; Paramount Chiefs (title Nfor); 1957 – Feb 2005 Joseph Ntungwe Esong I (b. 1957 - d. 2005)
+world-cm-bakossi-upper-regency-of-northern-bakossi-upper-bakossi,Regency of Northern Bakossi (Upper Bakossi),governing-body,cm-ws-native,#Bakossi; Northern Bakossi (Upper Bakossi) roster; Paramount Chiefs (title Nfor); 1957 – 1975 Regency
+world-cm-bakossi-upper-james-ntongle-esong-ii,James Ntongle Esong II,person,cm-ws-native,#Bakossi; Northern Bakossi (Upper Bakossi) roster; Paramount Chiefs (title Nfor); Feb 2005 –  James Ntongle Esong II (b. c.1987)
+world-cm-bakossi-lower-nhon-mbwog-epie-ajebe-d-1898,Nhon 'Mbwog Epie Ajebe d. 1898),person,cm-ws-native,#Bakossi; Southern Bakossi (Lower Bakossi) roster; Paramount Chiefs (title Nfor); .... – 1898 Nhon 'Mbwog Epie Ajebe d. 1898)
+world-cm-bakossi-lower-sone-ngole,Sone Ngole,person,cm-ws-native,#Bakossi; Southern Bakossi (Lower Bakossi) roster; Paramount Chiefs (title Nfor); 1898 – c.1905? Sone Ngole -Regent
+world-cm-bakossi-lower-nhon-mbwog-ajebe-senze,Nhon 'Mbwog Ajebe Senze,person,cm-ws-native,#Bakossi; Southern Bakossi (Lower Bakossi) roster; Paramount Chiefs (title Nfor); c.1905 – 1908 Nhon 'Mbwog Ajebe Senze (1st time) (b. c.1887 - d. 1933)
+world-cm-bakossi-lower-nhon-mbwog-fritz-ntoko-i-epie,Nhon 'Mbwog Fritz Ntoko I Epie,person,cm-ws-native,#Bakossi; Southern Bakossi (Lower Bakossi) roster; Paramount Chiefs (title Nfor); 1908 – 1932 Nhon 'Mbwog Fritz Ntoko I Epie (b. 1889 - d. 1954)
+world-cm-bakossi-lower-nhon-mbwog-franz-ajebe-munge,Nhon 'Mbwog Franz Ajebe Munge,person,cm-ws-native,#Bakossi; Southern Bakossi (Lower Bakossi) roster; Paramount Chiefs (title Nfor); 1933 – 1954 Nhon 'Mbwog Franz Ajebe Munge (d. 1954)
+world-cm-bakossi-lower-regency-of-southern-bakossi-lower-bakossi,Regency of Southern Bakossi (Lower Bakossi),governing-body,cm-ws-native,#Bakossi; Southern Bakossi (Lower Bakossi) roster; Paramount Chiefs (title Nfor); 1954 – 1956 Regency
+world-cm-bakossi-lower-nhon-mbwog-richard-mambo-ntoko-ii,Nhon 'Mbwog Richard Mambo Ntoko II,person,cm-ws-native,#Bakossi; Southern Bakossi (Lower Bakossi) roster; Paramount Chiefs (title Nfor); 1956 – 2001 Nhon 'Mbwog Richard Mambo Ntoko II (b. 1935 - d. 2001)
+world-cm-bakossi-lower-nhon-mbwog-alexander-ngone-ntoko,Nhon 'Mbwog Alexander Ngone Ntoko,person,cm-ws-native,#Bakossi; Southern Bakossi (Lower Bakossi) roster; Paramount Chiefs (title Nfor); 14 Jul 2001 –  Nhon 'Mbwog Alexander Ngone Ntoko (b. 1988)
+world-cm-bali-kumbat-doh-gahnyamyi-i,Doh Gahnyamyi I,person,cm-ws-native,#Bali-Kumbat; Bali Kumbat roster; Chiefs (title Fon); c.1760 – .... Doh Gahnyamyi I [1st ruler]
+world-cm-bali-kumbat-doh-gahlabe-i,Doh Gahlabe I,person,cm-ws-native,#Bali-Kumbat; Bali Kumbat roster; Chiefs (title Fon); .... – c.1850 Doh Gahlabe I
+world-cm-bali-kumbat-doh-gahgwanyin-i,Doh Gahgwanyin I,person,cm-ws-native,#Bali-Kumbat; Bali Kumbat roster; Chiefs (title Fon); c.1850 – c.1875 Doh Gahgwanyin I
+world-cm-bali-kumbat-doh-gahnyamyi-ii,Doh Gahnyamyi II,person,cm-ws-native,#Bali-Kumbat; Bali Kumbat roster; Chiefs (title Fon); c.1875 – .... Doh Gahnyamyi II
+world-cm-bali-kumbat-doh-gahnyamyi-iii,Doh Gahnyamyi III,person,cm-ws-native,#Bali-Kumbat; Bali Kumbat roster; Chiefs (title Fon); .... – 1920 Doh Gahnyamyi III
+world-cm-bali-kumbat-doh-gahlabe-ii,Doh Gahlabe II,person,cm-ws-native,#Bali-Kumbat; Bali Kumbat roster; Chiefs (title Fon); 1920 – 1977 Doh Gahlabe II
+world-cm-bali-kumbat-doh-edward-galabe-gah-gwanyin-iii,Doh Edward Galabe Gah Gwanyin III,person,cm-ws-native,#Bali-Kumbat; Bali Kumbat roster; Chiefs (title Fon); 1977 – 1984 Doh Edward Galabe Gah Gwanyin III (b. 19.. - d. 2012)
+world-cm-bali-kumbat-regency-of-bali-kumbat,Regency of Bali Kumbat,governing-body,cm-ws-native,#Bali-Kumbat; Bali Kumbat roster; Chiefs (title Fon); 1984 – 2006 Regency
+world-cm-bali-kumbat-doh-gah-nyamgi-iii,Doh Gah Nyamgi III,person,cm-ws-native,#Bali-Kumbat; Bali Kumbat roster; Chiefs (title Fon); 8 Oct 2006 –  Doh Gah Nyamgi III (b. 1951?)
+world-cm-bali-nyongha-gawolbe,Gawolbe,person,cm-ws-native,#Bali-Nyongha; Bali-Nyonga roster; Chiefs (title Fo'o); c.1790 – .... Gawolbe
+world-cm-bali-nyongha-nyonga,Nyonga,person,cm-ws-native,#Bali-Nyongha; Bali-Nyonga roster; Chiefs (title Fo'o); .... – c.1830 Nyonga (f) (d. c.1830)
+world-cm-bali-nyongha-nyongpasi-fonyonga-i,Nyongpasi Fonyonga I,person,cm-ws-native,#Bali-Nyongha; Bali-Nyonga roster; Chiefs (title Fo'o); 1830 – 1851 Nyongpasi Fonyonga I
+world-cm-bali-nyongha-galega-i,Galega I,person,cm-ws-native,#Bali-Nyongha; Bali-Nyonga roster; Chiefs (title Fo'o); 1851 – 1901 Galega I (d. 1901)
+world-cm-bali-nyongha-tita-gwenjang-fonyonga-ii,Tita Gwenjang Fonyonga II,person,cm-ws-native,#Bali-Nyongha; Bali-Nyonga roster; Chiefs (title Fo'o); 1901 – Aug 1940 Tita Gwenjang Fonyonga II (d. 1940)
+world-cm-bali-nyongha-vincent-samdala-galega-ii,Vincent Samdala Galega II,person,cm-ws-native,#Bali-Nyongha; Bali-Nyonga roster; Chiefs (title Fo'o); 1940 – 18 Sep 1985 Vincent Samdala Galega II (d. 1985)
+world-cm-bali-nyongha-dohsang-galega-ganyonga-iii,Dohsang Galega Ganyonga III,person,cm-ws-native,#Bali-Nyongha; Bali-Nyonga roster; Chiefs (title Fo'o); 6 Oct 1985 – 2006 Dohsang Galega Ganyonga III (d. 2006)
+world-cm-bali-nyongha-gaston-nguemegni,Gaston Nguemegni,person,cm-ws-native,#Bali-Nyongha; Bali-Nyonga roster; Chiefs (title Fo'o); 2006 –  Gaston Nguemegni
+world-cm-balong-mokonge-augen-ebanja-i,Augen Ebanja I,person,cm-ws-native,#Balong-Mokonge; Balong Mokonge roster; Paramount Chiefs (Nfor) of Balong and Chiefs of Mokonge; c.1900 – 1918 Augen Ebanja I (2nd time)
+world-cm-balong-mokonge-samuel-anoke-ebanja-ii,Samuel Anoke Ebanja II,person,cm-ws-native,#Balong-Mokonge; Balong Mokonge roster; Paramount Chiefs (Nfor) of Balong and Chiefs of Mokonge; 1918 – c.1982 Samuel Anoke Ebanja II (d. c.1982)
+world-cm-balong-mokonge-oscar-sona-ebanja-iii,Oscar Sona Ebanja III,person,cm-ws-native,#Balong-Mokonge; Balong Mokonge roster; Paramount Chiefs (Nfor) of Balong and Chiefs of Mokonge; c.1982 – Dec 1991 Oscar Sona Ebanja III (d. 1991)
+world-cm-balong-mokonge-john-mangea-osaigboyo-ebanja-iv,John Mangea Osaigboyo Ebanja IV,person,cm-ws-native,#Balong-Mokonge; Balong Mokonge roster; Paramount Chiefs (Nfor) of Balong and Chiefs of Mokonge; 17 Dec 1991 – 6 Aug 2006 John Mangea Osaigboyo Ebanja IV (b. 1947 - d. 2006)
+world-cm-balong-mokonge-s-o-ebanja-v,S.O. Ebanja V,person,cm-ws-native,#Balong-Mokonge; Balong Mokonge roster; Paramount Chiefs (Nfor) of Balong and Chiefs of Mokonge; Aug 2006 –  S.O. Ebanja V
+world-cm-bambalang-susi-takum-ntaw,Susi Takum-Ntaw,person,cm-ws-native,#Bambalang; Bambalang roster; Chiefs (title Fon); 1968 – 2009 Susi Takum-Ntaw (b. 1933 - d. 2009)
+world-cm-bambalang-kevin-yakum-shomitang-ii,Kevin Yakum Shomitang II,person,cm-ws-native,#Bambalang; Bambalang roster; Chiefs (title Fon); 25 Sep 2009 –  Kevin Yakum Shomitang II (b. 1986)
+world-cm-bambui-foh-angafor-mombo-oh-ii,Foh Angafor Mombo-oh II,person,cm-ws-native,#Bambui; Bambui roster; Chiefs (title Fon); .... – 1912 Foh Angafor Mombo-oh II
+world-cm-bambui-foh-asogefuoh-ii,Foh Asogefuoh II,person,cm-ws-native,#Bambui; Bambui roster; Chiefs (title Fon); 1912 – 1924 Foh Asogefuoh II
+world-cm-bambui-foh-acheyi-fo-ii,Foh Acheyi fo II,person,cm-ws-native,#Bambui; Bambui roster; Chiefs (title Fon); 1924 – 1947 Foh Acheyi fo II
+world-cm-bambui-amungwafor-ii,Amungwafor II,person,cm-ws-native,#Bambui; Bambui roster; Chiefs (title Fon); 1947 – 1995 Amungwafor II
+world-cm-bambui-angafor-mombo-oh-iii,Angafor Mombo-oh III,person,cm-ws-native,#Bambui; Bambui roster; Chiefs (title Fon); 1995 –  Angafor Mombo-oh III
+world-cm-bamenda-nkwe-nfor-chiesiri-ii,Nfor Chiesiri II,person,cm-ws-native,#Bamenda-Nkwe; Bamenda Nkwe roster; Chiefs (title Fon); 19.. – 2004 Nfor Chiesiri II (b. 19.. - d. 2004)
+world-cm-bamenda-nkwe-nfor-forsuh-nfongwa-ii,Nfor Forsuh Nfongwa II,person,cm-ws-native,#Bamenda-Nkwe; Bamenda Nkwe roster; Chiefs (title Fon); 2004 –  Nfor Forsuh Nfongwa II
+world-cm-bamoun-koutou,Koutou,person,cm-ws-native,#Bamoun; Bamoun (Bamum) roster; Chiefs (title Fon); 1672 – 1757 Koutou
+world-cm-bamoun-mbouombouo,Mbouombouo,person,cm-ws-native,#Bamoun; Bamoun (Bamum) roster; Chiefs (title Fon); 1757 – 1814 Mbouombouo
+world-cm-bamoun-ngbetnkom,Ngbetnkom,person,cm-ws-native,#Bamoun; Bamoun (Bamum) roster; Chiefs (title Fon); 1814 – 1817 Ngbetnkom
+world-cm-bamoun-mbeikuo,Mbeikuo,person,cm-ws-native,#Bamoun; Bamoun (Bamum) roster; Chiefs (title Fon); 1817 – 1818 Mbeikuo
+world-cm-bamoun-ngouhouo,Ngouhouo,person,cm-ws-native,#Bamoun; Bamoun (Bamum) roster; Chiefs (title Fon); 1818 – 1863 Ngouhouo
+world-cm-bamoun-ngoungoure,Ngoungoure,person,cm-ws-native,#Bamoun; Bamoun (Bamum) roster; Chiefs (title Fon); 1863 Ngoungoure (f)
+world-cm-bamoun-nsangou,Nsangou,person,cm-ws-native,#Bamoun; Bamoun (Bamum) roster; Chiefs (title Fon); 1863 – 1889 Nsangou (d. 1889)
+world-cm-bamoun-njapudunke,Njapudunke,person,cm-ws-native,#Bamoun; Bamoun (Bamum) roster; Chiefs (title Fon); 1889 – 1895 Njapudunke (f) -Regent (b. 18.. - d. 1913)
+world-cm-bamoun-seidou-njimouluh-njoya,Seidou Njimouluh Njoya,person,cm-ws-native,#Bamoun; Bamoun (Bamum) roster; Sultans (title Nfonrifoum); Jun 1933 – 28 Jul 1992 Seidou Njimouluh Njoya (b. 1902 - d. 1992)
+world-cm-bamoun-ibrahim-mbombo-njoya,Ibrahim Mbombo Njoya,person,cm-ws-native,#Bamoun; Bamoun (Bamum) roster; Sultans (title Nfonrifoum); 10 Aug 1992 – 27 Sep 2021 Ibrahim Mbombo Njoya (b. 1937 - d. 2021)
+world-cm-bamoun-nabil-mbombo-njoya,Nabil Mbombo Njoya,person,cm-ws-native,#Bamoun; Bamoun (Bamum) roster; Sultans (title Nfonrifoum); 10 Oct 2021 –  Nabil Mbombo Njoya (b. 1993)
+world-cm-bamunka-y-e-v-yeunyi-ii,Y.E.V Yeunyi II,person,cm-ws-native,#Bamunka; Bamunka roster; Chiefs (title Fon); .... – 2006 Y.E.V Yeunyi II (b. 19.. - d. 2006)
+world-cm-bamunka-meboh-feuhnyeeh-iv-john-njoya-sama,Meboh Feuhnyeeh IV John Njoya Sama,person,cm-ws-native,#Bamunka; Bamunka roster; Chiefs (title Fon); 24 Jun 2006 –  Meboh Feuhnyeeh IV John Njoya Sama (b. 1949)
+world-cm-banyo-haman-garbo,Haman Garbo,person,cm-ws-native,#Banyo; Banyo roster; Chiefs (title Lamido); c.1830 – 1850 (Ardo) Haman Garbo
+world-cm-banyo-osumanu,Osumanu,person,cm-ws-native,#Banyo; Banyo roster; Chiefs (title Lamido); 1850 – 1870 Osumanu
+world-cm-banyo-oumarou,Oumarou,person,cm-ws-native,#Banyo; Banyo roster; Chiefs (title Lamido); 1870 – 1902 Oumarou
+world-cm-banyo-ibrahim,Ibrahim,person,cm-ws-native,#Banyo; Banyo roster; Chiefs (title Lamido); 1902 – 1903 Ibrahim
+world-cm-banyo-mohamman-garbo,Mohamman Garbo,person,cm-ws-native,#Banyo; Banyo roster; Chiefs (title Lamido); 1903 – 1904 Mohamman Garbo (d. 1904)
+world-cm-banyo-yaya,Yaya,person,cm-ws-native,#Banyo; Banyo roster; Chiefs (title Lamido); 1904 – 1911 Yaya (1st time)
+world-cm-banyo-aboubakar,Aboubakar,person,cm-ws-native,#Banyo; Banyo roster; Chiefs (title Lamido); 1911 – 1917 Aboubakar
+world-cm-banyo-boho-adam-boho-adamou,Boho Adam (Boho Adamou?),person,cm-ws-native,#Banyo; Banyo roster; Chiefs (title Lamido); 1934 – 1942 Boho Adam (Boho Adamou?)
+world-cm-banyo-iyawa-adamou,Iyawa Adamou,person,cm-ws-native,#Banyo; Banyo roster; Chiefs (title Lamido); 1942 – 1966 Iyawa Adamou (b. 1902 - d. 1966)
+world-cm-banyo-soudi-yaya,Soudi Yaya,person,cm-ws-native,#Banyo; Banyo roster; Chiefs (title Lamido); 1966 – Jul 1997 Soudi Yaya (d. 1997)
+world-cm-banyo-haman-garbo-yaya,Haman Garbo Yaya,person,cm-ws-native,#Banyo; Banyo roster; Chiefs (title Lamido); 22 Jul 1997 –  Haman Garbo Yaya
+world-cm-bassa-woury-njoh-lembe-i-kembe,Njoh Lembe I Kembe,person,cm-ws-native,#Bassa-Woury; Bassa du Woury roster; Rulers (title Chef Supérieur); 1919 – 1934 Njoh Lembe I Kembe (d. 1934)
+world-cm-bassa-woury-isaac-moussongo,Isaac Moussongo,person,cm-ws-native,#Bassa-Woury; Bassa du Woury roster; Rulers (title Chef Supérieur); 1934 – 1941 Isaac Moussongo
+world-cm-bassa-woury-henri-moussongo,Henri Moussongo,person,cm-ws-native,#Bassa-Woury; Bassa du Woury roster; Rulers (title Chef Supérieur); 1943 – 1964 Henri Moussongo
+world-cm-bassa-woury-mbody-i-conrad,Mbody I Conrad,person,cm-ws-native,#Bassa-Woury; Bassa du Woury roster; Rulers (title Chef Supérieur); 1967 – May 2003 Mbody I Conrad (b. 1914 - d. 2003)
+world-cm-bassa-woury-mbody-ii-epee-gaston,Mbody II Épée Gaston,person,cm-ws-native,#Bassa-Woury; Bassa du Woury roster; Rulers (title Chef Supérieur); 10 May 2008 –  Mbody II Épée Gaston
+world-cm-batibo-tebo-i,Tebo I,person,cm-ws-native,#Batibo; Batibo roster; Chiefs (title Fon); .... – c.1935 Tebo I
+world-cm-batibo-g-t-tebo-mba-ii,G.T. Tebo Mba II,person,cm-ws-native,#Batibo; Batibo roster; Chiefs (title Fon); c.1935 – 2006 G.T. Tebo Mba II (b. c.1930 - d. 2006)
+world-cm-batibo-rogers-afuh-mba-tebo-ii,Rogers Afuh Mba Tebo II,person,cm-ws-native,#Batibo; Batibo roster; Chiefs (title Fon); Feb 2006 –  Rogers Afuh Mba Tebo II
+world-cm-beba-adieh-yiboh,Adieh Yiboh,person,cm-ws-native,#Beba; Beba roster; Chiefs (title Fon); 18.. – 1898 Adieh Yiboh [1st ruler] (d. 1898)
+world-cm-beba-angobe-i,Angobe I,person,cm-ws-native,#Beba; Beba roster; Chiefs (title Fon); 1898 – 19.. Angobe I
+world-cm-bibemi-aido-sambo,Aido Sambo,person,cm-ws-native,#Bibemi; Bibemi roster; Chiefs (title Lamido); 1770 – .... Aido Sambo
+world-cm-bibemi-muhammadou-njidda,Muhammadou Njidda,person,cm-ws-native,#Bibemi; Bibemi roster; Chiefs (title Lamido); .... – 1945 Muhammadou Njidda (b. 1870 - d. 1945)
+world-cm-bibemi-halidou-sali,Halidou Sali,person,cm-ws-native,#Bibemi; Bibemi roster; Chiefs (title Lamido); 1958 –  Halidou Sali
+world-cm-bonaku-ewale,Ewale,person,cm-ws-native,"#Bonaku; Bonaku (Akwa) roster; Paramount Chiefs (title Akwa 1814-1914; from 1916, Chef Superieur); 1608 – 1630 Ewale"
+world-cm-bonaku-monoba-mulobe,Monoba Mulobe,person,cm-ws-native,"#Bonaku; Bonaku (Akwa) roster; Paramount Chiefs (title Akwa 1814-1914; from 1916, Chef Superieur); 1630 – 1666 Monoba Mulobe"
+world-cm-bonaku-ngiye-or-njie-i,Ngiye (or Njie I),person,cm-ws-native,"#Bonaku; Bonaku (Akwa) roster; Paramount Chiefs (title Akwa 1814-1914; from 1916, Chef Superieur); 1666 – 1708 Ngiye (or Njie I)"
+world-cm-bonaku-mbedi,Mbedi,person,cm-ws-native,"#Bonaku; Bonaku (Akwa) roster; Paramount Chiefs (title Akwa 1814-1914; from 1916, Chef Superieur); 1708 – 17.. Mbedi"
+world-cm-bonaku-kwa,Kwa,person,cm-ws-native,"#Bonaku; Bonaku (Akwa) roster; Paramount Chiefs (title Akwa 1814-1914; from 1916, Chef Superieur); 17.. – 1792 Kwa"
+world-cm-bonaku-nganda,Nganda,person,cm-ws-native,"#Bonaku; Bonaku (Akwa) roster; Paramount Chiefs (title Akwa 1814-1914; from 1916, Chef Superieur); 1792 – c.1814 Nganda"
+world-cm-bonaku-akwa-i-ngando-akwa,Akwa I Ngando Akwa,person,cm-ws-native,"#Bonaku; Bonaku (Akwa) roster; Paramount Chiefs (title Akwa 1814-1914; from 1916, Chef Superieur); 1814 – 1846 Akwa I Ngando Akwa (b. 1777 - d. 1846)"
+world-cm-bonaku-akwa-ii-dikongue-ma-ngando,Akwa II Dikongué ma Ngando,person,cm-ws-native,"#Bonaku; Bonaku (Akwa) roster; Paramount Chiefs (title Akwa 1814-1914; from 1916, Chef Superieur); Jan 1847 – 1852 Akwa II Dikongué ma Ngando (d. 1852)"
+world-cm-bonaku-akwa-iii-mpondo-ma-ngando,Akwa III Mpondo ma Ngando,person,cm-ws-native,"#Bonaku; Bonaku (Akwa) roster; Paramount Chiefs (title Akwa 1814-1914; from 1916, Chef Superieur); 8 Mar 1852 – Aug 1878 Akwa III Mpondo ma Ngando (b. 1836 - d. 1916)"
+world-cm-bonaku-dika-mpondo-akwa,Dika Mpondo Akwa,person,cm-ws-native,"#Bonaku; Bonaku (Akwa) roster; Paramount Chiefs (title Akwa 1814-1914; from 1916, Chef Superieur); Nov 1878 – 1907 Dika Mpondo Akwa (1st time) (b. 1936 - d. 1916)"
+world-cm-bonaku-dibusi-dika-akwa,Dibusi Dika Akwa,person,cm-ws-native,"#Bonaku; Bonaku (Akwa) roster; Paramount Chiefs (title Akwa 1814-1914; from 1916, Chef Superieur); 1907 – 1914 Dibusi Dika Akwa -Regent (1st time)"
+world-cm-bonaku-din-dika-akwa-i,Din Dika Akwa I,person,cm-ws-native,"#Bonaku; Bonaku (Akwa) roster; Paramount Chiefs (title Akwa 1814-1914; from 1916, Chef Superieur); 1919 – 3 May 1921 Din Dika Akwa I (d. 1935)"
+world-cm-bonaku-dika-akwa-ii-ernest-betote,Dika Akwa II Ernest Bétoté,person,cm-ws-native,"#Bonaku; Bonaku (Akwa) roster; Paramount Chiefs (title Akwa 1814-1914; from 1916, Chef Superieur); 1921 – 3 Jul 1924 Dika Akwa II Ernest Bétoté (b. 1892 - d. 1976)"
+world-cm-bonaku-arnold-ebongue-dika-akwa,Arnold Ebongue Dika Akwa,person,cm-ws-native,"#Bonaku; Bonaku (Akwa) roster; Paramount Chiefs (title Akwa 1814-1914; from 1916, Chef Superieur); Aug 1924 – Nov 1927 Arnold Ebongue Dika Akwa -Regent (d. 1927)"
+world-cm-bonaku-hans-ngaka-dika-akwa,Hans Ngaka Dika Akwa,person,cm-ws-native,"#Bonaku; Bonaku (Akwa) roster; Paramount Chiefs (title Akwa 1814-1914; from 1916, Chef Superieur); 1928 – 1931 Hans Ngaka Dika Akwa -Regent"
+world-cm-bonaku-ernest-ntone-ebongue-dika-akwa,Ernest Ntone Ebongue Dika Akwa,person,cm-ws-native,"#Bonaku; Bonaku (Akwa) roster; Paramount Chiefs (title Akwa 1814-1914; from 1916, Chef Superieur); 17 Dec 1976 – 9 Jul 1998 Ernest Ntone Ebongue Dika Akwa (b. 1924 - d. 1998)"
+world-cm-bonaku-regency-of-bonaku-akwa,Regency of Bonaku (Akwa),governing-body,cm-ws-native,"#Bonaku; Bonaku (Akwa) roster; Paramount Chiefs (title Akwa 1814-1914; from 1916, Chef Superieur); Jul 1998 – Apr 1999 Regency"
+world-cm-bonaku-dika-akwa-iii-charles-david-din,Dika Akwa III Charles David Din,person,cm-ws-native,"#Bonaku; Bonaku (Akwa) roster; Paramount Chiefs (title Akwa 1814-1914; from 1916, Chef Superieur); 23 Apr 1999 – 8 Dec 2020 Dika Akwa III Charles David Din (b. 1944 - d. 2020)"
+world-cm-bonaku-ngando-ebongue-akwa-jean-pascal,Ngando Ebongue Akwa Jean Pascal,person,cm-ws-native,"#Bonaku; Bonaku (Akwa) roster; Paramount Chiefs (title Akwa 1814-1914; from 1916, Chef Superieur); Aug 2021 – 15 Mar 2022 Ngando Ebongue Akwa Jean Pascal (b. 1963)"
+world-cm-bonaku-din-dika-akwa-louis,Din Dika Akwa Louis,person,cm-ws-native,"#Bonaku; Bonaku (Akwa) roster; Paramount Chiefs (title Akwa 1814-1914; from 1916, Chef Superieur); 15 Mar 2022 –  Din Dika Akwa Louis (b. 1980)"
+world-cm-bonebela-ebul-ebele,Ebul Ebele,person,cm-ws-native,#Bonebela; Bonebela (Deido) roster; Paramount Chiefs; 1794 – 1804 Ebul Ebele
+world-cm-bonebela-deido-i-eyum-ebele-charley-deido,Deido I Eyum Ebele Charley Deido,person,cm-ws-native,#Bonebela; Bonebela (Deido) roster; Paramount Chiefs; 1804 – 7 Dec 1876 Deido I Eyum Ebele Charley Deido (d. 1876)
+world-cm-bonebela-deido-ii-ekuala-eyum,Deido II Ekuala Eyum,person,cm-ws-native,#Bonebela; Bonebela (Deido) roster; Paramount Chiefs; 1876 – 1878 Deido II Ekuala Eyum
+world-cm-bonebela-deido-iii-epeye-ekuala-jim-deido,Deido III Epeye Ekuala Jim Deido,person,cm-ws-native,#Bonebela; Bonebela (Deido) roster; Paramount Chiefs; 1878 – 1903 Deido III Epeye Ekuala Jim Deido (b. 1832 - d. 1903)
+world-cm-bonebela-deido-iv-ekuala-epyeye,Deido IV Ekuala Epyeye,person,cm-ws-native,#Bonebela; Bonebela (Deido) roster; Paramount Chiefs; 1903 – 1919 Deido IV Ekuala Epyeye
+world-cm-bonebela-maurice-eboa-epeye-deido,Maurice Eboa Epeye Deido,person,cm-ws-native,#Bonebela; Bonebela (Deido) roster; Paramount Chiefs; 1919 – 1927 Maurice Eboa Epeye Deido -Regent (d. 1939)
+world-cm-bonebela-deido-v-eyum-ekuala-deido,Deido V Eyum Ekuala Deido,person,cm-ws-native,#Bonebela; Bonebela (Deido) roster; Paramount Chiefs; 1927 – 1931 Deido V Eyum Ekuala Deido
+world-cm-bonebela-deido-vi-maurice-eboa-epeye-deido,Deido VI Maurice Eboa Epeye Deido,person,cm-ws-native,#Bonebela; Bonebela (Deido) roster; Paramount Chiefs; 1931 – 1939 Deido VI Maurice Eboa Epeye Deido (s.a.)
+world-cm-bonebela-deido-vii-frederic-henri-eitel,Deido VII Fréderic Henri Eïtel,person,cm-ws-native,#Bonebela; Bonebela (Deido) roster; Paramount Chiefs; 1939 – 1977 Deido VII Fréderic Henri Eïtel
+world-cm-bonebela-deido-viii-gaston-claude-emmanuel,Deido VIII Gaston Claude Emmanuel,person,cm-ws-native,#Bonebela; Bonebela (Deido) roster; Paramount Chiefs; 1977 – 25 Sep 2013 Deido VIII Gaston Claude Emmanuel (b. 1941 - d. 2013)
+world-cm-bonebela-deido-ix-frederic-james-ekwalla,Deido IX Fréderic James Ekwalla-,person,cm-ws-native,#Bonebela; Bonebela (Deido) roster; Paramount Chiefs; May 2014 –  Deido IX Fréderic James Ekwalla- (b. c.1977)
+world-cm-bonanjo-bell-i-bebe-belle,Bell I Bébé Belle,person,cm-ws-native,#Bonanjo; Bonanjo (Bell) roster; Paramount Chiefs; 1792 – 1812 Bell I Bébé Belle (b. 1768 - d. 1848)
+world-cm-bonanjo-bell-ii-lobe-bebe,Bell II Lobe Bebe,person,cm-ws-native,#Bonanjo; Bonanjo (Bell) roster; Paramount Chiefs; 1812 – 1858 Bell II Lobe Bebe (b. 1778 - d. 1858)
+world-cm-bonanjo-bell-iii-ndoumb-a-lobe,Bell III Ndoumb'a Lobe,person,cm-ws-native,#Bonanjo; Bonanjo (Bell) roster; Paramount Chiefs; 1858 – 1897 Bell III Ndoumb'a Lobe (b. 1839 - d. 1897)
+world-cm-bonanjo-bell-iv-auguste-manga-ndoumbe,Bell IV Auguste Manga Ndoumbe,person,cm-ws-native,#Bonanjo; Bonanjo (Bell) roster; Paramount Chiefs; 1897 – 1908 Bell IV Auguste Manga Ndoumbe (b. 1851 - d. 1908)
+world-cm-bonanjo-bell-v-rudolf-douala-manga,Bell V Rudolf Douala Manga,person,cm-ws-native,#Bonanjo; Bonanjo (Bell) roster; Paramount Chiefs; 1910 – 8 Aug 1914 Bell V Rudolf Douala Manga (b. 1873 - d. 1914)
+world-cm-bonanjo-bell-vi-richard-lobe-manga,Bell VI Richard Lobe Manga,person,cm-ws-native,#Bonanjo; Bonanjo (Bell) roster; Paramount Chiefs; 1916 – 1926 Bell VI Richard Lobe Manga (b. c.1874 - d. 1926)
+world-cm-bonanjo-richard-dina-magna-bell,Richard Dina Magna Bell,person,cm-ws-native,#Bonanjo; Bonanjo (Bell) roster; Paramount Chiefs; 1926 – 1932 Richard Dina Magna Bell -Regent
+world-cm-bonanjo-bell-vii-theodore-loba-ndoumb-a,Bell VII Theodore Loba Ndoumb'a,person,cm-ws-native,#Bonanjo; Bonanjo (Bell) roster; Paramount Chiefs; 1932 – 1952 Bell VII Theodore Loba Ndoumb'a (b. c.1876 - d. 1952)
+world-cm-bonanjo-bell-viii-alexandre-ndoumb-a,Bell VIII Alexandre Ndoumb'a,person,cm-ws-native,#Bonanjo; Bonanjo (Bell) roster; Paramount Chiefs; 1952 – 1962 Bell VIII Alexandre Ndoumb'a (b. 1897 - d. 1966)
+world-cm-bonanjo-bell-ix-rene-douala-manga,Bell IX René Douala Manga,person,cm-ws-native,#Bonanjo; Bonanjo (Bell) roster; Paramount Chiefs; 1966 – 6 Nov 2012 Bell IX René Douala Manga (b. 1927 - d. 2012)
+world-cm-bonanjo-bell-x-jean-yves-dieudonne-gaston,Bell X Jean-Yves Dieudonné Gaston,person,cm-ws-native,#Bonanjo; Bonanjo (Bell) roster; Paramount Chiefs; 16 Dec 2012 –  Bell X Jean-Yves Dieudonné Gaston (b. 1956)
+world-cm-buea-njie,Njie,person,cm-ws-native,#Buea; Buea (Gbea) customary authority roster; Paramount Chiefs; .... – 1750 Njie
+world-cm-buea-eye-njie,Eye Njie,person,cm-ws-native,#Buea; Buea (Gbea) customary authority roster; Paramount Chiefs; 1750 – 1770 Eye Njie
+world-cm-buea-vefonge,Vefonge,person,cm-ws-native,#Buea; Buea (Gbea) customary authority roster; Paramount Chiefs; 1770 – .... Vefonge
+world-cm-buea-kuva-a-likenye,Kuva a Likenye,person,cm-ws-native,#Buea; Buea (Gbea) customary authority roster; Paramount Chiefs; .... – 1894 Kuva a Likenye (d. 1895)
+world-cm-buea-regency-of-buea-gbea-customary-authority,Regency of Buea (Gbea) customary authority,governing-body,cm-ws-native,#Buea; Buea (Gbea) customary authority roster; Paramount Chiefs; 1894 – 1899 Regency
+world-cm-buea-endeli-a-likenye-endeley-i,Endeli a Likenye (Endeley I),person,cm-ws-native,#Buea; Buea (Gbea) customary authority roster; Paramount Chiefs; 1899 – 1913 Endeli a Likenye (Endeley I) (d. 1913)
+world-cm-buea-mathias-lifafe-endeley-ii,Mathias Lifafe Endeley II,person,cm-ws-native,#Buea; Buea (Gbea) customary authority roster; Paramount Chiefs; 1913 – 1925 Mathias Lifafe Endeley II (d. 1925)
+world-cm-buea-gervasius-mbele-endeley-iii,Gervasius Mbele Endeley III,person,cm-ws-native,#Buea; Buea (Gbea) customary authority roster; Paramount Chiefs; 1925 – 15 Oct 1982 Gervasius Mbele Endeley III (b. 1897 - d. 1982)
+world-cm-buea-samuel-moka-lifafe-endeley-iv,Samuel Moka Lifafe Endeley IV,person,cm-ws-native,#Buea; Buea (Gbea) customary authority roster; Paramount Chiefs; 1990 – 7 Jul 2015 Samuel Moka Lifafe Endeley IV (b. 1923 - d. 2015)
+world-cm-buea-robert-esuka-mbella-lifafa,Robert Esuka Mbella Lifafa,person,cm-ws-native,#Buea; Buea (Gbea) customary authority roster; Paramount Chiefs; 17 Mar 2022 –  Robert Esuka Mbella Lifafa (b. 1975)
+world-cm-chomba-fru-asanji-i-ngongbahn,Fru Asanji I Ngongbahn,person,cm-ws-native,#Chomba; Chomba roster; Chiefs (title Fon); 1876 – 1962 Fru Asanji I Ngongbahn
+world-cm-chomba-martin-buzie-asanji-fobuzie-ii,Martin Buzie Asanji Fobuzie II,person,cm-ws-native,#Chomba; Chomba roster; Chiefs (title Fon); 1963 – 2 Oct 2021 Martin Buzie Asanji Fobuzie II (b. 1948 - d. 2021)
+world-cm-chomba-asanji-ii-percy-zuah-nikwi-fobuzie,Asanji II Percy Zuah Nikwi Fobuzie,person,cm-ws-native,#Chomba; Chomba roster; Chiefs (title Fon); 18 Dec 2021 –  Asanji II Percy Zuah Nikwi Fobuzie (b. 2002)
+world-cm-esu-mih-tang,Mih Tang,person,cm-ws-native,#Esu; Esu roster; Chiefs (title Batum); 18.. – 1888 Mih Tang
+world-cm-esu-kangha-chuo-djam,Kangha Chuo Djam,person,cm-ws-native,#Esu; Esu roster; Chiefs (title Batum); 1888 – 1904 Kangha Chuo Djam
+world-cm-esu-kum-a-chuo-i,Kum a-Chuo I,person,cm-ws-native,#Esu; Esu roster; Chiefs (title Batum); 1904 – 1927 Kum a-Chuo I
+world-cm-esu-buh-chuo-nwa,Buh Chuo Nwa,person,cm-ws-native,#Esu; Esu roster; Chiefs (title Batum); 1927 Buh Chuo Nwa -Regent (d. 1950)
+world-cm-esu-beh-sih-bhui,Beh Sih Bhui,person,cm-ws-native,#Esu; Esu roster; Chiefs (title Batum); 1927 Beh Sih Bhui
+world-cm-esu-buh-i-chuo-nwa,Buh I Chuo Nwa,person,cm-ws-native,#Esu; Esu roster; Chiefs (title Batum); 1927 – 1950 Buh I Chuo Nwa (s.a.)
+world-cm-esu-fuh-chuo,Fuh Chuo,person,cm-ws-native,#Esu; Esu roster; Chiefs (title Batum); 1950 – 23 Dec 1953 Fuh Chuo (b. c.1922 - d. 1954)
+world-cm-esu-regency-of-esu,Regency of Esu,governing-body,cm-ws-native,#Esu; Esu roster; Chiefs (title Batum); 23 Dec 1953 – 20 Jun 1954 Regency
+world-cm-esu-buh-ii-joseph,Buh II Joseph,person,cm-ws-native,#Esu; Esu roster; Chiefs (title Batum); 20 Jun 1954 – 20 Sep 2001 Buh II Joseph (b. 1916 - d. 2001)
+world-cm-esu-kum-a-chuo-ii-albert-chi-kawzuh,Kum à Chuo II Albert Chi Kawzuh,person,cm-ws-native,#Esu; Esu roster; Chiefs (title Batum); 2007 – 9 Mar 2022 Kum à Chuo II Albert Chi Kawzuh (b. 1960 - d. 2022)
+world-cm-eyumdjock-ossing-solomon-ashu-arrey,Solomon Ashu Arrey,person,cm-ws-native,#Eyumdjock-Ossing; Eyumdjock and Ossing roster; Paramount Chiefs (title Nfor); 1970 – May 2005 Solomon Ashu Arrey (b. 1905 - d. 2005)
+world-cm-eyumdjock-ossing-regency-of-eyumdjock-and-ossing,Regency of Eyumdjock and Ossing,governing-body,cm-ws-native,#Eyumdjock-Ossing; Eyumdjock and Ossing roster; Paramount Chiefs (title Nfor); May 2005 – 25 Feb 2006 Regency
+world-cm-eyumdjock-ossing-james-tabe-tataw,James Tabe Tataw,person,cm-ws-native,#Eyumdjock-Ossing; Eyumdjock and Ossing roster; Paramount Chiefs (title Nfor); 25 Feb 2006 – 24 Jul 2019 James Tabe Tataw (b. 1933 - d. 2019)
+world-cm-eyumdjock-ossing-ako-edward-oben,Ako Edward Oben,person,cm-ws-native,#Eyumdjock-Ossing; Eyumdjock and Ossing roster; Paramount Chiefs (title Nfor); 10 Dec 2022 –  Ako Edward Oben (b. 1951)
+world-cm-fonfuka-mbangako,Mbangako,person,cm-ws-native,#Fonfuka; Fonfuka (Bum) roster; Chiefs (title Fon); c.1795 – c.1854 Mbangako (d. c.1854)
+world-cm-fonfuka-yundi,Yundi,person,cm-ws-native,#Fonfuka; Fonfuka (Bum) roster; Chiefs (title Fon); c.1854 – c.1856 Yundi
+world-cm-fonfuka-wasa,Wasa,person,cm-ws-native,#Fonfuka; Fonfuka (Bum) roster; Chiefs (title Fon); c.1856 – c.1860 Wasa
+world-cm-fonfuka-njang-a-yiwa,Njang-a-Yiwa,person,cm-ws-native,#Fonfuka; Fonfuka (Bum) roster; Chiefs (title Fon); c.1860 – c.1864 Njang-a-Yiwa (f) -Regent
+world-cm-fonfuka-madam-nanambang,Madam Nanambang,person,cm-ws-native,#Fonfuka; Fonfuka (Bum) roster; Chiefs (title Fon); c.1864 Madam Nanambang (f) -Regent
+world-cm-fonfuka-tam,Tam,person,cm-ws-native,#Fonfuka; Fonfuka (Bum) roster; Chiefs (title Fon); c.1864 – 1905 Tam (d. 1908)
+world-cm-fonfuka-tum-kwagga,Tum Kwagga,person,cm-ws-native,#Fonfuka; Fonfuka (Bum) roster; Chiefs (title Fon); 1905 – 12 Jan 1954 Tum Kwagga (d. 1954)
+world-cm-fonfuka-chief-nenembang,Chief Nenembang,person,cm-ws-native,#Fonfuka; Fonfuka (Bum) roster; Chiefs (title Fon); 12 Jan 1954 – 12 Feb 1954 Chief Nenembang -Regent
+world-cm-fonfuka-john-yai-i,John Yai I,person,cm-ws-native,#Fonfuka; Fonfuka (Bum) roster; Chiefs (title Fon); 12 Feb 1954 – May 1977 John Yai I (b. 1918 - d. 1977)
+world-cm-fonfuka-peter-kwamga-yai-ii,Peter Kwamga Yai II,person,cm-ws-native,#Fonfuka; Fonfuka (Bum) roster; Chiefs (title Fon); 1977 –  Peter Kwamga Yai II (b. 1963)
+world-cm-garoua-ardo-tayrou,Ardo Tayrou,person,cm-ws-native,#Garoua; Garoua roster; Chiefs (title Lamido); 1810 – 1835 Ardo Tayrou
+world-cm-garoua-modibo-haman-njoundi,Modibo Haman Njoundi,person,cm-ws-native,#Garoua; Garoua roster; Chiefs (title Lamido); 1835 – 1851 Modibo Haman Njoundi
+world-cm-garoua-ardo-bakari-mayha,Ardo Bakari Mayha,person,cm-ws-native,#Garoua; Garoua roster; Chiefs (title Lamido); 1851 – 1863 Ardo Bakari Mayha
+world-cm-garoua-ardibo-oussoumanou,Ardibo Oussoumanou,person,cm-ws-native,#Garoua; Garoua roster; Chiefs (title Lamido); 1863 – 1864 Ardibo Oussoumanou
+world-cm-garoua-ardo-hambaba,Ardo Hambaba,person,cm-ws-native,#Garoua; Garoua roster; Chiefs (title Lamido); 1864 – 1866 Ardo Hambaba
+world-cm-garoua-malloum-issa,Malloum Issa,person,cm-ws-native,#Garoua; Garoua roster; Chiefs (title Lamido); 1866 – 1894 Malloum Issa
+world-cm-garoua-ardo-abba,Ardo Abba,person,cm-ws-native,#Garoua; Garoua roster; Chiefs (title Lamido); 1894 – 1897 Ardo Abba
+world-cm-garoua-mal-dayfourou,Mal Dayfourou,person,cm-ws-native,#Garoua; Garoua roster; Chiefs (title Lamido); 1897 – 1901 Mal Dayfourou
+world-cm-garoua-bouba-dewa,Bouba Dewa,person,cm-ws-native,#Garoua; Garoua roster; Chiefs (title Lamido); 1901 – 1921 Bouba Dewa
+world-cm-garoua-hayatou,Hayatou,person,cm-ws-native,#Garoua; Garoua roster; Chiefs (title Lamido); 1921 – 1955 Hayatou
+world-cm-garoua-alhadji-abdoulaye,Alhadji Abdoulaye,person,cm-ws-native,#Garoua; Garoua roster; Chiefs (title Lamido); 1955 – 1966 Alhadji Abdoulaye
+world-cm-garoua-abdourahman-bobboy,Abdourahman Bobboy,person,cm-ws-native,#Garoua; Garoua roster; Chiefs (title Lamido); 1966 – 1971 Abdourahman Bobboy
+world-cm-garoua-ibrahim-abbo,Ibrahim Abbo,person,cm-ws-native,#Garoua; Garoua roster; Chiefs (title Lamido); 1971 – 2000 Ibrahim Abbo
+world-cm-garoua-alim-hayatou,Alim Hayatou,person,cm-ws-native,#Garoua; Garoua roster; Chiefs (title Lamido); 2000 – 5 Apr 2021 Alim Hayatou (b. 1946 - d. 2021)
+world-cm-garoua-ibrahim-el-rachidine,Ibrahim El Rachidine,person,cm-ws-native,#Garoua; Garoua roster; Chiefs (title Lamido); 10 May 2021 –  Ibrahim El Rachidine (b. 1983?)
+world-cm-kedjom-yufanyuh,Yufanyuh,person,cm-ws-native,#Kedjom; Kedjom roster; Chiefs (title Fon); .... – c.1860 Yufanyuh (d. c.1860)
+world-cm-kedjom-keku-awunti,Awunti,person,cm-ws-native,#Kedjom-Keku; Kedjom Keku roster; Chiefs (title Fon); c.1860 – 18.. Awunti
+world-cm-kedjom-keku-vutsibueng,Vutsibueng,person,cm-ws-native,#Kedjom-Keku; Kedjom Keku roster; Chiefs (title Fon); 18.. – c.1896 Vutsibueng (d. 1896)
+world-cm-kedjom-keku-vugah-i,Vugah I,person,cm-ws-native,#Kedjom-Keku; Kedjom Keku roster; Chiefs (title Fon); c.1896 – 1936 Vugah I (d. 1936)
+world-cm-kedjom-keku-vubansi-i,Vubansi I,person,cm-ws-native,#Kedjom-Keku; Kedjom Keku roster; Chiefs (title Fon); 1936 – 1981 Vubansi I (b. 1891 - d. 1981)
+world-cm-kedjom-keku-simon-vugah-ii,Simon Vugah II,person,cm-ws-native,#Kedjom-Keku; Kedjom Keku roster; Chiefs (title Fon); 1981 – 5 June 2004 Simon Vugah II (b. 1949 - d. 2005)
+world-cm-kedjom-keku-benjamin-vubansi-ii,Benjamin Vubansi II,person,cm-ws-native,#Kedjom-Keku; Kedjom Keku roster; Chiefs (title Fon); 2004 –  Benjamin Vubansi II (b. 1963)
+world-cm-kedjom-ketinguh-aseh-i,Aseh I,person,cm-ws-native,#Kedjom-Ketinguh; Kedjom Ketinguh roster; Chiefs (title Fon); c.1860 – .... Aseh I
+world-cm-fingye-andrew-fongwem,Andrew Fongwem,person,cm-ws-native,#Fingye; Fingye roster; Chiefs (title Fon); 1973 – 2006 Andrew Fongwem
+world-cm-fingye-y-a-ngwefune,Y.A. Ngwefune,person,cm-ws-native,#Fingye; Fingye roster; Chiefs (title Fon); 2006 –  Y.A. Ngwefune
+world-cm-kom-njinabo-jinabo-i,Njinabo (Jinabo I),person,cm-ws-native,#Kom; Kom roster; Chiefs (title Fon [Foyn]); c.1755 – 1785 Njinabo (Jinabo I)
+world-cm-kom-kumanbong,Kumanbong,person,cm-ws-native,#Kom; Kom roster; Chiefs (title Fon [Foyn]); 1785 – 1805 Kumanbong
+world-cm-kom-ekwu-usurper,Ekwu (usurper),person,cm-ws-native,#Kom; Kom roster; Chiefs (title Fon [Foyn]); 1785 (6 months) Ekwu (usurper)
+world-cm-kom-nkuo,Nkuo,person,cm-ws-native,#Kom; Kom roster; Chiefs (title Fon [Foyn]); 1805 – 1825 Nkuo
+world-cm-kom-nkwain,Nkwain,person,cm-ws-native,#Kom; Kom roster; Chiefs (title Fon [Foyn]); 1825 – 1840 Nkwain
+world-cm-kom-tufoyn,Tufoyn,person,cm-ws-native,#Kom; Kom roster; Chiefs (title Fon [Foyn]); 1840 – 1855 Tufoyn
+world-cm-kom-kemeng,Kemeng,person,cm-ws-native,#Kom; Kom roster; Chiefs (title Fon [Foyn]); 1855 – 1865 Kemeng
+world-cm-kom-yuh-i,Yuh I,person,cm-ws-native,#Kom; Kom roster; Chiefs (title Fon [Foyn]); 1865 – 1912 Yuh I (b. c.1853 - d. 1912)
+world-cm-kom-ngam,Ngam,person,cm-ws-native,#Kom; Kom roster; Chiefs (title Fon [Foyn]); 1912 – Jun 1926 Ngam (d. 1926)
+world-cm-kom-ndi,Ndi,person,cm-ws-native,#Kom; Kom roster; Chiefs (title Fon [Foyn]); 1926 – 1954 Ndi
+world-cm-kom-lo-o,Lo'o,person,cm-ws-native,#Kom; Kom roster; Chiefs (title Fon [Foyn]); 1954 – 1966 Lo'o
+world-cm-kom-nsom-ngwe,Nsom Ngwe,person,cm-ws-native,#Kom; Kom roster; Chiefs (title Fon [Foyn]); 1966 – 15 Dec 1974 Nsom Ngwe (d. 1974)
+world-cm-kom-michael-mbain-jinabo-ii,Michael Mbain Jinabo II,person,cm-ws-native,#Kom; Kom roster; Chiefs (title Fon [Foyn]); 1974 – 1989 Michael Mbain Jinabo II (d. 1989)
+world-cm-kom-james-yibain,James Yibain,person,cm-ws-native,#Kom; Kom roster; Chiefs (title Fon [Foyn]); 1989 – 1994 James Yibain (d. 1994)
+world-cm-kom-vincent-yuh-ii,Vincent Yuh II,person,cm-ws-native,#Kom; Kom roster; Chiefs (title Fon [Foyn]); 17 Sep 1994 – 22 Nov 2017 Vincent Yuh II (b. 1920? - d. 2017)
+world-cm-kom-clement-ndzi-ii,Clement Ndzi II,person,cm-ws-native,#Kom; Kom roster; Chiefs (title Fon [Foyn]); 27 Nov 2017 – 19 Jul 2026 Clement Ndzi II (b. 1959? - d. 2026)
+world-cm-kom-joseph-kini,Joseph Kini,person,cm-ws-native,#Kom; Kom roster; Chiefs (title Fon [Foyn]); 22 Jul 2026 –  Joseph Kini (b. 1973)
+world-cm-kontsha-adamdou,Adamdou,person,cm-ws-native,#Kontsha; Kontsha roster; Chiefs (title Lamido); 1902 – 1905 Adamdou (1st time)
+world-cm-kontsha-dja-imou,Dja'imou,person,cm-ws-native,#Kontsha; Kontsha roster; Chiefs (title Lamido); 1905 – 1907 Dja'imou
+world-cm-kontsha-adamou,Adamou,person,cm-ws-native,#Kontsha; Kontsha roster; Chiefs (title Lamido); 1907 – 1910 Adamou (2nd time)
+world-cm-kontsha-omarou,Omarou,person,cm-ws-native,#Kontsha; Kontsha roster; Chiefs (title Lamido); 1910 – 1914 Omarou
+world-cm-kontsha-oussoumandu,Oussoumandu,person,cm-ws-native,#Kontsha; Kontsha roster; Chiefs (title Lamido); 1914 – 1916 Oussoumandu
+world-cm-kungi-ali-budi-i,Ali Budi I,person,cm-ws-native,#Kungi; Kungi roster; Chiefs (title Fon); .... – 1993 Ali Budi I
+world-cm-kungi-james-shekfu,James Shekfu,person,cm-ws-native,#Kungi; Kungi roster; Chiefs (title Fon); 1993 – 1995 James Shekfu -Regent (d. 1995)
+world-cm-kungi-musa-ali-budi-ii,Musa Ali Budi II,person,cm-ws-native,#Kungi; Kungi roster; Chiefs (title Fon); 1995 – 13 Jan 2006 Musa Ali Budi II (b. 1931 - d. 2006)
+world-cm-kungi-njo-budi-iii-musa-yaya-budi,Njo Budi III (Musa Yaya Budi),person,cm-ws-native,#Kungi; Kungi roster; Chiefs (title Fon); 13 Jan 2006 –  Njo Budi III (Musa Yaya Budi)
+world-cm-lebang-fontem-azonkuh-atshemabo,Fontem Azonkuh (= Atshemabo),person,cm-ws-native,#Lebang; Lebang roster; Chiefs (title Fon); 18.. – 1885 Fontem Azonkuh (= Atshemabo) (d. 1889)
+world-cm-lebang-fontem-asonganyi,Fontem Asonganyi,person,cm-ws-native,#Lebang; Lebang roster; Chiefs (title Fon); 1885 – 1911 Fontem Asonganyi (1st time) (b. c.1868 - d.1951)
+world-cm-lebang-meka,Meka,person,cm-ws-native,#Lebang; Lebang roster; Chiefs (title Fon); 1885 – c.1891 Meka (f) -Regent (b. c.1865 - d. 19..)
+world-cm-lebang-fontem-ajongake,Fontem Ajongake,person,cm-ws-native,#Lebang; Lebang roster; Chiefs (title Fon); 1911 – 1914 Fontem Ajongake (d. 1931)
+world-cm-lebang-fontem-defang,Fontem Defang,person,cm-ws-native,#Lebang; Lebang roster; Chiefs (title Fon); 1951 – 1982 Fontem Defang (d. 1982)
+world-cm-lebang-fontem-njifua,Fontem Njifua,person,cm-ws-native,#Lebang; Lebang roster; Chiefs (title Fon); 22 Dec 1982 –  Fontem Njifua (b. 1963)
+world-cm-lewoh-fotabang-achankeng,Fotabang Achankeng,person,cm-ws-native,#Lewoh; Lewoh roster; Chiefs (title Atemangwat); 18.. – 1900 Fotabang Achankeng (d. 1900)
+world-cm-lewoh-fotabong-agendia,Fotabong Agendia,person,cm-ws-native,#Lewoh; Lewoh roster; Chiefs (title Atemangwat); 1900 – 1975 Fotabong Agendia (b. 1900 - d. 1975)
+world-cm-lewoh-regency-of-lewoh,Regency of Lewoh,governing-body,cm-ws-native,#Lewoh; Lewoh roster; Chiefs (title Atemangwat); 1900 – 1921 Regency
+world-cm-lewoh-fotabong-achenjang-ii,Fotabong Achenjang II,person,cm-ws-native,#Lewoh; Lewoh roster; Chiefs (title Atemangwat); 11 Nov 1975 – Jul 2005 Fotabong Achenjang II (d. 2005)
+world-cm-lewoh-fotabong-lekelefac-i,Fotabong Lekelefac I,person,cm-ws-native,#Lewoh; Lewoh roster; Chiefs (title Atemangwat); Aug 2005 –  Fotabong Lekelefac I (b. 1984)
+world-cm-victoria-john-nambeke-manga-williams,John Nambeke Manga Williams,person,cm-ws-native,#Victoria; Limbe (Victoria) customary authority roster; Paramount Chiefs; 1908 – 1958 John Nambeke Manga Williams (b. 1879 - d. 1958)
+world-cm-victoria-ferguson-billa-manga-williams,Ferguson Billa Manga Williams,person,cm-ws-native,#Victoria; Limbe (Victoria) customary authority roster; Paramount Chiefs; 1959 – 9 Jul 2005 Ferguson Billa Manga Williams (b. 1919 - d. 2005)
+world-cm-victoria-john-elufa-manga-williams,John Elufa Manga Williams,person,cm-ws-native,#Victoria; Limbe (Victoria) customary authority roster; Paramount Chiefs; 11 Jun 2022 –  John Elufa Manga Williams
+world-cm-longone-birni-brua-miara,Brua Miara,person,cm-ws-native,"#Longone-Birni; Logone Birni (Longone Birni) roster; Rulers (title from 1805, Sultan); c.1700 – 17.. Brua Miara"
+world-cm-longone-birni-ma-salih-iv,Ma Salih IV,person,cm-ws-native,"#Longone-Birni; Logone Birni (Longone Birni) roster; Rulers (title from 1805, Sultan); .... – c.1820 Ma Salih IV (d. c.1820)"
+world-cm-longone-birni-ma-salih-v,Ma Salih V,person,cm-ws-native,"#Longone-Birni; Logone Birni (Longone Birni) roster; Rulers (title from 1805, Sultan); .... – c.1850 Ma Salih V"
+world-cm-longone-birni-yusuf,Yusuf,person,cm-ws-native,"#Longone-Birni; Logone Birni (Longone Birni) roster; Rulers (title from 1805, Sultan); .... – c.1850 Yusuf (d. c. 1850)"
+world-cm-longone-birni-ma-arouf,Ma'arouf,person,cm-ws-native,"#Longone-Birni; Logone Birni (Longone Birni) roster; Rulers (title from 1805, Sultan); c.1869 – 18.. Ma'arouf"
+world-cm-longone-birni-mohammedou-iv,Mohammedou IV,person,cm-ws-native,"#Longone-Birni; Logone Birni (Longone Birni) roster; Rulers (title from 1805, Sultan); 1900 – 28 Aug 1914 Mohammedou IV"
+world-cm-longone-birni-mohammedou-bahar-marouf-i,Mohammedou Bahar Marouf I,person,cm-ws-native,"#Longone-Birni; Logone Birni (Longone Birni) roster; Rulers (title from 1805, Sultan); 1914 – .... Mohammedou Bahar Marouf I"
+world-cm-mambila-njambe-eboue,Njambe Eboue,person,cm-ws-native,"#Mambila; Mambila roster; Rulers (title king to c.1900, then Paramount chief); 22 Jul 1884 – 18 Jan 1890 Njambe Eboue"
+world-cm-mambila-eboue-etongo,Eboue Etongo,person,cm-ws-native,"#Mambila; Mambila roster; Rulers (title king to c.1900, then Paramount chief); 18 Jan 1890 – 1933 Eboue Etongo"
+world-cm-mambila-henri-dikanda,Henri Dikanda,person,cm-ws-native,"#Mambila; Mambila roster; Rulers (title king to c.1900, then Paramount chief); 1933 – 1967 Henri Dikanda (d. 1967)"
+world-cm-mambila-regency-of-mambila,Regency of Mambila,governing-body,cm-ws-native,"#Mambila; Mambila roster; Rulers (title king to c.1900, then Paramount chief); 1967 – 1969 Regency"
+world-cm-mambila-jacques-bonny-matanda-i,Jacques Bonny Matanda I,person,cm-ws-native,"#Mambila; Mambila roster; Rulers (title king to c.1900, then Paramount chief); 1969 – 1981 Jacques Bonny Matanda I (d. 1981)"
+world-cm-mambila-alexandre-bonny-matanda-ii,Alexandre Bonny Matanda II,person,cm-ws-native,"#Mambila; Mambila roster; Rulers (title king to c.1900, then Paramount chief); 1988 – 1993 Alexandre Bonny Matanda II"
+world-cm-mambila-raymond-nanda,Raymond Nanda,person,cm-ws-native,"#Mambila; Mambila roster; Rulers (title king to c.1900, then Paramount chief); 1 Jul 1993 –  Raymond Nanda"
+world-cm-mandara-naldawa-nazariza,Naldawa Nazariza,person,cm-ws-native,#Mandara; Mandara (Wandala) roster; Rulers; .... – c.1715 Naldawa Nazariza
+world-cm-mandara-mai-bukar-aaji,Mai Bukar Aaji,person,cm-ws-native,#Mandara; Mandara (Wandala) roster; Sultans; c.1715 – c.1737 Mai Bukar Aaji
+world-cm-mandara-mahmadi-makirza,Mahmadi Makirza,person,cm-ws-native,#Mandara; Mandara (Wandala) roster; Sultans; c.1737 – 1757 Mahmadi Makirza
+world-cm-mandara-t-kse-bidi,T'Kse Bidi,person,cm-ws-native,#Mandara; Mandara (Wandala) roster; Sultans; 1757 – 1773 T'Kse Bidi
+world-cm-mandara-bukar-d-gjiama,Bukar D'Gjiama,person,cm-ws-native,#Mandara; Mandara (Wandala) roster; Sultans; 1773 – 1828 Bukar D'Gjiama
+world-cm-mandara-hiassae,Hiassae,person,cm-ws-native,#Mandara; Mandara (Wandala) roster; Sultans; 1828 – 1842 Hiassae
+world-cm-mandara-bukar-narbanha,Bukar Narbanha,person,cm-ws-native,#Mandara; Mandara (Wandala) roster; Sultans; 1842 – 1894 Bukar Narbanha
+world-cm-mandara-umar-adjara,Umar Adjara,person,cm-ws-native,#Mandara; Mandara (Wandala) roster; Sultans; 1894 – 1911 Umar Adjara (1st time)
+world-cm-mandara-bukar-a-fadi,Bukar-a-Fadi,person,cm-ws-native,#Mandara; Mandara (Wandala) roster; Sultans; 1911 – 1915 Bukar-a-Fadi
+world-cm-mandara-amada,Amada,person,cm-ws-native,#Mandara; Mandara (Wandala) roster; Sultans; 1922 – May 1924 Amada
+world-cm-mandara-kola-adama,Kola Adama,person,cm-ws-native,#Mandara; Mandara (Wandala) roster; Sultans; May 1924 – Mar 1926 Kola Adama
+world-cm-mandara-bukar-afade,Bukar Afade,person,cm-ws-native,#Mandara; Mandara (Wandala) roster; Sultans; Mar 1926 – 18 Mar 1942 Bukar Afade
+world-cm-mandara-hamidu-umar,Hamidu Umar,person,cm-ws-native,#Mandara; Mandara (Wandala) roster; Sultans; 18 Mar 1942 – 1969 Hamidu Umar
+world-cm-mandara-may-bichair-umar,May Bichair Umar,person,cm-ws-native,#Mandara; Mandara (Wandala) roster; Sultans; 1969 – .... May Bichair Umar
+world-cm-mandara-boukar-aladji-yerima-boukar-brahim,Boukar Aladji Yerima Boukar Brahim,person,cm-ws-native,#Mandara; Mandara (Wandala) roster; Sultans; 2006 – 8 Sep 2019 Boukar Aladji Yerima Boukar Brahim (b. 19.. - d. 2019)
+world-cm-mankon-angwa-fo-i,Angwa'fo I,person,cm-ws-native,#Mankon; Mankon roster; Chiefs (title Fon); .... – 1799 Angwa'fo I (d. 1799)
+world-cm-mankon-fomukong,Fomukong,person,cm-ws-native,#Mankon; Mankon roster; Chiefs (title Fon); 1799 – 1866 Fomukong
+world-cm-mankon-angwa-fo-ii,Angwa'fo II,person,cm-ws-native,#Mankon; Mankon roster; Chiefs (title Fon); 1866 – 1919 Angwa'fo II (d. 1919)
+world-cm-mankon-ndefru-iii,Ndefru III,person,cm-ws-native,#Mankon; Mankon roster; Chiefs (title Fon); 1919 – 31 Mar 1959 Ndefru III (d. 1959)
+world-cm-mankon-agwafor-iii-solomon-ndefru,Agwafor III Solomon Ndefru,person,cm-ws-native,#Mankon; Mankon roster; Chiefs (title Fon); 1959 – 21 May 2022 Agwafor III Solomon Ndefru (b. 1925 - d. 2022)
+world-cm-mankon-asaah-angwafo-iv,Asaah Angwafo IV,person,cm-ws-native,#Mankon; Mankon roster; Chiefs (title Fon); 7 Jun 2022 –  Asaah Angwafo IV (b. 1972)
+world-cm-maroua-hamman-damagaram,Hamman Damagaram,person,cm-ws-native,#Maroua; Maroua roster; Sultans; 1801 – 1846 Hamman Damagaram
+world-cm-maroua-hamman-saali,Hamman Saali,person,cm-ws-native,#Maroua; Maroua roster; Sultans; 1846 – 1896 Hamman Saali
+world-cm-maroua-aamadou-rufaawou,Aamadou Rufaawou,person,cm-ws-native,#Maroua; Maroua roster; Sultans; 1896 – 1901 Aamadou Rufaawou (d. 1901)
+world-cm-maroua-abdourraamaani-sououd-i,Abdourraamaani Sououd'i,person,cm-ws-native,#Maroua; Maroua roster; Sultans; 1901 – 1908 Abdourraamaani Sououd'i
+world-cm-maroua-mohammadou-koyraanga,Mohammadou Koyraanga,person,cm-ws-native,#Maroua; Maroua roster; Sultans; 1908 – 1909 Mohammadou Koyraanga (1st time)
+world-cm-maroua-mohammadou-saadjo,Mohammadou Saadjo,person,cm-ws-native,#Maroua; Maroua roster; Sultans; 1909 – 1914 Mohammadou Saadjo (1st time)
+world-cm-maroua-mohammadou-daayrou,Mohammadou 'Daayrou,person,cm-ws-native,#Maroua; Maroua roster; Sultans; 1943 – 1959 Mohammadou 'Daayrou
+world-cm-maroua-aladji-ibrahiimou,Aladji Ibrahiimou,person,cm-ws-native,#Maroua; Maroua roster; Sultans; 1959 – 1961 Aladji Ibrahiimou
+world-cm-maroua-mohammadou,Mohammadou,person,cm-ws-native,#Maroua; Maroua roster; Sultans; 1961 – 1966 Mohammadou
+world-cm-maroua-abdourraamaani,Abdourraamaani,person,cm-ws-native,#Maroua; Maroua roster; Sultans; 1966 – 1982 Abdourraamaani (d. 1982)
+world-cm-maroua-bououba-aliyoum,Bououba Aliyoum,person,cm-ws-native,#Maroua; Maroua roster; Sultans; 1982 – 2003 Bououba Aliyoum (b. 19.. - d. 2003)
+world-cm-maroua-bakary-bouba,Bakary Bouba,person,cm-ws-native,#Maroua; Maroua roster; Sultans; 22 Sep 2003 – 17 Jul 2023 Bakary Bouba (b. 1958? - d. 2023)
+world-cm-maroua-abdoulaye-yerima-bakary,Abdoulaye Yerima Bakary,person,cm-ws-native,#Maroua; Maroua roster; Sultans; 16 Sep 2023 –  Abdoulaye Yerima Bakary (b. 1970)
+world-cm-mbot-tukop-ii,Tukop II,person,cm-ws-native,#Mbot; Mbot roster; Chiefs (title Fon); .... – 1932 Tukop II (d. 1932)
+world-cm-mbot-mbunwe,Mbunwe,person,cm-ws-native,#Mbot; Mbot roster; Chiefs (title Fon); 1932 – c.1959 Mbunwe (d. c.1959)
+world-cm-mbot-abraham-tangem,Abraham Tangem,person,cm-ws-native,#Mbot; Mbot roster; Chiefs (title Fon); c.1959 – 1987 Abraham Tangem (d. 1987)
+world-cm-mbot-maurice-tanjong-tukop-iii,Maurice Tanjong Tukop III,person,cm-ws-native,#Mbot; Mbot roster; Chiefs (title Fon); 1987 – 19 Mar 2008 Maurice Tanjong Tukop III (b. 19.. - d. 2008)
+world-cm-mbot-regency-of-mbot,Regency of Mbot,governing-body,cm-ws-native,#Mbot; Mbot roster; Chiefs (title Fon); 19 Mar 2008 –  Regency
+world-cm-ndu-nyikunji,Nyikunji,person,cm-ws-native,#Ndu; Ndu roster; Chiefs (title Fon); 1725 – .... Nyikunji [1st ruler]
+world-cm-ndu-loa,Loa,person,cm-ws-native,#Ndu; Ndu roster; Chiefs (title Fon); .... – 1870 Loa
+world-cm-ndu-williams-nformi-i,Williams Nformi I,person,cm-ws-native,#Ndu; Ndu roster; Chiefs (title Fon); 1932 – 1968/69 Williams Nformi I (2nd time)
+world-cm-ndu-nfor-nformi-i,Nfor Nformi I,person,cm-ws-native,#Ndu; Ndu roster; Chiefs (title Fon); 1968/69 – 1982 Nfor Nformi I (b. 1900 - d. 1982)
+world-cm-ndu-emmanuel-nfor-nformi-ii,Emmanuel Nfor Nformi II,person,cm-ws-native,#Ndu; Ndu roster; Chiefs (title Fon); 1982 –  Emmanuel Nfor Nformi II
+world-cm-ngaoundere-ardo-ndjobdi,Ardo Ndjobdi,person,cm-ws-native,#Ngaoundere; Ngaoundéré lamidat roster; Chiefs (title Lamido); 1836 – 1839 Ardo Ndjobdi
+world-cm-ngaoundere-lawan-hamman,Lawan Hamman,person,cm-ws-native,#Ngaoundere; Ngaoundéré lamidat roster; Chiefs (title Lamido); 1839 – 1854 Lawan Hamman
+world-cm-ngaoundere-ardo-issa,Ardo Issa,person,cm-ws-native,#Ngaoundere; Ngaoundéré lamidat roster; Chiefs (title Lamido); 1854 – 1878 Ardo Issa
+world-cm-ngaoundere-ardo-hamman-gabdo,Ardo Hamman Gabdo,person,cm-ws-native,#Ngaoundere; Ngaoundéré lamidat roster; Chiefs (title Lamido); 1878 – 1887 Ardo Hamman Gabdo
+world-cm-ngaoundere-mohammadou-arbo-abbo-i,Mohammadou Arbo Abbo I,person,cm-ws-native,#Ngaoundere; Ngaoundéré lamidat roster; Chiefs (title Lamido); 1887 – 1901 Mohammadou Arbo Abbo I
+world-cm-ngaoundere-mohamman-yadji-or-mayi,Mohamman Yadji (or Mayi),person,cm-ws-native,#Ngaoundere; Ngaoundéré lamidat roster; Chiefs (title Lamido); 1901 – 1902 Mohamman Yadji (or Mayi)
+world-cm-ngaoundere-mohamman-dalil,Mohamman Dalil,person,cm-ws-native,#Ngaoundere; Ngaoundéré lamidat roster; Chiefs (title Lamido); 1902 – 1904 Mohamman Dalil
+world-cm-ngaoundere-issa-maigari,Issa Maïgari,person,cm-ws-native,#Ngaoundere; Ngaoundéré lamidat roster; Chiefs (title Lamido); 1904 – 1922 Issa Maïgari
+world-cm-ngaoundere-mohamman-yagarou,Mohamman Yagarou,person,cm-ws-native,#Ngaoundere; Ngaoundéré lamidat roster; Chiefs (title Lamido); 1922 – 1924 Mohamman Yagarou
+world-cm-ngaoundere-yaya-dandi,Yaya Dandi,person,cm-ws-native,#Ngaoundere; Ngaoundéré lamidat roster; Chiefs (title Lamido); 1924 – 1929 Yaya Dandi
+world-cm-ngaoundere-mohammadou-abbo-ii,Mohammadou Abbo II,person,cm-ws-native,#Ngaoundere; Ngaoundéré lamidat roster; Chiefs (title Lamido); 1929 – 1939 Mohammadou Abbo II (1st time) (d. 1957)
+world-cm-ngaoundere-aliou,Aliou,person,cm-ws-native,#Ngaoundere; Ngaoundéré lamidat roster; Chiefs (title Lamido); 1939 – 1948 Aliou
+world-cm-ngaoundere-amohammadou-abbo-ii,AMohammadou Abbo II,person,cm-ws-native,#Ngaoundere; Ngaoundéré lamidat roster; Chiefs (title Lamido); 1948 – 1957 AMohammadou Abbo II (2nd time) (s.a.)
+world-cm-ngaoundere-mohammadou-baba-djeliani,Mohammadou Baba Djeliani,person,cm-ws-native,#Ngaoundere; Ngaoundéré lamidat roster; Chiefs (title Lamido); 1957 – 1961 Mohammadou Baba Djeliani (b. c.1888 - d. 19..)
+world-cm-ngaoundere-mohammadou-iya-garbo-issa,Mohammadou Iya Garbo Issa,person,cm-ws-native,#Ngaoundere; Ngaoundéré lamidat roster; Chiefs (title Lamido); 1961 – 17 Nov 1961 Mohammadou Iya Garbo Issa (d. 1961)
+world-cm-ngaoundere-ibrahim-halilou-tafida-abbo,Ibrahim Halilou Tafida Abbo,person,cm-ws-native,#Ngaoundere; Ngaoundéré lamidat roster; Chiefs (title Lamido); 1961 – 21 Apr 1973 Ibrahim Halilou Tafida Abbo (d. 1973)
+world-cm-ngaoundere-issa-maigari-yaya,Issa Maigari Yaya,person,cm-ws-native,#Ngaoundere; Ngaoundéré lamidat roster; Chiefs (title Lamido); 1973 – 20 Feb 1997 Issa Maigari Yaya (d. 1997)
+world-cm-ngaoundere-mohammadou-hayatou-issa,Mohammadou Hayatou Issa,person,cm-ws-native,#Ngaoundere; Ngaoundéré lamidat roster; Chiefs (title Lamido); 9 Apr 1997 –  Mohammadou Hayatou Issa
+world-cm-njirong-gangtar,Gangtar,person,cm-ws-native,#Njirong; Njirong roster; Chiefs (title Fon); .... – c.1933 Gangtar (d. c.1933)
+world-cm-njirong-nganjo-i,Nganjo I,person,cm-ws-native,#Njirong; Njirong roster; Chiefs (title Fon); c.1933 – 5 Jul 1995 Nganjo I (d. 1995)
+world-cm-njirong-nganjo-ii,Nganjo II,person,cm-ws-native,#Njirong; Njirong roster; Chiefs (title Fon); 6 Jul 1995 –  Nganjo II
+world-cm-nkar-ntani-i,Ntani I,person,cm-ws-native,#Nkar; Nkar roster; Chiefs (title Fon); 1942 – 1952 Ntani I
+world-cm-nkar-tume-ntani-ii,Tume Ntani II,person,cm-ws-native,#Nkar; Nkar roster; Chiefs (title Fon); 1952 – 2007 Tume Ntani II (b. c.1924 - d. 2007)
+world-cm-nkar-regency-of-nkar,Regency of Nkar,governing-body,cm-ws-native,#Nkar; Nkar roster; Chiefs (title Fon); 2007 – 2008 Regency
+world-cm-nkar-molo-ii,Molo II,person,cm-ws-native,#Nkar; Nkar roster; Chiefs (title Fon); 9 Sep 2008 –  Molo II (b. 1952)
+world-cm-nkolandom-obam-ossoubita-ndongo,Obam (Ossoubita) Ndongo,person,cm-ws-native,#Nkolandom; Nkolandom roster; Chiefs; c.1870 Obam (Ossoubita) Ndongo
+world-cm-nkolandom-ndongo-obam-ossoubita,Ndongo Obam (Ossoubita),person,cm-ws-native,#Nkolandom; Nkolandom roster; Chiefs; .... – 7 Oct 1920 Ndongo Obam (Ossoubita) (d. 1920)
+world-cm-nkolandom-akuteyo-o-sa-ase,Akuteyo'o Sa'ase,person,cm-ws-native,#Nkolandom; Nkolandom roster; Chiefs; 7 Oct 1920 – 1927 Akuteyo'o Sa'ase
+world-cm-nkolandom-jacques-fame-ndongo-i,Jacques Fame Ndongo I,person,cm-ws-native,#Nkolandom; Nkolandom roster; Chiefs; 1927 – 9 Jul 1949 Jacques Fame Ndongo I (b. 1883 - d. 1949)
+world-cm-nkolandom-pierre-ella-ndongo,Pierre Ella Ndongo,person,cm-ws-native,#Nkolandom; Nkolandom roster; Chiefs; 9 Jul 1949 – 1965 Pierre Ella Ndongo
+world-cm-nkolandom-clement-azombo-ntyam,Clement Azombo Ntyam,person,cm-ws-native,#Nkolandom; Nkolandom roster; Chiefs; 1965 – 1986 Clement Azombo Ntyam
+world-cm-nkolandom-denis-zo-o-azombo,Denis Zo'o Azombo,person,cm-ws-native,#Nkolandom; Nkolandom roster; Chiefs; 1986 – 16 May 1999 Denis Zo'o Azombo
+world-cm-nkolandom-jacques-fame-ndongo-ii,Jacques Fame Ndongo II,person,cm-ws-native,#Nkolandom; Nkolandom roster; Chiefs; 16 May 1999 –  Jacques Fame Ndongo II
+world-cm-rey-bouba-yerima-bouba-ndjida,Yerima Bouba Ndjida,person,cm-ws-native,"#Rey-Bouba; Rey Bouba lamidat roster; Sultans (title from 1864, Bouba-Njidda); 1804 – 1840 Yerima Bouba Ndjida (1st time)"
+world-cm-rey-bouba-bouba-yerima-sayhou,Bouba Yerima Sayhou,person,cm-ws-native,"#Rey-Bouba; Rey Bouba lamidat roster; Sultans (title from 1864, Bouba-Njidda); 1840 – 1845 Bouba Yerima Sayhou"
+world-cm-rey-bouba-yermia-bouba-ndjida,Yermia Bouba Ndjida,person,cm-ws-native,"#Rey-Bouba; Rey Bouba lamidat roster; Sultans (title from 1864, Bouba-Njidda); 1845 – 1850 Yermia Bouba Ndjida (2nd time)"
+world-cm-rey-bouba-bouba-djiroum,Bouba Djiroum,person,cm-ws-native,"#Rey-Bouba; Rey Bouba lamidat roster; Sultans (title from 1864, Bouba-Njidda); 1850 – 1899 Bouba Djiroum (d. 1899)"
+world-cm-rey-bouba-mallam-soule,Mallam Soule,person,cm-ws-native,"#Rey-Bouba; Rey Bouba lamidat roster; Sultans (title from 1864, Bouba-Njidda); 1899 – 1901 Mallam Soule"
+world-cm-rey-bouba-bouba-djamma,Bouba Djamma,person,cm-ws-native,"#Rey-Bouba; Rey Bouba lamidat roster; Sultans (title from 1864, Bouba-Njidda); 1906 – 1945 Bouba Djamma (d. 1945)"
+world-cm-rey-bouba-bouba-ahmadou-or-hamadou,Bouba Ahmadou (or Hamadou),person,cm-ws-native,"#Rey-Bouba; Rey Bouba lamidat roster; Sultans (title from 1864, Bouba-Njidda); 1945 – 1973 Bouba Ahmadou (or Hamadou)"
+world-cm-rey-bouba-abdoulaye-ahmadou,Abdoulaye Ahmadou,person,cm-ws-native,"#Rey-Bouba; Rey Bouba lamidat roster; Sultans (title from 1864, Bouba-Njidda); 1973 – 2004 Abdoulaye Ahmadou (b. 1934 - d. 2004)"
+world-cm-rey-bouba-moustapha-abdoulaye,Moustapha Abdoulaye,person,cm-ws-native,"#Rey-Bouba; Rey Bouba lamidat roster; Sultans (title from 1864, Bouba-Njidda); 2004 – 28 Sep 2006 Moustapha Abdoulaye (b. 1959 - d. 2006)"
+world-cm-rey-bouba-aboubakar-abdoulaye,Aboubakar Abdoulaye,person,cm-ws-native,"#Rey-Bouba; Rey Bouba lamidat roster; Sultans (title from 1864, Bouba-Njidda); 28 Sep 2006 –  Aboubakar Abdoulaye (b. 1960)"
+world-cm-tabenken-tangko,Tangko,person,cm-ws-native,#Tabenken; Tabenken / Tang mb roster; Chiefs (title Nkwi Tang); .... – 1815 Tangko
+world-cm-tabenken-ngganyu,Ngganyu,person,cm-ws-native,#Tabenken; Tabenken / Tang mb roster; Chiefs (title Nkwi Tang); 1815 – 1875 Ngganyu -Regent
+world-cm-tabenken-njibirr,Njibirr,person,cm-ws-native,#Tabenken; Tabenken / Tang mb roster; Chiefs (title Nkwi Tang); 1875 – 1930 Njibirr
+world-cm-tabenken-ngwayi,Ngwayi,person,cm-ws-native,#Tabenken; Tabenken / Tang mb roster; Chiefs (title Nkwi Tang); 1930 – 1940 Ngwayi -Regent
+world-cm-tabenken-thomas-weyi,Thomas Weyi,person,cm-ws-native,#Tabenken; Tabenken / Tang mb roster; Chiefs (title Nkwi Tang); 1946 – 1989 Thomas Weyi
+world-cm-tabenken-ngwayi-ndiboti,Ngwayi Ndiboti,person,cm-ws-native,#Tabenken; Tabenken / Tang mb roster; Chiefs (title Nkwi Tang); 1989 –  Ngwayi Ndiboti
+world-cm-talla-nfor-kwe-i,Nfor Kwe I,person,cm-ws-native,#Talla; Talla roster; Chiefs (title Fon); .... – 1952 Nfor Kwe I (d. 1952)
+world-cm-talla-james-kilo-kwe-ii,James Kilo Kwe II,person,cm-ws-native,#Talla; Talla roster; Chiefs (title Fon); 1952 – 2004 James Kilo Kwe II (b. 1935 - d. 2004)
+world-cm-talla-simon-nfor-kwe-iii,Simon Nfor Kwe III,person,cm-ws-native,#Talla; Talla roster; Chiefs (title Fon); 19 Dec 2004 – 19 Feb 2005 Simon Nfor Kwe III (b. 1941 - d. 2005)
+world-cm-talla-dickson-ngala-ngwang,Dickson Ngala Ngwang,person,cm-ws-native,#Talla; Talla roster; Chiefs (title Fon); 25 Feb 2005 – 14 Oct 2006 Dickson Ngala Ngwang
+world-cm-talla-regency-of-talla,Regency of Talla,governing-body,cm-ws-native,#Talla; Talla roster; Chiefs (title Fon); 14 Oct 2006 –  Regency
+world-cm-tibati-ardo-hamassambo-i,Ardo Hamassambo I,person,cm-ws-native,#Tibati; Tibati roster; Chiefs (title Lamido); 1808 – 1848 Ardo Hamassambo I
+world-cm-tibati-ardo-hamman-toukour,Ardo Hamman Toukour,person,cm-ws-native,#Tibati; Tibati roster; Chiefs (title Lamido); 1848 – 1851 Ardo Hamman Toukour
+world-cm-tibati-hamadou-nyamboula,Hamadou Nyamboula,person,cm-ws-native,#Tibati; Tibati roster; Chiefs (title Lamido); 1851 – 1868 Hamadou Nyamboula
+world-cm-tibati-ardo-hamagabdo-ardo-babba,Ardo Hamagabdo Ardo Babba,person,cm-ws-native,#Tibati; Tibati roster; Chiefs (title Lamido); 1868 – 1884 Ardo Hamagabdo Ardo Babba
+world-cm-tibati-hamman-mohaman-lamou,Hamman (Mohaman) Lamou,person,cm-ws-native,#Tibati; Tibati roster; Chiefs (title Lamido); 1884 – Jul 1899 Hamman (Mohaman) Lamou (b. 1870 - d. c.1899)
+world-cm-tibati-hamagabdo-tchiroma,Hamagabdo Tchiroma,person,cm-ws-native,#Tibati; Tibati roster; Chiefs (title Lamido); 1899 – 1900 Hamagabdo Tchiroma
+world-cm-tibati-mohaman-bello-maigari,Mohaman Bello Maïgari,person,cm-ws-native,#Tibati; Tibati roster; Chiefs (title Lamido); 1900 – 1904 Mohaman Bello Maïgari
+world-cm-tibati-abbo-hamadama,Abbo Hamadama,person,cm-ws-native,#Tibati; Tibati roster; Chiefs (title Lamido); 1901 – 1903 Abbo Hamadama (1st time) (d. 1913)
+world-cm-tibati-hamadjam,Hamadjam,person,cm-ws-native,#Tibati; Tibati roster; Chiefs (title Lamido); 1904 – 1905 Hamadjam
+world-cm-tibati-hamassambo-ii,Hamassambo II,person,cm-ws-native,#Tibati; Tibati roster; Chiefs (title Lamido); 1905 – 1913 Hamassambo II
+world-cm-tibati-abba-mohamadou,Abba Mohamadou,person,cm-ws-native,#Tibati; Tibati roster; Chiefs (title Lamido); 1917 – 1919 Abba Mohamadou
+world-cm-tibati-abba-mamoudou,Abba Mamoudou,person,cm-ws-native,#Tibati; Tibati roster; Chiefs (title Lamido); 1919 – 1921 Abba Mamoudou
+world-cm-tibati-hamatoukour,Hamatoukour,person,cm-ws-native,#Tibati; Tibati roster; Chiefs (title Lamido); 1921 – 1946 Hamatoukour
+world-cm-tibati-mohaman-bello,Mohaman Bello,person,cm-ws-native,#Tibati; Tibati roster; Chiefs (title Lamido); 1947 – 1961 Mohaman Bello
+world-cm-tibati-ousmanou-sangami,Ousmanou Sangami,person,cm-ws-native,#Tibati; Tibati roster; Chiefs (title Lamido); 1961 – 1962 Ousmanou Sangami
+world-cm-tibati-mohaman-djobdi,Mohaman Djobdi,person,cm-ws-native,#Tibati; Tibati roster; Chiefs (title Lamido); 1962 – 1981 Mohaman Djobdi
+world-cm-tibati-mohamadou-barkindo,Mohamadou Barkindo,person,cm-ws-native,#Tibati; Tibati roster; Chiefs (title Lamido); 1981 – 2004 Mohamadou Barkindo
+world-cm-tibati-abdul-kadri-bello,Abdul Kadri Bello,person,cm-ws-native,#Tibati; Tibati roster; Chiefs (title Lamido); 2004 – 2008 Abdul Kadri Bello
+world-cm-tibati-hamidou-mohaman-bello,Hamidou Mohaman Bello,person,cm-ws-native,#Tibati; Tibati roster; Chiefs (title Lamido); 2008 – 12 May 2023 Hamidou Mohaman Bello (b. 19.. - d. 2023)
+world-cm-tibati-mohamadou-hadi-barkindo,Mohamadou Hadi Barkindo,person,cm-ws-native,#Tibati; Tibati roster; Chiefs (title Lamido); 17 Jun 2023 –  Mohamadou Hadi Barkindo (b. 1983)
+world-cm-tignere-adamou-ndjikira,Adamou Ndjikira,person,cm-ws-native,#Tignere; Tignère lamidat roster; Chiefs (title Lamido); 1812 – 1852 Adamou Ndjikira
+world-cm-tignere-oussoumanou,Oussoumanou,person,cm-ws-native,#Tignere; Tignère lamidat roster; Chiefs (title Lamido); 1892 – 1919 Oussoumanou
+world-cm-tignere-bakari,Bakari,person,cm-ws-native,#Tignere; Tignère lamidat roster; Chiefs (title Lamido); 1919 Bakari
+world-cm-tignere-mahamman-djalo,Mahamman Djalo,person,cm-ws-native,#Tignere; Tignère lamidat roster; Chiefs (title Lamido); 1919 – 1953 Mahamman Djalo
+world-cm-tignere-djijiwa-hamayero,Djijiwa Hamayero,person,cm-ws-native,#Tignere; Tignère lamidat roster; Chiefs (title Lamido); 1953 – 1982 Djijiwa Hamayero
+world-cm-tignere-abbo-adamou,Abbo Adamou,person,cm-ws-native,#Tignere; Tignère lamidat roster; Chiefs (title Lamido); 1982 – 1997 Abbo Adamou
+world-cm-tignere-yerima-babba-dairou,Yerima Babba Daïrou,person,cm-ws-native,#Tignere; Tignère lamidat roster; Chiefs (title Lamido); 1997 – 2016 Yerima Babba Daïrou
+world-cm-tignere-aboubakar-garba,Aboubakar Garba,person,cm-ws-native,#Tignere; Tignère lamidat roster; Chiefs (title Lamido); 2016 –  Aboubakar Garba
+world-cm-wonyangomba-nako-ii-a-mosuka,Nako II a Mosuka,person,cm-ws-native,#Wonyangomba; Wonyangomba roster; Chiefs; 18.. – 1894 Nako II a Mosuka
+world-cm-wonyangomba-mosuka-ii-mo-nako,Mosuka II Mo Nako,person,cm-ws-native,#Wonyangomba; Wonyangomba roster; Chiefs; 1894 – 1914 Mosuka II Mo Nako
+world-cm-wonyangomba-otto-ikule-mosuka-iii,Otto Ikule Mosuka III,person,cm-ws-native,#Wonyangomba; Wonyangomba roster; Chiefs; 1914 – 1953 Otto Ikule Mosuka III
+world-cm-wonyangomba-sefo-muskua-iv,Sefo Muskua IV,person,cm-ws-native,#Wonyangomba; Wonyangomba roster; Chiefs; 1953 – .... Sefo Muskua IV
+world-cm-bankim-mouen-mouenge,Mouen Mouenge,person,cm-ws-native,#Bankim; Bankim roster; Rulers (title Mveing Kimi); 1653 – 1682 Mouen Mouenge
+world-cm-bankim-maingain,Maingain,person,cm-ws-native,#Bankim; Bankim roster; Rulers (title Mveing Kimi); 1700 – 1718 Maingain
+world-cm-bankim-meveing-maingain,Meveing Maingain,person,cm-ws-native,#Bankim; Bankim roster; Rulers (title Mveing Kimi); 1718 – 1738 Meveing Maingain
+world-cm-bankim-nji-nlim,Nji Nlim,person,cm-ws-native,#Bankim; Bankim roster; Rulers (title Mveing Kimi); 1738 – 1759 Nji Nlim
+world-cm-bankim-hwambo,Hwambo,person,cm-ws-native,#Bankim; Bankim roster; Rulers (title Mveing Kimi); 1759 – 1769 Hwambo
+world-cm-bankim-mossakoum,Mossakoum,person,cm-ws-native,#Bankim; Bankim roster; Rulers (title Mveing Kimi); 1769 – 1800 Mossakoum
+world-cm-bankim-guiwa,Guiwa,person,cm-ws-native,#Bankim; Bankim roster; Rulers (title Mveing Kimi); 1800 – 1831 Guiwa
+world-cm-bankim-nkoundji,Nkoundji,person,cm-ws-native,#Bankim; Bankim roster; Rulers (title Mveing Kimi); 1831 – 1881 Nkoundji
+world-cm-bankim-gah-i,Gah I,person,cm-ws-native,#Bankim; Bankim roster; Rulers (title Mveing Kimi); 1881 – 1917 Gah I
+world-cm-bankim-mvessia,Mvessia,person,cm-ws-native,#Bankim; Bankim roster; Rulers (title Mveing Kimi); 1914 – 1944 Mvessia
+world-cm-bankim-mveinnkimi,Mveinnkimi,person,cm-ws-native,#Bankim; Bankim roster; Rulers (title Mveing Kimi); 1944 – 1952 Mveinnkimi
+world-cm-bankim-plog-gouroudja,Plog Gouroudja,person,cm-ws-native,#Bankim; Bankim roster; Rulers (title Mveing Kimi); 1952 – 1962 Plog Gouroudja
+world-cm-bankim-mveinmblang-oumarou,Mveinmblang Oumarou,person,cm-ws-native,#Bankim; Bankim roster; Rulers (title Mveing Kimi); 1962 – 1980 Mveinmblang Oumarou
+world-cm-bankim-ibrahim-gah-ii,Ibrahim Gah II,person,cm-ws-native,#Bankim; Bankim roster; Rulers (title Mveing Kimi); 24 Mar 1980 –  Ibrahim Gah II
+world-cm-mbiame-njoka,Njoka,person,cm-ws-native,#Mbiame; Mbiame (Mbijaame) roster; Chiefs (title Fon); .... – 1890 Njoka (d. 1890)
+world-cm-mbiame-taata-nwe,Taata Nwe,person,cm-ws-native,#Mbiame; Mbiame (Mbijaame) roster; Chiefs (title Fon); 1890 – 1927 Taata Nwe
+world-cm-mbiame-shindzev-i-the-great,"Shindzev I ""the Great""",person,cm-ws-native,"#Mbiame; Mbiame (Mbijaame) roster; Chiefs (title Fon); 1927 – 1988 Shindzev I ""the Great"""
+world-cm-mbiame-francis-wirngo-shindzev-ii,Francis Wirngo Shindzev II,person,cm-ws-native,#Mbiame; Mbiame (Mbijaame) roster; Chiefs (title Fon); 1988 – 8 Dec 1998 Francis Wirngo Shindzev II
+world-cm-mbiame-tatah-shindzev-iii,Tatah Shindzev III,person,cm-ws-native,#Mbiame; Mbiame (Mbijaame) roster; Chiefs (title Fon); 9 Dec 1998 –  Tatah Shindzev III
+world-cm-mboum-say,Say,person,cm-ws-native,#Mboum; Mboum roster; Chiefs (title Chef); 1653 – 1687 Say
+world-cm-mboum-namanko,Namanko,person,cm-ws-native,#Mboum; Mboum roster; Chiefs (title Chef); 1687 – 1736 Namanko
+world-cm-mboum-mbouk-rai,Mbouk Rai,person,cm-ws-native,#Mboum; Mboum roster; Chiefs (title Chef); 1736 – 1757 Mbouk Rai
+world-cm-mboum-mgba-kol-mgba-i,Mgba Kol (= Mgba I?),person,cm-ws-native,#Mboum; Mboum roster; Chiefs (title Chef); 1757 – 1786 Mgba Kol (= Mgba I?)
+world-cm-mboum-gang-n-njiki-ii,Gang N. Njiki II,person,cm-ws-native,#Mboum; Mboum roster; Chiefs (title Chef); 1786 – 1807 Gang N. Njiki II
+world-cm-mboum-koya,Koya,person,cm-ws-native,#Mboum; Mboum roster; Chiefs (title Chef); 1807 – 1817 Koya
+world-cm-mboum-mgba-akandjiki-mgba-ii,Mgba Akandjiki (= Mgba II?),person,cm-ws-native,#Mboum; Mboum roster; Chiefs (title Chef); 1817 – 1824 Mgba Akandjiki (= Mgba II?)
+world-cm-mboum-mgba-njona-mgba-iii,Mgba Njona (= Mgba III?),person,cm-ws-native,#Mboum; Mboum roster; Chiefs (title Chef); 1824 – 1854 Mgba Njona (= Mgba III?)
+world-cm-mboum-falbela,Falbela,person,cm-ws-native,#Mboum; Mboum roster; Chiefs (title Chef); 1854 – 1870 Falbela
+world-cm-mboum-hadji,Hadji,person,cm-ws-native,#Mboum; Mboum roster; Chiefs (title Chef); 1870 – 1887 Hadji
+world-cm-mboum-mgba-ndere-mgba-iv,Mgba Ndere (= Mgba IV?),person,cm-ws-native,#Mboum; Mboum roster; Chiefs (title Chef); 1887 – 1907 Mgba Ndere (= Mgba IV?)
+world-cm-mboum-nyafu-njenreng,Nyafu Njenreng,person,cm-ws-native,#Mboum; Mboum roster; Chiefs (title Chef); 1907 – 1931 Nyafu Njenreng
+world-cm-mboum-saw-mboum-iii,Saw Mboum III,person,cm-ws-native,#Mboum; Mboum roster; Chiefs (title Chef); 1931 – 1977 Saw Mboum III
+world-cm-mboum-runde-abba,Runde Abba,person,cm-ws-native,#Mboum; Mboum roster; Chiefs (title Chef); 1977 – 1997 Runde Abba
+world-cm-mboum-saouboum,Saouboum,person,cm-ws-native,#Mboum; Mboum roster; Chiefs (title Chef); 1997 –  Saouboum
+world-cm-nditam-mgbatou,Mgbatou,person,cm-ws-native,#Nditam; Nditam roster; Chiefs; 1624 – 1678 Mgbatou
+world-cm-nditam-nyitchi,Nyitchi,person,cm-ws-native,#Nditam; Nditam roster; Chiefs; 1678 – 1713 Nyitchi
+world-cm-nditam-tandie,Tandie,person,cm-ws-native,#Nditam; Nditam roster; Chiefs; 1713 – 1774 Tandie
+world-cm-nditam-ndijindos,Ndijindos,person,cm-ws-native,#Nditam; Nditam roster; Chiefs; 1774 – 1830 Ndijindos
+world-cm-nditam-ngandji-i,Ngandji (I),person,cm-ws-native,#Nditam; Nditam roster; Chiefs; 1830 – 1890 Ngandji (I)
+world-cm-nditam-menchi,Menchi,person,cm-ws-native,#Nditam; Nditam roster; Chiefs; 1890 – 1900 Menchi
+world-cm-nditam-mgbadjock,Mgbadjock,person,cm-ws-native,#Nditam; Nditam roster; Chiefs; 1900 (hours) Mgbadjock
+world-cm-nditam-nounko,Nounko,person,cm-ws-native,#Nditam; Nditam roster; Chiefs; 1900 – 1919 Nounko
+world-cm-nditam-nyentche,Nyentche,person,cm-ws-native,#Nditam; Nditam roster; Chiefs; 1919 – 1943 Nyentche
+world-cm-nditam-ngandji-ii,Ngandji II,person,cm-ws-native,#Nditam; Nditam roster; Chiefs; 1943 (3 months) Ngandji II
+world-cm-nditam-tchiya-aliou,Tchiya Aliou,person,cm-ws-native,#Nditam; Nditam roster; Chiefs; 1943 – 1957 Tchiya Aliou
+world-cm-nditam-ngandji-iii-pierre-seidou,Ngandji III Pierre Seidou,person,cm-ws-native,#Nditam; Nditam roster; Chiefs; 1957 – 15 Dec 1984 Ngandji III Pierre Seidou
+world-cm-nditam-ngandji-iv-charles-ahmadou,Ngandji IV Charles Ahmadou,person,cm-ws-native,#Nditam; Nditam roster; Chiefs; 15 Jan 1985 – 4 Jan 2007 Ngandji IV Charles Ahmadou (b. 19.. - d. 2007)
+world-cm-nditam-ngandji-ngandji-v-seydou,Ngandji Ngandji V Seydou,person,cm-ws-native,#Nditam; Nditam roster; Chiefs; 27 Jan 2007 –  Ngandji Ngandji V Seydou
+world-cm-ngambe-ngambe-i-nkafe,Ngambe I Nkafe,person,cm-ws-native,#Ngambe; Ngambe roster; Chiefs; 1649 – 1714 Ngambe I Nkafe
+world-cm-ngambe-nyandji-i,Nyandji I,person,cm-ws-native,#Ngambe; Ngambe roster; Chiefs; 1714 – 1792 Nyandji I
+world-cm-ngambe-mondji-douem,Mondji Douem,person,cm-ws-native,#Ngambe; Ngambe roster; Chiefs; 1792 – 1855 Mondji Douem
+world-cm-ngambe-ngambe-ii,Ngambe II,person,cm-ws-native,#Ngambe; Ngambe roster; Chiefs; 1855 – 1900 Ngambe II
+world-cm-ngambe-nyandji-ii,Nyandji II,person,cm-ws-native,#Ngambe; Ngambe roster; Chiefs; 1900 – 1903 Nyandji II (1st time) (d. 1946)
+world-cm-ngambe-houngue-i,Houngue I,person,cm-ws-native,#Ngambe; Ngambe roster; Chiefs; 1903 – 1909 Houngue I
+world-cm-ngambe-ngambe-iii,Ngambe III,person,cm-ws-native,#Ngambe; Ngambe roster; Chiefs; 1913 – 1917 Ngambe III
+world-cm-ngambe-mgbarouma-i,Mgbarouma I,person,cm-ws-native,#Ngambe; Ngambe roster; Chiefs; 1917 – 1923 Mgbarouma I
+world-cm-ngambe-nyandji-iii-maa,Nyandji III Maa,person,cm-ws-native,#Ngambe; Ngambe roster; Chiefs; 1923 – 1934 Nyandji III Maa
+world-cm-ngambe-mgbarouma-ii,Mgbarouma II,person,cm-ws-native,#Ngambe; Ngambe roster; Chiefs; 1934 – 1942 Mgbarouma II (1st time) (d. 1981)
+world-cm-ngambe-ndjouem-fro,Ndjouem Fro,person,cm-ws-native,#Ngambe; Ngambe roster; Chiefs; 1942 – 1943 Ndjouem Fro
+world-cm-ngambe-mgbarouma-iii-jean,Mgbarouma III Jean,person,cm-ws-native,#Ngambe; Ngambe roster; Chiefs; 1946 – 1972 Mgbarouma III Jean
+world-cm-ngambe-houngue-faustin,Houngue Faustin,person,cm-ws-native,#Ngambe; Ngambe roster; Chiefs; 1981 – Oct 1999 Houngue Faustin
+world-cm-ngambe-regency-of-ngambe,Regency of Ngambe,governing-body,cm-ws-native,#Ngambe; Ngambe roster; Chiefs; 3 Oct 1999 – Nov 1999 Regency
+world-cm-ngambe-mgbarouma-iv-honore,Mgbarouma IV Honoré,person,cm-ws-native,#Ngambe; Ngambe roster; Chiefs; 3 Nov 1999 –  Mgbarouma IV Honoré
+world-cm-nso-sango-i,Sango I,person,cm-ws-native,#Nso; Nso (Nsaw) roster; Chiefs (title Fon); c.1665 – c.1680 Sango I (d. c.1680)
+world-cm-nso-regency-of-nso-nsaw,Regency of Nso (Nsaw),governing-body,cm-ws-native,#Nso; Nso (Nsaw) roster; Chiefs (title Fon); c.1680 – 1700 Regency
+world-cm-nso-yiir,Yiir,person,cm-ws-native,#Nso; Nso (Nsaw) roster; Chiefs (title Fon); 1700 – 1720 Yiir
+world-cm-nso-ndzefon,Ndzefon,person,cm-ws-native,#Nso; Nso (Nsaw) roster; Chiefs (title Fon); 1720 – 17.. Ndzefon
+world-cm-nso-sango-ii,Sango II,person,cm-ws-native,#Nso; Nso (Nsaw) roster; Chiefs (title Fon); 17.. – 1800 Sango II
+world-cm-nso-sehm-i-seembum-i,Sehm I (Seembum I),person,cm-ws-native,#Nso; Nso (Nsaw) roster; Chiefs (title Fon); 1800 – 1840 Sehm I (Seembum I)
+world-cm-nso-taamanjo-tar-manjong,Taamanjo (Tar Manjong),person,cm-ws-native,#Nso; Nso (Nsaw) roster; Chiefs (title Fon); 1840 – 1875 Taamanjo (Tar Manjong)
+world-cm-nso-kimforkir-kee-cison-sehm-ii,Kimforkir Kee Cison Sehm II,person,cm-ws-native,#Nso; Nso (Nsaw) roster; Chiefs (title Fon); 1875 – 1907 Kimforkir Kee Cison Sehm II
+world-cm-nso-kimforir-kee-vikuutzen-mapiri,Kimforir Kee Vikuutzen Mapiri,person,cm-ws-native,#Nso; Nso (Nsaw) roster; Chiefs (title Fon); 1907 – 1910 Kimforir Kee Vikuutzen Mapiri
+world-cm-nso-nga-bifon-i,Nga' BiFon I,person,cm-ws-native,#Nso; Nso (Nsaw) roster; Chiefs (title Fon); 1910 – 1947 Nga' BiFon I
+world-cm-nso-mbinkar-mbinglo-sehm-iii,Mbinkar Mbinglo Sehm III,person,cm-ws-native,#Nso; Nso (Nsaw) roster; Chiefs (title Fon); 1947 – 1972 Mbinkar Mbinglo Sehm III
+world-cm-nso-nga-bifon-ii,Nga' BiFon II,person,cm-ws-native,#Nso; Nso (Nsaw) roster; Chiefs (title Fon); 1972 – 1983 Nga' BiFon II
+world-cm-nso-nga-bifon-iii,Nga' BiFon III,person,cm-ws-native,#Nso; Nso (Nsaw) roster; Chiefs (title Fon); 1983 – 1993 Nga' BiFon III
+world-cm-nso-sehm-mbinglo-i,Sehm Mbinglo I,person,cm-ws-native,#Nso; Nso (Nsaw) roster; Chiefs (title Fon); 1993 –  Sehm Mbinglo I
+world-cm-ntem-nfowanko-i,Nfowanko I,person,cm-ws-native,#Ntem; Ntem roster; Chiefs (title Mbwan); c.1800 – 1830 Nfowanko I
+world-cm-ntem-nfosua,Nfosua,person,cm-ws-native,#Ntem; Ntem roster; Chiefs (title Mbwan); c.1830 – 1840 Nfosua
+world-cm-ntem-nfombambo,Nfombambo,person,cm-ws-native,#Ntem; Ntem roster; Chiefs (title Mbwan); 1840 – 1849 Nfombambo
+world-cm-ntem-nfosangwi,Nfosangwi,person,cm-ws-native,#Ntem; Ntem roster; Chiefs (title Mbwan); 1850 – 1860 Nfosangwi
+world-cm-ntem-nfomonto,Nfomonto,person,cm-ws-native,#Ntem; Ntem roster; Chiefs (title Mbwan); 1860 – 1873 Nfomonto (d. 1880)
+world-cm-ntem-ndinko,Ndinko,person,cm-ws-native,#Ntem; Ntem roster; Chiefs (title Mbwan); 1873 – 1909 Ndinko
+world-cm-ntem-balawa,Balawa,person,cm-ws-native,#Ntem; Ntem roster; Chiefs (title Mbwan); 1909 – 1915 Balawa
+world-cm-ntem-nfokunyankup,Nfokunyankup,person,cm-ws-native,#Ntem; Ntem roster; Chiefs (title Mbwan); 1915 – 1916 Nfokunyankup
+world-cm-ntem-nfongansi-ii,Nfongansi II,person,cm-ws-native,#Ntem; Ntem roster; Chiefs (title Mbwan); 1916 – 1925 Nfongansi II
+world-cm-ntem-nfowanko-ii,Nfowanko II,person,cm-ws-native,#Ntem; Ntem roster; Chiefs (title Mbwan); 1925 – 21 Jan 1956 Nfowanko II (b. c.1872 - d. 1956)
+world-cm-ntem-john-nfowanko-nfonansi-ii,John Nfowanko Nfonansi II,person,cm-ws-native,#Ntem; Ntem roster; Chiefs (title Mbwan); 21 Jan 1956 –  John Nfowanko Nfonansi II (b. 1926)
+world-cm-oku-ngum-ii,Ngum II,person,cm-ws-native,#Oku; Oku roster; Chiefs (title Fon); .... – 1956 Ngum II (d. 1956)
+world-cm-oku-sentie-i,Sentie I,person,cm-ws-native,#Oku; Oku roster; Chiefs (title Fon); 1956 – 1 Apr 1992 Sentie I (d. 1992)
+world-cm-oku-samuel-ngum-iii,Samuel Ngum III,person,cm-ws-native,#Oku; Oku roster; Chiefs (title Fon); 1 Apr 1992 – 1 Apr 2006 Samuel Ngum III (b. 19.. - d. 2006)
+world-cm-oku-martin-yosibum-ngum-sentieh-ii,Martin Yosibum Ngum Sentieh II,person,cm-ws-native,#Oku; Oku roster; Chiefs (title Fon); 15 Nov 2006 – 2022 Martin Yosibum Ngum Sentieh II (b. 19.. - d. 2022)
+world-cm-babadjou-nzijouo,Nzijouo,person,cm-ws-native,#Babadjou; Babadjou roster; Chiefs (title Keuh-Fo); .... – 1903 Nzijouo (d. 1903)
+world-cm-babadjou-touoyim-ii,Touoyim II,person,cm-ws-native,#Babadjou; Babadjou roster; Chiefs (title Keuh-Fo); 1903 – 1939 Touoyim II
+world-cm-babadjou-sambankeing-i-boniface,Sambankeing I Boniface,person,cm-ws-native,#Babadjou; Babadjou roster; Chiefs (title Keuh-Fo); 1939 – 1957 Sambankeing I Boniface
+world-cm-babadjou-temgoua-jean-pierre,Temgoua Jean-Pierre,person,cm-ws-native,#Babadjou; Babadjou roster; Chiefs (title Keuh-Fo); 1957 – 1981 Temgoua Jean-Pierre
+world-cm-babadjou-penandjo-jean-marie,Penandjo Jean-Marie,person,cm-ws-native,#Babadjou; Babadjou roster; Chiefs (title Keuh-Fo); 1981 – 1999 Penandjo Jean-Marie
+world-cm-babadjou-regency-of-babadjou,Regency of Babadjou,governing-body,cm-ws-native,#Babadjou; Babadjou roster; Chiefs (title Keuh-Fo); 1999 – 2000 Regency
+world-cm-babadjou-sambankeing-ii-temgoua-bertrand,Sambankeing II Temgoua Bertrand,person,cm-ws-native,#Babadjou; Babadjou roster; Chiefs (title Keuh-Fo); 2000 – 24 Mar 2017 Sambankeing II Temgoua Bertrand (b. 19.. - d. 2017)
+world-cm-babadjou-sambankeing-kaffo-langevin,Sambankeing Kaffo Langevin,person,cm-ws-native,#Babadjou; Babadjou roster; Chiefs (title Keuh-Fo); 6 May 2017 –  Sambankeing Kaffo Langevin (b. 2000)
+world-cm-babete-soumo-i,Soumo I,person,cm-ws-native,#Babete; Babete roster; Chiefs (title Fouo); .... – Aug 1999 Soumo I (d. 1999)
+world-cm-babete-soumo-ii,Soumo II,person,cm-ws-native,#Babete; Babete roster; Chiefs (title Fouo); Aug 1999 –  Soumo II (b. 1993)
+world-cm-babouantou-djameni-djakeu,Djameni (Djakeu),person,cm-ws-native,#Babouantou; Babouantou roster; Chiefs (title Fo); c.1590 – c.1620 Djameni (Djakeu) [1st ruler]
+world-cm-babouantou-kamo,Kamo,person,cm-ws-native,#Babouantou; Babouantou roster; Chiefs (title Fo); c.1690 – .... Kamo
+world-cm-babouantou-kamaha-yamdjeu,Kamaha Yamdjeu,person,cm-ws-native,#Babouantou; Babouantou roster; Chiefs (title Fo); .... – 1880 Kamaha Yamdjeu (d. 1880)
+world-cm-babouantou-kamzieu-kamaha,Kamzieu Kamaha,person,cm-ws-native,#Babouantou; Babouantou roster; Chiefs (title Fo); 1880 – 1905 Kamzieu Kamaha (d. 1905)
+world-cm-babouantou-ngadeu-kamzieu,Ngadeu Kamzieu,person,cm-ws-native,#Babouantou; Babouantou roster; Chiefs (title Fo); 1905 – 3 Mar 1938 Ngadeu Kamzieu (d. 1938)
+world-cm-babouantou-mougoue-ngadeu-michel-richard,Mougoue Ngadeu Michel Richard,person,cm-ws-native,#Babouantou; Babouantou roster; Chiefs (title Fo); 3 Mar 1938 – Oct 1974 Mougoue Ngadeu Michel Richard (d. 1974)
+world-cm-babouantou-kakleu-mougoue-pierre,Kakleu Mougoue Pierre,person,cm-ws-native,#Babouantou; Babouantou roster; Chiefs (title Fo); Oct 1974 –  Kakleu Mougoue Pierre
+world-cm-baboutcha-nitcheu-nitcheu-i-joseph,Nitcheu I Joseph,person,cm-ws-native,#Baboutcha-Nitcheu; Baboutcha Nitcheu roster; Chiefs; 19.. – 1994 Nitcheu I Joseph (d. 1994)
+world-cm-baboutcha-nitcheu-nitcheu-ii-michel-ferdinand,Nitcheu II Michel Ferdinand,person,cm-ws-native,#Baboutcha-Nitcheu; Baboutcha Nitcheu roster; Chiefs; 1994 – 2005 Nitcheu II Michel Ferdinand (b. 1946 - d.2005)
+world-cm-baboutcha-nitcheu-regency-of-baboutcha-nitcheu,Regency of Baboutcha Nitcheu,governing-body,cm-ws-native,#Baboutcha-Nitcheu; Baboutcha Nitcheu roster; Chiefs; 2005 –  Regency
+world-cm-badounga-mbahim,Mbahim,person,cm-ws-native,#Badounga; Badounga roster; Chiefs (tile Feuh); c.1800 – .... Mbahim
+world-cm-badounga-dzantu,Dzantu,person,cm-ws-native,#Badounga; Badounga roster; Chiefs (tile Feuh); c.1890 – 1936 Dzantu (d. 1936)
+world-cm-badounga-kwendzin-i,Kwendzin I,person,cm-ws-native,#Badounga; Badounga roster; Chiefs (tile Feuh); 1936 – 1938 Kwendzin I (d. 1938)
+world-cm-badounga-tjwa-paul,Tjwa Paul,person,cm-ws-native,#Badounga; Badounga roster; Chiefs (tile Feuh); 1938 – 1967 Tjwa Paul (d. 1967)
+world-cm-badounga-kwendzin-ii-maurice,Kwendzin II Maurice,person,cm-ws-native,#Badounga; Badounga roster; Chiefs (tile Feuh); 1967 – 1990 Kwendzin II Maurice
+world-cm-badounga-ngapmou-louis,Ngapmou Louis,person,cm-ws-native,#Badounga; Badounga roster; Chiefs (tile Feuh); 1990 –  Ngapmou Louis
+world-cm-bafou-mvenletheu,Mvenletheu,person,cm-ws-native,#Bafou; Bafou roster; Chiefs (title Fo'o Ndong); 1683 – 1709 Mvenletheu
+world-cm-bafou-mboupthi,Mboupthi,person,cm-ws-native,#Bafou; Bafou roster; Chiefs (title Fo'o Ndong); 1709 – 1728 Mboupthi
+world-cm-bafou-zebaze,Zébazé,person,cm-ws-native,#Bafou; Bafou roster; Chiefs (title Fo'o Ndong); 1728 – 1774 Zébazé
+world-cm-bafou-ndaptchou-ii,Ndaptchou II,person,cm-ws-native,#Bafou; Bafou roster; Chiefs (title Fo'o Ndong); 1774 – 1801 Ndaptchou II
+world-cm-bafou-ndongmo,Ndongmo,person,cm-ws-native,#Bafou; Bafou roster; Chiefs (title Fo'o Ndong); 1801 – 1852 Ndongmo
+world-cm-bafou-takongmo-tenlougmo,Takongmo (Tenlougmo),person,cm-ws-native,#Bafou; Bafou roster; Chiefs (title Fo'o Ndong); 1852 – 1890 Takongmo (Tenlougmo) (d. 1890)
+world-cm-bafou-kana-i-nkonglah,Kana I (Nkonglah),person,cm-ws-native,#Bafou; Bafou roster; Chiefs (title Fo'o Ndong); 1909 – 28 Oct 1929 Kana I (Nkonglah) (d. 1929)
+world-cm-bafou-ngouajio-jean-mbap-ngong,Ngouajio Jean (Mbap Ngong),person,cm-ws-native,#Bafou; Bafou roster; Chiefs (title Fo'o Ndong); 1929 – 1959 Ngouajio Jean (Mbap Ngong) (d. 1959)
+world-cm-bafou-kana-ii-paul-ndeeh-nkonglah,Kana II Paul (Ndeeh Nkonglah),person,cm-ws-native,#Bafou; Bafou roster; Chiefs (title Fo'o Ndong); 1959 – 1994 Kana II Paul (Ndeeh Nkonglah) (b. 1933 - d. 1994)
+world-cm-bafou-kana-iii-victor,Kana III Victor,person,cm-ws-native,#Bafou; Bafou roster; Chiefs (title Fo'o Ndong); 1994 –  Kana III Victor
+world-cm-bafoussam-tagho,Tagho,person,cm-ws-native,#Bafoussam; Bafoussam roster; Chiefs (title Fo'o); .... – 1919 Tagho (d. 1919)
+world-cm-bafoussam-mambou,Mambou,person,cm-ws-native,#Bafoussam; Bafoussam roster; Chiefs (title Fo'o); 1919 – 1933 Mambou (d. 1933)
+world-cm-bafoussam-tchountchoua-paul,Tchountchoua Paul,person,cm-ws-native,#Bafoussam; Bafoussam roster; Chiefs (title Fo'o); 1933 – 1958 Tchountchoua Paul (d. 1958)
+world-cm-bafoussam-ngompe-tchoumtchoua-elie,Ngompé Tchoumtchoua Elie,person,cm-ws-native,#Bafoussam; Bafoussam roster; Chiefs (title Fo'o); 1958 – 2 Dec 1988 Ngompé Tchoumtchoua Elie (d. 1988)
+world-cm-bafoussam-njitack-ngompe-pele,Njitack Ngompé Pelé,person,cm-ws-native,#Bafoussam; Bafoussam roster; Chiefs (title Fo'o); 10 Dec 1988 –  Njitack Ngompé Pelé (b. 1965)
+world-cm-bagam-tetang-mbekou,Tetang Mbekou,person,cm-ws-native,#Bagam; Bagam roster; Chiefs (title Fong); 18.. – 1903 Tetang Mbekou
+world-cm-bagam-mefre,Mefré,person,cm-ws-native,#Bagam; Bagam roster; Chiefs (title Fong); 1903 – 1910 Mefré
+world-cm-bagam-poufong,Poufong,person,cm-ws-native,#Bagam; Bagam roster; Chiefs (title Fong); 1910 – 1917 Poufong
+world-cm-bagam-pehuie-tendop-paul,Pehuié Tendop Paul,person,cm-ws-native,#Bagam; Bagam roster; Chiefs (title Fong); 1918 – 1963 Pehuié Tendop Paul
+world-cm-bagam-tengruh,Tengruh,person,cm-ws-native,#Bagam; Bagam roster; Chiefs (title Fong); 1963 (3 months) Tengruh
+world-cm-bagam-prowo-tenkue-pehuie-josue,Prowo Tenkue Pehuié Josué,person,cm-ws-native,#Bagam; Bagam roster; Chiefs (title Fong); 1963 – 1971 Prowo Tenkue Pehuié Josué
+world-cm-bagam-zossie-tenkue-simo-jean-marie,Zossie Tenkue Simo Jean-Marie,person,cm-ws-native,#Bagam; Bagam roster; Chiefs (title Fong); 1971 – 23 May 2020 Zossie Tenkue Simo Jean-Marie (b. 19.. - d. 2020)
+world-cm-bagam-tendop-zossie-dieudonne,Tendop Zossie Dieudonné,person,cm-ws-native,#Bagam; Bagam roster; Chiefs (title Fong); 2020 –  Tendop Zossie Dieudonné
+world-cm-bagnoun-sayo-piokam-duclair,Sayo Piokam Duclair,person,cm-ws-native,#Bagnoun; Bagnoun roster; Chiefs; 1990 –  Sayo Piokam Duclair
+world-cm-baham-guemdjo-kamdem-ii,Guemdjo Kamdem II,person,cm-ws-native,#Baham; Baham roster; Chiefs (title Fo'o); c.1905 Guemdjo Kamdem II
+world-cm-baham-guiakam-pouokam-i,Guiakam Pouokam I,person,cm-ws-native,#Baham; Baham roster; Chiefs (title Fo'o); 19.. – 1928 Guiakam Pouokam I
+world-cm-baham-marx-ngayap-kamwa,Marx Ngayap Kamwa,person,cm-ws-native,#Baham; Baham roster; Chiefs (title Fo'o); 1928 – 1953 Marx Ngayap Kamwa (d. 1953)
+world-cm-baham-pierre-mekeu-kamdem-iii-ninyim,Pierre Mekeu Kamdem III Ninyim,person,cm-ws-native,#Baham; Baham roster; Chiefs (title Fo'o); 1954 – 1956 Pierre Mekeu Kamdem III Ninyim
+world-cm-baham-jean-marie-demgne-teguia,Jean-Marie Demgne Teguia,person,cm-ws-native,#Baham; Baham roster; Chiefs (title Fo'o); 1956 – 1986 Jean-Marie Demgne Teguia
+world-cm-baham-max-matchuenkam-pouokam-ii,Max Matchuenkam Pouokam II,person,cm-ws-native,#Baham; Baham roster; Chiefs (title Fo'o); 1986 –  Max Matchuenkam Pouokam II
+world-cm-bahouoc-kemajou-ii-roger,Kemajou II Roger,person,cm-ws-native,#Bahouoc; Bahouoc roster; Chiefs; 1974 –  Kemajou II Roger
+world-cm-bakong-yodoun,Yodoun,person,cm-ws-native,#Bakong; Bakong roster; Chiefs (title Fo); .... – 1804 Yodoun (d. 1804)
+world-cm-bakong-yondjouen,Yondjouen,person,cm-ws-native,#Bakong; Bakong roster; Chiefs (title Fo); 1804 – 1845 Yondjouen
+world-cm-bakong-ntieunga,Ntieunga,person,cm-ws-native,#Bakong; Bakong roster; Chiefs (title Fo); 1845 – 1865 Ntieunga
+world-cm-bakong-tchouta,Tchouta,person,cm-ws-native,#Bakong; Bakong roster; Chiefs (title Fo); 1865 – 1890 Tchouta
+world-cm-bakong-toukam-dit-kouengoua,Toukam dit Kouengoua,person,cm-ws-native,#Bakong; Bakong roster; Chiefs (title Fo); 1890 – 1920 Toukam dit Kouengoua
+world-cm-bakong-tchakounte,Tchakounte,person,cm-ws-native,#Bakong; Bakong roster; Chiefs (title Fo); 1920 – 21 Jun 1928 Tchakounte (d. 1928)
+world-cm-bakong-noutcha-philippe,Noutcha Philippe,person,cm-ws-native,#Bakong; Bakong roster; Chiefs (title Fo); 21 Jun 1928 – 16 Feb 1974 Noutcha Philippe (d. 1974)
+world-cm-bakong-batchou-celestin,Batchou Célestin,person,cm-ws-native,#Bakong; Bakong roster; Chiefs (title Fo); 16 Feb 1974 –  Batchou Célestin
+world-cm-balatchi-douongmo,Douongmo,person,cm-ws-native,#Balatchi; Balatchi roster; Chiefs (title Fouo); 1929 – 1931 Douongmo
+world-cm-balatchi-yemelong,Yemelong,person,cm-ws-native,#Balatchi; Balatchi roster; Chiefs (title Fouo); 1931 – 1956 Yemelong
+world-cm-balatchi-tanga-i-fouotsop-samuel,Tanga I Fouotsop Samuel,person,cm-ws-native,#Balatchi; Balatchi roster; Chiefs (title Fouo); 1957 – 2000 Tanga I Fouotsop Samuel
+world-cm-balatchi-patrice-kenfack-tanga-ii-fouotsop,Patrice Kenfack Tanga II Fouotsop,person,cm-ws-native,#Balatchi; Balatchi roster; Chiefs (title Fouo); Dec 2003 –  Patrice Kenfack Tanga II Fouotsop
+world-cm-baleng-fondoup,Fondoup,person,cm-ws-native,#Baleng; Baleng roster; Chiefs (title Foh); 1545 – 1573 Fondoup [1st Foh]
+world-cm-baleng-tchounga,Tchounga,person,cm-ws-native,#Baleng; Baleng roster; Chiefs (title Foh); 1573 – 1628 Tchounga
+world-cm-baleng-gangouok-menetse,Gangouok Menetse,person,cm-ws-native,#Baleng; Baleng roster; Chiefs (title Foh); 1628 – 1636 Gangouok Menetse
+world-cm-baleng-nebouet-i-ntsegoum,Nebouet I Ntsegoum,person,cm-ws-native,#Baleng; Baleng roster; Chiefs (title Foh); 1636 – 1685 Nebouet I Ntsegoum
+world-cm-baleng-pangue-kouogoung,Pangue Kouogoung,person,cm-ws-native,#Baleng; Baleng roster; Chiefs (title Foh); 1685 – 1697 Pangue Kouogoung
+world-cm-baleng-takougoum-meket,Takougoum Meket,person,cm-ws-native,#Baleng; Baleng roster; Chiefs (title Foh); 1697 – 1701 Takougoum Meket
+world-cm-baleng-fongang-yatete,Fongang Yatete,person,cm-ws-native,#Baleng; Baleng roster; Chiefs (title Foh); 1701 – 1704 Fongang Yatete
+world-cm-baleng-ntiou-ngonda,Ntiou Ngonda,person,cm-ws-native,#Baleng; Baleng roster; Chiefs (title Foh); 1704 – 1708 Ntiou Ngonda
+world-cm-baleng-tchinda-metafe,Tchinda Metafe,person,cm-ws-native,#Baleng; Baleng roster; Chiefs (title Foh); 1708 – 1714 Tchinda Metafe
+world-cm-baleng-nega-metchinda,Nega Metchinda,person,cm-ws-native,#Baleng; Baleng roster; Chiefs (title Foh); 1714 – 1720 Nega Metchinda
+world-cm-baleng-ganfang-mekamga,Ganfang Mekamga,person,cm-ws-native,#Baleng; Baleng roster; Chiefs (title Foh); 1720 – 1746 Ganfang Mekamga
+world-cm-baleng-negou-i-mekamga,Negou I Mekamga,person,cm-ws-native,#Baleng; Baleng roster; Chiefs (title Foh); 1746 – 1778 Negou I Mekamga
+world-cm-baleng-regency-of-baleng,Regency of Baleng,governing-body,cm-ws-native,#Baleng; Baleng roster; Chiefs (title Foh); 1778 – 1796 Regency
+world-cm-baleng-ntsetsen,Ntsetsen,person,cm-ws-native,#Baleng; Baleng roster; Chiefs (title Foh); 1796 – 1841 Ntsetsen
+world-cm-baleng-nebouet-ii-menegou,Nebouet II Menegou,person,cm-ws-native,#Baleng; Baleng roster; Chiefs (title Foh); 1841 – 1881 Nebouet II Menegou
+world-cm-baleng-kamdem-koungui,Kamdem Koungui,person,cm-ws-native,#Baleng; Baleng roster; Chiefs (title Foh); 1881 – 1886 Kamdem Koungui
+world-cm-baleng-kamdem-i-koungui,Kamdem I Koungui,person,cm-ws-native,#Baleng; Baleng roster; Chiefs (title Foh); 1886 – 1890 Kamdem I Koungui
+world-cm-baleng-peto-ntsegnwe,Peto Ntsegnwe,person,cm-ws-native,#Baleng; Baleng roster; Chiefs (title Foh); 1890 – 1898 Peto Ntsegnwe
+world-cm-baleng-kamdem-ii-joseph,Kamdem II Joseph,person,cm-ws-native,#Baleng; Baleng roster; Chiefs (title Foh); 1898 – 1952 Kamdem II Joseph
+world-cm-baleng-nembot-kamdem-thomas,Nembot Kamdem Thomas,person,cm-ws-native,#Baleng; Baleng roster; Chiefs (title Foh); 1952 – 18 Aug 1970 Nembot Kamdem Thomas (d. 1970)
+world-cm-baleng-tela-nembot-gilbert,Tela Nembot Gilbert,person,cm-ws-native,#Baleng; Baleng roster; Chiefs (title Foh); 1970 – 5 Oct 2012 Tela Nembot Gilbert (b. 1958 - d. 2012)
+world-cm-baleng-negou-ii-tela-guillaume-alain,Negou II Tela Guillaume Alain,person,cm-ws-native,#Baleng; Baleng roster; Chiefs (title Foh); 26 Jan 2013 –  Negou II Tela Guillaume Alain (b. 1975)
+world-cm-balengou-tchuigoua,Tchuigoua,person,cm-ws-native,#Balengou; Balengou roster; Chiefs (title Feuh); .... – 1875 Tchuigoua
+world-cm-balengou-chapda,Chapda,person,cm-ws-native,#Balengou; Balengou roster; Chiefs (title Feuh); 1875 – 1927 Chapda
+world-cm-balengou-ngongang,Ngongang,person,cm-ws-native,#Balengou; Balengou roster; Chiefs (title Feuh); 1927 – 1947 Ngongang
+world-cm-balengou-tchienkoua-yves-jean-marie,Tchienkoua Yves Jean-Marie,person,cm-ws-native,#Balengou; Balengou roster; Chiefs (title Feuh); 1947 – 1967 Tchienkoua Yves Jean-Marie
+world-cm-balengou-hapi-marcelin-tchienkoua,Hapi Marcelin Tchienkoua,person,cm-ws-native,#Balengou; Balengou roster; Chiefs (title Feuh); 1968 – 11 Sep 2021 Hapi Marcelin Tchienkoua (b. 1951 - d. 2021)
+world-cm-balengou-elvis-guy-nguemegni-hapi,Elvis Guy Nguemegni Hapi,person,cm-ws-native,#Balengou; Balengou roster; Chiefs (title Feuh); 19 Feb 2022 –  Elvis Guy Nguemegni Hapi (b. 1989)
+world-cm-balessing-jouonpouon,Jouonpouon,person,cm-ws-native,#Balessing; Balessing roster; Chiefs (title Fouo); 1720 – 1760 Jouonpouon
+world-cm-balessing-maguem,Maguem,person,cm-ws-native,#Balessing; Balessing roster; Chiefs (title Fouo); 1760 – 1778 Maguem
+world-cm-balessing-ngoumgan,Ngoumgan,person,cm-ws-native,#Balessing; Balessing roster; Chiefs (title Fouo); 1778 – 1806 Ngoumgan
+world-cm-balessing-youndoon,Youndoon,person,cm-ws-native,#Balessing; Balessing roster; Chiefs (title Fouo); 1832 – 1851 Youndoon
+world-cm-balessing-yonta,Yonta,person,cm-ws-native,#Balessing; Balessing roster; Chiefs (title Fouo); 1832 – 1851 Yonta
+world-cm-balessing-gouamadounyem,Gouamadounyem,person,cm-ws-native,#Balessing; Balessing roster; Chiefs (title Fouo); 1851 – 1874 Gouamadounyem
+world-cm-balessing-tagouatio,Tagouatio,person,cm-ws-native,#Balessing; Balessing roster; Chiefs (title Fouo); 1874 – 1899 Tagouatio
+world-cm-balessing-gouana,Gouana,person,cm-ws-native,#Balessing; Balessing roster; Chiefs (title Fouo); 1899 – 1952 Gouana
+world-cm-balessing-tiogning,Tiogning,person,cm-ws-native,#Balessing; Balessing roster; Chiefs (title Fouo); 1952 – 1967 Tiogning
+world-cm-balessing-ganno,Ganno,person,cm-ws-native,#Balessing; Balessing roster; Chiefs (title Fouo); 1967 – 2001 Ganno
+world-cm-balessing-fouamene,Fouamene,person,cm-ws-native,#Balessing; Balessing roster; Chiefs (title Fouo); Jul 2001 –  Fouamene
+world-cm-maha-njaktcha-ii,Njaktcha II,person,cm-ws-native,#Maha; Bamaha (Maha) roster; Chiefs (title Fo); 1689 – 1725 Njaktcha II
+world-cm-maha-noundja,Noundja,person,cm-ws-native,#Maha; Bamaha (Maha) roster; Chiefs (title Fo); 1725 – 1760 Noundja
+world-cm-maha-tchatchou-i,Tchatchou I,person,cm-ws-native,#Maha; Bamaha (Maha) roster; Chiefs (title Fo); 1760 – 1825 Tchatchou I
+world-cm-maha-tchatchou-ii,Tchatchou II,person,cm-ws-native,#Maha; Bamaha (Maha) roster; Chiefs (title Fo); 1825 – 1875 Tchatchou II
+world-cm-maha-tankoua-i,Tankoua I,person,cm-ws-native,#Maha; Bamaha (Maha) roster; Chiefs (title Fo); 1875 – 1902 Tankoua I
+world-cm-maha-tankoua-ii,Tankoua II,person,cm-ws-native,#Maha; Bamaha (Maha) roster; Chiefs (title Fo); 1902 – 1939 Tankoua II
+world-cm-maha-tankoua-iii,Tankoua III,person,cm-ws-native,#Maha; Bamaha (Maha) roster; Chiefs (title Fo); 1939 – .... Tankoua III
+world-cm-bameka-feugang,Feugang,person,cm-ws-native,#Bameka; Bameka roster; Chiefs (title Feuh [Fô]); .... – 1905 Feugang (d. 1905)
+world-cm-bameka-takoukam-ii,Takoukam II,person,cm-ws-native,#Bameka; Bameka roster; Chiefs (title Feuh [Fô]); 1905 – 1960 Takoukam II (d. 1960)
+world-cm-bameka-mbuko-michel,Mbuko Michel,person,cm-ws-native,#Bameka; Bameka roster; Chiefs (title Feuh [Fô]); 1961 – 1965 Mbuko Michel (d. 1965/67)
+world-cm-bameka-regency-of-bameka,Regency of Bameka,governing-body,cm-ws-native,#Bameka; Bameka roster; Chiefs (title Feuh [Fô]); 1965 – 1967 Regency
+world-cm-bameka-tambo-felix,Tambo Felix,person,cm-ws-native,#Bameka; Bameka roster; Chiefs (title Feuh [Fô]); 1967 – 1996 Tambo Felix
+world-cm-bameka-pokam,Pokam,person,cm-ws-native,#Bameka; Bameka roster; Chiefs (title Feuh [Fô]); 1996 – 2001 Pokam
+world-cm-bameka-ntchinda-samuel,Ntchinda Samuel,person,cm-ws-native,#Bameka; Bameka roster; Chiefs (title Feuh [Fô]); 2001 – 31 Jul 2005 Ntchinda Samuel (b. 1938 - d. 2005)
+world-cm-bameka-takoukam-iii-jean-raymond,Takoukam III Jean Raymond,person,cm-ws-native,#Bameka; Bameka roster; Chiefs (title Feuh [Fô]); 31 Jul 2005 –  Takoukam III Jean Raymond (b. 1975)
+world-cm-bamena-njoukwe-nietcho-alexandre,Njoukwe Nietcho Alexandre,person,cm-ws-native,#Bamena; Bamena roster; Chiefs (title Feuh); 9 Jul 1995 –  Njoukwe Nietcho Alexandre
+world-cm-bamendjinda-foctchui-ii,Foctchui II,person,cm-ws-native,#Bamendjinda; Bamendjinda roster; Chiefs (title Fo'o); 1708 – 1732 Foctchui II
+world-cm-bamendjinda-ngouo-i,Ngouo I,person,cm-ws-native,#Bamendjinda; Bamendjinda roster; Chiefs (title Fo'o); 1732 – 1772 Ngouo I
+world-cm-bamendjinda-fagni,Fagni,person,cm-ws-native,#Bamendjinda; Bamendjinda roster; Chiefs (title Fo'o); 1772 – 1810 Fagni
+world-cm-bamendjinda-focpi,Focpi,person,cm-ws-native,#Bamendjinda; Bamendjinda roster; Chiefs (title Fo'o); 1810 – 1839 Focpi
+world-cm-bamendjinda-nzonteu,Nzonteu,person,cm-ws-native,#Bamendjinda; Bamendjinda roster; Chiefs (title Fo'o); 1839 – 1870 Nzonteu
+world-cm-bamendjinda-ngouo-ii,Ngouo II,person,cm-ws-native,#Bamendjinda; Bamendjinda roster; Chiefs (title Fo'o); 1870 – 1897 Ngouo II
+world-cm-bamendjinda-tala,Tala,person,cm-ws-native,#Bamendjinda; Bamendjinda roster; Chiefs (title Fo'o); 1897 – 1903 Tala
+world-cm-bamendjinda-tchioffo,Tchioffo,person,cm-ws-native,#Bamendjinda; Bamendjinda roster; Chiefs (title Fo'o); 1907 – 1944 Tchioffo
+world-cm-bamendjinda-tchingueu,Tchingueu,person,cm-ws-native,#Bamendjinda; Bamendjinda roster; Chiefs (title Fo'o); 1944 – 1946 Tchingueu
+world-cm-bamendjinda-ngouo-iii-lucas,Ngouo III Lucas,person,cm-ws-native,#Bamendjinda; Bamendjinda roster; Chiefs (title Fo'o); 1946 – 1965 Ngouo III Lucas (d. 1965)
+world-cm-bamendjinda-regency-of-bamendjinda,Regency of Bamendjinda,governing-body,cm-ws-native,#Bamendjinda; Bamendjinda roster; Chiefs (title Fo'o); 1965 – 21 Sep 1975 Regency
+world-cm-bamendjinda-tanfeo-ngouo-jean-marie,Tanfeo Ngouo Jean-Marie,person,cm-ws-native,#Bamendjinda; Bamendjinda roster; Chiefs (title Fo'o); 21 Sep 1975 Tanfeo Ngouo Jean-Marie (b. 1955)
+world-cm-bamendjo-che-menu,Che Menu,person,cm-ws-native,#Bamendjo; Bamendjou roster; Chiefs (title Fo'o); 1760 – 1830 Che Menu
+world-cm-bamendjo-takemte,Takemte,person,cm-ws-native,#Bamendjo; Bamendjou roster; Chiefs (title Fo'o); 1800 – 1830 Takemte
+world-cm-bamendjo-fotsing,Fotsing,person,cm-ws-native,#Bamendjo; Bamendjou roster; Chiefs (title Fo'o); 1830 – 1850 Fotsing
+world-cm-bamendjo-takem-ii,Takem II,person,cm-ws-native,#Bamendjo; Bamendjou roster; Chiefs (title Fo'o); 1850 – 1875 Takem II
+world-cm-bamendjo-tchendjou-i,Tchendjou I,person,cm-ws-native,#Bamendjo; Bamendjou roster; Chiefs (title Fo'o); 1875 – 1930 Tchendjou I
+world-cm-bamendjo-tchindeu,Tchindeu,person,cm-ws-native,#Bamendjo; Bamendjou roster; Chiefs (title Fo'o); 1930 – 1953 Tchindeu
+world-cm-bamendjo-jean-rameau-sokoudjou,Jean-Rameau Sokoudjou,person,cm-ws-native,#Bamendjo; Bamendjou roster; Chiefs (title Fo'o); 26 Dec 1953 –  Jean-Rameau Sokoudjou (b. 1936)
+world-cm-bamougoum-naoussi-jacob,Naoussi Jacob,person,cm-ws-native,#Bamougoum; Bamougoum roster; Chiefs (title Fo'o); .... – 1957 Naoussi Jacob (d. 1957)
+world-cm-bamougoum-kankeu-ii-naoussi-francois,Kankeu II Naoussi François,person,cm-ws-native,#Bamougoum; Bamougoum roster; Chiefs (title Fo'o); 1957 – 1981 Kankeu II Naoussi François (d. 1981)
+world-cm-bamougoum-fotso-kankeu-jacques,Fotso Kankeu Jacques,person,cm-ws-native,#Bamougoum; Bamougoum roster; Chiefs (title Fo'o); Apr 1981 – 26 Jul 2017 Fotso Kankeu Jacques (b. 1936 - d. 2017)
+world-cm-bamougoum-moube-fotso-mitterrand,Moubé Fotso Mitterrand,person,cm-ws-native,#Bamougoum; Bamougoum roster; Chiefs (title Fo'o); 2017 –  Moubé Fotso Mitterrand (b. 1973)
+world-cm-bana-tchokoaljeu-tchokoapi,Tchokoaljeu (Tchokoapi),person,cm-ws-native,#Bana; Bana roster; Chiefs (title Fé); 1665 – 1710 Tchokoaljeu (Tchokoapi) (b. 1645 - d. 1710)
+world-cm-bana-hamandjeu-tchokoywi,Hamandjeu (Tchokoywi),person,cm-ws-native,#Bana; Bana roster; Chiefs (title Fé); 1710 – 1760 Hamandjeu (Tchokoywi) (b. 1683 - d. 1760)
+world-cm-bana-tchokojeu,Tchokojeu,person,cm-ws-native,#Bana; Bana roster; Chiefs (title Fé); 1760 – 1820 Tchokojeu (b. 1743 - d. 1820)
+world-cm-bana-montieu,Montieu,person,cm-ws-native,#Bana; Bana roster; Chiefs (title Fé); 1820 – 1865 Montieu (b. 1801 - d. 1865)
+world-cm-bana-happi-i-nka-la-ku,Happi I Nka'la'ku,person,cm-ws-native,#Bana; Bana roster; Chiefs (title Fé); 1865 – 1925 Happi I Nka'la'ku (d. 1925)
+world-cm-bana-happi-ii-taffou,Happi II Taffou,person,cm-ws-native,#Bana; Bana roster; Chiefs (title Fé); 1925 – 1980 Happi II Taffou (d. 1980)
+world-cm-bana-happi-iii-wembeu-joseph,Happi III Wembeu Joseph,person,cm-ws-native,#Bana; Bana roster; Chiefs (title Fé); 1980 – 1981 Happi III Wembeu Joseph (d. 1981)
+world-cm-bana-happi-iv-kontchipe-tafhu-joseph,Happi IV Kontchipe Tafhu Joseph,person,cm-ws-native,#Bana; Bana roster; Chiefs (title Fé); 1981 – 8 Nov 2003 Happi IV Kontchipe Tafhu Joseph (d. 2003)
+world-cm-bana-happi-v-sikam,Happi V Sikam,person,cm-ws-native,#Bana; Bana roster; Chiefs (title Fé); 2003 –  Happi V Sikam
+world-cm-badenkop-mbou-agang,Mbou'agang,person,cm-ws-native,#Badenkop; Bandenkop (Badenkop) roster; Chiefs (title Fé); 1701 – 1725 Mbou'agang [1st ruler]
+world-cm-badenkop-kouessiding-kwessing,Kouéssiding (Kwessing),person,cm-ws-native,#Badenkop; Bandenkop (Badenkop) roster; Chiefs (title Fé); 1725 – 1744 Kouéssiding (Kwessing)
+world-cm-badenkop-tanzedeug,Tanzedeug,person,cm-ws-native,#Badenkop; Bandenkop (Badenkop) roster; Chiefs (title Fé); 1744 – 1758 Tanzedeug
+world-cm-badenkop-kenzekouo,Kenzekouo,person,cm-ws-native,#Badenkop; Bandenkop (Badenkop) roster; Chiefs (title Fé); 1758 – 1784 Kenzekouo
+world-cm-badenkop-mboufang,Mboufang,person,cm-ws-native,#Badenkop; Bandenkop (Badenkop) roster; Chiefs (title Fé); 1784 – 1804 Mboufang
+world-cm-badenkop-domche,Domche,person,cm-ws-native,#Badenkop; Bandenkop (Badenkop) roster; Chiefs (title Fé); 1804 – 1829 Domche
+world-cm-badenkop-mbougueng,Mbougueng,person,cm-ws-native,#Badenkop; Bandenkop (Badenkop) roster; Chiefs (title Fé); 1829 – 1835 Mbougueng
+world-cm-badenkop-nzali,Nzali,person,cm-ws-native,#Badenkop; Bandenkop (Badenkop) roster; Chiefs (title Fé); 1835 – 1895 Nzali
+world-cm-badenkop-fezeu-mekoudjou-i,Fezeu Mekoudjou I,person,cm-ws-native,#Badenkop; Bandenkop (Badenkop) roster; Chiefs (title Fé); 1895 – 1930 Fezeu Mekoudjou I
+world-cm-badenkop-ngandjong,Ngandjong,person,cm-ws-native,#Badenkop; Bandenkop (Badenkop) roster; Chiefs (title Fé); 1930 – 1955 Ngandjong (d. 1955)
+world-cm-badenkop-feze-ngandjong-marcel-ii,Féze Ngandjong Marcel II,person,cm-ws-native,#Badenkop; Bandenkop (Badenkop) roster; Chiefs (title Fé); 1955 – 1959 Féze Ngandjong Marcel II (1st time)(b. 1939 - d. 2009)
+world-cm-badenkop-wagni-michel,Wagni Michel,person,cm-ws-native,#Badenkop; Bandenkop (Badenkop) roster; Chiefs (title Fé); 1968 – 1986 Wagni Michel -Regent
+world-cm-badenkop-abdou-pacha,Abdou Pacha,person,cm-ws-native,#Badenkop; Bandenkop (Badenkop) roster; Chiefs (title Fé); 1986 – 1989 Abdou Pacha -Regent (interim)
+world-cm-badenkop-homsi-feze-francis,Homsi Féze Francis,person,cm-ws-native,#Badenkop; Bandenkop (Badenkop) roster; Chiefs (title Fé); 2009 –  Homsi Féze Francis (b. 1982)
+world-cm-bandja-tchienkam,Tchienkam,person,cm-ws-native,#Bandja; Bandja roster; Chiefs (title Fo'o); 1711 – 1741 Tchienkam [1st ruler]
+world-cm-bandja-poutchui-phutshwi,Poutchui (Phutshwi),person,cm-ws-native,#Bandja; Bandja roster; Chiefs (title Fo'o); 1741 – 1771 Poutchui (Phutshwi)
+world-cm-bandja-chouapi-tshuapa,Chouapi (Tshuapa),person,cm-ws-native,#Bandja; Bandja roster; Chiefs (title Fo'o); 1771 – 1801 Chouapi (Tshuapa)
+world-cm-bandja-youodjeu,Youodjeu,person,cm-ws-native,#Bandja; Bandja roster; Chiefs (title Fo'o); 1801 – 1836 Youodjeu
+world-cm-bandja-waknsi-wanche,Waknsi (Wanche),person,cm-ws-native,#Bandja; Bandja roster; Chiefs (title Fo'o); 1836 – 1871 Waknsi (Wanche)
+world-cm-bandja-nga-ngum-nagangoum,Nga'ngum (Nagangoum),person,cm-ws-native,#Bandja; Bandja roster; Chiefs (title Fo'o); 1871 – 1911 Nga'ngum (Nagangoum)
+world-cm-bandja-fa-nkam-fankam,Fa'nkam (Fankam),person,cm-ws-native,#Bandja; Bandja roster; Chiefs (title Fo'o); 1911 – 1959 Fa'nkam (Fankam)
+world-cm-bandja-djoumbissie,Djoumbissie,person,cm-ws-native,#Bandja; Bandja roster; Chiefs (title Fo'o); 1951 – 1959 Djoumbissie
+world-cm-bandja-tchoupe-djoumbissie-david-romain,Tchoupé Djoumbissie David Romain,person,cm-ws-native,#Bandja; Bandja roster; Chiefs (title Fo'o); 1967 – 10 Oct 2023 Tchoupé Djoumbissie David Romain (b. 1952 - d. 2023)
+world-cm-bandjoun-kapto,Kapto,person,cm-ws-native,#Bandjoun; Bandjoun roster; Chiefs (title Fo); .... – 1725 Kapto (d. 1725)
+world-cm-bandjoun-kaptue-kapto-fosto,Kaptue Kapto Fosto,person,cm-ws-native,#Bandjoun; Bandjoun roster; Chiefs (title Fo); 1725 – 1775 Kaptue Kapto Fosto
+world-cm-bandjoun-kamga-i-kung,Kamga I Kung,person,cm-ws-native,#Bandjoun; Bandjoun roster; Chiefs (title Fo); 1775 – 1825 Kamga I Kung
+world-cm-bandjoun-fotso-i-mogung,Fotso I Mogung,person,cm-ws-native,#Bandjoun; Bandjoun roster; Chiefs (title Fo); 1825 – 1875 Fotso I Mogung
+world-cm-bandjoun-fotso-ii-masudom,Fotso II Masudom,person,cm-ws-native,#Bandjoun; Bandjoun roster; Chiefs (title Fo); 1875 – 24 Dec 1925 Fotso II Masudom (b. 1851 - d. 1925)
+world-cm-bandjoun-kamga-ii-menewa,Kamga II Menewa,person,cm-ws-native,#Bandjoun; Bandjoun roster; Chiefs (title Fo); 1926 – 1975 Kamga II Menewa (b. 1900 - d. 1975)
+world-cm-bandjoun-fotue-kamga-justin,Fotue Kamga Justin,person,cm-ws-native,#Bandjoun; Bandjoun roster; Chiefs (title Fo); 1975 – 8 Sep 1984 Fotue Kamga Justin (b. 1936 - d. 1984)
+world-cm-bandjoun-ngie-kamga-joseph,Ngie Kamga Joseph,person,cm-ws-native,#Bandjoun; Bandjoun roster; Chiefs (title Fo); 15 Sep 1984 – 6 Sep 2003 Ngie Kamga Joseph (b. 1950 - d. 2003)
+world-cm-bandjoun-djomo-kamga-honore,Djomo Kamga Honoré,person,cm-ws-native,#Bandjoun; Bandjoun roster; Chiefs (title Fo); 24 Jan 2004 –  Djomo Kamga Honoré (b. 1953)
+world-cm-bangang-tanemo-meli,Tanemo Meli,person,cm-ws-native,#Bangang; Bangang roster; Chiefs (title Fouo); .... – 1904 Tanemo Meli (d. 1904)
+world-cm-bangang-efenzy-tanemo-fofie-pierre,Efenzy Tanemo Fofie Pierre,person,cm-ws-native,#Bangang; Bangang roster; Chiefs (title Fouo); 1904 – 22 Jul 1957 Efenzy Tanemo Fofie Pierre
+world-cm-bangang-momo-i-jean-norbert,Momo I Jean-Norbert,person,cm-ws-native,#Bangang; Bangang roster; Chiefs (title Fouo); 1957 – 1975 Momo I Jean-Norbert
+world-cm-bangang-momo-ii-zangmene-joseph,Momo II Zangméné Joseph,person,cm-ws-native,#Bangang; Bangang roster; Chiefs (title Fouo); 1975 – 7 Mar 2016 Momo II Zangméné Joseph (b. 19.. - d. 2016)
+world-cm-bangang-momo-iii-keubou-serges-evariste,Momo III Keubou Serges Evariste,person,cm-ws-native,#Bangang; Bangang roster; Chiefs (title Fouo); 11 Jun 2016 –  Momo III Keubou Serges Evariste (b. 1970)
+world-cm-bangang-fokam-lewe-ii,Lewe II,person,cm-ws-native,#Bangang-Fokam; Bangang Fokam roster; Chiefs (title Foh); .... – 1988 Lewe II (d. 1988)
+world-cm-bangang-fokam-leoue-yetenje-thomas,Leoue Yetenje Thomas,person,cm-ws-native,#Bangang-Fokam; Bangang Fokam roster; Chiefs (title Foh); 1988 – 20.. Leoue Yetenje Thomas (b. 1938 - d. 20..)
+world-cm-bangang-fokam-jules-roland-kouatchou,Jules Roland Kouatchou,person,cm-ws-native,#Bangang-Fokam; Bangang Fokam roster; Chiefs (title Foh); 12 Jan 2019 –  Jules Roland Kouatchou (b. 1993)
+world-cm-bangangte-ngami,Ngami,person,cm-ws-native,#Bangangte; Bangangte roster; Chiefs (title Mfennga); 1665 – 1701 Ngami [1st ruler]
+world-cm-bangangte-tshamngo,Tshamngo,person,cm-ws-native,#Bangangte; Bangangte roster; Chiefs (title Mfennga); 1701 – 1706 Tshamngo
+world-cm-bangangte-nenaton,Nenaton,person,cm-ws-native,#Bangangte; Bangangte roster; Chiefs (title Mfennga); 1706 – 1748 Nenaton
+world-cm-bangangte-mbiatat,Mbiatat,person,cm-ws-native,#Bangangte; Bangangte roster; Chiefs (title Mfennga); 1748 – 1780 Mbiatat
+world-cm-bangangte-ngassam-i,Ngassam I,person,cm-ws-native,#Bangangte; Bangangte roster; Chiefs (title Mfennga); 1780 – 1804 Ngassam I
+world-cm-bangangte-nya-i,Nya I,person,cm-ws-native,#Bangangte; Bangangte roster; Chiefs (title Mfennga); 1804 – 1805 Nya I
+world-cm-bangangte-nzike-i,Nzike I,person,cm-ws-native,#Bangangte; Bangangte roster; Chiefs (title Mfennga); 1805 – 1840 Nzike I
+world-cm-bangangte-nya-ii,Nya II,person,cm-ws-native,#Bangangte; Bangangte roster; Chiefs (title Mfennga); 1840 – 1885 Nya II (d. 1885)
+world-cm-bangangte-ngassam-ii,Ngassam II,person,cm-ws-native,#Bangangte; Bangangte roster; Chiefs (title Mfennga); 1885 – 1891 Ngassam II
+world-cm-bangangte-yomi,Yomi,person,cm-ws-native,#Bangangte; Bangangte roster; Chiefs (title Mfennga); 1891 – 1895 Yomi
+world-cm-bangangte-tchatchoua,Tchatchoua,person,cm-ws-native,#Bangangte; Bangangte roster; Chiefs (title Mfennga); 1895 – 1910 Tchatchoua
+world-cm-bangangte-salomon-nzike-ii,Salomon Nzike II,person,cm-ws-native,#Bangangte; Bangangte roster; Chiefs (title Mfennga); 1912 – 1943 Salomon Nzike II
+world-cm-bangangte-pokam-nzike-robert,Pokam Nzike Robert,person,cm-ws-native,#Bangangte; Bangangte roster; Chiefs (title Mfennga); 1943 – 1974 Pokam Nzike Robert
+world-cm-bangangte-francois-njike-pokam,Francois Njiké Pokam,person,cm-ws-native,#Bangangte; Bangangte roster; Chiefs (title Mfennga); 1974 – 1987 Francois Njiké Pokam (b. 1947 - d. 1987)
+world-cm-bangangte-nji-monluh-seidou-pokam,Nji Monluh Seidou Pokam,person,cm-ws-native,#Bangangte; Bangangte roster; Chiefs (title Mfennga); 1987 –  Nji Monluh Seidou Pokam (b. 1949)
+world-cm-bangou-djomo-i,Djomo I,person,cm-ws-native,#Bangou; Bangou roster; Chiefs (title Fo'o); .... – 1931 Djomo I (d. 1931)
+world-cm-bangou-tayo-i,Tayo I,person,cm-ws-native,#Bangou; Bangou roster; Chiefs (title Fo'o); 1931 – 1937 Tayo I (d. 1937)
+world-cm-bangou-sinkep-charles,Sinkep Charles,person,cm-ws-native,#Bangou; Bangou roster; Chiefs (title Fo'o); 1937 – 1948 Sinkep Charles (d. 1948)
+world-cm-bangou-paul-bernard-kemayou,Paul-Bernard Kemayou,person,cm-ws-native,#Bangou; Bangou roster; Chiefs (title Fo'o); 1948 – 1960 Paul-Bernard Kemayou (b. 1938 - d. 1985) (exiled in 1960)
+world-cm-bangou-djomo-ii-christophe,Djomo II Christophe,person,cm-ws-native,#Bangou; Bangou roster; Chiefs (title Fo'o); 1967 – 23 Nov 1979 Djomo II Christophe (b. c.1913 - d. 1979)
+world-cm-bangou-tayo-ii-marcel,Tayo II Marcel,person,cm-ws-native,#Bangou; Bangou roster; Chiefs (title Fo'o); 1979 – 16 Nov 2018 Tayo II Marcel (b. 1947 - d. 2018)
+world-cm-bangou-tchihou-tayo-arnaud,Tchihou Tayo Arnaud,person,cm-ws-native,#Bangou; Bangou roster; Chiefs (title Fo'o); 13 Apr 2019 –  Tchihou Tayo Arnaud (b. 1988)
+world-cm-bangoua-nono-tchoutouo,Nono-Tchoutouo,person,cm-ws-native,#Bangoua; Bangoua roster; Chiefs (title Foh); .... – 1930 Nono-Tchoutouo (d. 1930)
+world-cm-bangoua-nono-jean,Nono Jean,person,cm-ws-native,#Bangoua; Bangoua roster; Chiefs (title Foh); 1930 – 1957 Nono Jean (d. 1957)
+world-cm-bangoua-wantong-nono-zacharie,Wantong Nono Zacharie,person,cm-ws-native,#Bangoua; Bangoua roster; Chiefs (title Foh); 1957 – 1974 Wantong Nono Zacharie (d. 1974)
+world-cm-bangoua-tchatchouang-waton-paul,Tchatchouang Waton Paul,person,cm-ws-native,#Bangoua; Bangoua roster; Chiefs (title Foh); 1974 – 2001 Tchatchouang Waton Paul (d. 2001)
+world-cm-bangoua-djampong-julio,Djampong Julio,person,cm-ws-native,#Bangoua; Bangoua roster; Chiefs (title Foh); 2001 –  Djampong Julio
+world-cm-bangoulap-kuika-tchamba-joseph,Kuika Tchamba Joseph,person,cm-ws-native,#Bangoulap; Bangoulap roster; Chiefs (title Fo); .... – 2004 Kuika Tchamba Joseph (b. 19.. - d. 2004)
+world-cm-bangoulap-yonkeu-kuika-jean,Yonkeu Kuika Jean,person,cm-ws-native,#Bangoulap; Bangoulap roster; Chiefs (title Fo); 2004 –  Yonkeu Kuika Jean
+world-cm-banka-nkwahom,Nkwahom,person,cm-ws-native,#Banka; Banka roster; Chiefs (title Fo); 1629 – 1663 Nkwahom
+world-cm-banka-emlu,Emlu,person,cm-ws-native,#Banka; Banka roster; Chiefs (title Fo); 1669 – 1702 Emlu
+world-cm-banka-muafi,Muafi,person,cm-ws-native,#Banka; Banka roster; Chiefs (title Fo); 1705 – 1717 Muafi
+world-cm-banka-yossa,Yossa,person,cm-ws-native,#Banka; Banka roster; Chiefs (title Fo); 1718 – 1756 Yossa
+world-cm-banka-kamlok-i,Kamlok I,person,cm-ws-native,#Banka; Banka roster; Chiefs (title Fo); 1756 – 1803 Kamlok I
+world-cm-banka-nintcheu-i,Nintcheu I,person,cm-ws-native,#Banka; Banka roster; Chiefs (title Fo); 1804 – 1870 Nintcheu I
+world-cm-banka-tientcheu-i,Tientcheu I,person,cm-ws-native,#Banka; Banka roster; Chiefs (title Fo); 1871 – 1913 Tientcheu I
+world-cm-banka-tientcheu-ii-michel,Tientcheu II Michel,person,cm-ws-native,#Banka; Banka roster; Chiefs (title Fo); 1916 – 1965 Tientcheu II Michel (d. 1965)
+world-cm-banka-nintcheu-ii-jean-baptiste-romain,Nintcheu II Jean Baptiste Romain,person,cm-ws-native,#Banka; Banka roster; Chiefs (title Fo); 1965 – 1978 Nintcheu II Jean Baptiste Romain
+world-cm-banka-monkam-tientcheu-david,Monkam Tientcheu David,person,cm-ws-native,#Banka; Banka roster; Chiefs (title Fo); 1984 – 2012 Monkam Tientcheu David
+world-cm-banka-monkam-toukam-paul-arnaud,Monkam Toukam Paul Arnaud,person,cm-ws-native,#Banka; Banka roster; Chiefs (title Fo); 2012 –  Monkam Toukam Paul Arnaud
+world-cm-bapa-fetchouanmegne,Fetchouanmegne,person,cm-ws-native,#Bapa; Bapa roster; Chiefs (title Fé); 1708 – 1726 Fetchouanmegne
+world-cm-bapa-domkou,Domkou,person,cm-ws-native,#Bapa; Bapa roster; Chiefs (title Fé); 1726 – 1744 Domkou
+world-cm-bapa-bouwac,Bouwac,person,cm-ws-native,#Bapa; Bapa roster; Chiefs (title Fé); 1744 – 1762 Bouwac
+world-cm-bapa-mokyang,Mokyang,person,cm-ws-native,#Bapa; Bapa roster; Chiefs (title Fé); 1762 – 1780 Mokyang
+world-cm-bapa-kwe,Kwé,person,cm-ws-native,#Bapa; Bapa roster; Chiefs (title Fé); 1780 – 1798 Kwé
+world-cm-bapa-boumegni,Boumegni,person,cm-ws-native,#Bapa; Bapa roster; Chiefs (title Fé); 1798 – 1807 Boumegni
+world-cm-bapa-lemegni,Lemegni,person,cm-ws-native,#Bapa; Bapa roster; Chiefs (title Fé); 1807 – 1811 Lemegni
+world-cm-bapa-fanboukem,Fanboukem,person,cm-ws-native,#Bapa; Bapa roster; Chiefs (title Fé); 1811 – 1829 Fanboukem
+world-cm-bapa-fanyandom,Fanyandom,person,cm-ws-native,#Bapa; Bapa roster; Chiefs (title Fé); 1829 – 1842 Fanyandom
+world-cm-bapa-boutchouang,Boutchouang,person,cm-ws-native,#Bapa; Bapa roster; Chiefs (title Fé); 1842 – 1854 Boutchouang
+world-cm-bapa-fankembou,Fankembou,person,cm-ws-native,#Bapa; Bapa roster; Chiefs (title Fé); 1854 – 1870 Fankembou
+world-cm-bapa-fankem-nguiyim,Fankem Nguiyim,person,cm-ws-native,#Bapa; Bapa roster; Chiefs (title Fé); 1870 – 1931 Fankem Nguiyim
+world-cm-bapa-fankem-djukem,Fankem Djukem,person,cm-ws-native,#Bapa; Bapa roster; Chiefs (title Fé); 1931 – 1949 Fankem Djukem
+world-cm-bapa-david-noukimi,David Noukimi,person,cm-ws-native,#Bapa; Bapa roster; Chiefs (title Fé); 1949 – 1993 David Noukimi
+world-cm-bapa-siemeu-david-ii,Siemeu David II,person,cm-ws-native,#Bapa; Bapa roster; Chiefs (title Fé); 1993 –  Siemeu David II (b. 1968)
+world-cm-batcham-longouo,Longouo,person,cm-ws-native,#Batcham; Batcham roster; Chiefs (title Fouo); 1750 – 1830 Longouo
+world-cm-batcham-tandjou,Tandjou,person,cm-ws-native,#Batcham; Batcham roster; Chiefs (title Fouo); 1830 – 1860 Tandjou
+world-cm-batcham-mekong,Mekong,person,cm-ws-native,#Batcham; Batcham roster; Chiefs (title Fouo); 1860 – 1917 Mekong
+world-cm-batcham-mbit,Mbit,person,cm-ws-native,#Batcham; Batcham roster; Chiefs (title Fouo); 1860 – 1917 Mbit
+world-cm-batcham-fom,Fom,person,cm-ws-native,#Batcham; Batcham roster; Chiefs (title Fouo); 1917 – 1923 Fom
+world-cm-batcham-mbouno,Mbouno,person,cm-ws-native,#Batcham; Batcham roster; Chiefs (title Fouo); 1923 – 28 Jan 1941 Mbouno
+world-cm-batcham-regency-of-batcham,Regency of Batcham,governing-body,cm-ws-native,#Batcham; Batcham roster; Chiefs (title Fouo); 1941 – 1950 Regency
+world-cm-batcham-djiatio-etienne,Djiatio Etienne,person,cm-ws-native,#Batcham; Batcham roster; Chiefs (title Fouo); 1950 – 1965 Djiatio Etienne (b. 1929 - d. 1965)
+world-cm-batcham-tatang-robert,Tatang Robert,person,cm-ws-native,#Batcham; Batcham roster; Chiefs (title Fouo); 1965 – 5 Apr 2001 Tatang Robert (d. 2001)
+world-cm-batcham-sonkwa-tatang-francis-herve,Sonkwa Tatang Francis Hervé,person,cm-ws-native,#Batcham; Batcham roster; Chiefs (title Fouo); 29 Apr 2001 – 18 Dec 2007 Sonkwa Tatang Francis Hervé (b. 1971 - d. 2007)
+world-cm-batcham-djintsa-sonkwe-adrien,Djintsa Sonkwe Adrien,person,cm-ws-native,#Batcham; Batcham roster; Chiefs (title Fouo); 9 Aug 2025 –  Djintsa Sonkwe Adrien (b. 2003?)
+world-cm-batchingou-tchanse,Tchanse,person,cm-ws-native,#Batchingou; Batchingou roster; Chiefs (title Fo); 1570 – 1612 Tchanse [1st ruler]
+world-cm-batchingou-naassock,Naassock,person,cm-ws-native,#Batchingou; Batchingou roster; Chiefs (title Fo); 1612 – 1658 Naassock
+world-cm-batchingou-neutchou,Neutchou,person,cm-ws-native,#Batchingou; Batchingou roster; Chiefs (title Fo); 1658 – 1713 Neutchou
+world-cm-batchingou-leckssack,Leckssack,person,cm-ws-native,#Batchingou; Batchingou roster; Chiefs (title Fo); 1713 – 1763 Leckssack
+world-cm-batchingou-pangang,Pangang,person,cm-ws-native,#Batchingou; Batchingou roster; Chiefs (title Fo); 1763 – 1764 Pangang
+world-cm-batchingou-tchiekak,Tchiekak,person,cm-ws-native,#Batchingou; Batchingou roster; Chiefs (title Fo); 1764 – 1799 Tchiekak
+world-cm-batchingou-tchiengang,Tchiengang,person,cm-ws-native,#Batchingou; Batchingou roster; Chiefs (title Fo); 1799 – 1834 Tchiengang
+world-cm-batchingou-wougang,Wougang,person,cm-ws-native,#Batchingou; Batchingou roster; Chiefs (title Fo); 1834 – 1874 Wougang
+world-cm-batchingou-chiengue,Chiengue,person,cm-ws-native,#Batchingou; Batchingou roster; Chiefs (title Fo); 1874 – 1919 Chiengue
+world-cm-batchingou-ngongang-salomon,Ngongang Salomon,person,cm-ws-native,#Batchingou; Batchingou roster; Chiefs (title Fo); 1919 – 1959 Ngongang Salomon
+world-cm-batchingou-kepgang-mathieu-denis,Kepgang Mathieu Denis,person,cm-ws-native,#Batchingou; Batchingou roster; Chiefs (title Fo); 1959 – 2 Nov 1982 Kepgang Mathieu Denis (d. 1982)
+world-cm-batchingou-nana-andre-flaubert,Nana André Flaubert,person,cm-ws-native,#Batchingou; Batchingou roster; Chiefs (title Fo); 4 Dec 1982 –  Nana André Flaubert
+world-cm-batcha-joseph-kouekam,Joseph Kouekam,person,cm-ws-native,#Batcha; Batcha roster; Chiefs (title Fo); 2024 –  Joseph Kouekam
+world-cm-batie-victor-dada,Victor Dada,person,cm-ws-native,#Batie; Batie roster; Chiefs (title Fo); .... – 1989 Victor Dada
+world-cm-batie-theodore-tchouankam-dada,Théodore Tchouankam Dada,person,cm-ws-native,#Batie; Batie roster; Chiefs (title Fo); 1989 –  Théodore Tchouankam Dada
+world-cm-batoufam-tchatchouang,Tchatchouang,person,cm-ws-native,#Batoufam; Batoufam roster; Chiefs (title Fo); 1880 – 1894 Tchatchouang
+world-cm-batoufam-pououkam,Pououkam,person,cm-ws-native,#Batoufam; Batoufam roster; Chiefs (title Fo); 1894 – 1911 Pououkam
+world-cm-batoufam-metang,Metang,person,cm-ws-native,#Batoufam; Batoufam roster; Chiefs (title Fo); 1911 – 1924 Metang (d. 1924)
+world-cm-batoufam-njike-isaac,Njike Isaac,person,cm-ws-native,#Batoufam; Batoufam roster; Chiefs (title Fo); 1924 – 1927 Njike Isaac
+world-cm-batoufam-fotso-metang-david,Fotso Metang David,person,cm-ws-native,#Batoufam; Batoufam roster; Chiefs (title Fo); 1927 – 1954 Fotso Metang David (d. 1954)
+world-cm-batoufam-toukam-fotso-elie-roger,Toukam Fotso Elie Roger,person,cm-ws-native,#Batoufam; Batoufam roster; Chiefs (title Fo); 1954 – 24 Apr 1989 Toukam Fotso Elie Roger (d. 1989)
+world-cm-batoufam-nayang-toukam-innocent,Nayang Toukam Innocent,person,cm-ws-native,#Batoufam; Batoufam roster; Chiefs (title Fo); 24 Apr 1989 –  Nayang Toukam Innocent (b. 1967)
+world-cm-bayangam-tchuente,Tchuente,person,cm-ws-native,#Bayangam; Bayangam roster; Chiefs (title Feu); .... – 1884 Tchuente (d. 1884)
+world-cm-bayangam-kom-maleu,Kom Maleu,person,cm-ws-native,#Bayangam; Bayangam roster; Chiefs (title Feu); 1884 – 1913 Kom Maleu (d. 1913)
+world-cm-bayangam-kom-waindja,Kom Waindja,person,cm-ws-native,#Bayangam; Bayangam roster; Chiefs (title Feu); 1913 – 1964 Kom Waindja (d. 1964)
+world-cm-bayangam-pouokam-i-christophe,Pouokam I Christophe,person,cm-ws-native,#Bayangam; Bayangam roster; Chiefs (title Feu); 1964 – 2001 Pouokam I Christophe (b. 19.. - d. 2001)
+world-cm-bayangam-pouokam-ii-georges-desire,Pouokam II Georges Desire,person,cm-ws-native,#Bayangam; Bayangam roster; Chiefs (title Feu); 5 Apr 2001 –  Pouokam II Georges Desire (b. 1969)
+world-cm-bazou-tayo-tchuibou,Tayo (Tchuibou),person,cm-ws-native,#Bazou; Bazou roster; Chiefs (title Fo'o); 1689 – 1701 Tayo (Tchuibou)
+world-cm-bazou-tchuinjio,Tchuinjio,person,cm-ws-native,#Bazou; Bazou roster; Chiefs (title Fo'o); 1701 – 1760 Tchuinjio
+world-cm-bazou-tchuitchaha,Tchuitchaha,person,cm-ws-native,#Bazou; Bazou roster; Chiefs (title Fo'o); 1760 – 1786 Tchuitchaha
+world-cm-bazou-njiotchaha,Njiotchaha,person,cm-ws-native,#Bazou; Bazou roster; Chiefs (title Fo'o); 1786 – 1794 Njiotchaha
+world-cm-bazou-tchakoutio-i,Tchakoutio I,person,cm-ws-native,#Bazou; Bazou roster; Chiefs (title Fo'o); 1795 – 1799 Tchakoutio I
+world-cm-bazou-tchakoutio-ii,Tchakoutio II,person,cm-ws-native,#Bazou; Bazou roster; Chiefs (title Fo'o); 1900 – 1911 Tchakoutio II
+world-cm-bazou-nana-tchakounte,Nana Tchakounte,person,cm-ws-native,#Bazou; Bazou roster; Chiefs (title Fo'o); 1911 – 1953 Nana Tchakounte
+world-cm-bazou-kemajou-daniel,Kemajou Daniel,person,cm-ws-native,#Bazou; Bazou roster; Chiefs (title Fo'o); 4 Jul 1953 – 14 Jan 1984 Kemajou Daniel
+world-cm-bazou-tchoua-kemadjou-vincent,Tchoua Kemadjou Vincent,person,cm-ws-native,#Bazou; Bazou roster; Chiefs (title Fo'o); 1984 – 6 Dec 2024 Tchoua Kemadjou Vincent (b. 1954 - d. 2024)
+world-cm-bazou-marcelin-happy-tchoua,Marcelin Happy Tchoua,person,cm-ws-native,#Bazou; Bazou roster; Chiefs (title Fo'o); 17 May 2025 –  Marcelin Happy Tchoua (b. 1993?)
+world-cm-fombele-chuengwe-iii-jeremie-dejoli,Chuengwe III Jeremie Dejoli,person,cm-ws-native,#Fombele; Fombele roster; Chiefs (title Feu); 1976 –  Chuengwe III Jeremie Dejoli
+world-cm-fondanti-ndjiemeni-gabriel,Ndjiemeni Gabriel,person,cm-ws-native,#Fondanti; Fondanti roster; Chiefs (title Fo'o); 1994 –  Ndjiemeni Gabriel
+world-cm-foreke-dschang-ndongmbou-paul,Ndongmbou Paul,person,cm-ws-native,#Foreke-Dschang; Foreke Dschang roster; Chiefs (title Fo'o); .... – 9 Apr 1925 Ndongmbou Paul (d. 1925)
+world-cm-foreke-dschang-djoumessi-ii-ndonmbu-mathias,Djoumessi II Ndonmbu Mathias,person,cm-ws-native,#Foreke-Dschang; Foreke Dschang roster; Chiefs (title Fo'o); 9 Apr 1925 – 1966 Djoumessi II Ndonmbu Mathias (b. 1900 - d. 1966)
+world-cm-foreke-dschang-djoumessi-ii-edmond,Djoumessi II Edmond,person,cm-ws-native,#Foreke-Dschang; Foreke Dschang roster; Chiefs (title Fo'o); 1966 – 1975 Djoumessi II Edmond (b. 1930 - d. 2002)
+world-cm-foreke-dschang-momo-mazeutem-anne-epse,Momo Mazeutem Anne Epse,person,cm-ws-native,#Foreke-Dschang; Foreke Dschang roster; Chiefs (title Fo'o); 1970 – 1975 Momo Mazeutem Anne Epse
+world-cm-foreke-dschang-marius-nkenglifack,Marius Nkenglifack,person,cm-ws-native,#Foreke-Dschang; Foreke Dschang roster; Chiefs (title Fo'o); 1975 – 22 Aug 2005 Marius Nkenglifack
+world-cm-foreke-dschang-djoumessi-iii-wamba-mathias,Djoumessi III Wamba Mathias,person,cm-ws-native,#Foreke-Dschang; Foreke Dschang roster; Chiefs (title Fo'o); 22 Aug 2005 –  Djoumessi III Wamba Mathias (b. 1970)
+world-cm-fotetsa-djouatsa-ii-pierre-mariveau,Djouatsa II Pierre Mariveau,person,cm-ws-native,#Fotetsa; Fotetsa roster; Chiefs (title Fo); 24 Nov 1992 – 22 Nov 2023 Djouatsa II Pierre Mariveau (b. 19.. - d. 2023)
+world-cm-fotetsa-atemkeng-nandjou-clement-miguel,Atemkeng Nandjou Clément Miguel,person,cm-ws-native,#Fotetsa; Fotetsa roster; Chiefs (title Fo); 1 Feb 2024 –  Atemkeng Nandjou Clément Miguel
+world-cm-foto-temekouo-or-temboua,Temekouo (or Temboua),person,cm-ws-native,#Foto; Foto roster; Chiefs (title Fo); 1823 – 1846 Temekouo (or Temboua)
+world-cm-foto-chissep,Chissep,person,cm-ws-native,#Foto; Foto roster; Chiefs (title Fo); 1846 – 1869 Chissep
+world-cm-foto-tegueguim,Tegueguim,person,cm-ws-native,#Foto; Foto roster; Chiefs (title Fo); 1869 – 1892 Tegueguim
+world-cm-foto-nelo,Nelo,person,cm-ws-native,#Foto; Foto roster; Chiefs (title Fo); 1892 – 1915 Nelo
+world-cm-foto-tenekeu,Tenekeu,person,cm-ws-native,#Foto; Foto roster; Chiefs (title Fo); 1915 – 1932 Tenekeu
+world-cm-foto-soffack-jean,Soffack Jean,person,cm-ws-native,#Foto; Foto roster; Chiefs (title Fo); 1932 – 1964 Soffack Jean
+world-cm-foto-momo-i-jean-claude,Momo I Jean Claude,person,cm-ws-native,#Foto; Foto roster; Chiefs (title Fo); 1964 – 29 Apr 2010 Momo I Jean Claude (b. 1936 - d. 2010)
+world-cm-foto-regency-of-foto,Regency of Foto,governing-body,cm-ws-native,#Foto; Foto roster; Chiefs (title Fo); 29 Apr 2010 – 12 Jun 2010 Regency
+world-cm-foto-momo-ii-soffack-guy-bertrand,Momo II Soffack Guy Bertrand,person,cm-ws-native,#Foto; Foto roster; Chiefs (title Fo); 12 Jun 2010 –  Momo II Soffack Guy Bertrand (b. 1971)
+world-cm-fotouni-fondjo-i-kamgang,Fondjo I Kamgang,person,cm-ws-native,#Fotouni; Fotouni roster; Chiefs (title Feu-Fo); .... – 1959 Fondjo I Kamgang (d. 1959)
+world-cm-fotouni-temdemnou-fondjo-maurice,Temdemnou Fondjo Maurice,person,cm-ws-native,#Fotouni; Fotouni roster; Chiefs (title Feu-Fo); 1959 – 21 Jul 2011 Temdemnou Fondjo Maurice (b. 1930 - d. 2011)
+world-cm-fotouni-fondjo-ii-david,Fondjo II David,person,cm-ws-native,#Fotouni; Fotouni roster; Chiefs (title Feu-Fo); Oct 2011 –  Fondjo II David (b. 1976)
+world-cm-foyantcha-kemdem-djia,Kemdem Djia,person,cm-ws-native,#Foyantcha; Foyantcha roster; Chiefs (title Fo); 1922? – 1935? Kemdem Djia
+world-cm-foyantcha-meuladje-kemdem-joseph,Meuladje Kemdem Joseph,person,cm-ws-native,#Foyantcha; Foyantcha roster; Chiefs (title Fo); 19.. – 10 Sep 1967 Meuladje Kemdem Joseph (d. 1967)
+world-cm-foyantcha-dadje-meuladje-samuel,Dadje Meuladje Samuel,person,cm-ws-native,#Foyantcha; Foyantcha roster; Chiefs (title Fo); 10 Sep 1967 – 2 Oct 2005 Dadje Meuladje Samuel (b. 1942 - d. 2005)
+world-cm-foyantcha-djia-iv-dadje-joseph,Djia IV Dadje Joseph,person,cm-ws-native,#Foyantcha; Foyantcha roster; Chiefs (title Fo); 2 Oct 2005 –  Djia IV Dadje Joseph
+world-cm-bamoun-ibrahim-njoya,Ibrahim Njoya,person,cm-ws-native,"Bamoun, Chiefs and the transition to a sultanate"
+world-cm-maximilian-buchner,Maximilian Buchner,person,ng-ws-cam,"German Kamerun; Reichskommissare, Maximilian Buchner: 1884-07-19 to 1885-04-01"
+world-cm-eduard-von-knorr,Eduard von Knorr,person,ng-ws-cam,"German Kamerun; Reichskommissare, Eduard von Knorr: 1885-04-01 to 1885-07-04"
+world-cm-jesko-albert-eugen-von-puttkamer,Jesko Albert Eugen von Puttkamer,person,ng-ws-cam,"German Kamerun; Governors and acting governments, Jesko Albert Eugen von Puttkamer: 1887-05-13 to 1887-10-04"
+world-cm-eugen-von-zimmerer,Eugen von Zimmerer,person,ng-ws-cam,"German Kamerun; Governors and acting governments, Eugen von Zimmerer: 1887-10-04 to 1888-01-17"
+world-cm-markus-von-pfeil-und-klein-ellguth,Markus von Pfeil und Klein-Ellguth,person,ng-ws-cam,"German Kamerun; Governors and acting governments, Markus von Pfeil und Klein-Ellguth: 1890-04-17 to 1890-08-03"
+world-cm-kurz,Kurz,person,ng-ws-cam,"German Kamerun; Governors and acting governments, Kurz: 1890-08-03 to 1890-08-14"
+world-cm-karl-theodor-heinrich-leist,Karl Theodor Heinrich Leist,person,ng-ws-cam,"German Kamerun; Governors and acting governments, Karl Theodor Heinrich Leist: 1890-12-02 to 1891-04-15"
+world-cm-bruno-von-schuckmann,Bruno von Schuckmann,person,ng-ws-cam,"German Kamerun; Governors and acting governments, Bruno von Schuckmann: 1891-08-07 to 1892-01-05"
+world-cm-erich-friedrich-wilhelm-von-lucke,Erich Friedrich Wilhelm von Lücke,person,ng-ws-cam,"German Kamerun; Governors and acting governments, Erich Friedrich Wilhelm von Lücke: 1895-03-28 to 1895-05-04"
+world-cm-august-walter-kohler,August Walter Köhler,person,ng-ws-cam,"German Kamerun; Governors and acting governments, August Walter Köhler: 1900-01-17 to 1900-07-31"
+world-cm-emil-diehl,Emil Diehl,person,ng-ws-cam,"German Kamerun; Governors and acting governments, Emil Diehl: 1900-08-01 to 1900-09-06"
+world-cm-oltwig-wilhelm-adolf-von-kamptz,Oltwig Wilhelm Adolf von Kamptz,person,ng-ws-cam,"German Kamerun; Governors and acting governments, Oltwig Wilhelm Adolf von Kamptz: 1900-09-06 to 1900-11-15"
+world-cm-albert-plehn,Albert Plehn,person,ng-ws-cam,"German Kamerun; Governors and acting governments, Albert Plehn: 1902-02-03 to 1902-10-03"
+world-cm-franz-ludwig-wilhelm-muller,Franz Ludwig Wilhelm Müller,person,ng-ws-cam,"German Kamerun; Governors and acting governments, Franz Ludwig Wilhelm Müller: 1906-01 to 1906-11"
+world-cm-wilhelm-peter-hansen,Wilhelm Peter Hansen,person,ng-ws-cam,"German Kamerun; Governors and acting governments, Wilhelm Peter Hansen: 1909-02-10 to 1909-10"
+world-cm-theodor-steinhausen,Theodor Steinhausen,person,ng-ws-cam,"German Kamerun; Governors and acting governments, Theodor Steinhausen: 1910-08 to 1910-09"
+world-cm-august-full,August Full,person,ng-ws-cam,"German Kamerun; Governors and acting governments, August Full: 1913-10-09 to 1914"
+world-cm-german-administration-and-garrison-at-mora,German administration and garrison at Mora,governing-body,ng-ws-cam,German Kamerun chronology; surviving German authority at Mora until the 18 February 1916 surrender
+world-cm-alfred-saker,Alfred Saker,person,ng-ws-cam,"Ambas Bay; Administrators (Senior Missionaries), Alfred Saker: 1858 to 1876"
+world-cm-george-grenfell,George Grenfell,person,ng-ws-cam,"Ambas Bay; Administrators (Senior Missionaries), George Grenfell: 1877 to 1878"
+world-cm-quintin-w-thomson,Quintin W. Thomson,person,ng-ws-cam,"Ambas Bay; Administrators (Senior Missionaries), Quintin W. Thomson: 1878 to 1883-12-27"
+world-cm-thomas-lewis,Thomas Lewis,person,ng-ws-cam,"Ambas Bay; Administrators (Senior Missionaries), Thomas Lewis: 1883-12-28 to 1884-07-19"
+world-cm-edward-hyde-hewett,Edward Hyde Hewett,person,ng-ws-cam,Ambas Bay; British Consul under Oil Rivers Protectorate
+world-cm-joseph-gauderique-aymerich,Joseph Gaudérique Aymérich,person,ng-ws-cam,French Cameroun; French Military Commander
+world-cm-lucien-louis-fourneau,Lucien Louis Fourneau,person,ng-ws-cam,"French Cameroun; Administrators, Lucien Louis Fourneau: 1916-10-08 to 1919-03-06"
+world-cm-auguste-francois-bonnecarrere,Auguste François Bonnecarrère,person,ng-ws-cam,"French Cameroun; Commissioners, Auguste François Bonnecarrère: 1920-09 to 1921-06"
+world-cm-alberic-auguste-fournier,Albéric Auguste Fournier,person,ng-ws-cam,"French Cameroun; Commissioners, Albéric Auguste Fournier: 1923-03 to 1923-04-29"
+world-cm-theodore-paul-marchand,Théodore Paul Marchand,person,ng-ws-cam,"French Cameroun; Commissioners, Théodore Paul Marchand: 1923-04-29 to 1932-08-31"
+world-cm-ernest-augustin-bleu,Ernest Augustin Bleu,person,ng-ws-cam,"French Cameroun; Commissioners, Ernest Augustin Bleu: 1924-12-27 to 1925-05-11"
+world-cm-jules-vincent-repiquet,Jules Vincent Repiquet,person,ng-ws-cam,"French Cameroun; Commissioners, Jules Vincent Repiquet: 1934-07-07 to 1936"
+world-cm-gaston-camille-guibet,Gaston Camille Guibet,person,ng-ws-cam,"French Cameroun; Commissioners, Gaston Camille Guibet: 1936 to 1937-01"
+world-cm-pierre-francois-boisson,Pierre François Boisson,person,ng-ws-cam,"French Cameroun; Commissioners, Pierre François Boisson: 1937-01 to 1938-11-16"
+world-cm-pierre-emile-aubert,Pierre Émile Aubert,person,ng-ws-cam,"French Cameroun; Commissioners, Pierre Émile Aubert: 1937-10-07 to 1938-03-09"
+world-cm-richard-edmond-maurice-edouard-brunot,Richard Edmond Maurice Édouard Brunot,person,ng-ws-cam,"French Cameroun; Commissioners, Richard Edmond Maurice Édouard Brunot: 1938-11-16 to 1940-08-27"
+world-cm-jacques-philippe-leclerc-de-hauteclocque,Jacques Philippe Leclerc de Hauteclocque,person,ng-ws-cam,"French Cameroun; Governors after the Free French takeover, Jacques Philippe Leclerc de Hauteclocque: 1940-08-27 to 1940-11-20"
+world-cm-pierre-charles-albert-cournarie,Pierre Charles Albert Cournarie,person,ng-ws-cam,"French Cameroun; Governors after the Free French takeover, Pierre Charles Albert Cournarie: 1940-11-20 to 1943-07-20"
+world-cm-hubert-eugene-paul-carras,Hubert Eugène Paul Carras,person,ng-ws-cam,"French Cameroun; Governors after the Free French takeover, Hubert Eugène Paul Carras: 1943-07-20 to 1944-11-15"
+world-cm-henri-pierre-nicolas,Henri Pierre Nicolas,person,ng-ws-cam,"French Cameroun; Governors after the Free French takeover, Henri Pierre Nicolas: 1944-11-15 to 1946-01-16"
+world-cm-adrien-emile-amedee-leger,Adrien Émile Amédée Léger,person,ng-ws-cam,"French Cameroun; Governors after the Free French takeover, Adrien Émile Amédée Léger: 1946-01-16 to 1946-03-16"
+world-cm-robert-delavignette,Robert Delavignette,person,ng-ws-cam,"French Cameroun; High Commissioners, Robert Delavignette: 1946-03-16 to 1947-03-25"
+world-cm-fernand-gaston-casimir,Fernand Gaston Casimir,person,ng-ws-cam,"French Cameroun; High Commissioners, Fernand Gaston Casimir: 1947-03-25 to 1947-04"
+world-cm-rene-hoffherr,René Hoffherr,person,ng-ws-cam,"French Cameroun; High Commissioners, René Hoffherr: 1947-04 to 1949-07-07"
+world-cm-jean-louis-marie-andre-soucadoux,Jean Louis Marie André Soucadoux,person,ng-ws-cam,"French Cameroun; High Commissioners, Jean Louis Marie André Soucadoux: 1950-01-10 to 1954-12-02"
+world-cm-roland-joanes-louis-pre,Roland Joanes Louis Pré,person,ng-ws-cam,"French Cameroun; High Commissioners, Roland Joanes Louis Pré: 1954-12-02 to 1956-04-17"
+world-cm-jean-paul-ramadier,Jean Paul Ramadier,person,ng-ws-cam,"French Cameroun; High Commissioners, Jean Paul Ramadier: 1958-01-29 to 1958-02-19"
+world-cm-xavier-antoine-torre,Xavier Antoine Torre,person,ng-ws-cam,"French Cameroun; High Commissioners, Xavier Antoine Torre: 1958-02-19 to 1960-01-01"
+world-cm-french-administration-of-cameroon,French administration of Cameroon,governing-body,ng-ws-cam,Formal mandate and United Nations trusteeship chronology
+world-cm-andre-marie-mbida,André-Marie Mbida,person,ng-ws-cam,"French Cameroun; premiers under internal autonomy, André-Marie Mbida: 1957-05-16 to 1958-02-18"
+world-cm-ahmadou-babatoura-ahidjo,Ahmadou Babatoura Ahidjo,person,ng-ws-cam,"French Cameroun; premiers under internal autonomy, Ahmadou Babatoura Ahidjo: 1958-02-18 to 1960-01-01"
+world-cm-kenneth-v-elphinstone,Kenneth V. Elphinstone,person,ng-ws-cam,"British Cameroons; British Residents Buea, Cameroons Province, Kenneth V. Elphinstone: 1916 to 1916"
+world-cm-e-c-duff,E. C. Duff,person,ng-ws-cam,"British Cameroons; British Residents Buea, Cameroons Province, E. C. Duff: 1916 to 1917"
+world-cm-p-v-young,P. V. Young,person,ng-ws-cam,"British Cameroons; British Residents Buea, Cameroons Province, P. V. Young: 1917 to 1919-01-28"
+world-cm-w-g-ambrose,W. G. Ambrose,person,ng-ws-cam,"British Cameroons; British Residents Buea, Cameroons Province, W. G. Ambrose: 1919-01-28 to 1919"
+world-cm-john-c-maxwell,John C. Maxwell,person,ng-ws-cam,"British Cameroons; British Residents Buea, Cameroons Province, John C. Maxwell: 1919 to 1919-12"
+world-cm-john-humphrey-davidson,John Humphrey Davidson,person,ng-ws-cam,"British Cameroons; British Residents Buea, Cameroons Province, John Humphrey Davidson: 1919-12 to 1921-02-13"
+world-cm-g-anderson,G. Anderson,person,ng-ws-cam,"British Cameroons; British Residents Buea, Cameroons Province, G. Anderson: 1921-02-14 to 1921-06-17"
+world-cm-n-c-duncan,N. C. Duncan,person,ng-ws-cam,"British Cameroons; British Residents Buea, Cameroons Province, N. C. Duncan: 1921-06-18 to 1921-08-16"
+world-cm-fitz-herbert-ruxton,Fitz Herbert Ruxton,person,ng-ws-cam,"British Cameroons; British Residents Buea, Cameroons Province, Fitz Herbert Ruxton: 1921-08-17 to 1925"
+world-cm-william-edgar-hunt,William Edgar Hunt,person,ng-ws-cam,"British Cameroons; British Residents Buea, Cameroons Province, William Edgar Hunt: 1923-07 to 1923"
+world-cm-edward-john-arnett,Edward John Arnett,person,ng-ws-cam,"British Cameroons; British Residents Buea, Cameroons Province, Edward John Arnett: 1925 to 1926"
+world-cm-walter-buchanan-smith,Walter Buchanan-Smith,person,ng-ws-cam,"British Cameroons; British Residents Buea, Cameroons Province, Walter Buchanan-Smith: 1926 to 1928"
+world-cm-harold-garrison-aveling,Harold Garrison Aveling,person,ng-ws-cam,"British Cameroons; British Residents Buea, Cameroons Province, Harold Garrison Aveling: 1928 to 1929"
+world-cm-george-sinclair-browne,George Sinclair Browne,person,ng-ws-cam,"British Cameroons; British Residents Buea, Cameroons Province, George Sinclair Browne: 1931 to 1932"
+world-cm-frederick-bernard-carr,Frederick Bernard Carr,person,ng-ws-cam,"British Cameroons; British Residents Buea, Cameroons Province, Frederick Bernard Carr: 1932 to 1933"
+world-cm-george-hugo-findlay,George Hugo Findlay,person,ng-ws-cam,"British Cameroons; British Residents Buea, Cameroons Province, George Hugo Findlay: 1933 to 1933"
+world-cm-john-wynne-corrie-rutherfoord,John Wynne Corrie Rutherfoord,person,ng-ws-cam,"British Cameroons; British Residents Buea, Cameroons Province, John Wynne Corrie Rutherfoord: 1933 to 1935"
+world-cm-owen-watts-firth,Owen Watts Firth,person,ng-ws-cam,"British Cameroons; British Residents Buea, Cameroons Province, Owen Watts Firth: 1935 to 1938"
+world-cm-ludlow-sealy-king,Ludlow Sealy-King,person,ng-ws-cam,"British Cameroons; British Residents Buea, Cameroons Province, Ludlow Sealy-King: 1938 to 1939"
+world-cm-arthur-evelyn-francis-murray,Arthur Evelyn Francis Murray,person,ng-ws-cam,"British Cameroons; British Residents Buea, Cameroons Province, Arthur Evelyn Francis Murray: 1939 to 1942"
+world-cm-james-macrae-simpson,James Macrae Simpson,person,ng-ws-cam,"British Cameroons; British Residents Buea, Cameroons Province, James Macrae Simpson: 1943 to 1944?"
+world-cm-percy-graham-harris,Percy Graham Harris,person,ng-ws-cam,"British Cameroons; British Residents Buea, Cameroons Province, Percy Graham Harris: 1944 to 1945-02-25"
+world-cm-alfred-leeming,Alfred Leeming,person,ng-ws-cam,"British Cameroons; British Residents Buea, Cameroons Province, Alfred Leeming: 1945-03-20 to 1945-10-10"
+world-cm-reuben-john-hook,Reuben John Hook,person,ng-ws-cam,"British Cameroons; British Residents Buea, Cameroons Province, Reuben John Hook: 1945 to 1945"
+world-cm-frank-b-bridges,Frank B. Bridges,person,ng-ws-cam,"British Cameroons; British Residents Buea, Cameroons Province, Frank B. Bridges: 1945 to 1946"
+world-cm-neil-allan-patrick-grant-mackenzie,Neil Allan Patrick Grant Mackenzie,person,ng-ws-cam,"British Cameroons; British Residents Buea, Cameroons Province, Neil Allan Patrick Grant Mackenzie: 1946-02-14 to 1949-08-04"
+world-cm-doyle-arthur-fitz-roy-shute,Doyle Arthur Fitz-Roy Shute,person,ng-ws-cam,"British Cameroons; British Residents Buea, Cameroons Province, Doyle Arthur Fitz-Roy Shute: 1949-08-25 to 1949-12-31"
+world-cm-edward-john-gibbons,Edward John Gibbons,person,ng-ws-cam,"British Cameroons; Special Resident, Edward John Gibbons: 1949 to 1954-10-01"
+world-cm-john-osbaldiston-field,John Osbaldiston Field,person,ng-ws-cam,"British Cameroons; Commissioners, John Osbaldiston Field: 1956 to 1961-10-01"
+world-cm-british-administration-of-southern-cameroons,British administration of Southern Cameroons,governing-body,ng-un-cameroon-archive,Mandate and later trusteeship agreement
+world-cm-charles-assale,Charles Assalé,person,ng-ws-cam,"Prime Ministers of East Cameroon, Charles Assalé: 1961-10-01 to 1965-06-19"
+world-cm-vincent-de-paul-ahanda,Vincent de Paul Ahanda,person,ng-ws-cam,"Prime Ministers of East Cameroon, Vincent de Paul Ahanda: 1965-06-19 to 1965-11-20"
+world-cm-simon-pierre-tchoungui,Simon Pierre Tchoungui,person,ng-ws-cam,"Prime Ministers of East Cameroon, Simon Pierre Tchoungui: 1965-11-20 to 1972-06-02"
+world-cm-augustine-ngom-jua,Augustine Ngom Jua,person,ng-ws-cam,"Prime Ministers of West Cameroon, Augustine Ngom Jua: 1965-05-13 to 1968-01-11"
+world-cm-salomon-tandeng-muna,Salomon Tandeng Muna,person,ng-ws-cam,"Prime Ministers of West Cameroon, Salomon Tandeng Muna: 1968-01-11 to 1972-06-02"
+world-cm-paul-biya,Paul Biya,person,cm-a-pres,Heads of State; succession from Ahmadou Ahidjo on 6 November 1982
+world-cm-issa-tchiroma-bakary,Issa Tchiroma Bakary,person,cm-wiki-pres25-19,Statement of 14 October 2025 asserting victory
+world-cm-bello-bouba-maigari,Bello Bouba Maigari,person,ng-ws-cam,"Prime ministers; unitary republic chronology, Bello Bouba Maigari: 1982-11-06 to 1983-08-22"
+world-cm-luc-ayang,Luc Ayang,person,ng-ws-cam,"Prime ministers; unitary republic chronology, Luc Ayang: 1983-08-22 to 1984-01-25"
+world-cm-sadou-hayatou,Sadou Hayatou,person,ng-ws-cam,"Prime ministers; unitary republic chronology, Sadou Hayatou: 1991-04-26 to 1992-04-09"
+world-cm-simon-achidi-achu,Simon Achidi Achu,person,ng-ws-cam,"Prime ministers; unitary republic chronology, Simon Achidi Achu: 1992-04-09 to 1996-09-19"
+world-cm-peter-mafany-musonge,Peter Mafany Musonge,person,ng-ws-cam,"Prime ministers; unitary republic chronology, Peter Mafany Musonge: 1996-09-19 to 2004-12-08"
+world-cm-ephraim-inoni,Ephraïm Inoni,person,ng-ws-cam,"Prime ministers; unitary republic chronology, Ephraïm Inoni: 2004-12-08 to 2009-06-30"
+world-cm-philemon-yunji-yang,Philemon Yunji Yang,person,ng-ws-cam,"Prime ministers; unitary republic chronology, Philemon Yunji Yang: 2009-06-30 to 2019-01-04"
+world-cm-joseph-dion-ngute,Joseph Dion Ngute,person,cm-decree2019,Decree 2019/001 signed 4 January 2019
+world-cm-cavaye-yeguie-djibril,Cavayé Yéguié Djibril,person,cm-ipu,National Assembly; Speaker terms and election of presiding officer
+world-cm-theodore-datouo,Théodore Datouo,person,cm-ipu,National Assembly; Speaker terms and election of presiding officer
+world-cm-marcel-niat-njifenji,Marcel Niat Njifenji,person,cm-ipu-senate,Senate; Speaker terms and election of presiding officer
+world-cm-aboubakary-abdoulaye,Aboubakary Abdoulaye,person,cm-ipu-senate,Senate; Speaker terms and election of presiding officer
+world-cm-interim-government-of-ambazonia,Interim Government of Ambazonia,governing-body,cm-ambazonia-icg2019,"IV.A, The separatists; Interim Government and competing claims for Southern Cameroons"
+world-cm-ambazonia-governing-council,Ambazonia Governing Council,governing-body,cm-ambazonia-icg2019,"IV.A, The separatists; Ambazonia Governing Council, founded in 2013 and documented claim in 2019"
+world-cm-sisiku-julius-ayuk-tabe,Sisiku Julius Ayuk Tabe,person,cm-ambazonia-icg2019,"IV.A, creation of the interim government and imprisonment of its figurehead in January 2018"
+world-cm-samuel-ikome-sako,Samuel Ikome Sako,person,cm-ambazonia-icg2019,"IV.A, leadership of Ikome Sako, described in May 2019"
+world-cm-ayaba-cho-lucas,Ayaba Cho Lucas,person,cm-ambazonia-icg2019,"IV.A, founder and president of the rival Ambazonia Governing Council"

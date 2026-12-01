@@ -165,6 +165,8 @@ The [Spain batch](spain-history.md) covers the composite crowns, concurrent dyna
 
 The [Turkmenistan batch](turkmenistan-history.md) covers local authorities at Merv and Akhal, related Central Asian polities, imperial and Soviet institutions, and national and selected regional executive and election records.
 
+The [Cameroon batch](cameroon-history.md) covers customary jurisdictions, successive colonial and trusteeship offices, the federal and republican governments, electoral returns, and contested authority and boundary changes.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

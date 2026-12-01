@@ -576,3 +576,12 @@
 
 - [ ] Extend early local successions, historic district boundaries, nineteenth-century and Civil War appointments and modern provincial and municipal authorities.
 - [ ] Retrieve earlier election returns, district candidate totals and affiliations, and the original 2023 return for constituency 36.
+
+## Cameroon authority history
+
+- [x] Review precolonial kingdoms, chiefdoms and related cross-border authority from 1526 onward.
+- [x] Record colonial, mandate, trusteeship, federal and republican authority, elections and documented territorial disputes.
+- [x] Verify the shared database, coverage register, documented queries and README summary for publication.
+
+- [ ] Verify early officeholders and changing jurisdictions, including nine customary scopes without dated officeholders in the consulted roster, the Sao at the cutoff, and Native Authority council appointments.
+- [ ] Extend local administrative records and earlier election returns, retrieve the original 1961 plebiscite totals, and confirm the appointment to the restored vice presidency and the effective scope of disputed authorities.
