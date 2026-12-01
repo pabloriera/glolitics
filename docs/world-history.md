@@ -121,6 +121,8 @@ The [Mauritania batch](mauritania-history.md) traces Arguin and other coastal ou
 
 The [Egypt batch](egypt-history.md) records Ottoman and Mamluk authority, foreign occupations and protectorates, royal and republican officeholders, and selected overlapping administrations in the Suez Canal Zone, Sinai and Gaza.
 
+The [Tanzania batch](tanzania-history.md) records Swahili coastal and inland authorities, German East Africa and Tanganyika, Zanzibar’s sultanate and revolutionary governments, and the two levels of executive authority after the 1964 union.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

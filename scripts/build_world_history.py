@@ -1058,6 +1058,26 @@ def verify(db):
         ("hist-eg-gaza-egyptian-administration", "effective-control", "1948"),
     ], "The All-Palestine claim and Egyptian administration of Gaza must remain distinct")
 
+    check(db.execute("""
+        SELECT DISTINCT a.territory_id, a.start_display
+        FROM authority_tenure a JOIN authority_evidence e ON e.tenure_id = a.id
+        WHERE a.id IN ('tz-united-republic-government', 'tz-zanzibar-revolutionary-government')
+          AND e.source_id = 'tz-tan-constitution' AND e.field = 'role-and-scope'
+        ORDER BY a.territory_id
+    """).fetchall() == [
+        ("hist-tz-zanzibar-revolutionary-government", "26 Apr 1964"),
+        ("m49-834", "26 Apr 1964"),
+    ], "The 1964 union and Zanzibar governments must remain separately queryable")
+    check(db.execute("""
+        SELECT a.authority_basis, a.start_certainty, a.end_status, d.attested_year
+        FROM authority_tenure a JOIN authority_attestation d ON d.tenure_id = a.id
+        WHERE a.territory_id = 'hist-tz-lake-nyasa-boundary'
+        ORDER BY a.id
+    """).fetchall() == [
+        ("claim-to-authority", "unknown", "unknown", 2012),
+        ("claim-to-authority", "unknown", "unknown", 2012),
+    ], "The two Lake Nyasa positions have dated evidence and unresolved intervals")
+
 
 def build(output):
     output.parent.mkdir(parents=True, exist_ok=True)

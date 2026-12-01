@@ -378,3 +378,12 @@
 
 - [ ] Extend the early Ottoman governor roster and verify the boundaries and dates of local rule in Upper Egypt, Sharqiya and Lower Nubia.
 - [ ] Verify governorships and local administrations in the Levant, Gaza, Sinai and Taba, and import complete Egyptian election returns and dated party links.
+
+## Tanzania authority history
+
+- [x] Review mainland, coastal and Zanzibar authorities from 1526 onward.
+- [x] Record governing tenures, overlapping jurisdictions, territorial transitions, and supported policy actions.
+- [x] Verify and publish the data, coverage register, and README summary.
+
+- [ ] Extend early coastal and inland successions and verify geographic and governing scope for the local polities, including indirect-rule councils, before and after independence.
+- [ ] Verify frontier and island transfers and claims, including the Songwe and Kagera frontiers, and import complete national and Zanzibar election returns and dated party affiliations.

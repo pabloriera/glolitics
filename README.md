@@ -13,24 +13,24 @@ Every published fact must lead back to its evidence. The database will preserve 
 ## Published coverage
 
 <!-- coverage-summary:start -->
-**34 of 195 countries** and **3 of 53 other modern areas** have direct governing records in the current window. **0 countries** have been reviewed through their documented source limits.
+**35 of 195 countries** and **3 of 53 other modern areas** have direct governing records in the current window. **0 countries** have been reviewed through their documented source limits.
 
 | Metric | From 1526 onward | All published history |
 | --- | ---: | ---: |
 | Dated record bounds | 1526 CE to 2026 CE | 1479 BCE to 2026 CE |
-| Authority tenures and claims | 6,898 | 7,100 |
-| Scopes with governing tenures | 612 | 646 |
-| Distinct authority holders | 5,267 | 5,450 |
-| Distinct collective governing bodies | 192 | 192 |
-| Ongoing governing tenures | 118 | 118 |
-| Claims to authority | 173 | 176 |
-| Cited source versions | 1,172 | 1,225 |
-| Average governing tenure | 3.7 years (4,001 tenures) | 3.8 years (4,050 tenures) |
-| Average collective governing tenure | 3.1 years (146 tenures) | 3.1 years (146 tenures) |
+| Authority tenures and claims | 7,234 | 7,437 |
+| Scopes with governing tenures | 647 | 681 |
+| Distinct authority holders | 5,558 | 5,742 |
+| Distinct collective governing bodies | 213 | 213 |
+| Ongoing governing tenures | 123 | 123 |
+| Claims to authority | 177 | 180 |
+| Cited source versions | 1,206 | 1,259 |
+| Average governing tenure | 3.8 years (4,097 tenures) | 3.9 years (4,146 tenures) |
+| Average collective governing tenure | 4.3 years (158 tenures) | 4.3 years (158 tenures) |
 
 | Region | Countries with direct governing records | Countries in the inventory | Dated records in the current window |
 | --- | ---: | ---: | ---: |
-| Africa | 12 | 54 | 1526 CE to 2026 CE |
+| Africa | 13 | 54 | 1526 CE to 2026 CE |
 | Americas | 8 | 35 | 1526 CE to 2026 CE |
 | Asia | 9 | 48 | 1526 CE to 2026 CE |
 | Europe | 2 | 44 | 1526 CE to 2025 CE |
