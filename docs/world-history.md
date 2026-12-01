@@ -147,6 +147,8 @@ The [Somalia batch](somalia-history.md) covers sultanates and customary authorit
 
 The [Central African Republic batch](central-african-republic-history.md) covers historical sultanates, French and Congolese administrations, the empire and the republic, the 2024 territorial appointments, and contemporaneous authorities in Zémio.
 
+The [Ukraine batch](ukraine-history.md) covers the divided Cossack Hetmanate, the Crimean khanate, imperial and Soviet jurisdictions, concurrent governments in 1917–1920, and national succession and contested jurisdictions through 2026.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

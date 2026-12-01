@@ -495,3 +495,12 @@
 
 - [ ] Locate earlier Banda, Gbaya and riverine officeholders and verify sultanate authority, colonial district transfers and the limits of concurrent local control.
 - [ ] Verify actual installation dates and successors under the territorial decrees, and extend complete election returns, municipal records and dated affiliations.
+
+## Ukraine authority history
+
+- [x] Review historical polities, regional and customary authority, and national government from 1526 onward.
+- [x] Record changing territorial administration, concurrent and disputed authority, electoral accessions and provenance.
+- [x] Verify the database, coverage register and README summary for publication.
+
+- [ ] Fill gaps in early Crimean, Cossack, local and imperial successions and verify the dates and extent of competing authority by locality.
+- [ ] Gather full election returns, dated party and coalition affiliations, and local and oblast successions.

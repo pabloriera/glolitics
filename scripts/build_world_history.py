@@ -1374,6 +1374,27 @@ def verify(db):
     """).fetchall() == [("30 Mar 2026", "direct-election", "cf-rn-court-4")],
           "Touadéra's third inauguration must remain linked to the final presidential election declaration")
 
+    check(db.execute("""
+        SELECT a.authority_basis, a.start_display, x.attested_year, x.source_id
+        FROM authority_tenure a
+        LEFT JOIN authority_attestation x ON x.tenure_id = a.id
+        WHERE a.id IN ('ua-donetsk-ukraine-constitutional', 'ua-donetsk-russian-claim',
+                       'ua-donetsk-russian-occupation')
+        ORDER BY a.authority_basis
+    """).fetchall() == [
+        ("claim-to-authority", "5 Oct 2022", None, None),
+        ("documented-officeholding", None, 2025, "ua-ohchr-report-pdf"),
+        ("effective-control", None, 2025, "ua-ohchr-report-pdf"),
+    ], "Donetsk's constitutional jurisdiction, annexation claim and dated occupation must remain distinct")
+    check(db.execute("""
+        SELECT a.start_display, a.accession, a.end_status, p.statement_date, l.source_id
+        FROM authority_tenure a
+        JOIN authority_policy_link l ON l.tenure_id = a.id
+        JOIN policy_observation p ON p.id = l.observation_id
+        WHERE a.id = 'ua-zelenskyy-president' AND l.relationship = 'established-accession'
+    """).fetchall() == [("20 May 2019", "direct-election", "ongoing", "2019-04-30", "ua-osce-2019")],
+          "Ukraine's result announcement and the 2019 presidential accession need separate sourced dates")
+
 
 def build(output):
     output.parent.mkdir(parents=True, exist_ok=True)
