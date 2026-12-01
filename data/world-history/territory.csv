@@ -1024,3 +1024,43 @@ hist-ve-gran-colombia-regional-administration,Venezuelan departments within Gran
 hist-ve-manaure-cacicazgo,Manaure’s Indigenous jurisdiction around Coro and the Mitare River,historical-polity,Americas,,,ve-polar-manaure,Manaure and his political and religious authority near Coro
 hist-ve-essequibo,Essequibo / Guayana Esequiba disputed territory,historical-polity,Americas,,,ve-icj,"Case concerning the Arbitral Award of 3 October 1899, provisional measures and merits proceedings"
 hist-ve-isla-de-aves,Isla de Aves and disputed maritime effect,subnational-jurisdiction,Americas,,,ve-ws,"Aves Island, occupation and arbitration chronology"
+hist-ng-benin-kingdom,Kingdom of Benin / Edo,historical-polity,Africa,,,ng-brit-benin,"Early and late Obas, political power and the kingdom’s territory"
+hist-ng-oyo-empire,Old Oyo / Oyo Empire,historical-polity,Africa,,,ng-brit-oyo,"Oyo’s early recovery, rulers, expansion and decline"
+hist-ng-oyo-new,Oyo authority after the relocation to Ago d’Oyo,historical-polity,Africa,,,ng-loc-10,"Collapse of Old Oyo, later state and relocation of the capital"
+hist-ng-kano-historical,Kano state and emirate before British conquest,historical-polity,Africa,,,td-nigeria-ws,Kano chronology and Sarkin Kano roster
+hist-ng-katsina-historical,Katsina state and emirate before British conquest,historical-polity,Africa,,,td-nigeria-ws,"Katsina chronology, Hausa succession, and emirate roster"
+hist-ng-gwandu,Gwandu emirate and western branch of the Sokoto Caliphate,historical-polity,Africa,,,ng-loc-9,Caliphate structure and authority of Abdullahi in Gwandu
+hist-ng-nupe,Nupe / Bida,historical-polity,Africa,,,td-nigeria-ws,"Nupe chronology, state re-foundation and Bida emirate"
+hist-ng-adamawa,Adamawa emirate before the colonial partition,historical-polity,Africa,,,td-nigeria-ws,"Adamawa, founding and British-German partition in September 1901"
+hist-ng-ilorin,Ilorin state and emirate,historical-polity,Africa,,,td-nigeria-ws,"Ilorin, separation from Oyo and founding of emirate"
+hist-ng-biu,Biu / Viyu state,historical-polity,Africa,,,td-nigeria-ws,"Biu, founding and title Mai Biu"
+hist-ng-igala,Igala / Idah kingdom,historical-polity,Africa,,,td-nigeria-ws,Igala chronology and Ata roster
+hist-ng-onitsha,Onitsha polity,historical-polity,Africa,,,td-nigeria-ws,Onitsha founding and Obi roster
+hist-ng-nri,Nri religious and customary jurisdiction,historical-polity,Africa,,,ng-igbo-delta,"Igboland, Nri priest-king and mediated authority"
+hist-ng-warri,Warri / Itsekiri kingdom,historical-polity,Africa,,,td-nigeria-ws,"Warri, Olu succession and River governor"
+hist-ng-bonny,Okolo-Ama / Bonny / Ubani,historical-polity,Africa,,,td-nigeria-ws,"Okolo-Ama, Amanyanabo and ruling houses"
+hist-ng-opobo,Opobo city-state and local governing authority,historical-polity,Africa,,,ng-jaja-guardian,"Break with Bonny, Jaja’s kingship and relations with Britain"
+hist-ng-akwa-akpa,Akwa Akpa / Duke Town at Old Calabar,historical-polity,Africa,,,td-nigeria-ws,"Akwa Akpa, city-state and Edidem roster"
+hist-ng-egba,Abeokuta and the Egba United Government,historical-polity,Africa,,,td-nigeria-ws,"Abeokuta foundation, rulers and United Government"
+hist-ng-eko,Eko / Lagos polity,historical-polity,Africa,,,td-nigeria-ws,"Lagos, local Eko polity and Oba roster"
+hist-ng-royal-niger-company,Niger Territories under the Royal Niger Company,historical-polity,Africa,,,ng-loc-13,"Royal charter, treaties and company administration, and surrender of the charter"
+hist-ng-oil-rivers,Oil Rivers / Niger Coast Protectorate,historical-polity,Africa,,,ng-ws,"Southern Nigeria chronology, formation, effective consular administration and eventual replacement"
+hist-ng-mahinland,German protectorate claim over Mahinland,historical-polity,Africa,,,ng-ws,"Southern Nigeria chronology, proposed German protection in 1885"
+hist-ng-lagos-colony,British Settlement and Colony of Lagos,historical-polity,Africa,,,ng-ws,"Lagos, cession, colonial administrators and union with Southern Nigeria"
+hist-ng-northern-protectorate,Protectorate of Northern Nigeria,historical-polity,Africa,,,ng-ws,"Northern Nigeria, creation in 1900 and amalgamation in 1914"
+hist-ng-southern-protectorate,Colony and Protectorate of Southern Nigeria,historical-polity,Africa,,,ng-ws,"Southern Nigeria, creation in 1900, Lagos incorporation and amalgamation in 1914"
+hist-ng-nigeria-colony,Colony and Protectorate of Nigeria,historical-polity,Africa,,,ng-loc-18,Amalgamation of Northern and Southern Nigeria
+hist-ng-preindependence-federation,Federation of Nigeria before independence,historical-polity,Africa,,,ng-arch-polity1,"Polity Style, 1954 Constitution, federal status and independence"
+hist-ng-independent-federation,"Independent Federation of Nigeria, 1960–1963",historical-polity,Africa,,,ng-arch-queen,Commonwealth monarchy in independent Nigeria until establishment of the republic
+hist-ng-northern-region,Northern Region of Nigeria,subnational-jurisdiction,Africa,,,ng-ws-regions,"Northern, governors, premiers and subdivision in 1967"
+hist-ng-western-region,Western Region of Nigeria,subnational-jurisdiction,Africa,,,ng-ws-regions,"Western, emergence of the region, premiers and succeeding states"
+hist-ng-eastern-region,Eastern Region of Nigeria,subnational-jurisdiction,Africa,,,ng-ws-regions,"Eastern, premiers and governors, transition in 1967"
+hist-ng-midwestern-region,Mid-Western Region of Nigeria,subnational-jurisdiction,Africa,,,ng-ws-regions,"Mid-Western, 1963 split, premiers and governors"
+hist-ng-biafra,Republic of Biafra,historical-polity,Africa,,,ng-brit-civil-war,Creation of the secessionist government and war until the surrender
+hist-ng-northern-cameroons,Northern British Cameroons,historical-polity,Africa,,,ng-ws-cam,"British Cameroons, administrative affiliation, plebiscites and union with Nigeria"
+hist-ng-southern-british-cameroons,Southern British Cameroons,historical-polity,Africa,,,ng-ws-cam,"British Cameroons, Southern Cameroons administration and union with Cameroon"
+hist-ng-bakassi,Bakassi Peninsula,historical-polity,Africa,,,ng-icj,"Case overview, claim, judgment and parties’ obligations"
+hist-ng-midwestern-state-1967,Mid-Western State during the Nigerian Civil War,historical-polity,Africa,,,ng-ws-actual-states,"Edo, chronology of predecessor Mid-Western State, Biafran occupation and federal restoration"
+hist-ng-republic-of-benin-1967,"Republic of Benin, declared in Nigeria in 1967",historical-polity,Africa,,,ng-ws-actual-states,"Edo, proclamation dated 19–20 September 1967"
+hist-ng-rivers-state,Rivers State,subnational-jurisdiction,Africa,,,ng-ws-actual-states,"Rivers, state governors and emergency administrator"
+hist-ng-kano-emirate-customary,Kano customary emirate under colonial and Nigerian administration,subnational-jurisdiction,Africa,,,td-nigeria-ws,"Kano, emirate roster after British conquest and 2019 and 2024 changes"

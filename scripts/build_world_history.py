@@ -1103,6 +1103,25 @@ def verify(db):
     """).fetchone() == ("3 Jan 2026", "acting", "30 Nov 2026"),
           "Rodríguez's assumption of functions and later attestation have separate dates")
 
+    check(db.execute("""
+        SELECT id, authority_basis, start_display, end_display
+        FROM authority_tenure WHERE territory_id = 'hist-ng-bakassi'
+        ORDER BY id
+    """).fetchall() == [
+        ("ng-bakassi-cameroon-administration", "effective-control", "14 Aug 2008", None),
+        ("ng-bakassi-cameroon-title", "documented-officeholding", "10 Oct 2002", None),
+        ("ng-bakassi-nigerian-control", "effective-control", None, "14 Aug 2008"),
+    ], "Bakassi's adjudicated title and the final transfer of administration require separate dates")
+    check(db.execute("""
+        SELECT id, capacity, end_display
+        FROM authority_tenure WHERE territory_id = 'hist-ng-biafra'
+        ORDER BY id
+    """).fetchall() == [
+        ("ng-biafra-government", "substantive", "12 Jan 1970"),
+        ("ng-effiong-biafra", "acting", "15 Jan 1970"),
+        ("ng-ojukwu-biafra", "substantive", "15 Jan 1970"),
+    ], "Biafra's cessation of government, acting authority and formal surrender must remain distinct")
+
 
 def build(output):
     output.parent.mkdir(parents=True, exist_ok=True)

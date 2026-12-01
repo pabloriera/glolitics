@@ -125,6 +125,8 @@ The [Tanzania batch](tanzania-history.md) records Swahili coastal and inland aut
 
 The [Venezuela batch](venezuela-history.md) documents Indigenous and colonial authority, the confederal and republican transitions, and competing presidential and territorial claims, including Essequibo.
 
+The [Nigeria batch](nigeria-history.md) documents kingdoms and emirates, chartered company and colonial governments, federal and regional offices, Biafra, British Cameroons and the Bakassi handover.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

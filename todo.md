@@ -396,3 +396,12 @@
 
 - [ ] Trace local Indigenous successions, including Wayuu clan authorities, and verify provincial and municipal offices and boundaries.
 - [ ] Extend documented local administrations in Essequibo and on Isla de Aves, verify later developments in the disputes, and import structured election returns and dated party affiliations.
+
+## Nigeria authority history
+
+- [x] Review kingdoms, emirates, colonial territories, and federal governments from 1526 onward.
+- [x] Record governing tenures, concurrent and disputed authority, territorial changes, and supported policy actions.
+- [x] Verify and publish the data, coverage register, and README summary.
+
+- [ ] Extend early court, village and council successions and verify the jurisdiction of emirates and customary authorities under colonial and later state law.
+- [ ] Verify district administrations, Biafra’s local reach, the implementation of the Bakassi transfer, later Kano litigation and complete election returns and party affiliations.
