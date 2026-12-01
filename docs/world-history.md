@@ -119,6 +119,8 @@ The [Bolivia batch](bolivia-history.md) traces Indigenous jurisdictions, colonia
 
 The [Mauritania batch](mauritania-history.md) traces Arguin and other coastal outposts, regional emirates, the Senegal River valley, overlapping French and local offices, the independent executive, and Mauritanian authority and claims in southern Western Sahara.
 
+The [Egypt batch](egypt-history.md) records Ottoman and Mamluk authority, foreign occupations and protectorates, royal and republican officeholders, and selected overlapping administrations in the Suez Canal Zone, Sinai and Gaza.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

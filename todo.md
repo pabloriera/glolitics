@@ -369,3 +369,12 @@
 
 - [ ] Verify early rulers and customary authority by community, ksar councils, protectorate powers and the historical limits of the Senegal River jurisdictions.
 - [ ] Verify the territorial and municipal rosters, local control in and around Tiris al-Gharbiyya, and complete parliamentary and presidential results and affiliations.
+
+## Egypt authority history
+
+- [x] Review Ottoman, local, French, dynastic, British, and republican authorities from 1526 onward.
+- [x] Record governing tenures, disputed and concurrent authority, territorial changes, and supported policy actions.
+- [x] Verify and publish the data, coverage register, and README summary.
+
+- [ ] Extend the early Ottoman governor roster and verify the boundaries and dates of local rule in Upper Egypt, Sharqiya and Lower Nubia.
+- [ ] Verify governorships and local administrations in the Levant, Gaza, Sinai and Taba, and import complete Egyptian election returns and dated party links.

@@ -1027,6 +1027,37 @@ def verify(db):
         ("9 Oct 2026", None, "ongoing", "start"),
     ], "Mauritania's October 2026 decree establishes a separate prime ministerial term")
 
+    check(db.execute("""
+        SELECT territory_id, start_display, end_display
+        FROM authority_tenure
+        WHERE id IN ('eg-nasser-uar', 'eg-nasser-egypt-after-syria')
+        ORDER BY id
+    """).fetchall() == [
+        ("m49-818", "29 Sep 1961", "28 Sep 1970"),
+        ("hist-eg-united-arab-republic", "22 Feb 1958", "29 Sep 1961"),
+    ], "Egypt's continued use of the UAR name must be distinct from the federal presidency")
+    check(db.execute("""
+        SELECT DISTINCT territory_id, authority_basis, capacity
+        FROM authority_with_source
+        WHERE tenure_id IN ('eg-fuad-guardianship-council',
+                            'eg-king-egypt-sudan-fuad-ii-26-jul-1952', 'eg-rcc-collective')
+          AND start_min_year <= 1952 AND end_max_year >= 1952
+        ORDER BY territory_id, capacity
+    """).fetchall() == [
+        ("hist-eg-kingdom", "documented-officeholding", "regency"),
+        ("hist-eg-kingdom", "documented-officeholding", "substantive"),
+        ("hist-eg-rcc", "effective-control", "substantive"),
+    ], "The king, guardianship and Revolutionary Command Council must coexist in the 1952 records")
+    check(db.execute("""
+        SELECT territory_id, authority_basis, start_display
+        FROM authority_tenure
+        WHERE id IN ('eg-gaza-egypt-first', 'eg-gaza-all-palestine-claim')
+        ORDER BY id
+    """).fetchall() == [
+        ("hist-eg-all-palestine-government", "claim-to-authority", "20 Sep 1948"),
+        ("hist-eg-gaza-egyptian-administration", "effective-control", "1948"),
+    ], "The All-Palestine claim and Egyptian administration of Gaza must remain distinct")
+
 
 def build(output):
     output.parent.mkdir(parents=True, exist_ok=True)
