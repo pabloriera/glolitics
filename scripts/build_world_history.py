@@ -937,6 +937,39 @@ def verify(db):
     """).fetchall() == [(1538, None, None), (1605, None, None)],
           "Pigoanza and Biohó need dated attestations with unknown tenure endpoints")
 
+    check(db.execute("""
+        SELECT id, authority_basis, capacity, start_display, end_display
+        FROM authority_tenure
+        WHERE id IN ('et-imru-gore', 'et-selassie-exile', 'et-vittorio-imperial-claim',
+                     'et-aoi-viceroy-guglielmo-nasi-6-jul-1941')
+        ORDER BY id
+    """).fetchall() == [
+        ("et-aoi-viceroy-guglielmo-nasi-6-jul-1941", "documented-officeholding",
+         "acting", "6 Jul 1941", "27 Nov 1941"),
+        ("et-imru-gore", "effective-control", "regency", "2 May 1936", "19 Dec 1936"),
+        ("et-selassie-exile", "claim-to-authority", "claimant", "9 May 1936", "18 Jan 1941"),
+        ("et-vittorio-imperial-claim", "claim-to-authority", "claimant", "9 May 1936", "8 Sep 1943"),
+    ], "The Italian imperial title, occupation administration and Ethiopian regency and exile have distinct dates")
+    check(db.execute("""
+        SELECT a.start_display, e.field, e.source_id
+        FROM authority_tenure a JOIN authority_evidence e ON e.tenure_id = a.id
+        WHERE a.id = 'et-abiy-oath-2026' AND e.source_id IN ('et-ena-abiy-appointed', 'et-nebe-2026')
+          AND e.field IN ('accession', 'notes')
+        ORDER BY e.field
+    """).fetchall() == [
+        ("5 Oct 2026", "accession", "et-ena-abiy-appointed"),
+        ("5 Oct 2026", "notes", "et-nebe-2026"),
+    ], "Ethiopia's 2026 parliamentary appointment and the election results need separate provenance")
+    check(db.execute("""
+        SELECT a.territory_id, a.start_display, a.end_display, e.date_display
+        FROM authority_tenure_current_window a JOIN authority_attestation e ON e.tenure_id = a.id
+        WHERE a.id IN ('et-tigray-caretaker-2026', 'et-fashaga-sudan-dec-2020')
+        ORDER BY a.id
+    """).fetchall() == [
+        ("hist-sd-fashaga", None, None, "Dec 2020"),
+        ("hist-et-tigray-region", None, None, "28 Nov 2026"),
+    ], "A dated attestation of authority does not supply the tenure endpoints")
+
 
 def build(output):
     output.parent.mkdir(parents=True, exist_ok=True)

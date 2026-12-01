@@ -113,6 +113,8 @@ The [Mali batch](mali-history.md) adds the Timbuktu pashalik, successive regiona
 
 The [Colombia batch](colombia-history.md) adds Indigenous and maroon authorities, the colonial and island administrations, provincial independence-era governments, Gran Colombia, and the republican successions alongside territorial disputes and policy actions.
 
+The [Ethiopia batch](ethiopia-history.md) covers imperial succession, regional and customary authority, overlapping occupation governments, the Eritrean federation, military and transitional authority, and the federal republic. It records where sources support a dated episode of authority and where dates or jurisdictions still need research.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

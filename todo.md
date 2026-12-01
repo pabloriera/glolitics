@@ -341,3 +341,13 @@
 - [ ] Verify Indigenous and maroon successions, local colonial rosters, and named customary authorities in La Guajira, the Sierra Nevada and other jurisdictions.
 - [ ] Verify provincial independence-era executives, royalist continuity and the boundaries and officers of the nineteenth-century federal states.
 - [ ] Retrieve signed election tallies and fuller affiliations. Verify departmental and municipal governors and the practical reach of authorities during the armed conflict and its transitions.
+
+## Ethiopia authority history
+
+- [x] Review imperial, regional, customary, occupation and republican authorities from 1526 onward using Ethiopian and international sources.
+- [x] Record and cite tenures, overlapping administrations, territorial changes and supported policy actions.
+- [x] Verify and publish the data, coverage notes and README summary.
+
+- [ ] Verify the Adal, Harar, Jimma, Kaffa and Aussa successions, named customary authorities, local jurisdictions and differences among historical chronologies.
+- [ ] Verify regional authority and exact changes of control in Tigray, Al-Fashaga and the Eritrean frontier.
+- [ ] Import structured election returns and dated affiliations, and verify remaining provincial and local officeholders.
