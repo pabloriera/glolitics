@@ -405,3 +405,12 @@
 
 - [ ] Extend early court, village and council successions and verify the jurisdiction of emirates and customary authorities under colonial and later state law.
 - [ ] Verify district administrations, Biafra’s local reach, the implementation of the Bakassi transfer, later Kano litigation and complete election returns and party affiliations.
+
+## Namibia authority history
+
+- [x] Review Indigenous, colonial, transitional, and independent authorities from 1526 onward.
+- [x] Record governing tenures, overlaps and claims, territorial transfers, and supported policy actions.
+- [x] Verify and publish the data, coverage register, and README summary.
+
+- [ ] Verify early customary successions and jurisdictions, including the 1526–1649 gap, and trace how their governing powers changed under colonial and later law.
+- [ ] Extend regional and municipal administrations, verify apartheid proclamations and Walvis Bay’s 1977 administrative changes, and import complete election returns and dated affiliations.

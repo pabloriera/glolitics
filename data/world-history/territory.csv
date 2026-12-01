@@ -1064,3 +1064,44 @@ hist-ng-midwestern-state-1967,Mid-Western State during the Nigerian Civil War,hi
 hist-ng-republic-of-benin-1967,"Republic of Benin, declared in Nigeria in 1967",historical-polity,Africa,,,ng-ws-actual-states,"Edo, proclamation dated 19–20 September 1967"
 hist-ng-rivers-state,Rivers State,subnational-jurisdiction,Africa,,,ng-ws-actual-states,"Rivers, state governors and emergency administrator"
 hist-ng-kano-emirate-customary,Kano customary emirate under colonial and Nigerian administration,subnational-jurisdiction,Africa,,,td-nigeria-ws,"Kano, emirate roster after British conquest and 2019 and 2024 changes"
+hist-na-damara,Damara / ǂNūkhoe ǁAes authority,historical-polity,Africa,,,ao-namibia-native,"Damara, traditional accounts and Gaob succession"
+hist-na-red-nation,Awa-Khoi / Red Nation Nama authority,historical-polity,Africa,,,ao-namibia-native,"Nama, Awa-Khoi chiefdom and Kaptein succession"
+hist-na-afrikaner-oorlam,Aich-Ai / Afrikaner Oorlam authority,historical-polity,Africa,,,ao-namibia-native,"Nama, Aich-Ai and Kaptein succession"
+hist-na-bondelswarts,!Gami-‡nun / Bondelswarts authority,historical-polity,Africa,,,ao-namibia-native,"Nama, Bondelswarts and Kaptein succession"
+hist-na-swartbooi,Kou Goa / Swartbooi Nama authority,historical-polity,Africa,,,ao-namibia-native,"Nama, Kou Goa and the Kapteins"
+hist-na-gei-khauan,Gei-Khauan Oorlam authority,historical-polity,Africa,,,ao-namibia-native,"Oorlam, Gei-Khauan chiefship"
+hist-na-hei-khauan,Hei-Khauan Oorlam authority,historical-polity,Africa,,,ao-namibia-native,"Oorlam, Hei-Khauan chiefship, joint and disputed office"
+hist-na-aman-bethany,!Aman / Bethany Nama authority,historical-polity,Africa,,,ao-namibia-native,"Nama, !Aman, Hoofman succession"
+hist-na-witbooi-nama,Witbooi Nama authority,historical-polity,Africa,,,ao-namibia-native,"Witbooi lineage, movement and Kaptein succession"
+hist-na-ondonga,Ondonga kingdom and its customary authority,historical-polity,Africa,,,ao-namibia-native,"Ovambo, Ondonga and the Omukwaniilwa succession"
+hist-na-ongandjera,Ongandjera kingdom and customary authority,historical-polity,Africa,,,ao-namibia-native,"Ovambo, Ongandjera and the Omukwaniilwa"
+hist-na-uukwaluudhi,Uukwaluudhi kingdom and customary authority,historical-polity,Africa,,,ao-namibia-native,"Ovambo, Uukwaluudhi and the Omukwaniilwa succession"
+hist-na-uukwambi,Uukwambi kingdom and customary authority,historical-polity,Africa,,,ao-namibia-native,"Ovambo, Uukwambi and the Elenga Enene succession"
+hist-na-uukwangali,Uukwangali / Kwangali authority,historical-polity,Africa,,,ao-namibia-native,"Uukwangali, Queens and Chiefs titled Hompa"
+hist-na-gciriku,Gciriku / Dciriku Kavango authority,historical-polity,Africa,,,ao-namibia-native,"Kavango, Gciriku, Hompa"
+hist-na-mbukushu,Mbukushu Kavango authority,historical-polity,Africa,,,ao-namibia-native,"Kavango, Mbukushu and Fumu roster"
+hist-na-shambyu,Shambyu Kavango authority,historical-polity,Africa,,,ao-namibia-native,"Kavango, Shambyu Hompa roster"
+hist-na-ovaherero,Ovaherero authority at Okahandja and related communities,historical-polity,Africa,,,ao-namibia-native,"Herero, Ehirovaherero, paramount chiefs and conflict between office and exile"
+hist-na-mafwe,Mafwe / Fwe customary authority in Caprivi,historical-polity,Africa,,,ao-namibia-native,"Caprivi, Fwe (Mafwe) and Litunga roster"
+hist-na-masubia,Masubia / Subiya customary authority in Caprivi,historical-polity,Africa,,,ao-namibia-native,"Caprivi, Masubia and Munitenge roster"
+hist-na-rehoboth-basters,Rehoboth Baster government and customary authority,historical-polity,Africa,,,ao-namibia-native,Rehoboth Baster constitutional chronology and Kapteins
+hist-na-german-south-west-africa,German South-West Africa / Deutsch-Südwestafrika,historical-polity,Africa,,,na-german-lex,"German chronology, protectorate claims and governors"
+hist-na-upingtonia,Upingtonia / Lijdensrust settler polity,historical-polity,Africa,,,na-ws,"Upingtonia/Lijdensrust, events and president"
+hist-na-south-african-occupation,South African military and civil occupation of South West Africa,historical-polity,Africa,,,na-ws,German surrender and South African administrators before adoption of the League mandate
+hist-na-south-west-africa-mandate,League of Nations mandate for South West Africa,historical-polity,Africa,,,na-untag-archive,"Background, Class C mandate and the League and United Nations"
+hist-na-south-african-post-mandate,South African administration of South West Africa after mandate termination,historical-polity,Africa,,,na-icj,Advisory opinion on the continued presence of South Africa and the termination of the mandate
+hist-na-un-administration-namibia,United Nations legal authority for Namibia,historical-polity,Africa,,,na-untag-archive,"Background, direct responsibility, Council for South West Africa and renaming"
+hist-na-transitional-administration,South West African transitional domestic governments,subnational-jurisdiction,Africa,,,na-ws,"Council of Ministers, Chief Executive Officer and Transitional Government of National Unity"
+hist-na-untag-transition,Namibian transition to independence under the United Nations settlement,historical-polity,Africa,,,na-untag-archive,Implementation of the settlement plan and the work of the Constituent Assembly
+hist-na-caprivi,Caprivi Strip / Caprivi Zipfel,historical-polity,Africa,,,na-ws,"Caprivi Strip, district chronology"
+hist-na-east-caprivi-district,East Caprivi / Eastern Caprivi Zipfel,subnational-jurisdiction,Africa,,,na-ws,"Caprivi Strip, division into East and West and magistrates for Eastern Caprivi"
+hist-na-kasikili-sedudu,Kasikili / Sedudu Island,historical-polity,Africa,,,na-icj-kasikili,"Case overview, findings on the Chobe and the judgment"
+hist-na-apartheid-kavango,Kavangoland apartheid administration,subnational-jurisdiction,Africa,,,na-homelands,Kavangoland
+hist-na-apartheid-lozi,East Caprivi / Lozi apartheid administration,subnational-jurisdiction,Africa,,,na-homelands,Lozi (East Caprivi)
+hist-na-apartheid-owambo,Ovamboland / Owambo apartheid administration,subnational-jurisdiction,Africa,,,na-homelands,Ovamboland
+hist-na-apartheid-damaraland,Damaraland apartheid administration,subnational-jurisdiction,Africa,,,na-homelands,Damaraland
+hist-na-apartheid-hereroland,Hereroland apartheid administration,subnational-jurisdiction,Africa,,,na-homelands,Hereroland
+hist-na-apartheid-namaland,Namaland apartheid administration,subnational-jurisdiction,Africa,,,na-homelands,Namaland
+hist-na-apartheid-tswanaland,Tswanaland apartheid administration,subnational-jurisdiction,Africa,,,na-homelands,Tswanaland
+hist-na-walvis-bay,Walvis Bay / Walfischbai,historical-polity,Africa,,,na-ws,"Walvis Bay, annexations, administrative changes and joint authority"
+hist-na-offshore-islands,Namibian offshore islands / Penguin Islands,historical-polity,Africa,,,na-lac-walvis,"Long title and section 1, offshore islands included in reintegration"

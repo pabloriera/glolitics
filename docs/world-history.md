@@ -127,6 +127,8 @@ The [Venezuela batch](venezuela-history.md) documents Indigenous and colonial au
 
 The [Nigeria batch](nigeria-history.md) documents kingdoms and emirates, chartered company and colonial governments, federal and regional offices, Biafra, British Cameroons and the Bakassi handover.
 
+The [Namibia batch](namibia-history.md) documents customary authorities, colonial and apartheid institutions, concurrent UN and South African authority, the independent republic, and the Walvis Bay handover and Kasikili/Sedudu dispute.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

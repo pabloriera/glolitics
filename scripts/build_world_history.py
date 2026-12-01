@@ -1122,6 +1122,32 @@ def verify(db):
         ("ng-ojukwu-biafra", "substantive", "15 Jan 1970"),
     ], "Biafra's cessation of government, acting authority and formal surrender must remain distinct")
 
+    check(db.execute("""
+        SELECT id, territory_id, authority_basis, start_display, end_display
+        FROM authority_tenure
+        WHERE id IN ('na-swa-league-mandate', 'na-swa-sa-effective-after-mandate',
+                     'na-un-de-jure-namibia')
+        ORDER BY id
+    """).fetchall() == [
+        ("na-swa-league-mandate", "hist-na-south-west-africa-mandate", "documented-officeholding",
+         "17 Dec 1920", "27 Oct 1966"),
+        ("na-swa-sa-effective-after-mandate", "hist-na-south-african-post-mandate", "effective-control",
+         "27 Oct 1966", "21 Mar 1990"),
+        ("na-un-de-jure-namibia", "hist-na-un-administration-namibia", "documented-officeholding",
+         "27 Oct 1966", "21 Mar 1990"),
+    ], "Namibia's mandate and overlapping legal and effective administrations must remain distinct")
+    check(db.execute("""
+        SELECT a.role_type, a.capacity, a.start_display, a.end_display, p.name
+        FROM authority_tenure a JOIN political_actor p ON p.id = a.actor_id
+        WHERE a.territory_id = 'hist-na-walvis-bay'
+          AND (a.capacity = 'joint' OR a.id = 'na-walvis-namibia')
+        ORDER BY a.id
+    """).fetchall() == [
+        ("territorial-administrator", "joint", "15 Jan 1993", "28 Feb 1994", "Carl von Hirschberg"),
+        ("territorial-administrator", "joint", "15 Jan 1993", "28 Feb 1994", "Nangolo Mbumba"),
+        ("collective-authority", "substantive", "1 Mar 1994", None, "Namibian government"),
+    ], "Walvis Bay's joint executives and its transfer to Namibia must remain distinct")
+
 
 def build(output):
     output.parent.mkdir(parents=True, exist_ok=True)
