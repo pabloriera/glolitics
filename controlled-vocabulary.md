@@ -59,6 +59,7 @@ This register defines the approved terms for the Glolitics project. The register
 | `policy-proposal` | Policy proposal | Proposed measure | A dated proposal to introduce, change, or repeal a policy. Record who proposed it, the venue, and the source. Record any later adoption or implementation as separate observations. |
 | `legislative-vote` | Legislative vote | Recorded vote | A policy observation tied to how an actor voted on a particular legislative measure. |
 | `enacted-policy` | Enacted policy | | A policy observation tied to a measure formally brought into force or adopted by the competent authority, with its legal status and effective date recorded when known. |
+| `policy-implementation` | Policy implementation | | A policy observation tied to a documented action that puts a measure or programme into practice. Record the activity, place, date, responsible authority and source. |
 | `treaty-signing` | Treaty signing | | A policy observation tied to a dated act of signing a treaty or accepting signatures in an official capacity. Record the actor, version, and occasion, and distinguish the act from ratification and entry into force. |
 | `policy-coding` | Policy coding | | An interpretation of a policy observation using stated categories and a versioned method. |
 | `source` | Source | | An identifiable publication or dataset from which evidence is collected. |
@@ -99,6 +100,7 @@ This register defines the approved terms for the Glolitics project. The register
 | `historical-polity` | Historical polity | | A historically documented political community or governing entity with a time-specific geographic scope, such as a kingdom, empire, or city-state. |
 | `subnational-jurisdiction` | Subnational jurisdiction | | A documented administrative or territorial division within a polity, such as a province. Record the parent jurisdiction and any changes in boundaries or legal status. |
 | `authority-tenure` | Authority tenure | | A political tenure linking an authority holder, governing role, territorial scope, and interval where the evidence supports them. |
+| `authority-attestation` | Authority attestation | Dated evidence of officeholding | A dated record showing an actor held, exercised, or claimed a defined role at that point in time. Keep the attestation date separate from the beginning and end of the tenure. |
 | `accession` | Accession | Taking office | The process or event by which an authority holder enters a particular governing role. |
 | `constitutional-succession` | Constitutional succession | | Accession under a provision authorizing a designated officer to assume a governing role after a vacancy or disruption. Record the succession provision, the triggering event, and the capacity in which the successor served where evidenced. |
 | `parliamentary-election` | Parliamentary election of an officeholder | | Accession through selection of an officeholder by a legislature. Keep the legislature's own election and the officeholder's inauguration as separate events. |

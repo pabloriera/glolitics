@@ -41,6 +41,7 @@ Each indented entry is narrower than its immediate parent. Entries use stable ID
   - `governing-period`
   - `officeholding`
   - `authority-tenure`
+- `authority-attestation`
 - `governing-role`
   - `authority-holder`
     - `individual-authority-holder`
@@ -104,6 +105,7 @@ Each indented entry is narrower than its immediate parent. Entries use stable ID
   - `policy-proposal`
   - `legislative-vote`
   - `enacted-policy`
+  - `policy-implementation`
   - `treaty-signing`
 - `policy-coding`
 - `source`

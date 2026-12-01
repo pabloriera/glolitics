@@ -19,6 +19,7 @@ TABLES = (
     "territory_relation",
     "authority_tenure",
     "authority_evidence",
+    "authority_attestation",
     "policy_observation",
     "authority_policy_link",
     "coverage_review",
@@ -894,6 +895,28 @@ def verify(db):
         WHERE t.kind = 'subnational-jurisdiction' AND r.related_id = 'm49-024'
           AND a.role_type = 'provincial-governor' AND a.end_status = 'ongoing'
     """).fetchone() == (21, 21), "Each Angolan province needs one current governor")
+    check(db.execute("""
+        SELECT e.attested_year, a.start_display, a.end_display
+        FROM authority_tenure_current_window a
+        JOIN authority_attestation e ON e.tenure_id = a.id
+        WHERE a.id IN ('ml-mansa-mamudu-1534', 'ml-mansa-mamudu-1599')
+        ORDER BY e.attested_year
+    """).fetchall() == [(1534, None, None), (1599, None, None)],
+          "Mali's late imperial rulers need dated attestations with unknown accession and end dates")
+    check(db.execute("""
+        SELECT territory_id, authority_basis, start_display, end_display
+        FROM authority_tenure WHERE id IN ('ml-azawad-claim-mnla', 'ml-kidal-fla-2026', 'ml-kidal-national-return-2026')
+        ORDER BY id
+    """).fetchall() == [
+        ("hist-ml-azawad-claim", "claim-to-authority", "6 Apr 2012", "14 Feb 2013"),
+        ("hist-ml-kidal-city", "effective-control", "26 Apr 2026", "6 Oct 2026"),
+        ("hist-ml-kidal-city", "effective-control", "6 Oct 2026", None),
+    ], "Mali's northern independence claim and dated city control need separate records")
+    check(db.execute("""
+        SELECT statement_date, relationship FROM authority_policy_with_source
+        WHERE tenure_id = 'ml-goita-charter-2025' AND observation_id = 'ml-transition-charter-2025'
+    """).fetchone() == ("2025-07-08", "promulgated-in-role"),
+          "The start of the revised transition mandate must trace to the signed charter")
 
 
 def build(output):

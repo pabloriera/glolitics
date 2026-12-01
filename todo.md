@@ -321,3 +321,13 @@
 - [ ] Verify early Ndongo and Matamba successions, later Kongo and Ovimbundu customary offices, and individual Chokwe and other eastern jurisdictions.
 - [ ] Verify colonial district and port rosters, the Cabinda protectorate instruments, and local continuity across the 1975 and 2024 boundary changes.
 - [ ] Reconcile reach, dates and actors of the competing authorities during the civil war. Retrieve full election returns, party affiliations and post-Luena government rosters.
+
+## Mali authority history
+
+- [x] Review regional and cross-border polities, French administration, federation, and the modern republic using Malian, French, Arabic and international sources.
+- [x] Record governing tenures, dated attestations, disputed and overlapping authority, territorial transitions, and supported policy acts.
+- [x] Verify the database, evidence and queries, and regenerate the README coverage summary for publication.
+
+- [ ] Verify the late Mansa line, Arma and Bamana chronologies, Khasso successor kingdoms and local customary authorities in the Inner Niger Delta and Bandiagara.
+- [ ] Verify historic districts, additional governors and boundaries, the provisional Sudanese executive and implementation of the 1986 boundary judgment.
+- [ ] Retrieve official election returns, term dates, party and coalition affiliations and cabinet rosters. Verify the reach and dates of the northern interim and civilian administrations.

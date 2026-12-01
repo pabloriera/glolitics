@@ -50,8 +50,11 @@ def history_metrics(db, tenures, window_start=None):
         SELECT count(*) FROM {tenures} WHERE authority_basis = 'claim-to-authority'
     """).fetchone()[0]
     sources = db.execute(f"""
-        SELECT count(DISTINCT e.source_id)
-        FROM {tenures} a JOIN authority_evidence e ON e.tenure_id = a.id
+        SELECT count(*) FROM (
+            SELECT e.source_id FROM {tenures} a JOIN authority_evidence e ON e.tenure_id = a.id
+            UNION
+            SELECT e.source_id FROM {tenures} a JOIN authority_attestation e ON e.tenure_id = a.id
+        )
     """).fetchone()[0]
     closed = db.execute(f"""
         SELECT a.start_display, a.end_display, p.kind

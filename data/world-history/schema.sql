@@ -280,6 +280,15 @@ CREATE TABLE authority_evidence (
     PRIMARY KEY (tenure_id, field, source_id, locator)
 ) STRICT;
 
+CREATE TABLE authority_attestation (
+    tenure_id TEXT NOT NULL REFERENCES authority_tenure(id),
+    attested_year INTEGER NOT NULL CHECK (attested_year <> 0),
+    date_display TEXT NOT NULL,
+    source_id TEXT NOT NULL REFERENCES source(id),
+    locator TEXT NOT NULL,
+    PRIMARY KEY (tenure_id, attested_year, source_id, locator)
+) STRICT;
+
 CREATE TABLE authority_policy_link (
     tenure_id TEXT NOT NULL REFERENCES authority_tenure(id),
     observation_id TEXT NOT NULL REFERENCES policy_observation(id),
@@ -330,21 +339,32 @@ WITH spans AS (
     FROM authority_tenure
     WHERE authority_basis <> 'claim-to-authority'
     GROUP BY territory_id
+), attestations AS (
+    SELECT a.territory_id, max(e.attested_year) AS latest_year
+    FROM authority_tenure a JOIN authority_attestation e ON e.tenure_id = a.id
+    WHERE a.authority_basis <> 'claim-to-authority'
+    GROUP BY a.territory_id
 )
 SELECT t.id AS territory_id, t.name, t.kind, t.region, t.m49, t.iso_alpha3,
        coalesce(r.status, 'unreviewed') AS status,
        coalesce(a.tenure_count, 0) AS direct_tenure_count, a.earliest_start_year,
-       a.latest_recorded_year, coalesce(a.has_ongoing_tenure, 0) AS has_ongoing_tenure,
+       coalesce(max(a.latest_recorded_year, e.latest_year), a.latest_recorded_year, e.latest_year)
+           AS latest_recorded_year,
+       coalesce(a.has_ongoing_tenure, 0) AS has_ongoing_tenure,
        r.research_note
 FROM territory t
 LEFT JOIN coverage_review r ON r.territory_id = t.id
-LEFT JOIN spans a ON a.territory_id = t.id;
+LEFT JOIN spans a ON a.territory_id = t.id
+LEFT JOIN attestations e ON e.territory_id = t.id;
 
 CREATE VIEW authority_tenure_current_window AS
 SELECT a.*
 FROM authority_tenure a
 WHERE end_max_year >= 1526 OR end_status = 'ongoing'
-   OR (end_status = 'unknown' AND start_min_year >= 1526);
+   OR (end_status = 'unknown' AND start_min_year >= 1526)
+   OR EXISTS (
+       SELECT 1 FROM authority_attestation e WHERE e.tenure_id = a.id AND e.attested_year >= 1526
+   );
 
 CREATE VIEW territory_coverage_current_window AS
 WITH direct_records AS (

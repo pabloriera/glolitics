@@ -63,7 +63,7 @@ The first batch adds the 248 M49 entries in the retrieved inventory and historic
 
 The [coverage register](../data/world-history/coverage_review.csv) records review status and research gaps. For the current pass, describe the periods and governing institutions reviewed since 1526 in the research note. Use `reviewed-through-source-limit` once the window has been assessed, the evidence verified, and the remaining gaps or out-of-window bounds documented.
 
-`territory_coverage_current_window` adds a direct tenure count for the current pass. It includes documented officeholding and exercised authority with a dated end in or after 1526, evidence of ongoing authority, or a dated start in or after 1526 when the end is unknown. Uncertain ends count when a published alternative reaches the window. A zero count can indicate a gap, unresolved dates, claims only, or coverage under linked polities. Consult the research note and territory relationships alongside this count.
+`territory_coverage_current_window` adds a direct tenure count for the current pass. It includes documented officeholding and exercised authority with a dated end in or after 1526, evidence of ongoing authority, a dated start in or after 1526 when the end is unknown, or a dated attestation in the window. Uncertain ends count when a published alternative reaches the window. A zero count can indicate a gap, unresolved dates, claims only, or coverage under linked polities. Consult the research note and territory relationships alongside this count.
 
 The [Germany and Myanmar batch](germany-myanmar.md) adds federal and historical German officeholders, precolonial Burmese monarchs, and national civilian, military, and opposition authority records in Myanmar. The [Brazil batch](brazil-history.md) adds colonial and autonomous authorities, regents, the republican head-of-state chronology, and a documented policy action linked to a tenure. The [South Africa batch](south-africa-history.md) covers earlier Indigenous and colonial authorities, overlapping wartime institutions, and constitutional and territorial changes leading to the 1994 transition.
 
@@ -108,6 +108,8 @@ The [Chad batch](chad-history.md) adds Kanem–Bornu, Bagirmi, Wadai and regiona
 The [Niger batch](niger-history.md) adds Songhai and its successors, Hausa and customary authorities, the Niger and French West African administrations, river boundary disputes, and the national transitions through 2026.
 
 The [Angola batch](angola-history.md) adds royal and customary authorities, concurrent Portuguese and Dutch jurisdictions, the Alvor transition and rival governments, the republic, Cabinda, and all 21 current provincial governorships.
+
+The [Mali batch](mali-history.md) adds the Timbuktu pashalik, successive regional authorities, French Sudan and the Mali Federation, the post-independence executive, and separate evidence for the Azawad claim and local control in northern cities.
 
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
