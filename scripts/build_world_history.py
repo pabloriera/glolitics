@@ -1356,6 +1356,24 @@ def verify(db):
     """).fetchall() == [("direct-election", "12 Dec 2024", "so-nec-president-pdf")],
           "Somaliland's 2024 presidential accession requires the official direct-election return")
 
+    check(db.execute("""
+        SELECT count(*) FILTER (WHERE a.id LIKE 'cf-region-governor-%'),
+               count(*) FILTER (WHERE a.id LIKE 'cf-prefect-%'),
+               count(*) FILTER (WHERE a.id LIKE 'cf-subprefect-%'),
+               count(*) FILTER (WHERE a.start_certainty = 'unknown')
+        FROM authority_tenure a
+        JOIN authority_attestation e ON a.id = e.tenure_id
+        WHERE a.id LIKE 'cf-%' AND e.date_display = '30 May 2024'
+    """).fetchone() == (7, 20, 85, 106),
+          "Central African Republic appointment decrees must preserve the distinct roles and open installation dates")
+    check(db.execute("""
+        SELECT a.start_display, a.accession, e.source_id
+        FROM authority_tenure a
+        JOIN authority_evidence e ON a.id = e.tenure_id
+        WHERE a.id = 'cf-touadera-2026' AND e.field = 'accession'
+    """).fetchall() == [("30 Mar 2026", "direct-election", "cf-rn-court-4")],
+          "Touadéra's third inauguration must remain linked to the final presidential election declaration")
+
 
 def build(output):
     output.parent.mkdir(parents=True, exist_ok=True)

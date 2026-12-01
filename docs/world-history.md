@@ -145,6 +145,8 @@ The [Afghanistan batch](afghanistan-history.md) traces early regional and dynast
 
 The [Somalia batch](somalia-history.md) covers sultanates and customary authorities, colonial administrations and trusteeship, national and regional successions, concurrent authorities and claims, and the official 2024 Somaliland presidential return.
 
+The [Central African Republic batch](central-african-republic-history.md) covers historical sultanates, French and Congolese administrations, the empire and the republic, the 2024 territorial appointments, and contemporaneous authorities in Zémio.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

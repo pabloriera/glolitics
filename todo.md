@@ -486,3 +486,12 @@
 
 - [ ] Verify early officeholders, local customary and colonial authority, diplomatic recognition and the dates and reach of overlapping territorial control.
 - [ ] Extend local and municipal successions, structured federal and regional election returns, and dated affiliations.
+
+## Central African Republic authority history
+
+- [x] Review customary, sultanate, colonial and national authorities from 1526 onward.
+- [x] Record documented local and concurrent authorities, constitutional and electoral transitions and sources for gaps.
+- [x] Verify the database, coverage register and README summary for publication.
+
+- [ ] Locate earlier Banda, Gbaya and riverine officeholders and verify sultanate authority, colonial district transfers and the limits of concurrent local control.
+- [ ] Verify actual installation dates and successors under the territorial decrees, and extend complete election returns, municipal records and dated affiliations.
