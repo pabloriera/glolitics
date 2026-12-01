@@ -558,3 +558,12 @@
 
 - [ ] Verify early Ayutthaya and Lan Na successions against the source chronicles, and extend local authority in the seven Patani divisions and northern mueang.
 - [ ] Extend early election returns and dated affiliations. Verify the final Bangkok result and accession and the disposition of the February 2026 parliamentary ballot case.
+
+## Spain authority history
+
+- [x] Review changing crown jurisdictions, regional institutions and national governments from 1526 onward.
+- [x] Document overlapping authority, constitutional and electoral transitions, and field-level provenance.
+- [x] Verify and publish the database, coverage register and README summary.
+
+- [ ] Verify early local and regional officeholders, historical boundaries, Carlist administration and underdocumented periods in Gibraltar, Ceuta and Melilla.
+- [ ] Add earlier parliamentary and regional returns, Senate and constituency results, and dated party affiliations. Verify 2026 certification and the next investiture.

@@ -161,6 +161,8 @@ The [Yemen batch](yemen-history.md) covers Ottoman and Zaydi authorities, sultan
 
 The [Thailand batch](thailand-history.md) covers Ayutthaya, Thonburi, northern and Malay regional authorities, the Chakri and constitutional governments, and party returns and parliamentary selections in the recent electoral cycles.
 
+The [Spain batch](spain-history.md) covers the composite crowns, concurrent dynastic and Civil War authorities, autonomous executives, a separate Gibraltar review, and certified 2023 and provisional 2026 congressional returns.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
