@@ -360,3 +360,12 @@
 
 - [ ] Verify earlier Indigenous successions and exact boundaries of colonial and republican offices. Trace local authority and administrative changes in the former Litoral, Acre and Chaco.
 - [ ] Verify regional and local successions, and obtain complete elections and dated party affiliations for structured import.
+
+## Mauritania authority history
+
+- [x] Review emirates, river-valley polities, colonial administration, and the independent state from 1526 onward.
+- [x] Record authorities, overlapping jurisdictions, disputed territories, and source-supported policy actions.
+- [x] Verify and publish the data, coverage register, and README summary.
+
+- [ ] Verify early rulers and customary authority by community, ksar councils, protectorate powers and the historical limits of the Senegal River jurisdictions.
+- [ ] Verify the territorial and municipal rosters, local control in and around Tiris al-Gharbiyya, and complete parliamentary and presidential results and affiliations.

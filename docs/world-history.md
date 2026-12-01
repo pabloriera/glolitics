@@ -117,6 +117,8 @@ The [Ethiopia batch](ethiopia-history.md) covers imperial succession, regional a
 
 The [Bolivia batch](bolivia-history.md) traces Indigenous jurisdictions, colonial Charcas and its intendancies, independence-era and republican governments, and changes of authority in the Pacific littoral, Acre and the Chaco. It includes contemporary Guaraní self-government and documented accessions and policies.
 
+The [Mauritania batch](mauritania-history.md) traces Arguin and other coastal outposts, regional emirates, the Senegal River valley, overlapping French and local offices, the independent executive, and Mauritanian authority and claims in southern Western Sahara.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

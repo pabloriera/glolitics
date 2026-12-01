@@ -1001,6 +1001,32 @@ def verify(db):
         ("8 Nov 2025", "direct-election", "start", "bo-paz-bio"),
     ], "Bolivia's 2025 election and presidential accession need separate provenance")
 
+    check(db.execute("""
+        SELECT start_display, end_display FROM authority_tenure_current_window
+        WHERE id = 'mr-arguin-portuguese'
+    """).fetchone() == ("1445", "5 Feb 1633"),
+          "The window must retain the original start of Arguin's Portuguese tenure")
+    check(db.execute("""
+        SELECT authority_basis, start_display, end_display FROM authority_tenure
+        WHERE id IN ('mr-tiris-initial-occupation', 'mr-tiris-administration', 'mr-tiris-mauritanian-claim')
+        ORDER BY id
+    """).fetchall() == [
+        ("effective-control", "14 Apr 1976", "Aug 1979"),
+        ("effective-control", "20 Dec 1975", "14 Apr 1976"),
+        ("claim-to-authority", None, "5 Aug 1979"),
+    ], "The initial occupation, provincial administration and legal claim in Tiris must remain distinct")
+    check(db.execute("""
+        SELECT a.start_display, a.end_display, a.end_status, e.field
+        FROM authority_tenure a JOIN authority_evidence e ON a.id = e.tenure_id
+        WHERE e.source_id = 'mr-diay-decree-clean' AND
+              ((a.id = 'mr-diay-pm-2024' AND e.field = 'end')
+               OR (a.id = 'mr-diay-pm-2026' AND e.field = 'start'))
+        ORDER BY a.id
+    """).fetchall() == [
+        ("Aug 2024", "9 Oct 2026", "recorded", "end"),
+        ("9 Oct 2026", None, "ongoing", "start"),
+    ], "Mauritania's October 2026 decree establishes a separate prime ministerial term")
+
 
 def build(output):
     output.parent.mkdir(parents=True, exist_ok=True)
