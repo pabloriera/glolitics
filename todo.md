@@ -459,3 +459,12 @@
 
 - [ ] Verify earlier local successions and boundaries with customary and National Archives records, including the reach of colonial Native Authorities and the treatment of the Barotseland Agreement.
 - [ ] Extend provincial, district and municipal chronologies, structured election returns and dated party and coalition affiliations.
+
+## South Sudan authority history
+
+- [x] Review customary, imperial, colonial, autonomous and independent authorities from 1526 onward.
+- [x] Record concurrent customary and territorial authorities, the peace-agreement and independence transitions, and supported policy observations.
+- [x] Verify the database, coverage register and README summary for publication.
+
+- [ ] Verify local customary successions, earlier territorial extent, late colonial district offices, disputed border demarcation and dates of effective control.
+- [ ] Extend 2015–2020 state, county and municipal coverage, vice-presidential succession, election returns, and dated party and coalition affiliations.

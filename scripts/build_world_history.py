@@ -1298,6 +1298,26 @@ def verify(db):
     """).fetchall() == [(1876, 1878, "alternative-years", 2)],
           "Lewanika's alternative accession dates require both dated sources")
 
+    check(db.execute("""
+        SELECT id, start_display, end_display
+        FROM authority_tenure
+        WHERE territory_id = 'm49-728'
+          AND id IN ('ss-president-kiir', 'ss-unity-tgonu-2016', 'ss-unity-rtgonu', 'ss-caretaker-2026')
+        ORDER BY start_min_year
+    """).fetchall() == [
+        ("ss-president-kiir", "9 Jul 2011", None),
+        ("ss-unity-tgonu-2016", "28 Apr 2016", "22 Feb 2020"),
+        ("ss-unity-rtgonu", "22 Feb 2020", "22 Sep 2026"),
+        ("ss-caretaker-2026", "22 Sep 2026", None),
+    ], "South Sudan's continuing presidency and executive transitions require distinct terms")
+    check(db.execute("""
+        SELECT a.authority_basis, e.attested_year
+        FROM authority_tenure a JOIN authority_attestation e ON a.id = e.tenure_id
+        WHERE a.territory_id = 'hist-ss-ilemi'
+        ORDER BY a.authority_basis
+    """).fetchall() == [("claim-to-authority", 2026), ("effective-control", 2026)],
+          "Ilemi Triangle claims and documented administration must remain separately queryable")
+
 
 def build(output):
     output.parent.mkdir(parents=True, exist_ok=True)

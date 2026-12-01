@@ -46,6 +46,7 @@ This register defines the approved terms for the Glolitics project. The register
 | `policy-topic` | Policy topic | Policy issue | A subject used to classify political positions and actions. |
 | `constitutional-reform` | Constitutional reform | | A policy topic covering formal constitutional enactment, amendment, or replacement. Preserve the distinction between approval, assent, and commencement. |
 | `administrative-reform` | Administrative reform | | A policy topic covering formal changes to administrative organization, jurisdictions, or responsibilities. Record the relevant legal instrument and the dates of adoption and implementation where supported. |
+| `electoral-administration` | Electoral administration | | A policy topic covering rules and procedures for administering elections and referendums, including registration, campaign procedures, voting, and counting. Record the authority responsible and the stage of the measure. |
 | `diplomatic-recognition` | Diplomatic recognition | | A policy topic covering an authority's formal recognition of another polity, government, or claim of sovereignty. Identify the recognizing authority, what it recognized, and the instrument and date when evidenced. |
 | `peace-agreement` | Peace agreement | Peace accord | A policy topic covering an agreement to end or resolve an armed conflict. Record each actor’s role and the dates of signature, entry into force, and implementation when evidenced. |
 | `economic-policy` | Economic policy | | Policy topics primarily concerning economic activity, work, public finance, and distribution of resources. |
@@ -77,6 +78,7 @@ This register defines the approved terms for the Glolitics project. The register
 | `pharaoh` | Pharaoh | | A monarch holding ancient Egyptian kingship. |
 | `president` | President | | An individual authority holder with a presidential office. The role can begin by election, appointment, or succession. |
 | `elected-president` | Elected president | | A president whose accession to the recorded tenure was through a documented electoral process, including an electoral body where applicable. |
+| `vice-president` | Vice president | | An individual holding a vice-presidential office or its documented equivalent. Record the full title, rank, responsibilities, and territorial scope, including any documented power-sharing allocation. |
 | `head-of-state` | Head of state | | An individual holding a constitutional or customary role as head of state. Use the specific office label, and record the extent of the holder’s functions and whether the office is shared where evidenced. |
 | `supreme-leader` | Supreme leader | | An individual in an institutional leadership office styled Supreme Leader or its documented equivalent. Record the office’s constitutional powers, method of selection and relationship to other governing offices. |
 | `head-of-government` | Head of government | | An individual authority holder who leads a government in an institutional role such as chancellor or prime minister. Record the source title and territorial scope. |

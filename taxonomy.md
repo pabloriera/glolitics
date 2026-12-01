@@ -52,6 +52,7 @@ Each indented entry is narrower than its immediate parent. Entries use stable ID
         - `pharaoh`
       - `president`
         - `elected-president`
+      - `vice-president`
       - `head-of-state`
         - `supreme-leader`
       - `head-of-government`
@@ -93,6 +94,7 @@ Each indented entry is narrower than its immediate parent. Entries use stable ID
 - `policy-topic`
   - `constitutional-reform`
   - `administrative-reform`
+  - `electoral-administration`
   - `diplomatic-recognition`
   - `peace-agreement`
   - `economic-policy`

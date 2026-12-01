@@ -139,6 +139,8 @@ The [Chile batch](chile-history.md) covers Indigenous and colonial authorities, 
 
 The [Zambia batch](zambia-history.md) covers customary authorities, Barotseland and the Makololo period, company and colonial administrations, the Central African Federation, and national and selected provincial authorities through 2026.
 
+The [South Sudan batch](south-sudan-history.md) covers Shilluk and Azande customary authority, Egyptian provinces, the Lado Enclave, rival wartime and autonomous administrations, national and state executives, and evidence for authority in disputed borderlands.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
