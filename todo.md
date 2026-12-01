@@ -504,3 +504,12 @@
 
 - [ ] Fill gaps in early Crimean, Cossack, local and imperial successions and verify the dates and extent of competing authority by locality.
 - [ ] Gather full election returns, dated party and coalition affiliations, and local and oblast successions.
+
+## Kenya authority history
+
+- [x] Review coastal, inland, colonial and independent authorities from 1526 onward.
+- [x] Record selected subnational and concurrent authority, electoral accessions, and provenance.
+- [x] Verify and publish the database, coverage register and README summary.
+
+- [ ] Verify early local successions, the extent of coastal and inland shared authority, and locality-level colonial and disputed control.
+- [ ] Gather the full election returns, dated party affiliations and historical county, deputy and local successions.

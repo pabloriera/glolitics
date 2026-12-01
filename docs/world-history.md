@@ -149,6 +149,8 @@ The [Central African Republic batch](central-african-republic-history.md) covers
 
 The [Ukraine batch](ukraine-history.md) covers the divided Cossack Hetmanate, the Crimean khanate, imperial and Soviet jurisdictions, concurrent governments in 1917–1920, and national succession and contested jurisdictions through 2026.
 
+The [Kenya batch](kenya-history.md) covers Swahili sultanates, customary leadership, company and colonial administration, the national succession and all 47 counties, with competing authorities at the coast and in border disputes.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

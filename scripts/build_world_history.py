@@ -1395,6 +1395,31 @@ def verify(db):
     """).fetchall() == [("20 May 2019", "direct-election", "ongoing", "2019-04-30", "ua-osce-2019")],
           "Ukraine's result announcement and the 2019 presidential accession need separate sourced dates")
 
+    check(db.execute("""
+        SELECT count(DISTINCT a.territory_id), count(*) FILTER (WHERE a.start_certainty = 'unknown')
+        FROM authority_tenure a
+        JOIN authority_attestation x ON x.tenure_id = a.id
+        WHERE a.id LIKE 'ke-county-%-governor-directory' AND x.source_id = 'ke-cog-current'
+    """).fetchone() == (47, 47),
+          "Kenya's county directory must preserve the coverage and open installation dates of all 47 entries")
+    check(db.execute("""
+        SELECT count(*)
+        FROM authority_policy_link
+        WHERE observation_id LIKE 'ke-county-%-result-2022' AND source_id = 'ke-gazette-2022-county'
+    """).fetchone() == (45,), "Kenya's August 2022 gazette recorded 45 county winners")
+    check(db.execute("""
+        SELECT p.name, l.observation_id, x.source_id
+        FROM authority_tenure a
+        JOIN political_actor p ON p.id = a.actor_id
+        LEFT JOIN authority_policy_link l ON l.tenure_id = a.id
+        LEFT JOIN authority_attestation x ON x.tenure_id = a.id
+        WHERE a.territory_id = 'hist-ke-county-012'
+        ORDER BY p.name
+    """).fetchall() == [
+        ("Isaac Mutuma M’Ethingia", None, "ke-cog-current"),
+        ("Kawira Mwangaza", "ke-county-012-result-2022", None),
+    ], "Meru's 2022 winner and the later governor's officeholding have distinct sources")
+
 
 def build(output):
     output.parent.mkdir(parents=True, exist_ok=True)
