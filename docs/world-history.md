@@ -143,6 +143,8 @@ The [South Sudan batch](south-sudan-history.md) covers Shilluk and Azande custom
 
 The [Afghanistan batch](afghanistan-history.md) traces early regional and dynastic authority, northern khanates, competing nineteenth-century governments, national executives and rival claims, and a dated snapshot of all 34 provinces.
 
+The [Somalia batch](somalia-history.md) covers sultanates and customary authorities, colonial administrations and trusteeship, national and regional successions, concurrent authorities and claims, and the official 2024 Somaliland presidential return.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

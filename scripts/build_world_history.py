@@ -1336,6 +1336,26 @@ def verify(db):
         ("af-rabbani-remaining-government", "documented-officeholding", "27 Sep 1996", "22 Dec 2001"),
     ], "Afghanistan's overlapping governments after the 1996 fall of Kabul require distinct records")
 
+    check(db.execute("""
+        SELECT authority_basis, count(*)
+        FROM authority_tenure
+        WHERE territory_id = 'hist-so-ssc-khaatumo'
+          AND id IN ('so-somaliland-eastern', 'so-puntland-eastern',
+                     'so-ssc-las-anod-2023', 'so-ssc-federal-2025')
+        GROUP BY authority_basis
+        ORDER BY authority_basis
+    """).fetchall() == [
+        ("claim-to-authority", 2), ("documented-officeholding", 1), ("effective-control", 1),
+    ], "Somalia's eastern territorial claims, local control and state administration must remain separate")
+    check(db.execute("""
+        SELECT a.accession, a.start_display, e.source_id
+        FROM authority_tenure a
+        JOIN authority_evidence e ON a.id = e.tenure_id
+        WHERE a.id = 'so-somaliland-irro' AND e.field = 'accession'
+          AND e.source_id = 'so-nec-president-pdf'
+    """).fetchall() == [("direct-election", "12 Dec 2024", "so-nec-president-pdf")],
+          "Somaliland's 2024 presidential accession requires the official direct-election return")
+
 
 def build(output):
     output.parent.mkdir(parents=True, exist_ok=True)

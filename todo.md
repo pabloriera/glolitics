@@ -477,3 +477,12 @@
 
 - [ ] Verify early governor and clan successions, local rules of accession, historic geographic bounds and the reach of concurrent or contested authority.
 - [ ] Extend provincial and municipal successions, structured election returns, dated party and coalition affiliations, and recognition of authorities by date.
+
+## Somalia authority history
+
+- [x] Review historical sultanates, protectorates and national and regional governing authority from 1526 onward.
+- [x] Record overlapping and disputed governments, documented territorial transitions and supported policy observations.
+- [x] Verify the database, coverage register and README summary for publication.
+
+- [ ] Verify early officeholders, local customary and colonial authority, diplomatic recognition and the dates and reach of overlapping territorial control.
+- [ ] Extend local and municipal successions, structured federal and regional election returns, and dated affiliations.
