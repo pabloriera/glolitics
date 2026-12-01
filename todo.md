@@ -331,3 +331,13 @@
 - [ ] Verify the late Mansa line, Arma and Bamana chronologies, Khasso successor kingdoms and local customary authorities in the Inner Niger Delta and Bandiagara.
 - [ ] Verify historic districts, additional governors and boundaries, the provisional Sudanese executive and implementation of the 1986 boundary judgment.
 - [ ] Retrieve official election returns, term dates, party and coalition affiliations and cabinet rosters. Verify the reach and dates of the northern interim and civilian administrations.
+
+## Colombia authority history
+
+- [x] Review Indigenous and colonial jurisdictions, independence and federation, and republican governments using Colombian, Spanish-language and international sources.
+- [x] Record governing tenures, concurrent and disputed authorities, territorial changes, and supported policy actions.
+- [x] Verify the database and evidence, and update the coverage register and README for publication.
+
+- [ ] Verify Indigenous and maroon successions, local colonial rosters, and named customary authorities in La Guajira, the Sierra Nevada and other jurisdictions.
+- [ ] Verify provincial independence-era executives, royalist continuity and the boundaries and officers of the nineteenth-century federal states.
+- [ ] Retrieve signed election tallies and fuller affiliations. Verify departmental and municipal governors and the practical reach of authorities during the armed conflict and its transitions.

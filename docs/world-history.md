@@ -111,6 +111,8 @@ The [Angola batch](angola-history.md) adds royal and customary authorities, conc
 
 The [Mali batch](mali-history.md) adds the Timbuktu pashalik, successive regional authorities, French Sudan and the Mali Federation, the post-independence executive, and separate evidence for the Azawad claim and local control in northern cities.
 
+The [Colombia batch](colombia-history.md) adds Indigenous and maroon authorities, the colonial and island administrations, provincial independence-era governments, Gran Colombia, and the republican successions alongside territorial disputes and policy actions.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

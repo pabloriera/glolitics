@@ -64,6 +64,7 @@ Each indented entry is narrower than its immediate parent. Entries use stable ID
       - `dominion-governor`
       - `governor-general`
       - `provincial-governor`
+      - `municipal-mayor`
       - `territorial-administrator`
       - `chief`
         - `paramount-chief`

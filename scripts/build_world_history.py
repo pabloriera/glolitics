@@ -917,6 +917,25 @@ def verify(db):
         WHERE tenure_id = 'ml-goita-charter-2025' AND observation_id = 'ml-transition-charter-2025'
     """).fetchone() == ("2025-07-08", "promulgated-in-role"),
           "The start of the revised transition mandate must trace to the signed charter")
+    check(db.execute("""
+        SELECT territory_id, authority_basis, start_display, end_display
+        FROM authority_tenure
+        WHERE id IN ('co-melo-provisional', 'co-herrera-constitutional-claim',
+                     'co-deobald-constitutional-claim', 'co-deobald-executive')
+        ORDER BY id
+    """).fetchall() == [
+        ("hist-co-new-granada-1831", "claim-to-authority", "5 Aug 1854", "4 Dec 1854"),
+        ("hist-co-new-granada-1831", "documented-officeholding", "4 Dec 1854", "1 Apr 1855"),
+        ("hist-co-new-granada-1831", "claim-to-authority", "21 Apr 1854", "5 Aug 1854"),
+        ("hist-co-gobierno-melo-1854", "effective-control", "17 Apr 1854", "4 Dec 1854"),
+    ], "The 1854 provisional government and constitutional authorities need separate intervals and bases")
+    check(db.execute("""
+        SELECT e.attested_year, a.start_display, a.end_display
+        FROM authority_tenure_current_window a JOIN authority_attestation e ON e.tenure_id = a.id
+        WHERE a.id IN ('co-pigoanza', 'co-benkos-bioho')
+        ORDER BY e.attested_year
+    """).fetchall() == [(1538, None, None), (1605, None, None)],
+          "Pigoanza and Biohó need dated attestations with unknown tenure endpoints")
 
 
 def build(output):
