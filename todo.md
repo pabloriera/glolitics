@@ -567,3 +567,12 @@
 
 - [ ] Verify early local and regional officeholders, historical boundaries, Carlist administration and underdocumented periods in Gibraltar, Ceuta and Melilla.
 - [ ] Add earlier parliamentary and regional returns, Senate and constituency results, and dated party affiliations. Verify 2026 certification and the next investiture.
+
+## Turkmenistan authority history
+
+- [x] Review local governing authorities and neighboring polities with documented jurisdiction from 1526 onward.
+- [x] Trace Russian imperial, revolutionary, Soviet and independent institutions and document elections and succession.
+- [x] Verify and publish the data, coverage register and README summary.
+
+- [ ] Extend early local successions, historic district boundaries, nineteenth-century and Civil War appointments and modern provincial and municipal authorities.
+- [ ] Retrieve earlier election returns, district candidate totals and affiliations, and the original 2023 return for constituency 36.

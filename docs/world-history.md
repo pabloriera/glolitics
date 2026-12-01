@@ -163,6 +163,8 @@ The [Thailand batch](thailand-history.md) covers Ayutthaya, Thonburi, northern a
 
 The [Spain batch](spain-history.md) covers the composite crowns, concurrent dynastic and Civil War authorities, autonomous executives, a separate Gibraltar review, and certified 2023 and provisional 2026 congressional returns.
 
+The [Turkmenistan batch](turkmenistan-history.md) covers local authorities at Merv and Akhal, related Central Asian polities, imperial and Soviet institutions, and national and selected regional executive and election records.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

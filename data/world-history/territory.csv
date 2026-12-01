@@ -1898,3 +1898,23 @@ es-balearic,Illes Balears / Islas Baleares,subnational-jurisdiction,Europe,,,es-
 es-ceuta,Ciudad Autónoma de Ceuta,subnational-jurisdiction,Europe,,,es-ceuta-statute,"Estatuto de Autonomía; Título I, Presidente y Consejo de Gobierno"
 es-melilla,Ciudad Autónoma de Melilla,subnational-jurisdiction,Europe,,,es-melilla-statute,"Estatuto de Autonomía; Título I, Presidente y Consejo de Gobierno"
 hist-es-cartagena-canton,Cartagena Canton / Cantón de Cartagena,historical-polity,Europe,,,es-ws,Cantonal Revolution of 1873; Cartagena
+hist-tm-salor,Salor confederation,historical-polity,Asia,,,tm-loc-formation,Confederation in the Mangyshlak Peninsula and Balkan Mountains
+hist-tm-chaudor,Chaudor / Çowdur tribal union,historical-polity,Asia,,,tm-brit-turkmen-tribes-and-russian-invasion,Turkmen tribes; Chaudor union in the sixteenth and seventeenth centuries
+hist-tm-khorezm-khanate,Khanate of Khorezm / Khanate of Khiva,historical-polity,Asia,,,tm-ws-uzbek,Khorazm (Khiva); chronology and khans
+hist-tm-khorezm-republic,Khorezm People’s Soviet Republic and Khorezm Socialist Soviet Republic,historical-polity,Asia,,,tm-ws-uzbek,"Khorazm; creation in 1920, changes in 1923 and division in 1924"
+hist-tm-bukhara,Khanate and Emirate of Bukhara,historical-polity,Asia,,,tm-ws-uzbek,Bukhara; chronology and khan or amir rosters
+hist-tm-bukhara-republic,Bukharan People’s Soviet Republic and Bukharan Socialist Soviet Republic,historical-polity,Asia,,,tm-ws-uzbek,"Bukhara; creation, changes in 1924 and division"
+tm-merv-oasis,Merv oasis / Merw,subnational-jurisdiction,Asia,,,tm-unesco-merv,Outstanding Universal Value; site and settlement sequence
+hist-tm-merv-teke,Merv Tekke governing authority / Merw teke,historical-polity,Asia,,,tm-ws,Chronology and Khans of Merv Tekke Turkmen
+hist-tm-akhal-teke,Akhal Tekke governing authority / Ahal teke,historical-polity,Asia,,,tm-ws,Khans of Akhal Tekke at Geok-Tepe
+hist-tm-yomud-gasan-kuli,Yomud khans at Gasan-Kuli / Esenguly,historical-polity,Asia,,,tm-ws,Khans of Yomud Turkmen in Gasan-Kuli
+tm-panjdeh,Panjdeh oasis / Tagtabazar,subnational-jurisdiction,Asia,,,tm-afghan-boundary,The Russo-Afghan boundary; Panjdeh and the Kushk River
+hist-tm-transcaspian-oblast,Transcaspian Oblast / Закаспийская область,historical-polity,Asia,,,tm-ws,Transcaspian imperial administrators and the 1881 and 1898 transitions
+hist-tm-transcaspian-provisional,Transcaspian Provisional Government and Public Safety Committees,historical-polity,Asia,,,tm-ws,1918–1919 Transcaspian provisional authorities
+hist-tm-transcaspian-soviet,Transcaspian and Turkmen oblast Soviet authorities,historical-polity,Asia,,,tm-ws,Transcaspian Council of People’s Commissars and restored Soviet oblast
+hist-tm-turkestan-assr,Turkestan Autonomous Soviet Socialist Republic,historical-polity,Asia,,,tm-ws-uzbek,Turkestan Autonomous Socialist Soviet Republic
+hist-tm-turkmen-ssr,Turkmen Soviet Socialist Republic / Türkmenistan Sowet Sosialistik Respublikasy,historical-polity,Asia,,,tm-a-01_polity1,"Polity style, creation and constitutional changes"
+hist-tm-sariq-merv-yolotan,"Saryk governing authorities in Merv, Yolotan and Panjdeh",historical-polity,Asia,,,tm-noelle-pdf,"The Emergence of Fixed Boundaries, pp. 270–276; Saryk and Tekke leadership and settlements"
+tm-qaryab,Qarayab district / Qarayāb,subnational-jurisdiction,Asia,,,tm-noelle-pdf,"The Emergence of Fixed Boundaries, p. 274; Qarayāb and its Khivan governor"
+tm-ahal-province,Ahal welaýaty / Ahal Province,subnational-jurisdiction,Asia,,,tm-gov-news-22,Provincial presidential appointment decree of 30 November 2026
+tm-babadayhan,Babadaýhan etraby / Babadaýhan District,subnational-jurisdiction,Asia,,,tm-gov-news-24,Governor appointment decree of 30 November 2026
