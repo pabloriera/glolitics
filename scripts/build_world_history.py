@@ -1440,6 +1440,27 @@ def verify(db):
         ("2023-12-01", "established-accession", "mg-hcc-2023-final"),
     ], "Madagascar's 2023 provisional and final presidential results have distinct dates and sources")
 
+    check(db.execute("""
+        SELECT a.start_display, a.accession, l.source_id
+        FROM authority_tenure a
+        JOIN authority_policy_link l ON l.tenure_id = a.id
+        WHERE a.territory_id = 'm49-072' AND l.relationship = 'established-accession'
+        ORDER BY a.start_min_year
+    """).fetchall() == [
+        ("28 Oct 2014", "legislative-endorsement-election", "bw-ipu-2014"),
+        ("25 Oct 2019", "legislative-endorsement-election", "bw-ipu-2019"),
+        ("1 Nov 2024", "legislative-endorsement-election", "bw-ipu-election"),
+    ], "Botswana's presidential accessions must preserve the constituency endorsement rule and dates")
+    check(db.execute("""
+        SELECT a.authority_basis, a.end_display
+        FROM authority_tenure a
+        WHERE a.id IN ('bw-seretse-bangwato-accepted', 'bw-seretse-bangwato-claim')
+        ORDER BY a.authority_basis
+    """).fetchall() == [
+        ("claim-to-authority", "26 Sep 1956"),
+        ("documented-officeholding", "8 Mar 1950"),
+    ], "Seretse Khama's local selection and later claim have distinct ending dates")
+
 
 def build(output):
     output.parent.mkdir(parents=True, exist_ok=True)

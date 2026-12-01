@@ -1697,3 +1697,39 @@ hist-mg-iles-eparses-glorieuses,Îles Glorieuses disputed jurisdiction,subnation
 hist-mg-iles-eparses-juan-de-nova,Juan de Nova disputed jurisdiction,subnational-jurisdiction,Africa,,,mg-taaf,"Histoire de l’île Juan de Nova, administrative attachment and concessions"
 hist-mg-iles-eparses-europa,Île Europa disputed jurisdiction,subnational-jurisdiction,Africa,,,mg-taaf,"Histoire de l’île Europa, French administration and 1960 attachment"
 hist-mg-iles-eparses-bassas-da-india,Bassas da India disputed jurisdiction,subnational-jurisdiction,Africa,,,mg-taaf,History and geography of Bassas da India in the Îles Éparses district
+hist-bw-barolong,Barolong boo Ratshidi,historical-polity,Africa,,,bw-native,"baRôlông, chronology and dikgosi"
+hist-bw-bakwena,Bakwena,historical-polity,Africa,,,bw-native,"baKwêna, chronology and dikgosi"
+hist-bw-bakwena-branch-one,"Bakwena authority during the split, branch one",historical-polity,Africa,,,bw-native,"baKwêna, three segments, numbered branch one"
+hist-bw-bakwena-branch-two,"Bakwena authority during the split, branch two",historical-polity,Africa,,,bw-native,"baKwêna, three segments, numbered branch two"
+hist-bw-bakwena-branch-three,"Bakwena authority during the split, branch three",historical-polity,Africa,,,bw-native,"baKwêna, three segments, numbered branch three"
+hist-bw-bangwaketse,Bangwaketse,historical-polity,Africa,,,bw-native,"baNgwaketse, chronology and dikgosi"
+hist-bw-bangwaketse-branch-one,"Bangwaketse authority during the split, branch one",historical-polity,Africa,,,bw-native,"baNgwaketse, two segments, numbered branch one"
+hist-bw-bangwaketse-branch-two,"Bangwaketse authority during the split, branch two",historical-polity,Africa,,,bw-native,"baNgwaketse, two segments, numbered branch two"
+hist-bw-bangwato,Bangwato or Bamangwato,historical-polity,Africa,,,bw-native,"baNgwato, chronology and dikgosi"
+hist-bw-batawana,Batawana,historical-polity,Africa,,,bw-native,"baTawana (Ngamiland), chronology and dikgosi"
+hist-bw-bakgatla,Bakgatla ba Kgafela,historical-polity,Africa,,,bw-native,"baKgatla, chronology and dikgosi"
+hist-bw-balete,Balete or BaMalete,historical-polity,Africa,,,bw-native,"baLete, chronology and dikgosi"
+hist-bw-batlokwa,Batlokwa,historical-polity,Africa,,,bw-native,"baTlôkwa, chronology and dikgosi"
+hist-bw-butua-outposts,Butua authority around the eastern Makgadikgadi Pans,historical-polity,Africa,,,bw-brit,"Iron Age states and chiefdoms, Eastern states and chiefdoms"
+hist-bw-kololo-chobe,Makololo authority on the Chobe,historical-polity,Africa,,,bw-brit,"Times of war, settlement along the Chobe and Lozi succession"
+hist-bw-tsodilo-khoe-san,Khoe and San communities and local authority around Tsodilo and the Kalahari,historical-polity,Africa,,,bw-unesco-tsodilo,"Tsodilo, archaeology and continuity of local traditions"
+hist-bw-kgalagadi,Kgalagadi chiefdoms and local authorities,historical-polity,Africa,,,bw-kgalagadi-hist,Kgalagadi social structure and political communities
+hist-bw-kalanga,Kalanga communities and historical local authority,historical-polity,Africa,,,bw-brit-kalanga,Kalanga communities in Botswana and Zimbabwe
+hist-bw-okavango-customary,"Wayeyi, Hambukushu and other Okavango local institutions",historical-polity,Africa,,,bw-brit,"Western chiefdoms, pastoral and agricultural settlements around Tsodilo and Okavango"
+hist-bw-bechuanaland-protectorate,Bechuanaland Protectorate,historical-polity,Africa,,,bw-ws,"Bechuanaland chronology, deputy and resident commissioners, and transfer at independence"
+hist-bw-district-northern,Northern Protectorate district administration,subnational-jurisdiction,Africa,,,bw-ws,Assistant Commissioners for the Northern Protectorate
+hist-bw-district-southern,Southern Protectorate district administration,subnational-jurisdiction,Africa,,,bw-ws,Assistant Commissioners for the Southern Protectorate
+hist-bw-southern-africa-high-commission,British High Commission jurisdiction over Bechuanaland,historical-polity,Africa,,,bw-ws,"High Commission Territories, Bechuanaland and high commissioners"
+hist-bw-tati-district,Tati District and Tati Concession authorities,subnational-jurisdiction,Africa,,,bw-ws,"Tati District, concession, district officers and integration into Botswana"
+hist-bw-self-government,"Self-government in Bechuanaland, 1965–1966",historical-polity,Africa,,,bw-ws,"Self-rule achieved in March 1965, prime minister, and independence"
+hist-bw-north-east-council,North-East District Council / Khansele ya Bokone Botlhaba,subnational-jurisdiction,Africa,,,bw-setswana-kgosi,Setswana report on a council visit to Mosojane kgotla
+hist-bw-mosojane-kgotla,Mosojane village and kgotla,subnational-jurisdiction,Africa,,,bw-setswana-kgosi,Phuthego ya kgotla and Bogosi of Mosojane
+hist-bw-morama,Morama kgotla in Ghanzi,subnational-jurisdiction,Africa,,,bw-daily-kgosi-2,Opening paragraph names Kgosi Esau Molehele of Morama kgotla
+hist-bw-motswedi-thema,Motswedi/Thema kgotla in Lobatse,subnational-jurisdiction,Africa,,,bw-daily-kgosi-3,Second paragraph names the kgotla and kgosi
+hist-bw-wayeyi,Wayeyi recognition and customary authority,historical-polity,Africa,,,bw-bopa-wayeyi,"Gumare meeting, 28 May 2016, recognition announcement"
+hist-bw-basubiya,Veekuhane / Basubiya chiefly authority in Chobe,historical-polity,Africa,,,bw-bopa-basubiya-rec,Reported government recognition of Moffat Sinvula and the earlier petition
+hist-bw-satau,Satau village customary authority,subnational-jurisdiction,Africa,,,bw-bopa-satau,Ordination of the headman of records
+hist-bw-bariti-lehututu,Bariti authority at Lehututu,historical-polity,Africa,,,bw-bopa-tati-matshe,"Matsheng regional history, named local authorities"
+hist-bw-bapebana,Bapebana customary authorities in Matsheng,historical-polity,Africa,,,bw-bopa-tati-matshe,"Matsheng regional history, named local authorities"
+hist-bw-bathaga-tshane,Bathaga chiefly authority and Tshane,historical-polity,Africa,,,bw-bopa-tati-matshe,"Matsheng regional history, named local authorities"
+hist-bw-auen-khoe-nokeng,/Auen Khoe local authority near Nokeng,historical-polity,Africa,,,bw-bopa-tati-matshe,"Matsheng regional history, named local authorities"

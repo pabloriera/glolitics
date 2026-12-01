@@ -78,6 +78,7 @@ Each indented entry is narrower than its immediate parent. Entries use stable ID
 - `accession`
   - `constitutional-succession`
   - `parliamentary-election`
+  - `legislative-endorsement-election`
   - `direct-election`
   - `party-list-election`
   - `election-by-council`

@@ -153,6 +153,8 @@ The [Kenya batch](kenya-history.md) covers Swahili sultanates, customary leaders
 
 The [Madagascar batch](madagascar-history.md) covers regional monarchies, customary succession, coastal and colonial authority, rival national and provincial governments, official presidential returns and disputed Îles Éparses jurisdictions.
 
+The [Botswana batch](botswana-history.md) covers chiefly successions and parallel authorities, British and company administration, Setswana evidence of local government, and the connection between the National Assembly results and presidential accession.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

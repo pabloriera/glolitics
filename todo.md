@@ -522,3 +522,12 @@
 
 - [ ] Verify early local and customary successions, colonial and wartime authority by locality, and the administrative history of the four disputed islands.
 - [ ] Fill regional and national succession gaps, verify the dates of disputed changes, and extend election returns and dated party affiliations.
+
+## Botswana authority history
+
+- [x] Review historical chiefdoms and customary authority, protectorate administrations, and independent government from 1526 onward.
+- [x] Record concurrent customary and national authorities, political successions, election evidence and disputed jurisdiction.
+- [x] Verify and publish the database, coverage register and README summary.
+
+- [ ] Verify early and contemporary customary successions, district authority and colonial boundaries, including authority before the Kasikili/Sedudu litigation.
+- [ ] Gather full electoral returns and dated party affiliations, and identify further named district, village and customary officeholders.
