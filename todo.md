@@ -414,3 +414,12 @@
 
 - [ ] Verify early customary successions and jurisdictions, including the 1526–1649 gap, and trace how their governing powers changed under colonial and later law.
 - [ ] Extend regional and municipal administrations, verify apartheid proclamations and Walvis Bay’s 1977 administrative changes, and import complete election returns and dated affiliations.
+
+## Mozambique authority history
+
+- [x] Review inland and coastal polities, colonial institutions, and the independent republic from 1526 onward.
+- [x] Record governing tenures, overlapping civil-war authority, territorial changes and supported policy actions.
+- [x] Verify and publish the data, coverage register, and README summary.
+
+- [ ] Verify early Mutapa and Maravi officeholders, coastal and northern chiefdoms, Báruè, the Mataka Yao succession, individual prazo estates, and their territorial reach.
+- [ ] Extend district and local institutions, wartime administration, provincial and municipal successions, structured historical election results, and dated party affiliations.

@@ -129,6 +129,8 @@ The [Nigeria batch](nigeria-history.md) documents kingdoms and emirates, charter
 
 The [Namibia batch](namibia-history.md) documents customary authorities, colonial and apartheid institutions, concurrent UN and South African authority, the independent republic, and the Walvis Bay handover and Kasikili/Sedudu dispute.
 
+The [Mozambique batch](mozambique-history.md) covers inland kingdoms and coastal sultanates, Portuguese colonial and company rule, the Lusaka transition, concurrent RENAMO and republican authorities, and recent national and provincial offices.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

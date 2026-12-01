@@ -1148,6 +1148,37 @@ def verify(db):
         ("collective-authority", "substantive", "1 Mar 1994", None, "Namibian government"),
     ], "Walvis Bay's joint executives and its transfer to Namibia must remain distinct")
 
+    check(db.execute("""
+        SELECT id, role_type, accession, start_display, end_display
+        FROM authority_tenure
+        WHERE id IN ('mz-lusaka-crespo', 'mz-lusaka-transitional-government',
+                     'mz-republic-chissano-1986', 'mz-republic-chissano-elected')
+        ORDER BY id
+    """).fetchall() == [
+        ("mz-lusaka-crespo", "territorial-administrator", "not-coded", "12 Sep 1974", "25 Jun 1975"),
+        ("mz-lusaka-transitional-government", "collective-authority", "not-coded", "20 Sep 1974", "25 Jun 1975"),
+        ("mz-republic-chissano-1986", "president", "not-coded", "6 Nov 1986", "9 Dec 1994"),
+        ("mz-republic-chissano-elected", "elected-president", "direct-election", "9 Dec 1994", "2 Feb 2005"),
+    ], "Mozambique's Lusaka authorities and Chissano's mandates must remain distinct")
+    check(db.execute("""
+        SELECT a.id, a.authority_basis, a.capacity, e.source_id
+        FROM authority_tenure a JOIN authority_evidence e ON e.tenure_id = a.id
+        WHERE (a.id = 'mz-mondlane-2024-electoral-claim' AND e.field = 'role-and-scope')
+           OR (a.id = 'mz-republic-chapo' AND e.field = 'accession')
+        ORDER BY a.id
+    """).fetchall() == [
+        ("mz-mondlane-2024-electoral-claim", "claim-to-authority", "claimant", "mz-election-aj"),
+        ("mz-republic-chapo", "documented-officeholding", "substantive", "mz-election-court-direct"),
+    ], "Mozambique's 2024 rival election claim must remain distinct from officeholding")
+    check(db.execute("""
+        SELECT count(DISTINCT a.territory_id)
+        FROM authority_tenure a
+        JOIN authority_evidence e ON e.tenure_id = a.id AND e.field = 'start'
+        WHERE a.id LIKE 'mz-province-%-governor-2025' AND a.role_type = 'provincial-governor'
+          AND a.accession = 'party-list-election' AND a.start_display = '22 Jan 2025'
+          AND e.source_id = 'mz-governors-oath'
+    """).fetchone() == (10,), "Mozambique's ten provincial inaugurations require dated evidence")
+
 
 def build(output):
     output.parent.mkdir(parents=True, exist_ok=True)
