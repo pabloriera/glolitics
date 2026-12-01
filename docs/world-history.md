@@ -131,6 +131,8 @@ The [Namibia batch](namibia-history.md) documents customary authorities, colonia
 
 The [Mozambique batch](mozambique-history.md) covers inland kingdoms and coastal sultanates, Portuguese colonial and company rule, the Lusaka transition, concurrent RENAMO and republican authorities, and recent national and provincial offices.
 
+The [Pakistan batch](pakistan-history.md) records Sindh dynasties, the Sikh and Durrani governments, princely states, colonial and provincial administrations, the 1971 transition, and national offices and disputed Kashmir jurisdictions.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

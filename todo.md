@@ -423,3 +423,12 @@
 
 - [ ] Verify early Mutapa and Maravi officeholders, coastal and northern chiefdoms, Báruè, the Mataka Yao succession, individual prazo estates, and their territorial reach.
 - [ ] Extend district and local institutions, wartime administration, provincial and municipal successions, structured historical election results, and dated party affiliations.
+
+## Pakistan authority history
+
+- [x] Review regional states, imperial and colonial jurisdictions, and modern Pakistan from 1526 onward.
+- [x] Record provincial and national offices, constitutional and military transitions, and concurrent and disputed authority.
+- [x] Verify and publish the data, coverage register, and README summary.
+
+- [ ] Verify early Sindh, Kalat, frontier and Himalayan successions and how boundaries and local powers changed under imperial and princely authority.
+- [ ] Extend local and provincial governorships, direct-rule intervals and Kashmir’s subnational jurisdictions, and assemble structured election returns and dated affiliations.

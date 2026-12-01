@@ -1179,6 +1179,38 @@ def verify(db):
           AND e.source_id = 'mz-governors-oath'
     """).fetchone() == (10,), "Mozambique's ten provincial inaugurations require dated evidence")
 
+    check(db.execute("""
+        SELECT id, role_type, authority_basis, start_display, end_display
+        FROM authority_tenure WHERE id IN ('pk-president-fazal', 'pk-zia-mla', 'pk-president-zia')
+        ORDER BY id
+    """).fetchall() == [
+        ("pk-president-fazal", "president", "documented-officeholding", "14 Aug 1973", "16 Sep 1978"),
+        ("pk-president-zia", "president", "documented-officeholding", "16 Sep 1978", "17 Aug 1988"),
+        ("pk-zia-mla", "individual-authority-holder", "effective-control", "5 Jul 1977", "24 Mar 1985"),
+    ], "Pakistan's presidency and overlapping martial-law authority must remain distinct")
+    check(db.execute("""
+        SELECT territory_id, authority_basis, capacity
+        FROM authority_tenure WHERE id IN ('pk-kashmir-india-position', 'pk-kashmir-india-effective',
+                                          'pk-kashmir-pakistan-position')
+        ORDER BY id
+    """).fetchall() == [
+        ("hist-pk-kashmir-india-administration", "effective-control", "substantive"),
+        ("hist-pk-jammu-kashmir-princely", "claim-to-authority", "claimant"),
+        ("hist-pk-jammu-kashmir-princely", "claim-to-authority", "claimant"),
+    ], "The Kashmir sovereignty positions require separate records from territorial administration")
+    check(db.execute("""
+        SELECT id, territory_id, capacity
+        FROM authority_tenure
+        WHERE id IN ('pk-bangladesh-1971-acting-president', 'pk-bangladesh-1971-proclaimed-president',
+                     'pk-east-pakistan-effective-amir-abdullah-khan-niazi-31-aug-1971')
+        ORDER BY id
+    """).fetchall() == [
+        ("pk-bangladesh-1971-acting-president", "hist-pk-bangladesh-provisional-1971", "acting"),
+        ("pk-bangladesh-1971-proclaimed-president", "hist-pk-bangladesh-provisional-1971", "substantive"),
+        ("pk-east-pakistan-effective-amir-abdullah-khan-niazi-31-aug-1971",
+         "hist-pk-east-bengal-east-pakistan", "substantive"),
+    ], "The 1971 transition requires distinct presidential and wartime administration records")
+
 
 def build(output):
     output.parent.mkdir(parents=True, exist_ok=True)
