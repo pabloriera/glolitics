@@ -80,11 +80,14 @@ Each indented entry is narrower than its immediate parent. Entries use stable ID
   - `parliamentary-election`
   - `legislative-endorsement-election`
   - `direct-election`
+  - `electoral-college-election`
   - `party-list-election`
   - `election-by-council`
   - `constructive-vote-of-no-confidence`
   - `military-coup`
   - `delegation-of-duties`
+  - `dynastic-succession`
+  - `rotation-in-office`
 - `claim-to-authority`
 - `joint-rule`
 - `territorial-extent`

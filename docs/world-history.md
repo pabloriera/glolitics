@@ -155,6 +155,8 @@ The [Madagascar batch](madagascar-history.md) covers regional monarchies, custom
 
 The [Botswana batch](botswana-history.md) covers chiefly successions and parallel authorities, British and company administration, Setswana evidence of local government, and the connection between the National Assembly results and presidential accession.
 
+The [France batch](france-history.md) covers monarchs and regents, revolutionary governing bodies, national executives, concurrent wartime governments and occupations, selected regional successions, and official election returns.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

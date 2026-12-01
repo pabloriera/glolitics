@@ -531,3 +531,12 @@
 
 - [ ] Verify early and contemporary customary successions, district authority and colonial boundaries, including authority before the Kasikili/Sedudu litigation.
 - [ ] Gather full electoral returns and dated party affiliations, and identify further named district, village and customary officeholders.
+
+## France authority history
+
+- [x] Review changing governing authorities in metropolitan France and its relationship to separately inventoried overseas areas from 1526 onward.
+- [x] Record national and selected regional, wartime and rival authorities, electoral accessions, and provenance.
+- [x] Verify and publish the database, coverage register and README summary.
+
+- [ ] Follow early regional officeholders and local administration in departmental, municipal and provincial archives. Verify the changing jurisdiction of competing authorities to the locality level.
+- [ ] Extend certified French election results, cabinet coalitions, dated party affiliations and acting service around the October 2025 prime ministerial vacancy.

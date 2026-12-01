@@ -1733,3 +1733,43 @@ hist-bw-bariti-lehututu,Bariti authority at Lehututu,historical-polity,Africa,,,
 hist-bw-bapebana,Bapebana customary authorities in Matsheng,historical-polity,Africa,,,bw-bopa-tati-matshe,"Matsheng regional history, named local authorities"
 hist-bw-bathaga-tshane,Bathaga chiefly authority and Tshane,historical-polity,Africa,,,bw-bopa-tati-matshe,"Matsheng regional history, named local authorities"
 hist-bw-auen-khoe-nokeng,/Auen Khoe local authority near Nokeng,historical-polity,Africa,,,bw-bopa-tati-matshe,"Matsheng regional history, named local authorities"
+hist-fr-kingdom,Kingdom of France,historical-polity,Europe,,,fr-ws,Chronology and kings of France through 1792
+hist-fr-catholic-league,Catholic League royal opposition in France,historical-polity,Europe,,,fr-france_roi2,"Henri IV, note 1, Lieutenant général in dissidence"
+hist-fr-first-republic,French First Republic (Convention and Directory),historical-polity,Europe,,,fr-01_polity,22 September 1792 and 22 August 1795 entries
+hist-fr-consulate,French Consulate,historical-polity,Europe,,,fr-france_state1,"Consul and Premier Consul, November 1799 to May 1804"
+hist-fr-first-empire,First French Empire,historical-polity,Europe,,,fr-01_polity,"Note 2, gradual replacement of republican style after May 1804"
+hist-fr-restoration,Bourbon Restoration and its transitional authorities,historical-polity,Europe,,,fr-france_state1,Gouvernement provisoire and restoration of Louis XVIII
+hist-fr-july-monarchy,French July Monarchy,historical-polity,Europe,,,fr-france_state1,"Louis-Philippe d’Orléans, lieutenant général and Roi des français"
+hist-fr-second-republic,French Second Republic,historical-polity,Europe,,,fr-france_state2,"Provisional government, Executive Commission, Cavaignac and elected president"
+hist-fr-second-empire,Second French Empire,historical-polity,Europe,,,fr-01_polity,"Empire français, December 1852 to September 1870"
+hist-fr-third-republic,French Third Republic,historical-polity,Europe,,,fr-01_polity,"République française, September 1870 to July 1940"
+hist-fr-vichy,État français (Vichy government),historical-polity,Europe,,,fr-01_polity,Constitutional law of July 1940 and the État français
+hist-fr-free-france,Free France and Fighting France,historical-polity,Europe,,,fr-foundation,Une France libre se lève and the Comité national français
+hist-fr-cfln,French Committee of National Liberation (CFLN),historical-polity,Europe,,,fr-foundation,"Comité français de la Libération nationale, 3 June 1943"
+hist-fr-provisional-1944,Provisional Government of the French Republic (GPRF),historical-polity,Europe,,,fr-france_govt08,Président du Gouvernement provisoire and note 1
+hist-fr-fourth-republic,French Fourth Republic,historical-polity,Europe,,,fr-constitution-46,"Constitution du 27 octobre 1946, Titre V and Titre VI"
+hist-fr-sigmaringen,French governmental commission in Sigmaringen,historical-polity,Europe,,,fr-ws,"Vichy leadership, de Brinon in exile, September 1944 to April 1945"
+hist-fr-german-occupation,German military administration in occupied France,historical-polity,Europe,,,fr-ws,"Axis Occupation, Military Commanders in France"
+hist-fr-italian-occupation,Italian occupation zone in southeastern France,historical-polity,Europe,,,fr-ws,"Axis Occupation, Italian Commanders in the Italian Occupied Zone"
+hist-fr-nord-occupation,Nord and Pas-de-Calais under the Brussels military administration,historical-polity,Europe,,,fr-ws,"Axis Occupation, Nord and Pas-de-Calais, Oberfeldkommandantur 670"
+hist-fr-paris-commune,Paris Commune,historical-polity,Europe,,,fr-commune-brit,"Paris Commune, March–May 1871"
+hist-fr-lower-navarre-bearn,Lower Navarre and Béarn / Nafarroa Beherea eta Biarno,historical-polity,Europe,,,fr-ws-prov,"Bearn and Navarre, kings and union chronology"
+hist-fr-brittany,Duchy and province of Brittany / Breizh,historical-polity,Europe,,,fr-ws-prov,"Bretagne, chronology of the Estates and the union of 1532"
+hist-fr-saint-malo,Saint-Malo’s self-governing municipality during the League,historical-polity,Europe,,,fr-ws-prov,"Bretagne, Saint-Malo’s refusal to recognize Henri IV and Mercœur"
+hist-fr-lorraine-bar,Duchies of Lorraine and Bar,historical-polity,Europe,,,fr-lorraine,"History, dynastic succession and incorporation into France"
+hist-fr-franche-comte,County of Burgundy and province of Franche-Comté,historical-polity,Europe,,,fr-comte,Franche-Comté under the Habsburgs and annexation by Louis XIV
+hist-fr-roussillon,County and province of Roussillon / Rosselló,historical-polity,Europe,,,fr-ws-prov,"Roussillon, dates of occupation and cession and French governors"
+hist-fr-avignon,Papal Avignon and the Comtat Venaissin,historical-polity,Europe,,,fr-comtat,"Comtat Venaissin, relationship to Avignon and revolution"
+hist-fr-english-calais,English Pale of Calais,historical-polity,Europe,,,fr-ws-prov,"Calais, English rule to January 1558 and captain roster"
+hist-fr-savoy,Savoyard jurisdiction in the Duchy of Savoy,historical-polity,Europe,,,fr-ws-italy,"Savoy-Piedmont and Savoy entries, French occupation and incorporation"
+hist-fr-nice-county,County of Nice / Comté de Nice / Contea di Nizza,historical-polity,Europe,,,fr-ws-prov,"Nice, Savoyard administration and French accessions"
+hist-fr-corsica-genoese,Genoese administration in Corsica,historical-polity,Europe,,,fr-ws-reg,"Corsica chronology, Genoa, the Bank of Saint George and Genoese officials"
+hist-fr-corsica-republic,Corsican Republic / Republica Corsa,historical-polity,Europe,,,fr-corse-brit,"Corsica, Genoese authority and Corsican independence under Paoli"
+hist-fr-corsica-french-province,French provincial and military administration in Corsica,historical-polity,Europe,,,fr-ws-reg,"Corsica, French commander, governors and civil intendants"
+hist-fr-corsica-anglo,Anglo-Corsican Kingdom / Regnu di Corsica,historical-polity,Europe,,,fr-ws-reg,"Corsica, 1794 constitution and King, Lieutenant generals and Council of State"
+fr-corse,Collectivité de Corse / Cullettività di Corsica,subnational-jurisdiction,Europe,,,fr-ws-reg,"Corsica, special regional status and Presidents of the Executive Council"
+hist-fr-alsace-lorraine,Reichsland Elsass-Lothringen / Alsace-Lorraine,historical-polity,Europe,,,fr-rhine,Annexation to Germany in 1871 and subsequent French return
+hist-fr-strasbourg-1918,Strasbourg during the 1918 transition,historical-polity,Europe,,,fr-ws,"Alsace-Lorraine, Workers’ and Soldiers’ Council of Strasbourg and mayor"
+hist-fr-alsace-cdz,CdZ-Gebiet Elsass (German civil administration in Alsace),historical-polity,Europe,,,fr-ws,"Alsace-Lorraine, Chief of Civil Administration in Alsace"
+hist-fr-lorraine-cdz,CdZ-Gebiet Lothringen (German civil administration in Lorraine),historical-polity,Europe,,,fr-ws,"Alsace-Lorraine, Chiefs of Civil Administration in Lorraine"
+hist-fr-vendee,Territories administered by the royalist council in the Vendée war,historical-polity,Europe,,,fr-ws,"Royalist Resistance, Grand Superior Council of Military Vendée"
