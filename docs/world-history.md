@@ -201,3 +201,5 @@ ORDER BY authority_holder;
 This is an inclusive year search for candidate records. A boundary year can include successive or concurrent roles. Negative years denote BCE and there is no year zero. An approximate year is a chronological anchor. A range with `alternative-years` brackets reported alternatives and the display value identifies the alternatives. Unknown ends require individual review for later years. A tenure can appear once per role-and-scope citation in this view, so count distinct tenure IDs for coverage. For evidence on other fields, join `authority_evidence` to `source` using the returned tenure ID. Bibliographic entries and retrieval details are in [source.csv](../data/world-history/source.csv).
 
 The [worldwide data model](data-model.md) describes how to extend the initial SQLite schema to dated geographic extents, competing revisions, and broader government and policy data.
+
+The [Norway batch](norway-history.md) covers Denmark–Norway, the 1814 and 1905 constitutional transitions, concurrent wartime authorities, the national executive and Crown, Svalbard and Sámi institutions, and the official 2025 Storting and Sámi Parliament returns.
