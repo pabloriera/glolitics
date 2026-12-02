@@ -217,6 +217,8 @@ The [Uganda batch](uganda-history.md) covers historic and restored kingdoms and 
 
 The [Ghana batch](ghana-history.md) covers customary authorities, overlapping coastal forts and colonial administrations, Ghanaian independence and republican executives, the British Togoland plebiscite, and verified presidential and parliamentary election returns.
 
+[Romania’s initial review](romania-history.md) covers the overlapping authority of Wallachia, Moldavia and Transylvania, the united principalities and kingdom, regional and wartime jurisdictions, the communist and modern republics, and sourced 2024–2026 election and cabinet records.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

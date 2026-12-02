@@ -2552,3 +2552,22 @@ gh-northern-region,partial,Collect post-independence regional ministers and exec
 gh-ashanti-region,partial,Collect regional ministers and district executives and distinguish state powers from customary authority.
 m49-288,partial,"First in-window review from 1526–2026. Includes Indigenous and customary authorities, overlapping European forts, Gold Coast and Togoland jurisdictions, independence, republican and military executives, selected national and regional offices, and sourced election and policy observations. See docs/ghana-history.md."
 gh-ablekuma-north,partial,Verify the complete December and July legislative collation sheets and the omitted presidential return with the Electoral Commission.
+hist-ro-wallachia,partial,"Late medieval and early modern rulers, Ottoman appointments and occupations, and the personal union. Extend exact accession and competing pretender dates."
+hist-ro-moldavia,partial,"Rulers through the Danubian union, rival accessions and selected occupation periods. Verify regional rule, treaty dates and jurisdiction on both sides of the Prut."
+hist-ro-transylvania,partial,"Selected formal and effective rulers and conflicts through the Habsburg transition. Verify co-rulers, disputed accessions and exact seventeenth-century borders."
+hist-ro-habsburg-transylvania,partial,Selected Habsburg sovereigns and governors and the later union with Hungary. Verify delegated provincial offices and 1848 revolutionary authorities.
+hist-ro-temesvar-ottoman,partial,Selected named pashas and the transition to Habsburg administration. Verify earlier appointments and district reach.
+hist-ro-banat-habsburg,partial,"Selected Habsburg commandants, land administration and later territorial government. Verify appointments, frontier districts and the later political jurisdictions."
+hist-ro-banat-transition,partial,"Competing Banat, Serbian, Allied and successor authority. Verify the territory and status of each administration and its local counterparts."
+hist-ro-dobruja-north,partial,Selected effective administration and territorial accessions. Verify Ottoman local appointees and the distinction from Southern Dobruja.
+hist-ro-danubian-occupations,partial,Selected imperial administrators and military occupations. Verify overlap with appointed domnitori and the territorial extent of each occupation.
+hist-ro-united-principalities,partial,"Joint institutions after the personal union, Cuza’s government and the 1866 lieutenancy. Verify recognition and constitutional dates using primary instruments."
+hist-ro-principality,partial,"Carol I and the principal governments, including independence and transition to kingdom."
+hist-ro-kingdom,partial,"Royal and executive succession, wartime overlaps and territorial changes. Verify detailed provincial administration and all cabinet change instruments."
+hist-ro-central-powers-occupation,partial,Military occupation and concurrent Romanian government based at Iași. Verify command and effective territorial change by district.
+hist-ro-legionary-state,partial,"Antonescu and Legionary authority under the continued Crown, including dates of military suppression and formal abolition."
+hist-ro-northern-transylvania-1940,partial,"Selected Hungarian and returning administrations. Verify the arrival dates, military-to-civil handover and northern boundaries."
+hist-ro-soviet-control-commission,partial,Control Commission and military occupation scope. Verify command appointments and troop withdrawal dates separately.
+hist-ro-peoples-republic,partial,"Selected presidia, council heads and government leaders, and the ruling party’s leadership."
+hist-ro-socialist-republic,partial,"President, council, party and cabinet leadership before the 1989 transition, and selected actions."
+m49-642,partial,"Initial review for 1526–2026. Includes Moldavia, Wallachia, Transylvania, Banat, Northern Dobruja, united principalities, the kingdom, wartime overlaps, communist and modern governments, national 2024–2025 votes and October–December 2026 executive evidence. Verify earlier succession disputes and calendar conversions, local jurisdictions, appointments, party policy and earlier election returns. See docs/romania-history.md."

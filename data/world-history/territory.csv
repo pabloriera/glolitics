@@ -2709,3 +2709,21 @@ hist-gh-western-togo-claim,Western Togoland Restoration Front claim,historical-p
 gh-northern-region,Northern Region of Ghana,subnational-jurisdiction,Africa,,,se-ghana,"Northern Territories, 1953 region and independence"
 gh-ashanti-region,Ashanti Region of Ghana,subnational-jurisdiction,Africa,,,se-ghana,Ashanti Region from 1953 and incorporation into Ghana
 gh-ablekuma-north,Ablekuma North parliamentary constituency,subnational-jurisdiction,Africa,,,gh-july-rerun,"Rerun report, constituency geography and creation"
+hist-ro-wallachia,Principality of Wallachia / Țara Românească,historical-polity,Europe,,,ro-brit-wallachia,"Autonomous principality, Ottoman suzerainty, and union"
+hist-ro-moldavia,Principality of Moldavia / Moldova,historical-polity,Europe,,,ro-brit-moldavia,"Autonomous principality, Ottoman rule and union"
+hist-ro-transylvania,Principality of Transylvania and its eastern Hungarian predecessor,historical-polity,Europe,,,ro-brit-transylvania,"Hungarian succession, autonomy under Ottoman suzerainty and Habsburg transition"
+hist-ro-habsburg-transylvania,Transylvania under Habsburg and Austrian rule,historical-polity,Europe,,,ro-chronology,"Transylvania, Leopoldine period, governors, grand principality and incorporation in Hungary"
+hist-ro-temesvar-ottoman,Ottoman Eyalet of Temeşvar,historical-polity,Europe,,,ro-chronology,"Banat, Ottoman Temeşvar and pashas"
+hist-ro-banat-habsburg,Habsburg Banat of Temesvár and related provincial administrations,historical-polity,Europe,,,ro-brit-banat,"Ottoman and Habsburg rule, territory and division after World War I"
+hist-ro-banat-transition,Banat Republic and concurrent Allied and Serbian administrations,historical-polity,Europe,,,ro-chronology,"Banat, republic, Serbian and Allied occupation and the partition"
+hist-ro-dobruja-north,Northern Dobruja / Dobrogea de Nord,historical-polity,Europe,,,ro-brit-dobruja,"Historic Ottoman region, Romanian administration after 1878, and changing borders"
+hist-ro-danubian-occupations,Russian and Austrian administration in the Danubian principalities,historical-polity,Europe,,,ro-chronology,"Wallachia and Moldavia, occupation periods and Divan presidents"
+hist-ro-united-principalities,United Principalities of Moldavia and Wallachia,historical-polity,Europe,,,ro-chronology,"Romania, union and united ministry, 1861/1862–1866"
+hist-ro-principality,Principality of Romania under Carol I,historical-polity,Europe,,,ro-chronology,"Romania, principality, 1866 constitution and 1877–1878 independence"
+hist-ro-kingdom,"Kingdom of Romania, 1881–1947",historical-polity,Europe,,,ro-chronology,"Romania, monarchs, regencies, cabinet and territorial changes"
+hist-ro-central-powers-occupation,Central Powers occupation administration in southern Romania,historical-polity,Europe,,,ro-chronology,Occupation of Romanian territory during the First World War
+hist-ro-legionary-state,National Legionary State of Romania,historical-polity,Europe,,,ro-chronology,"Romania, Antonescu and the Legionary state"
+hist-ro-northern-transylvania-1940,"Northern Transylvania under Hungarian administration, 1940–1944/1945",historical-polity,Europe,,,ro-brit-transylvania,Second Vienna Award and postwar return
+hist-ro-soviet-control-commission,Soviet-led Allied Control Commission and occupation in Romania,historical-polity,Europe,,,ro-chronology,"Romania, Allied occupation and return of civil government"
+hist-ro-peoples-republic,Romanian People’s Republic,historical-polity,Europe,,,ro-chronology,"Romania, 1947 proclamation and 1965 constitutional change"
+hist-ro-socialist-republic,Socialist Republic of Romania,historical-polity,Europe,,,ro-chronology,"Romania, 1965 constitution, ruling party and 1989 revolution"

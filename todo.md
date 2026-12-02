@@ -812,3 +812,12 @@
 
 - [ ] Verify earlier customary rulers, scope and dates, extend local and district administrations, and corroborate company and colonial authority at each fort.
 - [ ] Retrieve a certified Ablekuma North presidential return, the official July legislative collation, and earlier full nationwide and regional returns. Extend supporting sources for party programmes and policy outcomes.
+
+## Romania authority history
+
+- [x] Review Moldavia, Wallachia, Transylvania and other changing jurisdictions, from 1526 onward.
+- [x] Trace the united principalities, the kingdom, wartime overlaps, republican governments, election returns and selected policies.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Verify earlier disputed successions, precise calendar dates, 1848 local and revolutionary authorities, and wartime boundary implementations.
+- [ ] Retrieve the original 2024 presidential and parliamentary returns and the Constitutional Court annulment text when the official sources are accessible. Extend earlier election returns, cabinet tenures, governing affiliations, party platforms and documented policies.
