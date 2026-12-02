@@ -261,6 +261,8 @@ The [Liberia batch](liberia-history.md) covers Indigenous and settler authoritie
 
 The [Bulgaria batch](bulgaria-history.md) covers Ottoman and regional administrations, the principality, kingdom and changing wartime scopes, socialist and modern governments, and the complete 2026 national and district-level returns and elected Assembly roster.
 
+The [Cuba batch](cuba-history.md) covers Taíno and colonial authorities, Havana’s British occupation, revolutionary and U.S. administrations, national and provincial successions, and the original 2023 Assembly returns and indirect selections.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

@@ -1008,3 +1008,12 @@
 
 - [ ] Verify earlier Ottoman district and municipal tenures, wartime local administrations, and the remaining Eastern Rumelia and Dobruja boundary evidence.
 - [ ] Add further election cycles, precinct and overseas country returns, cabinet appointments, party programmes and confirmation of the 2027 presidential accession.
+
+## Cuba authority history
+
+- [x] Review Indigenous, early colonial, occupation, independent, and competing authorities from 1526 onward.
+- [x] Trace republican and revolutionary transitions, national and provincial offices, and the 2023 election and indirect accessions.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Corroborate local Indigenous and colonial offices, earlier election cycles and further provincial, municipal and Assembly accessions.
+- [ ] Find numerical 2023 candidate returns, any official reconciliation of the ballot total and additional policy evidence.
