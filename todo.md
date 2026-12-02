@@ -1495,3 +1495,11 @@
 
 - [ ] Verify older local and imperial succession, original treaty texts and historical geographic reach, and territorial and maritime implementation.
 - [ ] Obtain original referendum counts and Gazette issue, fuller historical and municipal returns, individual parliamentary and cabinet changes and oaths, and policy implementation.
+
+## Gambia authority history
+
+- [x] Review the Gambia (surface-area rank 158) within the 1526–present window and record documented river kingdoms, settlement and protectorate, national and local authority, and competing claims.
+- [x] Verify and load the original 2021 presidential and 2022 Assembly returns, accession stages, and contemporary political and policy evidence.
+- [x] Build and query SQLite, verify the generated README, and publish the verified data branch.
+- [ ] Verify named precolonial local successions, original boundary and colonial instruments, and the exact administrative reach of competing authorities.
+- [ ] Locate original individual Assembly, council and ministerial accessions and later election returns, and verify the legal stages and outcomes of the cited policies.
