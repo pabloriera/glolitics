@@ -2071,3 +2071,36 @@ hist-pg-bougainville-allied,Allied sectors on Bougainville including Torokina,hi
 hist-pg-tolai-villages,Tolai village authorities of the Gazelle Peninsula,historical-polity,Oceania,,,pg-tolai-community,Political organization and social control
 pg-central-province,Central Province,subnational-jurisdiction,Oceania,,,pg-pm-2022,Central provincial result and authority of the provincial governor
 pg-national-capital-district,National Capital District,subnational-jurisdiction,Oceania,,,pg-ncd-governor,Office of NCD governor and official district reporting
+hist-ma-wattasid-fez,Wattasid Sultanate of Fez,historical-polity,Africa,,,ma-wiki-wattasid,History and list of sultans
+hist-ma-saadian,Saadian Sultanate and successor courts,historical-polity,Africa,,,ma-fr-makhzen,"The Saadian makhzen, succession and breakdown of central authority"
+hist-ma-saadian-fez,Saadian court at Fez,historical-polity,Africa,,,ma-wiki-saadi,Civil war and Saadian rulers in Fez
+hist-ma-alaouite-sultanate,Alaouite Sultanate of Morocco,historical-polity,Africa,,,ma-arch-polity,"Alaouite rule from the 1660s, polity name and royal style"
+hist-ma-tafilalt-alaouite,Early Alaouite authority in Tafilalt,historical-polity,Africa,,,ma-brit-ala,"Origins in Tafilalt, leaders and conquest of Fez in 1666"
+hist-ma-dila,Dila’iya authority in the Middle Atlas and Fez,historical-polity,Africa,,,ma-wiki-dila,"Seventeenth-century expansion, governance at Fez and dissolution"
+hist-ma-bouregreg,Bou Regreg Republic / Republic of Salé,historical-polity,Africa,,,ma-wiki-salee,Establishment of the divan and later incorporation
+hist-ma-tazerwalt,Tazerwalt polity in the Souss,historical-polity,Africa,,,ma-tazer-fr,Sidi Ali Bou Dmia and political control after the Saadian fragmentation
+hist-ma-french-occupation,French occupation of Moroccan districts before the 1912 protectorate,historical-polity,Africa,,,ma-ws-retry,"Overview, French landings and progressive military occupation"
+hist-ma-french-protectorate,French protectorate in Morocco,historical-polity,Africa,,,ma-fez-text-mjp,"Treaty of Fez, articles 1, 4 and 5"
+hist-ma-spanish-protectorate,Spanish protectorate in northern Morocco,historical-polity,Africa,,,ma-ws-retry,"Spanish Morocco, High Commissioners and Caliphs"
+hist-ma-cape-juby,Spanish protectorate southern zone / Cabo Juby,historical-polity,Africa,,,ma-ws-retry,Spanish Morocco chronology and the 1958 return of the southern zone
+hist-ma-rif-republic,Rif Republic / Republic of the Tribes of the Rif,historical-polity,Africa,,,ma-brit-rif,"Abd el-Krim, the Republic of the Rif and its end in 1926"
+hist-ma-tangier-international,Tangier International Zone,historical-polity,Africa,,,ma-tangier-frus,Final Declaration of the International Conference in Tangier
+hist-ma-tangier-spanish,Spanish occupation administration of Tangier,historical-polity,Africa,,,ma-ws-retry,"Tangier chronology, military occupation and administration under Spanish command"
+hist-ma-tangier-portuguese,Iberian-era Tangier / Tânger,historical-polity,Africa,,,ma-ws-retry,"Tangier section, captains, 1471–1662"
+hist-ma-tangier-english,English Tangier,historical-polity,Africa,,,ma-ws-retry,"Tangier chronology, 1662–1684"
+hist-ma-spanish-ifni,Spanish Ifni,historical-polity,Africa,,,ma-ifni-treaty,"Treaty of Fez for the retrocession of Ifni, articles 1 and 2"
+hist-ma-spanish-sahara,Spanish Sahara and predecessor administrations,historical-polity,Africa,,,mr-ws-sahara,"Spanish Sahara, chronology and officeholders"
+hist-ma-moroccan-western-sahara,Moroccan-administered areas of Western Sahara,historical-polity,Africa,,,ma-brit-sahara,"Political status, the berm and effective territorial control"
+hist-ma-sadr,Sahrawi Arab Democratic Republic / Polisario administration,historical-polity,Africa,,,mr-ws-sahara,"SADR proclamation, presidential and government chronology"
+hist-ma-mazagan,Portuguese Mazagão / El Jadida,historical-polity,Africa,,,ma-unesco-eljadida,Portuguese Mazagão / El Jadida historical location and governing chronology
+hist-ma-asilah,Portuguese and Spanish Asilah / Arzila,historical-polity,Africa,,,ma-ws-retry,Portuguese and Spanish Asilah / Arzila historical location and governing chronology
+hist-ma-ksar-es-seghir,Portuguese Alcácer Ceguer / Ksar es-Seghir,historical-polity,Africa,,,ma-ws-retry,Portuguese Alcácer Ceguer / Ksar es-Seghir historical location and governing chronology
+hist-ma-azemmour,Portuguese Azemmour / Azamor,historical-polity,Africa,,,ma-ws-retry,Portuguese Azemmour / Azamor historical location and governing chronology
+hist-ma-safi,Portuguese Safi / Safim,historical-polity,Africa,,,ma-ws-retry,Portuguese Safi / Safim historical location and governing chronology
+hist-ma-agadir,Portuguese Santa Cruz do Cabo de Gué / Agadir,historical-polity,Africa,,,ma-ws-retry,Portuguese Santa Cruz do Cabo de Gué / Agadir historical location and governing chronology
+hist-ma-larache,Spanish Larache / Al-Araich,historical-polity,Africa,,,ma-ws-retry,Spanish Larache / Al-Araich historical location and governing chronology
+hist-ma-mamora,Spanish La Mamora / Mehdia,historical-polity,Africa,,,ma-ws-retry,Spanish La Mamora / Mehdia historical location and governing chronology
+hist-ma-alaouite-fez-rivals,Alaouite rival authorities at Fez,historical-polity,Africa,,,ma-ws-retry,"Sultan roster, specifically localized Fez rule and claims"
+hist-ma-alaouite-marrakesh-rivals,Alaouite rival authorities at Marrakesh,historical-polity,Africa,,,ma-ws-retry,"Sultan roster, Hisham’s authority and competing claims"
+ma-tangier,Tangier under Moroccan administration,subnational-jurisdiction,Africa,,,ma-tangier-frus,Abolition of the Tangier regime and transfer of governing powers
+hist-ma-smara-aynayn,Ma al-Aynayn’s authority in Saguia el-Hamra and at Smara,historical-polity,Africa,,,ma-aynayn-wiki,"Political authority, construction of the ribat in Smara and opposition to colonization"

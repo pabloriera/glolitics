@@ -594,3 +594,12 @@
 
 - [ ] Trace earlier village and clan authorities in Kiriwina, North Mekeo, Tolai communities, the Highlands and Bougainville. Extend district boundaries and officeholders across colonial, wartime and provincial administrations.
 - [ ] Verify the outcome of the scheduled Bougainville ratification vote, recover full earlier regional and Motu Koita results, and extend the pre-1972 national assembly returns and the incomplete 2007 and 2022 constituency counts.
+
+## Morocco authority history
+
+- [x] Review dynastic, local, protectorate and international administrations from 1526 onward.
+- [x] Trace national executives and elections and document concurrent and disputed territorial authorities.
+- [x] Verify and prepare the shared database, source evidence, coverage register, queries and README summary for publication.
+
+- [ ] Corroborate early and disputed reign dates, extend local and tribal authority rosters, and verify district bounds under the protectorates and through independence.
+- [ ] Retrieve earlier full legislative and local election returns and verify remaining Western Sahara locality-level changes and arrangements after the end of MINURSO’s mandate.

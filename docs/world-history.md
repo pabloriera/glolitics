@@ -169,6 +169,8 @@ The [Cameroon batch](cameroon-history.md) covers customary jurisdictions, succes
 
 The [Papua New Guinea batch](papua-new-guinea-history.md) covers customary government, treaty and trusteeship boundaries, wartime civil and military authority, the independent executive, constituency election returns, and Bougainville’s provincial, claimant and autonomous governments.
 
+The [Morocco batch](morocco-history.md) covers overlapping dynastic and regional authorities, coastal enclaves, the protectorates and modern governments, House election returns, and competing claims and administrations in Western Sahara.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
