@@ -848,3 +848,12 @@
 
 - [ ] Verify earlier and disputed local appointees, district boundaries and military or civil authorities where government overlapped, including the 1920 Slutsk uprising.
 - [ ] Retrieve the original 2025 CEC protocol and Turchin appointment instrument, earlier national and district results and more party and governing policy evidence.
+
+## Cambodia authority history
+
+- [x] Review post-Angkor courts, changing borders, and overlapping regional and imperial authorities from 1526 onward.
+- [x] Trace Cambodian and UN transitional authority, independent governments, the Assembly and Senate returns, and selected policy evidence.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Verify early royal successions and province-level mandates, exact regional and wartime jurisdictions, and the 2026 acting head-of-state period.
+- [ ] Transcribe the original 2023 seat-allocation decision and certified 2024 Senate constituency table. Extend cabinet appointment evidence, earlier electoral returns, party programmes and policy outcomes.

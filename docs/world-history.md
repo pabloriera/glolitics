@@ -225,6 +225,8 @@ The [Guyana batch](guyana-history.md) covers Indigenous and Maroon authority, th
 
 [Belarus’s initial review](belarus-history.md) covers the Grand Duchy and Commonwealth, regional voivodes and imperial governors, competing 1918 administrations and exile claims, Soviet and wartime authorities, and sourced modern elections and executive offices.
 
+[Cambodia’s initial review](cambodia-history.md) covers the post-Angkor courts, changing regional authority, French and wartime government, the shared Cambodian and United Nations transition, and modern offices and national election returns.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
