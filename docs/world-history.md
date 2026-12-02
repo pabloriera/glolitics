@@ -389,6 +389,8 @@ The [Cabo Verde batch](cabo-verde-history.md) covers island donatarias and colon
 
 The [Luxembourg batch](luxembourg-history.md) covers the historical duchy and fortress, changing and overlapping jurisdictions, constitutional governments, the signed 2023 constituency counts and the separately verified cabinet and grand-ducal transitions.
 
+The [Comoros batch](comoros-history.md) covers island sultanates, French administration and national and separate island authorities, separately sourced Mayotte authority and claim, and the 2024 and 2025 election and parliamentary stages.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

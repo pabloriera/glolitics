@@ -1582,3 +1582,12 @@
 
 - [x] Assign the 16 Luxembourg scopes to Europe and the 28 Arabian Peninsula and Red Sea scopes in the Saudi Arabia batch to Asia.
 - [x] Verify that the correction changes only the intended region labels, rebuild SQLite, and check the README.
+
+## Comoros authority history
+
+- [x] Review Comoros (surface-area rank 168) from 1526 onward, including island, colonial and national jurisdictions, dissenting administrations and Mayotte’s effective and claimed status.
+- [x] Verify 2024 presidential and island elections, the 2025 legislative stages, national and island accessions, and selected economic and diplomatic policy.
+- [x] Build and query SQLite, verify the generated README, and publish the verified data branch.
+
+- [ ] Corroborate early island and wartime succession, additional local offices and original treaty boundaries.
+- [ ] Obtain original court decisions, confirm any 2025 legislative second round and full 2024 governor returns, and verify later individual legislative and municipal accessions and policy implementation.
