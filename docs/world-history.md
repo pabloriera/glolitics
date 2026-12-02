@@ -183,6 +183,8 @@ The [Zimbabwe batch](zimbabwe-history.md) covers linked Mutapa, Manyika, Butua a
 
 The [Japan batch](japan-history.md) covers the imperial court, shogunates and daimyo domains, Ryukyu and selected Ainu authority, imperial and postwar executives, occupation administrations, and definitive 2026 election returns.
 
+The [Republic of the Congo batch](republic-of-the-congo-history.md) links Kongo and records Loango and Tio, French colonial and federal offices, independent and wartime executives, and the 2026 presidential vote, oath and cabinet appointments.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

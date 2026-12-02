@@ -659,3 +659,12 @@
 
 - [ ] Verify court and cabinet calendars, expand domain and local offices and boundaries, and source additional Ryukyu and Indigenous governance records.
 - [ ] Add named proportional representatives, losing district candidates, historical elections, full cabinet appointments, and dated party and policy evidence.
+
+## Republic of the Congo authority history
+
+- [x] Review Kongo, Loango, Tio, local authorities and the colonial sequence from 1526 onward.
+- [x] Trace independent and competing governments and verify the 2026 presidential election and accession.
+- [x] Verify and prepare the shared database, source evidence, coverage register, queries and README summary for publication.
+
+- [ ] Verify early Loango and Tio successions, local and wartime territorial authority, and exact AEF acting dates.
+- [ ] Retrieve earlier full national and constituency returns, the September 2022 prime minister appointment document, later cabinet changes and fuller party-policy evidence.
