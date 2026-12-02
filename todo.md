@@ -1609,3 +1609,12 @@
 - [x] Correct and verify the Africa region label for the 22 added territory scopes.
 - [ ] Verify earlier island and inland authority, original appointments and wartime practical boundaries.
 - [ ] Obtain earlier election series, signed district and regional returns, a named Assembly roster, individual replacements and oaths, judicial disposition, and policy implementation.
+
+## Kiribati authority history
+
+- [x] Review customary and island authority across the Gilbert, Phoenix and Line Islands and Banaba, protectorate, occupation, colony and national government.
+- [x] Verify original 2024 election returns and appointments, dated accessions, and contemporary policy evidence.
+- [x] Verify the shared database, coverage register, country documentation and README, then push the batch.
+
+- [ ] Extend original chiefly, clan and village records, island council offices, original colonial commissions and local occupation and treaty histories.
+- [ ] Retrieve original 2024 runoff and legal mandates, signed presidential and ministerial accession instruments, named individual Assembly oaths and later policy implementation.

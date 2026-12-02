@@ -395,6 +395,8 @@ The [Mauritius batch](mauritius-history.md) traces earlier company and colonial 
 
 The [São Tomé and Príncipe batch](sao-tome-and-principe-history.md) covers separate island captaincies, rival and colonial authorities, independence, and signed 2026 national returns alongside separately documented ministerial, regional and municipal accessions.
 
+The [Kiribati batch](kiribati-history.md) covers customary and island authority, protectorate and wartime government, Banaban representation, and separately recorded national elections and accessions.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
