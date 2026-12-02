@@ -357,6 +357,8 @@ The [Slovenia batch](slovenia-history.md) covers Carniolan and Adriatic authorit
 
 The [Fiji batch](fiji-history.md) covers chiefly and confederal authorities, separate Rotuma and colonial jurisdiction, independence and concurrent military and constitutional stages, and the original 2022 returns, named mandates and modern accessions.
 
+The [Kuwait batch](kuwait-history.md) covers early Gulf authority and the Al Sabah sheikhdom, Ottoman and British relationships, independence and parallel occupation-era authorities, the 2024 election, and national and local offices.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
