@@ -11,7 +11,7 @@ m49-466,partial,"Initial 1526–November 2026 review. Reuses the Mali and Songha
 m49-818,partial,"Initial review of the 1526–2026 window. Ottoman, dynastic, British and Egyptian national offices and selected local, concurrent and disputed jurisdictions are recorded through November 2026. Check gaps in early Ottoman officeholding, local authority outside the capital, the scope of military occupation and regional offices, and complete electoral returns and affiliations. See docs/egypt-history.md."
 m49-826,partial,"Initial review for 1526–2026. Separate Crowns, civil wars and Protectorate, Welsh and Irish local authority, the 1707 and 1801 unions, the 1922 territorial transition, the Crown and Cabinet, and devolved executives. Includes the 2024 Commons and 2026 Scottish Parliament and Senedd returns. Verify additional local, historic and devolved offices, dependencies and overseas records, earlier elections, and comparable party and policy data. See docs/united-kingdom-history.md."
 m49-840,partial,"U.S. federal presidencies and election history are loaded. State, territorial, Indigenous and earlier institutions require separate coverage."
-m49-372,research-started,"Linked historical Crown, local authorities, Confederate and Parliamentary administrations, the 1801 union and revolutionary Dáil records through 1922. Independent Ireland awaits its own initial review."
+m49-372,partial,"Initial review from 1526 includes Gaelic jurisdictions, former kingdom, union and revolutionary scopes, Free State and republican offices, selected local authority, and recent elections and appointments. Extend local and historical records and later political succession and policy outcomes."
 m49-776,research-started,Linked the nineteenth-century reign of George Tupou I. Earlier Tongan polities and later authority need review.
 hist-tonga-kingdom,partial,George Tupou I is recorded. Extend the chronology and record the changing geographic scope before and after unification.
 m49-276,partial,"Federal chancellors from 1990 onward. The register links separate pre-1990 West and East German scopes and German Empire examples. Earlier polities, acting mandates, and territorial and subnational offices still need review."
@@ -3571,3 +3571,21 @@ ae-fujairah,partial,"Named ruler succession and federation date within the count
 hist-ae-hamriyah,partial,The chronology describes local authority before reincorporation in Sharjah. Contemporary folios and boundaries remain under review.
 hist-ae-heera,partial,"Local rule, interruptions and exile are dated only to the precision the available chronology supports."
 hist-ae-buraimi-al-ain,partial,"The oasis crossed local boundaries. A British diplomatic statement, British arbitration file and U.S. report document competing powers. A full village-level chronology and the Saudi diplomatic file remain to review."
+hist-ie-thomond,partial,"Check reported chiefs and territory in individual Gaelic sources, and the practical relationship between the kingdom, earldom and regional lordships."
+hist-ie-desmond,partial,"Verify dates of accession and regional reach, including junior Mac Cárthaigh territories, English grants and rival power."
+hist-ie-west-breifne,partial,Check competing branches and align source titles with individual jurisdictions.
+hist-ie-east-breifne,partial,"Verify individual accessions and eastern regional authority, including royal appointment or rival status."
+hist-ie-umhaill,partial,Confirm the differing roles of heads of Ó Máille branches and geographic reach on the coast and islands.
+hist-ie-beara,partial,"Verify kinship, disputed inheritance by Gaelic and English standards and military and civil scope."
+hist-ie-mac-murchadha,partial,"Verify changing titles, territorial reach in the Barrow and Wicklow region, and succession in sixteenth-century annals."
+hist-ie-clanricarde,partial,"Check local customary offices, claims of rival branches and actual authority, including under the earldom."
+hist-ie-mac-william-iochtar,partial,"Verify appointments and competing lordship, including the 1580s treaty and the Nine Years’ War."
+hist-ie-fear-manach,partial,"Verify geographic scope and holding of the chiefship, and connection to adjacent Gaelic jurisdictions."
+hist-ie-royalist-ireland,partial,Verify effectiveness by place and the terms of the agreements with Confederates and Parliament.
+hist-ie-irish-parliament-kingdom,partial,"Source Speakers of the House of Commons, Lord Chancellors and borough representation by dated parliamentary archive."
+hist-ie-mayo-1798,partial,"Verify the contemporary proclamation, authority in affected towns and the definition of its endpoint."
+hist-ie-treaty-provisional-government,partial,Preserve organization and geographic limits under the treaty and verify government departments and local control.
+hist-ie-irish-free-state,partial,"Extend cabinet, parliamentary and local authority. Keep internal constitutional offices distinct from the remaining external statutory functions of the Crown."
+hist-ie-external-crown-ireland,partial,Verify diplomatic instruments executed under this authority and the effect of the 1949 commencement and repeal on titles and practice.
+hist-ie-limerick-city-county,partial,"Add elected mayoral and council successions, acting officials and directly elected 2024 STV rounds."
+hist-ie-dublin-city-council,partial,"Extend council leaders, mayoral succession and historic municipal jurisdiction as appointments and archival records are checked."

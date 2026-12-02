@@ -1134,3 +1134,12 @@
 
 - [ ] Extend early coastal and inland authority, British archival offices and treaty participation, federal and municipal appointments, and the Buraimi and Gulf islands evidence.
 - [ ] Collect candidate vote totals, earlier certified results, the individual oath and replacement roster, and verified policy implementation and outcomes.
+
+## Ireland authority history
+
+- [x] Review Irish regional lordships, the kingdom and union, and concurrent and revolutionary governing jurisdictions from 1526 onward.
+- [x] Trace Free State and republican offices, current institutions and local government. Verify the 2024 Dáil and 2025 presidential elections and appointment dates.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Verify settlement-level and competing Gaelic and Crown officeholders, parliamentary and wartime jurisdictions, and later municipal tenures.
+- [ ] Extend historical legislative results, full STV transfer sequences, Seanad and local returns, and independently measured implementation of governments’ programmes.
