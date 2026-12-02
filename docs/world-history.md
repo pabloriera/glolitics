@@ -301,6 +301,8 @@ The [Latvia batch](latvia-history.md) covers Livonian, Courland, Commonwealth an
 
 The [Togo batch](togo-history.md) covers customary and coastal authorities, German and French Togoland, independence, military and republican offices, and the Assembly, Senate and executive accessions under the Fifth Republic.
 
+The [Croatia batch](croatia-history.md) covers Croatian and Slavonian crowns, the Military Frontier, Adriatic jurisdictions, Yugoslav and concurrent authorities, and certified 2024 parliamentary and 2024–25 presidential returns.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

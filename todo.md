@@ -1188,3 +1188,11 @@
 
 - [ ] Recover the original 2024 National Assembly and 2025 Senate Gazettes, district results, and remaining elected member names and accessions.
 - [ ] Verify early customary successions and territorial powers, regional and municipal elections, and later cabinet and governor changes and policy implementation.
+
+## Croatia authority history
+
+- [x] Review Croatian, Slavonian, Venetian, Ottoman and Adriatic authorities and the changes in regional and national jurisdictions from 1526.
+- [x] Track national and selected local institutions, disputed authority, elections, accessions and selected policy using sourced dates.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+- [ ] Check Ottoman districts, frontier regiments, Adriatic town and island offices, Ragusan monthly terms, and wartime control at finer geographic resolution.
+- [ ] Recover signed minority certifications and named replacements, earlier and local returns, municipal accession records and independent policy outcome evidence.
