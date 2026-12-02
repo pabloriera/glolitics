@@ -377,6 +377,8 @@ The [Jamaica batch](jamaica-history.md) covers Taíno and colonial authority, se
 
 The [Lebanon batch](lebanon-history.md) covers Ottoman and Mount Lebanon authority, the French Mandate and wartime overlaps, original 2022 mandates and 2025 Beirut results, and separately dated executive and parliamentary extension stages.
 
+The [Cabo Verde batch](cabo-verde-history.md) covers island donatarias and colonial authority, shared Guinea jurisdictions, independence, and separately sourced 2026 mandates, accessions and policy.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

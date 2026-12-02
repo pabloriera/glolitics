@@ -1521,3 +1521,12 @@
 
 - [ ] Verify earlier district, mountain and communal succession, territory in wartime and older municipal authorities.
 - [ ] Obtain complete parliamentary list and preference returns, individual accessions and replacements, wider municipal results and policy implementation.
+
+## Cabo Verde authority history
+
+- [x] Review island captaincies and municipal jurisdictions, Portuguese colonial administration and Guinea links, independence and subsequent national and local authorities.
+- [x] Verify the official 2026 returns, electoral stages, named mandates and accession evidence, and source contemporary policy.
+- [x] Verify and push the shared data, coverage notes, country documentation and generated README summary.
+
+- [ ] Extend original Portuguese and local office sources, historic and municipal returns, actual accessions and institutional succession.
+- [ ] Verify individual Assembly oaths and changes, signed Acórdão 117/2026, the December presidential oath after accession, and the budget’s statutory and implementation stages.
