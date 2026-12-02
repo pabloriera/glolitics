@@ -972,3 +972,12 @@
 
 - [ ] Corroborate early and disputed customary successions, local and district officeholders, and territorial limits against appointment, court and archival records.
 - [ ] Complete earlier and 2025 constituency and ward returns, reconcile the official party-seat stages and later substitutions, and collect independent policy outcome evidence.
+
+## Bulgaria authority history
+
+- [x] Review Ottoman, regional, revolutionary, royal, wartime and socialist authorities from 1526 onward.
+- [x] Verify republican, caretaker and current offices, the 2026 electoral stages and source-supported policies.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Verify earlier Ottoman district and municipal tenures, wartime local administrations, and the remaining Eastern Rumelia and Dobruja boundary evidence.
+- [ ] Add further election cycles, precinct and overseas country returns, cabinet appointments, party programmes and confirmation of the 2027 presidential accession.

@@ -253,6 +253,8 @@ The [Democratic People’s Republic of Korea batch](north-korea-history.md) cove
 
 The [Malawi batch](malawi-history.md) covers regional and customary authority, Nyasaland and the federation, independence and republican government, the Lake Nyasa dispute, and 2025 and 2026 election returns.
 
+The [Bulgaria batch](bulgaria-history.md) covers Ottoman and regional administrations, the principality, kingdom and changing wartime scopes, socialist and modern governments, and the complete 2026 national and district-level returns and elected Assembly roster.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
