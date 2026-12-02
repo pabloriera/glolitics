@@ -1134,3 +1134,12 @@
 
 - [ ] Extend early coastal and inland authority, British archival offices and treaty participation, federal and municipal appointments, and the Buraimi and Gulf islands evidence.
 - [ ] Collect candidate vote totals, earlier certified results, the individual oath and replacement roster, and verified policy implementation and outcomes.
+
+## Lithuania authority history
+
+- [x] Review the Grand Duchy and Commonwealth, partition administrations and contested jurisdictions past and present.
+- [x] Trace republican and current authorities, 2024 election returns and accession stages, and selected policy.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Extend early duchy, district, municipal and local wartime authority, and continuity and occupation documentation.
+- [ ] Retrieve original commission returns, later membership replacements, individual appointment decrees and policy outcome sources.

@@ -289,6 +289,8 @@ The [Sierra Leone batch](sierra-leone-history.md) covers customary, colonial and
 
 The [United Arab Emirates batch](uae-history.md) covers documented coastal authorities, Trucial treaties, seven emirates and the federation, and the certified 2023 election, forty-member formation decree and subsequent chamber opening.
 
+The [Lithuania batch](lithuania-history.md) covers the Grand Duchy, Commonwealth and partition administrations, Vilnius and Klaipėda, occupations and state continuity, and the 2024 election, named oath and subsequent government stages.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
