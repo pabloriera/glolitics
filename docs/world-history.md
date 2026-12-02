@@ -239,6 +239,8 @@ The [Tunisia batch](tunisia-history.md) covers late Hafsid and competing Mediter
 
 [Bangladesh’s initial review](bangladesh-history.md) covers the Bengal sultans, Mughal and nawab rule, customary hill authority, colonial and provincial offices, competing 1971 administrations, the independent republic and the verified 2026 election and referendum stages.
 
+The [Nepal batch](nepal-history.md) covers the Malla and Gorkha courts, regional authority, Shah monarchy and Rana government, provincial and national successions, and the 2026 direct and proportional election returns.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

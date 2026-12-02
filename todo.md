@@ -909,3 +909,11 @@
 
 - [ ] Verify earlier customary and local tenures, frontier boundaries, remaining Mughal and colonial officeholders, and wartime district authority.
 - [ ] Import historical district election results and official polling-centre counts, verify the Chattogram court and certification records and individual assumption dates, and extend party programmes and policy outcomes.
+
+## Nepal authority history
+
+- [x] Review Malla and regional jurisdictions, Gorkha consolidation, the monarchy and Rana authority, and overlapping regional and national offices from 1526.
+- [x] Verify constitutional, federal and provincial authority and the 2026 direct and proportional election returns, accessions and policy evidence.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+- [ ] Corroborate early and regional dates and boundaries, local titles and capital jurisdictions, and the legal interruptions and cabinet records of each province.
+- [ ] Retrieve and transcribe the signed 110-member proportional roster, extend historic and provincial elections and investigate the final disposition of Dhanusha-1 litigation. Add independent evidence on policy implementation and outcomes.
