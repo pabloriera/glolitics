@@ -307,6 +307,8 @@ The [Bosnia and Herzegovina batch](bosnia-and-herzegovina-history.md) covers Ott
 
 The [Costa Rica batch](costa-rica-history.md) covers Indigenous and colonial jurisdictions, Nicoya and federal accession, countervailing civil and military authority, the 1948–49 transition, the certified 2026 elections, separate oaths and selected municipal offices and policy.
 
+The [Slovakia batch](slovakia-history.md) links Hungarian and Czechoslovak authority to regional and rival governments, and documents the 2023 parliamentary results, both 2024 presidential rounds and the 2026 Bratislava mayoral accession.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

@@ -1214,3 +1214,11 @@
 
 - [ ] Extend the named Indigenous, colonial and municipal offices, nineteenth-century provincial institutions and local boundary and land-use evidence.
 - [ ] Verify historical election results including the disputed 1948 returns, earlier and local polls, public chamber replacement and cabinet appointment instruments, and policy effects.
+
+## Slovakia authority history
+
+- [x] Review historical Slovak jurisdictions, linked Hungarian and Czechoslovak authorities, competing wartime government, restoration and federal transition.
+- [x] Verify contemporary authorities, original parliamentary and presidential results, accessions and selected policy.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+- [ ] Extend Ottoman, Hungarian and cross-border district and town histories, wartime local authority, and historical and regional electoral records.
+- [ ] Verify named parliamentary oaths and substitutions, later cabinet decree dates, additional local accessions, and independently documented policy results.
