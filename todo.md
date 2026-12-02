@@ -830,3 +830,11 @@
 
 - [ ] Corroborate early Lao regnal dates and frontier scope, local offices across periods, and wartime commands and civilian authority outside the main cities.
 - [ ] Add historic elections, complete 2026 candidate-name transcription and individual vote totals, the replacement resolution and a consolidated post-October cabinet roster. Extend independent policy outcome evidence.
+
+## Senegal authority history
+
+- [x] Review regional kingdoms and political authorities from 1526, changing borders, and distinct colonial and federal jurisdictions.
+- [x] Trace independent and regional authorities and verify the 2024 elections, 2026 office changes and sourced policies.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+- [ ] Corroborate early and alternative royal dates and territorial limits, and extend local, customary, colonial municipal and regional officeholder histories.
+- [ ] Add historical elections and official 2024 polling-station or constituency returns, reconcile repeated deputy names and district assignments, track subsequent cabinet and Assembly changes, and add independent policy outcome evidence.

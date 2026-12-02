@@ -221,6 +221,8 @@ The [Ghana batch](ghana-history.md) covers customary authorities, overlapping co
 
 The [Laos batch](laos-history.md) covers Lan Xang and its successor kingdoms, overlapping tributary, colonial and wartime authority, rival national governments, and the 175 deputies elected to the National Assembly in 2026.
 
+The [Senegal batch](senegal-history.md) covers the Djolof Empire and local kingdoms, overlapping colonial and regional offices, republican and confederal authorities, the 2024 presidential and legislative declarations, and the 2026 cabinet succession.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
