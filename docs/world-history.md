@@ -283,6 +283,8 @@ The [Austria batch](austria-history.md) covers Holy Roman, Habsburg and regional
 
 The [Czechia batch](czechia-history.md) covers the Bohemian Crown, Moravia and Silesia, Czechoslovak and wartime authorities, the 2025 Chamber election and recent national and regional accessions.
 
+The [Panama batch](panama-history.md) covers customary, Spanish colonial, Colombian, republican and concurrent Canal Zone authority, and documents the signed 2024 presidential canvass alongside the Assembly and Parlacen results.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

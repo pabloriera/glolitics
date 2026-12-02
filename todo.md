@@ -1107,3 +1107,12 @@
 
 - [ ] Extend legal, local, regional, wartime and Czechoslovak administrative successions and sources.
 - [ ] Collect earlier election cycles, regional election results and subsequent Chamber memberships, and evaluate policy outcomes.
+
+## Panama authority history
+
+- [x] Review Indigenous authorities, Spanish Panama and New Granada, and the isthmus under Colombian rule and separation.
+- [x] Trace the Panamanian republic, military authorities, concurrent Canal Zone and transfers, Indigenous comarcas, current government, and the 2024 elections.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Verify settlement-level Indigenous and early colonial authority, regional office dates, and later provincial, comarca and municipal accessions.
+- [ ] Retrieve primary Assembly, district and municipal election returns and final appeals, and extend cabinet and party history and policy implementation.
