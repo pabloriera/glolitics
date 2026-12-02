@@ -945,3 +945,12 @@
 - [ ] Corroborate Indigenous community tenures, coastal and colonial administrative boundaries, local U.S. authority and historical regional and municipal officeholders.
 - [ ] Add further election cycles, the 2024 regional vote tables, cabinet and party history, and sourced policy outcomes.
 - [ ] Verify later stages of the 2026 constitutional proposals and the official CSE national election calendar.
+
+## Benin authority history
+
+- [x] Review highland and coastal polities, changing local authority and colonial officeholders from 1526 onward.
+- [x] Trace republican and current government, verify 2026 presidential and legislative stages, and add sourced policies.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Corroborate early and customary court successions, the scope of competing coastal offices, and historical departmental and municipal tenures.
+- [ ] Add further election cycles and party histories, 2026 communal results, Senate appointments, and primary records of vice-presidential and cabinet accession.

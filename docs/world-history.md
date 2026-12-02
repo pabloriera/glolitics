@@ -247,6 +247,8 @@ The [Greece batch](greece-history.md) covers mainland and island authorities, in
 
 The [Nicaragua batch](nicaragua-history.md) covers Pacific and Miskitu authorities, colonial and competing republican governments, national succession, the 2021 and 2024 electoral proclamations, and the transition to a co-presidency.
 
+The [Benin batch](benin-history.md) covers regional courts and competing coastal forts, French and independent governments, the new Senate, and the 2026 presidential and legislative judgments and district returns.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
