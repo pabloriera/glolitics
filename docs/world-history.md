@@ -345,6 +345,8 @@ The [Rwanda batch](rwanda-history.md) covers regional and royal authority, local
 
 The [North Macedonia batch](north-macedonia-history.md) covers Ottoman and changing Vardar authorities, wartime overlaps, Yugoslav and independent institutions, the 2024 national returns and accessions, and 2025 municipal returns and subsequent repeat voting.
 
+The [Djibouti batch](djibouti-history.md) covers Afar and Issa customary authority, French and wartime jurisdictions, independence, republican and local offices, and the original 2023 and 2026 election stages.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
