@@ -650,3 +650,12 @@
 - [ ] Reconcile early Mutapa and Rozvi reigns, extend traditional jurisdictions and verify the Manyika succession.
 - [ ] Add dated constituency legislative results, reconcile the 2023 National Assembly seat totals, and extend cabinet, vice-presidential and economic and social policy records.
 - [ ] Verify the final Constitutional Court dispositions and track the scope and operation of Act No. 6 of 2026.
+
+## Finland authority history
+
+- [x] Review Swedish-era scope, the Grand Duchy, civil-war authorities and related jurisdictions.
+- [x] Trace independent executive offices and official recent electoral returns.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Verify more early regional, municipal and customary jurisdictions, including Karelia, Petsamo, Åland and pre-statutory Sámi authority.
+- [ ] Expand historical elections, parliamentary and cabinet officeholders, and sourced economic and social policy by government and party.

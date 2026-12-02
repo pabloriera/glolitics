@@ -195,3 +195,5 @@ This is an inclusive year search for candidate records. A boundary year can incl
 The [worldwide data model](data-model.md) describes how to extend the initial SQLite schema to dated geographic extents, competing revisions, and broader government and policy data.
 
 The [Zimbabwe batch](zimbabwe-history.md) covers linked Mutapa, Manyika, Butua and federal scopes, Shona and Ndebele governments, company and colonial authority, concurrent UDI and British legal authority, independent executives, the 2023 election and the disputed 2026 constitutional amendment.
+
+The [Finland batch](finland-history.md) extends the Swedish-era records with local and wartime authority, covers the Grand Duchy, civil war and republic, and adds Åland and Sámi institutions, cross-border jurisdictions, and certified 2023 parliamentary and 2024 presidential results.
