@@ -337,6 +337,8 @@ The [Albania batch](albania-history.md) covers Ottoman and regional administrati
 
 The [Equatorial Guinea batch](equatorial-guinea-history.md) covers Bubi, Fang and Benga political authority, island and mainland colonial jurisdictions, autonomy, independence and republican government, and the 2022 electoral stages, original credential lists and 2026 cabinet.
 
+The [North Macedonia batch](north-macedonia-history.md) covers Ottoman and changing Vardar authorities, wartime overlaps, Yugoslav and independent institutions, the 2024 national returns and accessions, and 2025 municipal returns and subsequent repeat voting.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

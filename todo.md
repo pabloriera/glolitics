@@ -1343,3 +1343,12 @@
 
 - [ ] Extend early island, village and mainland offices and resolve conflicting named successions and local boundaries.
 - [ ] Trace original 1968 election papers, reconcile final 2022 vote and ballot denominators and verify constituent and later local accessions, recent replacements, and dated policy implementation.
+
+## North Macedonia authority history
+
+- [x] Review Ottoman, transitional and wartime jurisdictions, the Yugoslav period and independent governing institutions.
+- [x] Verify and import the 2024 national returns and accessions, 2025 municipal reports, recent authorities and dated policy evidence.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Extend Ottoman district and municipal authority, wartime practical boundaries and earlier election cycles.
+- [ ] Retrieve early and 2024–2026 SEC certified constituency returns and Assembly member credentials, track municipal handovers and verify policy implementation.
