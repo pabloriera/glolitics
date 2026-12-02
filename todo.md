@@ -1370,3 +1370,12 @@
 
 - [ ] Verify earlier customary and royal chronology, internal territorial bounds, and local authority during the 1994 civil war.
 - [ ] Obtain original 2024 constituency and fixed-list mandate detail, named oath and Senate selection records, subsequent accessions and dated policy implementation.
+
+## North Macedonia authority history
+
+- [x] Review Ottoman, transitional and wartime jurisdictions, the Yugoslav period and independent governing institutions.
+- [x] Verify and import the 2024 national returns and accessions, 2025 municipal reports, recent authorities and dated policy evidence.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Extend Ottoman district and municipal authority, wartime practical boundaries and earlier election cycles.
+- [ ] Retrieve early and 2024–2026 SEC certified constituency returns and Assembly member credentials, track municipal handovers and verify policy implementation.

@@ -343,6 +343,8 @@ The [Haiti batch](haiti-history.md) covers early Hispaniola, competing colonial 
 
 The [Rwanda batch](rwanda-history.md) covers regional and royal authority, local colonial administration, wartime overlaps and national governments, published 2024 presidential and legislative stages, and contemporary offices and policy.
 
+The [North Macedonia batch](north-macedonia-history.md) covers Ottoman and changing Vardar authorities, wartime overlaps, Yugoslav and independent institutions, the 2024 national returns and accessions, and 2025 municipal returns and subsequent repeat voting.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
