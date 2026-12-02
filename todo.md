@@ -1161,3 +1161,12 @@
 
 - [ ] Recover original parliamentary membership Gazettes, transcribe district list and preference votes, and extend earlier election cycles and contemporary office successions.
 - [ ] Verify early royal successions and local authority in Sinhala, Tamil and colonial records and extend civil-war, provincial, municipal and policy implementation coverage.
+
+## Lithuania authority history
+
+- [x] Review the Grand Duchy and Commonwealth, partition administrations and contested jurisdictions past and present.
+- [x] Trace republican and current authorities, 2024 election returns and accession stages, and selected policy.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Extend early duchy, district, municipal and local wartime authority, and continuity and occupation documentation.
+- [ ] Retrieve original commission returns, later membership replacements, individual appointment decrees and policy outcome sources.
