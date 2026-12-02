@@ -999,3 +999,12 @@
 
 - [ ] Extend the early Indigenous and cross-border chronology, local offices, wartime territorial detail, transitional roster and party policy evidence.
 - [ ] Obtain original election returns, full House district and presidential county candidates and tallies, and the remaining historical and by-election records.
+
+## Iceland authority history
+
+- [x] Review governing authorities from 1526 onward, including royal, local, Reformation-era, kingdom and wartime jurisdictions.
+- [x] Trace republican and municipal authority, recent cabinet and parliamentary terms, and the 2024 election returns.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Verify primary regional, ecclesiastical and merchant-administration records, the original 1944 referendum instruments and earlier municipal officials.
+- [ ] Collect original electoral commission reports, earlier elections, the full municipal returns and subsequent parliamentary and portfolio changes.

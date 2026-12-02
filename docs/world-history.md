@@ -259,6 +259,8 @@ The [Honduras batch](honduras-history.md) covers Lenca and Miskitu authorities, 
 
 The [Liberia batch](liberia-history.md) covers Indigenous and settler authorities, the republic and counties, wartime and transitional jurisdictions, presidential and legislative results in 2023, and later accessions, by-elections and policy.
 
+The [Iceland batch](iceland-history.md) covers royal and local authority, Denmark–Norway, Home Rule, wartime institutions, republican and municipal government, both 2024 elections, and the 2026 referendum.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
