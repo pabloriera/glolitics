@@ -3151,3 +3151,36 @@ hist-mw-lilongwe-city,Lilongwe City Council,subnational-jurisdiction,Africa,,,mw
 hist-mw-blantyre-city,Blantyre City Council,subnational-jurisdiction,Africa,,,mw-all-city-mayors,"Report dated 15 November, 15 out of 30 council votes on Friday"
 hist-mw-mzuzu-city,Mzuzu City Council,subnational-jurisdiction,Africa,,,mw-all-city-mayors,Report dated 15 November on Thursday's Mzuzu council election
 hist-mw-zomba-city,Zomba City Council,subnational-jurisdiction,Africa,,,mw-all-city-mayors,Report dated 15 November on Friday's Zomba council re-election
+hist-bj-allada,Allada / Alada royal authority,historical-polity,Africa,,,bj-governors-native,"Alada chronology, rulers and protectorate"
+hist-bj-porto-novo,Ajache Ipo / Porto-Novo kingdom and royal authorities,historical-polity,Africa,,,bj-governors-native,"Ajache Ipo, rulers and protectorate"
+hist-bj-dahomey,Danhome / Dahomey kingdom at Abomey,historical-polity,Africa,,,bj-abomey-britannica,"Danhome founding, rule, expansion and defeat"
+hist-bj-abomey-colonial-royal,Abomey royal authority under French protection and afterwards,historical-polity,Africa,,,bj-governors-native,"Danhome chronology, French protectorate and continued royalty"
+hist-bj-savi-hweda,Savi Hweda kingdom and later Ouidah authority,historical-polity,Africa,,,bj-governors-native,"Savi Hweda, early rulers and conquest by Danhome"
+hist-bj-ketu,Kétou Yoruba royal jurisdiction,historical-polity,Africa,,,bj-governors-native,"Ketu, court succession and intervening conquest"
+hist-bj-nikki,Nikki kingdom and later Borgu customary authority,historical-polity,Africa,,,bj-governors-native,"Nikki, regional court and Sarkin Nikki roster"
+hist-bj-dassa,Dassa / Dassa-Zoumé local royal authority,historical-polity,Africa,,,bj-governors-native,"Dassa, Oba roster and subordination to Danhome"
+hist-bj-djougou,Jugu / Djougou local rulers,historical-polity,Africa,,,bj-governors-native,"Jugu, also Sugu, ruler list"
+hist-bj-kandi,Kandi regional authority in Borgu,historical-polity,Africa,,,bj-governors-native,"Kandi, Bariba state and rulers titled Saka"
+hist-bj-savalou,Savalou / Savalu Mahi royal authority,historical-polity,Africa,,,bj-governors-native,"Savalu, regencies and rulers"
+hist-bj-agoue,Agoué / Agwe Ewe coastal authority,historical-polity,Africa,,,bj-governors-native,"Agwe, adjoining territory and later reconstitution under colonization"
+hist-bj-portuguese-fort-ouidah,Portuguese Fort São João Baptista de Ajudá,historical-polity,Africa,,,bj-chronology,"Portuguese fort, directors and final incorporation"
+hist-bj-english-fort-ouidah,English Fort William at Ouidah,historical-polity,Africa,,,bj-chronology,"Fort William, agents and governors"
+hist-bj-french-fort-ouidah,French Fort Saint-Louis at Ouidah,historical-polity,Africa,,,bj-chronology,"French Ouidah, Fort Saint-Louis and its governors"
+hist-bj-french-protectorates,French protectorates and establishments at Porto-Novo and Cotonou,historical-polity,Africa,,,bj-chronology,"French representatives, protectorates and Gulf of Benin establishments"
+hist-bj-french-dahomey,Colony and Overseas Territory of Dahomey,historical-polity,Africa,,,bj-chronology,Dahomey governors and lieutenant-governors
+hist-bj-republic-of-dahomey-autonomy,Autonomous Republic of Dahomey within the French Community,historical-polity,Africa,,,bj-arch-polity,Polity style and autonomous republic from 1958
+hist-bj-presidential-council,Rotating Presidential Council of Dahomey,historical-polity,Africa,,,bj-chronology,Presidents of the Presidential Council and 1970–72 succession
+hist-bj-peoples-republic,People’s Republic of Benin and revolutionary authority,historical-polity,Africa,,,bj-arch-polity,Revolutionary name and constitutional dates
+hist-bj-portuguese-protectorate-claim,Portuguese protectorate claim over Dahomey,historical-polity,Africa,,,bj-chronology,1885–1887 wider protectorate claim
+bj-department-alibori,Alibori department,subnational-jurisdiction,Africa,,,bj-cm-june,"Section IV, named prefects of departments"
+bj-department-atacora,Atacora department,subnational-jurisdiction,Africa,,,bj-cm-june,"Section IV, named prefects of departments"
+bj-department-atlantique,Atlantique department,subnational-jurisdiction,Africa,,,bj-cm-june,"Section IV, named prefects of departments"
+bj-department-borgou,Borgou department,subnational-jurisdiction,Africa,,,bj-cm-june,"Section IV, named prefects of departments"
+bj-department-collines,Collines department,subnational-jurisdiction,Africa,,,bj-cm-june,"Section IV, named prefects of departments"
+bj-department-couffo,Couffo department,subnational-jurisdiction,Africa,,,bj-cm-june,"Section IV, named prefects of departments"
+bj-department-donga,Donga department,subnational-jurisdiction,Africa,,,bj-cm-june,"Section IV, named prefects of departments"
+bj-department-littoral,Littoral department,subnational-jurisdiction,Africa,,,bj-cm-june,"Section IV, named prefects of departments"
+bj-department-mono,Mono department,subnational-jurisdiction,Africa,,,bj-cm-june,"Section IV, named prefects of departments"
+bj-department-oueme,Ouémé department,subnational-jurisdiction,Africa,,,bj-cm-june,"Section IV, named prefects of departments"
+bj-department-plateau,Plateau department,subnational-jurisdiction,Africa,,,bj-cm-june,"Section IV, named prefects of departments"
+bj-department-zou,Zou department,subnational-jurisdiction,Africa,,,bj-cm-june,"Section IV, named prefects of departments"

@@ -972,3 +972,12 @@
 
 - [ ] Corroborate early and disputed customary successions, local and district officeholders, and territorial limits against appointment, court and archival records.
 - [ ] Complete earlier and 2025 constituency and ward returns, reconcile the official party-seat stages and later substitutions, and collect independent policy outcome evidence.
+
+## Benin authority history
+
+- [x] Review highland and coastal polities, changing local authority and colonial officeholders from 1526 onward.
+- [x] Trace republican and current government, verify 2026 presidential and legislative stages, and add sourced policies.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Corroborate early and customary court successions, the scope of competing coastal offices, and historical departmental and municipal tenures.
+- [ ] Add further election cycles and party histories, 2026 communal results, Senate appointments, and primary records of vice-presidential and cabinet accession.

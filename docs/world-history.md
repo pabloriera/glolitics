@@ -253,6 +253,8 @@ The [Democratic People’s Republic of Korea batch](north-korea-history.md) cove
 
 The [Malawi batch](malawi-history.md) covers regional and customary authority, Nyasaland and the federation, independence and republican government, the Lake Nyasa dispute, and 2025 and 2026 election returns.
 
+The [Benin batch](benin-history.md) covers regional courts and competing coastal forts, French and independent governments, the new Senate, and the 2026 presidential and legislative judgments and district returns.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
