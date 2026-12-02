@@ -2571,3 +2571,27 @@ hist-ro-soviet-control-commission,partial,Control Commission and military occupa
 hist-ro-peoples-republic,partial,"Selected presidia, council heads and government leaders, and the ruling party’s leadership."
 hist-ro-socialist-republic,partial,"President, council, party and cabinet leadership before the 1989 transition, and selected actions."
 m49-642,partial,"Initial review for 1526–2026. Includes Moldavia, Wallachia, Transylvania, Banat, Northern Dobruja, united principalities, the kingdom, wartime overlaps, communist and modern governments, national 2024–2025 votes and October–December 2026 executive evidence. Verify earlier succession disputes and calendar conversions, local jurisdictions, appointments, party policy and earlier election returns. See docs/romania-history.md."
+hist-by-grand-duchy,partial,"Selected Lithuanian sovereigns and princely authorities. Verify other offices, district borders and the dates of succession."
+by-polotsk,partial,Selected voivode records during the Grand Duchy and Commonwealth. Verify the early appointees and the Commonwealth’s retained area after 1772.
+by-vitebsk,partial,Selected voivode records during the Grand Duchy and Commonwealth. Verify complete early and late appointments and the changing districts.
+by-minsk,partial,"Selected voivode records during the Grand Duchy and Commonwealth. Check overlapping Russian and Swedish occupation, early appointees and all boundaries."
+by-novogrudok,partial,Selected voivode records during the Grand Duchy and Commonwealth. Verify province-level changes and distinguish the interwar Polish voivodeship.
+by-brest,partial,Selected voivode records during the Grand Duchy and Commonwealth. Verify office names from warrants and changing districts over the Commonwealth period.
+by-mstislavl,partial,Selected voivode records during the Grand Duchy and Commonwealth. Verify early and later voivode successions in primary registers.
+by-imperial-east,partial,Recorded selected governors-general and changing governorate boundaries. Verify the complete local rosters and district transfers.
+by-imperial-minsk,partial,"Selected governors-general and military administrators with changing civil authority. Verify the civil governors, vacancies and other intermediate authorities."
+by-imperial-northwest,partial,"Selected imperial authority in western districts and the Northwestern governor-generalship. Verify subordinate civilian governors, exact boundaries and competing local authorities."
+hist-by-french-1812,partial,Recorded civil and military appointees with jurisdiction limits. Verify appointed administrative commissions and their exact day-level start and end dates.
+hist-by-western-region,partial,Selected revolutionary and displaced Bolshevik authorities. Verify local reach and the succession from the Western Region to the Western Commune.
+hist-by-german-1918,partial,Selected military command and concurrent claims. Verify the pre-1918 Ober Ost administrators and district control west of Minsk.
+hist-by-peoples-republic,partial,"Recorded the Rada’s independence claim, early institutions and limited local counter-governments. Establish stronger dates and territorial evidence for each."
+hist-by-bnr-exile,partial,Selected exile offices and the 1925 split. Verify current successor and the influence or representativeness of later exile institutions.
+hist-by-slutsk-1920,partial,Source-listed short-lived military authority. Verify the separate district council and army operations with their precise jurisdictions.
+hist-by-litbel,partial,Record the central executive and government with dates and locations. Verify alternative dissolution dates and subnational administration.
+hist-by-soviet-republic,partial,"Selected provisional, republican, Communist Party and executive offices, dates of territorial changes and government continuity during wartime. Verify local and parliamentary details."
+by-interwar-west,partial,"Selected interwar regional governors. Verify all appointees, provincial boundaries, and regional and municipal governing offices."
+hist-by-german-ww2,partial,"Selected regional military and civil administrators, with separate surviving Soviet offices and partisan authorities. Verify the eastern command offices and the southern Ukrainian Reichskommissariat jurisdictions."
+hist-by-central-rada,partial,"Initial civil authority and separately coded subsequent exile claims. Verify delegated powers, wartime institutions and disputed leadership dates."
+hist-by-soviet-resistance,partial,A sourced partisan staff command with separate wartime geographic reach. Verify local partisan districts and changes in effective control.
+hist-by-opposition-cabinet,partial,The cabinet’s formation and leader are recorded as a rival claim in exile. Verify current officers and dates from cabinet notices.
+m49-112,partial,"Initial review for 1526–2026. Covers the Grand Duchy and Commonwealth, regional voivodes, partitions and Russian governorates, the 1812 and twentieth-century occupations, 1918 authorities and exile claims, the Soviet republic, and independence. Records final 2025 presidential totals, the March oath and current executive, 2024 House seats, and selected policy actions and external assessments. Extend district mandates and exact accessions, verify historical election returns, and document party and government policy. See docs/belarus-history.md."

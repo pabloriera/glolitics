@@ -821,3 +821,12 @@
 
 - [ ] Verify earlier disputed successions, precise calendar dates, 1848 local and revolutionary authorities, and wartime boundary implementations.
 - [ ] Retrieve the original 2024 presidential and parliamentary returns and the Constitutional Court annulment text when the official sources are accessible. Extend earlier election returns, cabinet tenures, governing affiliations, party platforms and documented policies.
+
+## Belarus authority history
+
+- [x] Review the Grand Duchy and Commonwealth, regional offices, and imperial administrations from 1526 onward.
+- [x] Trace the 1918 authorities and exile, Soviet and wartime jurisdictions, independent government, election returns and selected policies.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Verify earlier and disputed local appointees, district boundaries and military or civil authorities where government overlapped, including the 1920 Slutsk uprising.
+- [ ] Retrieve the original 2025 CEC protocol and Turchin appointment instrument, earlier national and district results and more party and governing policy evidence.

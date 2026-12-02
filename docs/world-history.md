@@ -219,6 +219,8 @@ The [Ghana batch](ghana-history.md) covers customary authorities, overlapping co
 
 [Romania’s initial review](romania-history.md) covers the overlapping authority of Wallachia, Moldavia and Transylvania, the united principalities and kingdom, regional and wartime jurisdictions, the communist and modern republics, and sourced 2024–2026 election and cabinet records.
 
+[Belarus’s initial review](belarus-history.md) covers the Grand Duchy and Commonwealth, regional voivodes and imperial governors, competing 1918 administrations and exile claims, Soviet and wartime authorities, and sourced modern elections and executive offices.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
