@@ -1557,5 +1557,6 @@
 - [x] Review distinct island, colonial, independent, competing and autonomous authorities in the 1526–present window.
 - [x] Verify signed 2026 ballots and separately research original national, provincial, regional and municipal accessions and policies.
 - [x] Build and query SQLite, verify the generated README, and push the verified data branch.
+- [x] Correct and verify the Africa region label for the 22 added territory scopes.
 - [ ] Verify earlier island and inland authority, original appointments and wartime practical boundaries.
 - [ ] Obtain earlier election series, signed district and regional returns, a named Assembly roster, individual replacements and oaths, judicial disposition, and policy implementation.
