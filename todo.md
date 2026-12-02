@@ -999,3 +999,12 @@
 
 - [ ] Extend the early Indigenous and cross-border chronology, local offices, wartime territorial detail, transitional roster and party policy evidence.
 - [ ] Obtain original election returns, full House district and presidential county candidates and tallies, and the remaining historical and by-election records.
+
+## Republic of Korea authority history
+
+- [x] Review the shared Korean dynastic and wartime jurisdictions and document separate southern authority from 1526 onward.
+- [x] Verify national and regional succession, the 2024–2026 elections, accession dates, new geography and sourced policy.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Verify earlier provincial and island authority, Jeju and Yeosu local overlaps, surviving wartime command records, and changing maritime scopes.
+- [ ] Add further election cycles, regional council and municipal results, provincial appointment and oath evidence and broader party and policy history.

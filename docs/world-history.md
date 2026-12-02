@@ -259,6 +259,8 @@ The [Honduras batch](honduras-history.md) covers Lenca and Miskitu authorities, 
 
 The [Liberia batch](liberia-history.md) covers Indigenous and settler authorities, the republic and counties, wartime and transitional jurisdictions, presidential and legislative results in 2023, and later accessions, by-elections and policy.
 
+The [Republic of Korea batch](south-korea-history.md) reuses the shared Korean dynastic and wartime scopes, adds southern military and republican offices, and documents both 2024 legislative ballot tiers, the 2025 presidential vote and 2026 regional returns and accession dates.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
