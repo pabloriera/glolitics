@@ -321,6 +321,8 @@ The [Switzerland batch](switzerland-history.md) covers confederal, subject and c
 
 The [Bhutan batch](bhutan-history.md) covers valley and religious authorities, dual government and regional rivals, the hereditary and constitutional monarchy, the 2023–24 election stages and the 2026 municipal declarations and accessions.
 
+The [Guinea-Bissau batch](guinea-bissau-history.md) covers Kaabu and related inland and coastal authorities, Portuguese administration, parallel independence and national successions, the 2023 election, the 2025 transition and the 2026 referendum and policy.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

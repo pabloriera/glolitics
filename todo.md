@@ -1273,3 +1273,11 @@
 
 - [ ] Extend early valley, district and monastic authority and resolve disputed or missing tenure dates.
 - [ ] Recover the original 2024 detailed electoral returns, the 2023 upper-house named accessions and additional cabinet and municipal instruments, and follow policy implementation.
+
+## Guinea-Bissau authority history
+
+- [x] Review Kaabu and related inland and coastal authorities, Portuguese administration, parallel independence institutions and republican succession.
+- [x] Verify electoral, legislative and transitional stages, contemporary offices and sourced policy.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+- [ ] Extend early customary, coastal and regional authorities and verify original colonial and independence instruments and local offices.
+- [ ] Verify earlier ballots, named 2023 Assembly and later transitional service, remaining 2025 and 2026 primary electoral and constitutional instruments and policy implementation.
