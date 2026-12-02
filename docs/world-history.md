@@ -395,6 +395,8 @@ The [Mauritius batch](mauritius-history.md) traces earlier company and colonial 
 
 The [São Tomé and Príncipe batch](sao-tome-and-principe-history.md) covers separate island captaincies, rival and colonial authorities, independence, and signed 2026 national returns alongside separately documented ministerial, regional and municipal accessions.
 
+The [Bahrain batch](bahrain-history.md) covers island and Gulf authority, Al Khalifa, British protection and constitutional change, both 2022 election rounds and appointment stages, and the separately reported 2026 chamber extension.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
