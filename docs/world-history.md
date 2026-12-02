@@ -347,6 +347,8 @@ The [North Macedonia batch](north-macedonia-history.md) covers Ottoman and chang
 
 The [Djibouti batch](djibouti-history.md) covers Afar and Issa customary authority, French and wartime jurisdictions, independence, republican and local offices, and the original 2023 and 2026 election stages.
 
+The [Belize batch](belize-history.md) covers Maya and colonial authority, independence and territorial claims, official returns for all 31 constituencies, separate parliamentary accessions, later Cabinet portfolios and municipal and policy evidence.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

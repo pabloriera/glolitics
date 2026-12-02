@@ -1388,3 +1388,12 @@
 
 - [ ] Verify older local and colonial offices, original territorial instruments and bounds, customary successions, and the reported civil-war and Doumeira authority stages.
 - [ ] Locate earlier election and referendum returns, verify individually declared and seated Assembly mandates and latest local accessions, and expand party platforms and documented policy outcomes.
+
+## Belize authority history
+
+- [x] Review Maya and other local authority, Bay settlements and colonial rule, contested bounds, internal self-government and independence.
+- [x] Verify 2025 constituency results, individual electoral mandates and chamber and executive accessions, later offices and selected policies.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Extend early Maya and other local succession and corroborate colonial intervals and changing territorial bounds using archival records.
+- [ ] Obtain original complete parliamentary individual oath rolls, municipal accessions, later replacements and policy assent and implementation evidence.
