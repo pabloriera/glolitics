@@ -856,3 +856,11 @@
 - [x] Verify and push the shared data, coverage register, country documentation and README summary.
 - [ ] Corroborate early and alternative royal dates and territorial limits, and extend local, customary, colonial municipal and regional officeholder histories.
 - [ ] Add historical elections and official 2024 polling-station or constituency returns, reconcile repeated deputy names and district assignments, track subsequent cabinet and Assembly changes, and add independent policy outcome evidence.
+
+## Suriname authority history
+
+- [x] Review Indigenous and Maroon authority, colonial and interregnum jurisdictions, and autonomy and independence from 1526.
+- [x] Verify national and regional officeholding, the 2025 election and executive selection, and source-linked policies.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+- [ ] Corroborate early Indigenous and Maroon leadership, colonial and district appointments, and territorial bounds. Extend the village-level successions, including Paamaka and Kwinti.
+- [ ] Add historical and local election returns, reconcile Assembly and cabinet replacements, confirm the justice minister's scheduled accession, and add independent policy outcome evidence.

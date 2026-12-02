@@ -227,6 +227,8 @@ The [Guyana batch](guyana-history.md) covers Indigenous and Maroon authority, th
 
 The [Senegal batch](senegal-history.md) covers the Djolof Empire and local kingdoms, overlapping colonial and regional offices, republican and confederal authorities, the 2024 presidential and legislative declarations, and the 2026 cabinet succession.
 
+The [Suriname batch](suriname-history.md) covers Indigenous and Maroon authority, colonial and wartime jurisdictions, autonomy, independent and military government, and the 2025 Assembly election and indirect executive selection.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
