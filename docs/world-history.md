@@ -333,6 +333,8 @@ The [Armenia batch](armenia-history.md) covers Iranian, Ottoman and Russian juri
 
 The [Solomon Islands batch](solomon-islands-history.md) covers customary territories, protectorate and wartime jurisdictions, national and provincial offices, 2024 parliamentary returns and declarations, and successive 2026 parliamentary and executive stages.
 
+The [Albania batch](albania-history.md) covers Ottoman and regional administrations, independence and concurrent wartime authorities, republican institutions, the 2025 Assembly result stages, and independent cabinet oaths and accession policy.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

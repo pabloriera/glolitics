@@ -1325,3 +1325,12 @@
 
 - [ ] Extend early customary, island and district authority, and independently date the full parliamentary oath roster, North Malaita declaration and Manele’s formal removal and any caretaker exercise.
 - [ ] Extend provincial appointments, original cabinet instruments and separately documented policy implementation.
+
+## Albania authority history
+
+- [x] Review Ottoman and local authority, independence and international administration, monarchy, occupation, concurrent wartime authorities and the republican succession.
+- [x] Verify the 2025–2026 election and current office stages, individual accessions and selected public policies.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Obtain original Ottoman local succession evidence, complete primary 2025 district certification and named Assembly oath sources, and later cabinet and municipal accessions.
+- [ ] Extend earlier territorial and electoral coverage, individual party affiliations, party programmes and evidence of policy implementation.
