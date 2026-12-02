@@ -325,6 +325,8 @@ The [Guinea-Bissau batch](guinea-bissau-history.md) covers Kaabu and related inl
 
 The [Republic of Moldova batch](moldova-history.md) covers shared Moldavia, Bessarabian and Soviet administrations, independence and regional authorities, and the original 2025 mandate validations, 2026 government succession and Gagauzia runoff.
 
+The [Belgium batch](belgium-history.md) covers the Low Countries, principalities, occupations and exile governments, national and federalized institutions, the original 2024 Chamber workbooks and selected accessions and policy.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
