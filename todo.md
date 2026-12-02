@@ -695,3 +695,12 @@
 
 - [ ] Verify early sultan and Indigenous authority rosters and local limits, wartime appointments and the federal cabinet and state executive changes.
 - [ ] Retrieve PRU15 certificates and earlier and state election returns, and extend sourced political affiliations and policy evidence.
+
+## Norway authority history
+
+- [x] Review Denmark–Norway, the constitutional transitions and the 1940–1945 overlapping authorities.
+- [x] Trace independent executives, distinct territorial jurisdictions and official 2025 election returns.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Extend early county, municipal and customary authority, including eastern Finnmark, Svalbard, Jan Mayen, and pre-statutory Sámi governance.
+- [ ] Add further historical elections, cabinet and parliamentary offices, and sourced economic and social policy by government and party.

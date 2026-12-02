@@ -191,6 +191,8 @@ The [Viet Nam batch](vietnam-history.md) covers dynasties and lordships, French 
 
 The [Malaysia batch](malaysia-history.md) covers Johor–Riau and the Malay states, European and wartime administrations, North Borneo and Sarawak, the federation, all 222 constituencies in the 2022 federal election, and the 2025 Sabah seat allocation.
 
+The [Norway batch](norway-history.md) covers Denmark–Norway, the 1814 and 1905 constitutional transitions, concurrent wartime authorities, the national executive and Crown, Svalbard and Sámi institutions, and the official 2025 Storting and Sámi Parliament returns.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
