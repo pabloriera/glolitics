@@ -243,6 +243,8 @@ The [Nepal batch](nepal-history.md) covers the Malla and Gorkha courts, regional
 
 The [Tajikistan batch](tajikistan-history.md) covers Hisor and Pamir authorities, changing boundaries, the imperial and Soviet institutions, civil-war overlaps, the 2020 presidential tally, and lower- and upper-house elections in 2025.
 
+The [Democratic People’s Republic of Korea batch](north-korea-history.md) covers shared Joseon and Korean Empire authorities, Japanese colonial administration, Soviet occupation and wartime government, modern national and local offices, and the 2026 Assembly election and party congress.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

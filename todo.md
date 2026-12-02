@@ -926,3 +926,12 @@
 
 - [ ] Verify older local and Soviet appointments and territorial limits, civil-war district authority and Gorno-Badakhshan’s reported 2026 succession against appointment documents.
 - [ ] Retrieve final 2025 lower-house and local protocols and the upper-house appointment instrument, reconcile two reported overlapping names, and extend party, cabinet and policy evidence.
+
+## Korean authority history from 1526
+
+- [x] Review reusable Korean historic authorities, royal succession, Japanese colonial administration, occupation and wartime jurisdictions.
+- [x] Trace DPRK civic and party offices, the 2026 direct election, Assembly selections, and party congress.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Expand provincial and municipal officeholders, Joseon frontier officials, colonial provincial administration, and wartime civilian authority.
+- [ ] Add earlier electoral and local rosters, institutional source texts, and later Assembly, Cabinet and party decisions as documented.
