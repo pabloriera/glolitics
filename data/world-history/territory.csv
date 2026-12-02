@@ -3353,3 +3353,36 @@ hist-is-kingdom,Kingdom of Iceland,historical-polity,Europe,,,is-arch-polity,"1 
 hist-is-british-wartime,British wartime military command in Iceland,historical-polity,Europe,,,is-chronology,British command 10 May 1940 to 22 April 1942
 hist-is-us-wartime,United States wartime forces and Iceland Base Command,historical-polity,Europe,,,is-incidents-1941-state,July 1941 Icelandic invitation and accession of U.S. forces
 is-reykjavik-city,City of Reykjavík,subnational-jurisdiction,Europe,,,is-reykjavik-2026-mayor,June 2 2026 accession of new mayor
+hist-kr-us-military-government,"United States Army Military Government in Korea, southern occupation zone",historical-polity,Asia,,,kp-wsm-south,"United States army commanders, military governors, civil officers and Interim Legislative Assembly"
+hist-kr-south-korean-interim-legislature,South Korean Interim Legislative Assembly under military government,historical-polity,Asia,,,kp-wsm-south,"Chairs of the Interim Legislative Assembly, 1946–1948"
+hist-kr-imjin-japanese-south,Japanese invasion and occupation in parts of southern Joseon,historical-polity,Asia,,,kp-source-konishi-pyongyang,"Japanese Seaborne Invasion, Busan landings and occupation, allied recovery and withdrawal"
+hist-kr-imjin-joseon-naval-authority,Joseon southern provincial and combined naval command during the Imjin War,historical-polity,Asia,,,kp-wsm-south,Imjin invasions and southern peninsula
+hist-kr-donghak-local-authority,Donghak peasant uprising and local administration in Jeolla,historical-polity,Asia,,,kp-wsm-south,"Late Joseon chronology, Donghak conflict and Gabo reforms"
+hist-kr-first-republic,First Republic of Korea,historical-polity,Asia,,,kp-wsm-south,National government formed in 1948 and April 1960 transition
+hist-kr-second-republic,Second Republic of Korea and parliamentary transition,historical-polity,Asia,,,kp-wsm-south,"1960 constitutional reforms, interim governments and 1961 takeover"
+hist-kr-supreme-council,Military government and Supreme Council for National Reconstruction,historical-polity,Asia,,,kp-wsm-south,"Military rule and supreme council, 1961–1963"
+hist-kr-third-republic,Third Republic of Korea,historical-polity,Asia,,,kp-wsm-south,Presidential and cabinet offices from December 1963 to 1972
+hist-kr-fourth-republic,Fourth Republic of Korea under the Yushin Constitution,historical-polity,Asia,,,kp-wsm-south,October 1972 emergency and subsequent Yushin and post-Park leadership
+hist-kr-fifth-republic,Fifth Republic of Korea,historical-polity,Asia,,,kp-wsm-south,Chun Doo-hwan’s presidential period and the 1987–1988 constitutional transition
+hist-kr-un-election-commissions,"United Nations Korea commissions for elections, unification and rehabilitation",historical-polity,Asia,,,kp-wsm-south,"United Nations Temporary Commission, United Nations Commission and Unification and Rehabilitation Commission"
+hist-kr-un-reconstruction-agency,United Nations Korean Reconstruction Agency,historical-polity,Asia,,,kp-wsm-south,United Nations Korean Reconstruction Agency agents-general
+hist-kr-un-command-south,United Nations Command in southern Korea and the Korean War,historical-polity,Asia,,,kp-wsm-south,"Commanders-in-chief of United Nations Command and Far Eastern Command, 1950–1953"
+kr-seoul,Seoul Special City,subnational-jurisdiction,Asia,,,kr-2026-official-local-governor-returns,"Official country file, first-level reporting area 서울특별시"
+kr-busan,Busan Metropolitan City,subnational-jurisdiction,Asia,,,kr-2026-official-local-governor-returns,"Official country file, first-level reporting area 부산광역시"
+kr-daegu,Daegu Metropolitan City,subnational-jurisdiction,Asia,,,kr-2026-official-local-governor-returns,"Official country file, first-level reporting area 대구광역시"
+kr-incheon,Incheon Metropolitan City,subnational-jurisdiction,Asia,,,kr-2026-official-local-governor-returns,"Official country file, first-level reporting area 인천광역시"
+kr-gwangju-former,"Gwangju Metropolitan City, before the 2026 integration",subnational-jurisdiction,Asia,,,kr-2025-official-presidential-returns,"Official country file, first-level reporting area 광주광역시"
+kr-daejeon,Daejeon Metropolitan City,subnational-jurisdiction,Asia,,,kr-2026-official-local-governor-returns,"Official country file, first-level reporting area 대전광역시"
+kr-ulsan,Ulsan Metropolitan City,subnational-jurisdiction,Asia,,,kr-2026-official-local-governor-returns,"Official country file, first-level reporting area 울산광역시"
+kr-sejong,Sejong Special Self-Governing City,subnational-jurisdiction,Asia,,,kr-2026-official-local-governor-returns,"Official country file, first-level reporting area 세종특별자치시"
+kr-gyeonggi,Gyeonggi Province,subnational-jurisdiction,Asia,,,kr-2026-official-local-governor-returns,"Official country file, first-level reporting area 경기도"
+kr-gangwon,Gangwon Special Self-Governing Province,subnational-jurisdiction,Asia,,,kr-2026-official-local-governor-returns,"Official country file, first-level reporting area 강원특별자치도"
+kr-north-chungcheong,North Chungcheong Province,subnational-jurisdiction,Asia,,,kr-2026-official-local-governor-returns,"Official country file, first-level reporting area 충청북도"
+kr-south-chungcheong,South Chungcheong Province,subnational-jurisdiction,Asia,,,kr-2026-official-local-governor-returns,"Official country file, first-level reporting area 충청남도"
+kr-north-jeolla,Jeonbuk Special Self-Governing Province,subnational-jurisdiction,Asia,,,kr-2026-official-local-governor-returns,"Official country file, first-level reporting area 전북특별자치도"
+kr-south-jeolla-former,"South Jeolla Province, before the 2026 integration",subnational-jurisdiction,Asia,,,kr-2025-official-presidential-returns,"Official country file, first-level reporting area 전라남도"
+kr-north-gyeongsang,North Gyeongsang Province,subnational-jurisdiction,Asia,,,kr-2026-official-local-governor-returns,"Official country file, first-level reporting area 경상북도"
+kr-south-gyeongsang,South Gyeongsang Province,subnational-jurisdiction,Asia,,,kr-2026-official-local-governor-returns,"Official country file, first-level reporting area 경상남도"
+kr-jeju,Jeju Special Self-Governing Province,subnational-jurisdiction,Asia,,,kr-2026-official-local-governor-returns,"Official country file, first-level reporting area 제주특별자치도"
+kr-jeonnam-gwangju,Jeonnam–Gwangju Integrated Special Metropolitan City,subnational-jurisdiction,Asia,,,kr-gj-mois,"Current monthly resident-registration geography, integrated city"
+hist-kr-gwangju-uprising-1980,Gwangju citizens’ interim local authority in May 1980,historical-polity,Asia,,,kr-gwangju-1980-brit,Government retreat on 21 May and restoration of military control on 27 May

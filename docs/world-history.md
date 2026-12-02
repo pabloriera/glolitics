@@ -267,6 +267,8 @@ The [Guatemala batch](guatemala-history.md) covers Maya and customary authority,
 
 The [Iceland batch](iceland-history.md) covers royal and local authority, Denmark–Norway, Home Rule, wartime institutions, republican and municipal government, both 2024 elections, and the 2026 referendum.
 
+The [Republic of Korea batch](south-korea-history.md) reuses the shared Korean dynastic and wartime scopes, adds southern military and republican offices, and documents both 2024 legislative ballot tiers, the 2025 presidential vote and 2026 regional returns and accession dates.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
