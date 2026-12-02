@@ -1460,3 +1460,12 @@
 
 - [ ] Verify older local and colonial offices and actual jurisdictions, including earlier Liurai successions, borders and 1908–1940 Portuguese governors.
 - [ ] Obtain earlier and municipal election returns, original regional enactments, individual parliamentary and cabinet accessions and substitutions, and policy implementation.
+
+## Qatar authority history
+
+- [x] Review early Gulf and peninsula authorities, Zubarah and regional claims, Al Thani rule, Ottoman and British relationships, independence and boundaries.
+- [x] Verify and import the 2021 election, 2024 referendum and constitutional act, 2025 Shura and current executive accessions, and dated policy evidence.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Verify older local and imperial succession, original treaty texts and historical geographic reach, and territorial and maritime implementation.
+- [ ] Obtain original referendum counts and Gazette issue, fuller historical and municipal returns, individual parliamentary and cabinet changes and oaths, and policy implementation.

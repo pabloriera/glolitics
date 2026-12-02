@@ -363,6 +363,8 @@ The [Eswatini batch](eswatini-history.md) covers regional and royal authority, s
 
 The [Timor-Leste batch](timor-leste-history.md) covers Liurai and colonial authority, Oe-Cússe, wartime and resistance jurisdictions, the UN handover, original consultation and election results, and separately dated national and regional accessions.
 
+The [Qatar batch](qatar-history.md) covers coastal and overlapping authority, Ottoman and British relationships, independence and boundaries, and the 2021 Shura election, 2024 referendum, and separately dated contemporary appointments and oaths.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
