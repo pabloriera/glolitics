@@ -1433,3 +1433,12 @@
 
 - [ ] Extend earlier named chiefs and island authorities, the date and geography of local control, and earlier and wartime administrative rosters.
 - [ ] Extend historical elections and party affiliation, original parliamentary oaths and membership changes, later executive updates and policy implementation.
+
+## Montenegro authority history
+
+- [x] Review early local authorities, coastal and inland jurisdictions, the principality, kingdom and concurrent wartime and federal institutions.
+- [x] Verify and import election results, named accessions and selected contemporary policy evidence.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Verify older tribal and coastal succession, earlier Ottoman district offices and effective boundaries, and detailed wartime local authority.
+- [ ] Obtain original 2006 referendum returns, earlier and local election and oath records, parliamentary substitutions, individual cabinet accessions and policy implementation.

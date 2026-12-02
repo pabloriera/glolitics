@@ -357,6 +357,8 @@ The [Slovenia batch](slovenia-history.md) covers Carniolan and Adriatic authorit
 
 The [Fiji batch](fiji-history.md) covers chiefly and confederal authorities, separate Rotuma and colonial jurisdiction, independence and concurrent military and constitutional stages, and the original 2022 returns, named mandates and modern accessions.
 
+The [Montenegro batch](montenegro-history.md) covers inland, coastal and rival authorities, federal and independent institutions, the 2006 referendum sources, original 2023 national and municipal results, and separately dated nominations, mandates and accessions.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
