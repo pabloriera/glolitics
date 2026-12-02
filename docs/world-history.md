@@ -283,6 +283,8 @@ The [Austria batch](austria-history.md) covers Holy Roman, Habsburg and regional
 
 The [Czechia batch](czechia-history.md) covers the Bohemian Crown, Moravia and Silesia, Czechoslovak and wartime authorities, the 2025 Chamber election and recent national and regional accessions.
 
+The [Ireland batch](ireland-history.md) covers regional lordships, Crown and Confederate authority, partition and the Free State, republican and local offices, and the official 2024 Dáil and 2025 presidential elections.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
