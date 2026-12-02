@@ -249,6 +249,8 @@ The [Nicaragua batch](nicaragua-history.md) covers Pacific and Miskitu authoriti
 
 The [Eritrea batch](eritrea-history.md) covers highland and Red Sea authorities, Italian and British administration, federation and annexation, liberation and independence, the primary accounts of the 1993 referendum, and modern national and regional authority.
 
+The [Honduras batch](honduras-history.md) covers Lenca and Miskitu authorities, colonial and federal government, competing and military executives, Caribbean jurisdictions, and the 2025 and 2026 election and accession stages.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

@@ -954,3 +954,12 @@
 
 - [ ] Corroborate early highland and port rosters, Afar authority, regional boundaries and colonial, federal and modern local appointments.
 - [ ] Retrieve the original final 1993 referendum instrument and additional federal and annexation instruments. Verify the last national assembly sitting and extend regional and policy records.
+
+## Honduras authority history
+
+- [x] Review Indigenous, coastal, colonial and federal authorities from 1526 onward.
+- [x] Trace independent, military, national and departmental government, the 2025 election declarations and 2026 accessions.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Corroborate Indigenous community and colonial local offices, jurisdiction of competing governments and later municipal and departmental accessions.
+- [ ] Retrieve the complete 30 December CNE certifications for Congress and municipalities, seat-specific judgments, earlier electoral returns and policy outcomes.
