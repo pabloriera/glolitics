@@ -391,6 +391,8 @@ The [Luxembourg batch](luxembourg-history.md) covers the historical duchy and fo
 
 The [Comoros batch](comoros-history.md) covers island sultanates, French administration and national and separate island authorities, separately sourced Mayotte authority and claim, and the 2024 and 2025 election and parliamentary stages.
 
+The [Mauritius batch](mauritius-history.md) traces earlier company and colonial governments, Rodrigues and other island authorities, competing Chagos and Tromelin claims, and complete 2024 Assembly returns and independently dated accessions.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

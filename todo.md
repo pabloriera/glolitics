@@ -1591,3 +1591,12 @@
 
 - [ ] Corroborate early island and wartime succession, additional local offices and original treaty boundaries.
 - [ ] Obtain original court decisions, confirm any 2025 legislative second round and full 2024 governor returns, and verify later individual legislative and municipal accessions and policy implementation.
+
+## Mauritius authority history
+
+- [x] Review the islands from 1526, including European administrations, national succession, Rodrigues, outer islands and contested jurisdictions.
+- [x] Verify original National Assembly returns and named allocations, separate accession and current roster, and contemporary policy evidence.
+- [x] Verify the shared data, coverage register, documentation and README, then push the batch.
+
+- [ ] Extend colonial commissions, earlier Maroon and Chagossian institutions, Rodrigues regional election and accession records, and municipal offices.
+- [ ] Verify exact government appointments and ministerial oaths, the treaty notifications and implementation stages, and later policy effects.

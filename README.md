@@ -13,24 +13,24 @@ Every published fact must lead back to its evidence. The database will preserve 
 ## Published coverage
 
 <!-- coverage-summary:start -->
-**167 of 195 countries** and **10 of 53 other modern areas** have direct governing records in the current window. The coverage register records initial reviews for **168 countries** and **11 other modern areas**. **0 countries** have been reviewed through their documented source limits.
+**168 of 195 countries** and **11 of 53 other modern areas** have direct governing records in the current window. The coverage register records initial reviews for **169 countries** and **12 other modern areas**. **0 countries** have been reviewed through their documented source limits.
 
 | Metric | From 1526 onward | All published history |
 | --- | ---: | ---: |
 | Dated record bounds | 1526 CE to 2026 CE | 1479 BCE to 2026 CE |
-| Authority tenures and claims | 50,697 | 51,373 |
-| Scopes with governing tenures | 4,129 | 4,228 |
-| Distinct authority holders | 39,194 | 39,831 |
+| Authority tenures and claims | 51,088 | 51,766 |
+| Scopes with governing tenures | 4,166 | 4,265 |
+| Distinct authority holders | 39,475 | 40,112 |
 | Distinct collective governing bodies | 1,263 | 1,335 |
-| Ongoing governing tenures | 2,358 | 2,358 |
-| Claims to authority | 817 | 823 |
-| Cited source versions | 4,813 | 4,921 |
-| Average governing tenure | 3.8 years (25,381 tenures) | 3.8 years (25,432 tenures) |
+| Ongoing governing tenures | 2,368 | 2,368 |
+| Claims to authority | 818 | 826 |
+| Cited source versions | 4,830 | 4,939 |
+| Average governing tenure | 3.7 years (25,593 tenures) | 3.8 years (25,644 tenures) |
 | Average collective governing tenure | 6.0 years (718 tenures) | 6.0 years (718 tenures) |
 
 | Region | Countries with direct governing records | Countries in the inventory | Dated records in the current window |
 | --- | ---: | ---: | ---: |
-| Africa | 51 | 54 | 1526 CE to 2026 CE |
+| Africa | 52 | 54 | 1526 CE to 2026 CE |
 | Americas | 28 | 35 | 1526 CE to 2026 CE |
 | Asia | 43 | 48 | 1526 CE to 2026 CE |
 | Europe | 38 | 44 | 1526 CE to 2026 CE |
