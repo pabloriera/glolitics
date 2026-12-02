@@ -1560,3 +1560,12 @@
 
 - [ ] Verify earlier Indigenous leadership and geographic bounds, colonial commissions and legislative accessions, municipal officers, and additional policy implementation.
 - [ ] Obtain full candidate results in the other 13 Tobago Assembly districts, exact executive and intervening Senate appointments, and older national and municipal returns.
+
+## Cabo Verde authority history
+
+- [x] Review island captaincies and municipal jurisdictions, Portuguese colonial administration and Guinea links, independence and subsequent national and local authorities.
+- [x] Verify the official 2026 returns, electoral stages, named mandates and accession evidence, and source contemporary policy.
+- [x] Verify and push the shared data, coverage notes, country documentation and generated README summary.
+
+- [ ] Extend original Portuguese and local office sources, historic and municipal returns, actual accessions and institutional succession.
+- [ ] Verify individual Assembly oaths and changes, signed Acórdão 117/2026, the December presidential oath after accession, and the budget’s statutory and implementation stages.

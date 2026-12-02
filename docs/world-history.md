@@ -385,6 +385,8 @@ The [Brunei Darussalam batch](brunei-darussalam-history.md) covers the sultanate
 
 The [Trinidad and Tobago batch](trinidad-and-tobago-history.md) covers Indigenous and distinct island authority, colonial union and federation, republic and Tobago autonomy, all original 2025 national constituency returns, and independent national and Tobago accessions.
 
+The [Cabo Verde batch](cabo-verde-history.md) covers island donatarias and colonial authority, shared Guinea jurisdictions, independence, and separately sourced 2026 mandates, accessions and policy.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
