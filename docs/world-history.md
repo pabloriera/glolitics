@@ -189,6 +189,8 @@ The [Finland batch](finland-history.md) extends the Swedish-era records with loc
 
 The [Viet Nam batch](vietnam-history.md) covers dynasties and lordships, French and other wartime administrations, concurrent northern, southern and revolutionary governments, the 2025 provincial reorganization and all 500 elected deputies in 2026.
 
+The [Côte d’Ivoire batch](cote-divoire-history.md) covers customary and colonial authorities, overlapping administrations during the 2010–2011 crisis, independent executive succession, the presidential return of 2025 and legislative returns for 205 constituencies, including the two 2026 reruns.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

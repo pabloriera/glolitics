@@ -13,24 +13,24 @@ Every published fact must lead back to its evidence. The database will preserve 
 ## Published coverage
 
 <!-- coverage-summary:start -->
-**68 of 195 countries** and **4 of 53 other modern areas** have direct governing records in the current window. **0 countries** have been reviewed through their documented source limits.
+**69 of 195 countries** and **4 of 53 other modern areas** have direct governing records in the current window. **0 countries** have been reviewed through their documented source limits.
 
 | Metric | From 1526 onward | All published history |
 | --- | ---: | ---: |
 | Dated record bounds | 1526 CE to 2026 CE | 1479 BCE to 2026 CE |
-| Authority tenures and claims | 20,478 | 20,775 |
-| Scopes with governing tenures | 1,884 | 1,925 |
-| Distinct authority holders | 16,014 | 16,291 |
-| Distinct collective governing bodies | 579 | 592 |
-| Ongoing governing tenures | 267 | 267 |
-| Claims to authority | 407 | 410 |
-| Cited source versions | 2,295 | 2,355 |
-| Average governing tenure | 3.9 years (10,343 tenures) | 3.9 years (10,392 tenures) |
-| Average collective governing tenure | 5.7 years (353 tenures) | 5.7 years (353 tenures) |
+| Authority tenures and claims | 20,764 | 21,079 |
+| Scopes with governing tenures | 1,905 | 1,946 |
+| Distinct authority holders | 16,259 | 16,554 |
+| Distinct collective governing bodies | 582 | 595 |
+| Ongoing governing tenures | 273 | 273 |
+| Claims to authority | 412 | 415 |
+| Cited source versions | 2,315 | 2,375 |
+| Average governing tenure | 3.8 years (10,427 tenures) | 3.9 years (10,476 tenures) |
+| Average collective governing tenure | 5.7 years (356 tenures) | 5.7 years (356 tenures) |
 
 | Region | Countries with direct governing records | Countries in the inventory | Dated records in the current window |
 | --- | ---: | ---: | ---: |
-| Africa | 27 | 54 | 1526 CE to 2026 CE |
+| Africa | 28 | 54 | 1526 CE to 2026 CE |
 | Americas | 11 | 35 | 1526 CE to 2026 CE |
 | Asia | 19 | 48 | 1526 CE to 2026 CE |
 | Europe | 7 | 44 | 1526 CE to 2026 CE |

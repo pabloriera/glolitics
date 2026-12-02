@@ -686,3 +686,12 @@
 
 - [ ] Reconcile dynastic dates, extend Cham and other local succession and verify colonial, wartime and provincial territorial limits.
 - [ ] Retrieve pre-2026 election and referendum returns, individual 2026 candidate totals, local council results and later provincial appointments. Extend cabinet, party and policy evidence.
+
+## Côte d’Ivoire authority history
+
+- [x] Review historical, customary, colonial, parallel and national authorities from 1526 onward.
+- [x] Add sourced authorities and the recent presidential and legislative election returns, including reruns.
+- [x] Verify the SQLite build and documented queries, refresh the README and publish the work branch.
+
+- [ ] Verify the 1526–1580 coverage gap, the founding and succession dates of customary polities, and additional local, colonial and wartime jurisdictions and boundaries.
+- [ ] Retrieve earlier full national and local election returns, a complete later party seat breakdown and names for elected slates. Extend national and local office, party and policy evidence.

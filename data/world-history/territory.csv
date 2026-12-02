@@ -2336,3 +2336,24 @@ vn-province-thanh-hoa,Thanh Hóa Province,subnational-jurisdiction,Asia,,,vn-202
 vn-province-son-la,Sơn La Province,subnational-jurisdiction,Asia,,,vn-2025-provincial-resolution-signed,"Article 1(24), unchanged provincial-level units"
 vn-province-ha-noi,Hà Nội City,subnational-jurisdiction,Asia,,,vn-2025-provincial-resolution-signed,"Article 1(24), unchanged provincial-level units"
 vn-province-hue,Huế City,subnational-jurisdiction,Asia,,,vn-2025-provincial-resolution-signed,"Article 1(24), unchanged provincial-level units"
+hist-ci-bouna,Kingdom and customary authority of Bouna,historical-polity,Africa,,,ci-traditional,"Buna (Bouna), tradition of foundation and ruler succession"
+hist-ci-gyaman,Abron kingdom of Gyaman / Gyaaman,historical-polity,Africa,,,ci-ghana-native,"Gyaaman, kingdom and rulers"
+hist-ci-kong,Kong / Ouattara polity,historical-polity,Africa,,,ci-traditional,Kong chronology and Fama roster
+hist-ci-baoule-sakassou,Baoulé authority at Sakassou / Oualèbo,historical-polity,Africa,,,ci-traditional,"Sakassou, queens, kings and regents"
+hist-ci-sanwi,Sanwi kingdom and customary authority of Krinjabo,historical-polity,Africa,,,ci-traditional,Sanwi chronology and Ohene roster
+hist-ci-sanwi-exile,Sanwi government claim in exile,historical-polity,Africa,,,ci-traditional,"Sanwi chronology, independence claim and provisional government"
+hist-ci-indenie,Indénié / Agni-N’Dénie customary authority,historical-polity,Africa,,,ci-traditional,Agani-N’Denie rulers
+hist-ci-djuablin,Djuablin customary authority,historical-polity,Africa,,,ci-traditional,Djuablin kings and regency
+hist-ci-kabasarana,Kabasarana polity,historical-polity,Africa,,,ci-traditional,Kabasarana rulers and conquest by Samori’s empire
+hist-ci-moossou,Abouré Ehê customary authority of Moossou,historical-polity,Africa,,,ci-traditional,Moossou (Grand Bassam) rulers
+hist-ci-assinie-post,French treaty post of Assinie,historical-polity,Africa,,,ci-chronology,"Assinie, Fort Joinville commandants"
+hist-ci-grand-bassam-post,French treaty post of Grand-Bassam,historical-polity,Africa,,,ci-chronology,"Grand-Bassam, Fort Nemours and superior commandants"
+hist-ci-dabou-post,French treaty post of Dabou,historical-polity,Africa,,,ci-chronology,"Dabou, Fort Ducos commandants"
+hist-ci-french-protectorate,French residents and protectorate of Côte d’Ivoire,historical-polity,Africa,,,ci-chronology,Residents and delegated administration to 1893
+hist-ci-french-colony,French colony and overseas territory of Côte d’Ivoire,historical-polity,Africa,,,ci-chronology,"French governors, 1893–1958"
+hist-ci-french-community-republic,Autonomous Republic of Côte d’Ivoire in the French Community,historical-polity,Africa,,,ci-chronology,"Government Council, provisional government and high commissioners"
+hist-ci-forces-nouvelles,Forces Nouvelles and predecessor rebel administration,historical-polity,Africa,,,ci-chronology,Civil war chronology and Guillaume Soro’s MPCI leadership
+hist-ci-gbagbo-parallel-2010,Gbagbo administration during the 2010–2011 crisis,historical-polity,Africa,,,ci-chronology,"Presidential and prime minister rosters, the overlapping 2010–11 administrations"
+hist-ci-ouattara-parallel-2010,Ouattara administration during the 2010–2011 crisis,historical-polity,Africa,,,ci-chronology,"Presidential and prime minister rosters, the overlapping 2010–11 administrations"
+ci-abidjan-district,Autonomous District of Abidjan,subnational-jurisdiction,Africa,,,ci-britannica,"Côte d’Ivoire, present Abidjan jurisdiction"
+ci-yamoussoukro-district,Autonomous District of Yamoussoukro,subnational-jurisdiction,Africa,,,ci-britannica,"Côte d’Ivoire, present Yamoussoukro jurisdiction"
