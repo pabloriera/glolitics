@@ -1397,3 +1397,12 @@
 
 - [ ] Extend early Maya and other local succession and corroborate colonial intervals and changing territorial bounds using archival records.
 - [ ] Obtain original complete parliamentary individual oath rolls, municipal accessions, later replacements and policy assent and implementation evidence.
+
+## Fiji authority history
+
+- [x] Review chiefly and collective authorities, separate island jurisdictions, colonial and independent government, and military and constitutional transitions.
+- [x] Verify and import the 2022 election and accession stages, and contemporary offices and policy evidence.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Extend earlier named chiefs and island authorities, the date and geography of local control, and earlier and wartime administrative rosters.
+- [ ] Extend historical elections and party affiliation, original parliamentary oaths and membership changes, later executive updates and policy implementation.

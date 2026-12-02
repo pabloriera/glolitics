@@ -349,6 +349,8 @@ The [Djibouti batch](djibouti-history.md) covers Afar and Issa customary authori
 
 The [Belize batch](belize-history.md) covers Maya and colonial authority, independence and territorial claims, official returns for all 31 constituencies, separate parliamentary accessions, later Cabinet portfolios and municipal and policy evidence.
 
+The [Fiji batch](fiji-history.md) covers chiefly and confederal authorities, separate Rotuma and colonial jurisdiction, independence and concurrent military and constitutional stages, and the original 2022 returns, named mandates and modern accessions.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
