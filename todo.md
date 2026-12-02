@@ -812,3 +812,12 @@
 
 - [ ] Verify earlier customary rulers, scope and dates, extend local and district administrations, and corroborate company and colonial authority at each fort.
 - [ ] Retrieve a certified Ablekuma North presidential return, the official July legislative collation, and earlier full nationwide and regional returns. Extend supporting sources for party programmes and policy outcomes.
+
+## Guyana authority history
+
+- [x] Review Indigenous, colonial, local and national governing authorities from 1526 onward.
+- [x] Trace independence, interlocking jurisdictions, current officials and sourced elections and policies.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Verify earlier Indigenous and Maroon rulers, local administrative bounds, and the precise authority and dates of the Dutch and occupied colonies.
+- [ ] Extend historical national and local election returns and all regional member rosters. Reconcile the published rejected-ballot difference and follow up on the Region 10 chair and deputy selection, party programmes and policy outcomes.

@@ -217,6 +217,8 @@ The [Uganda batch](uganda-history.md) covers historic and restored kingdoms and 
 
 The [Ghana batch](ghana-history.md) covers customary authorities, overlapping coastal forts and colonial administrations, Ghanaian independence and republican executives, the British Togoland plebiscite, and verified presidential and parliamentary election returns.
 
+The [Guyana batch](guyana-history.md) covers Indigenous and Maroon authority, the Dutch and British colonies, regional and national successions, the Essequibo proceedings, the 2025 election recount and all 65 gazetted National Assembly members.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
