@@ -177,6 +177,8 @@ The [Sweden batch](sweden-history.md) covers Crown and regency, the chancellery 
 
 The [Iraq batch](iraq-history.md) covers Ottoman and Safavid provinces, Mamluk and Kurdish authorities, British administration, the monarchy and republic, federal and regional offices, and certified federal election returns.
 
+The [Paraguay batch](paraguay-history.md) covers Cario-Guaraní chiefs and mission councils, Spanish colonial and national executives, competing wartime administrations, the Chaco, the 2023 election and the 2026 presidential succession.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
