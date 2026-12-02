@@ -48,7 +48,7 @@
 ## Worldwide collection queue
 
 - [ ] Complete the Protectorate, Great Britain, and present-day United Kingdom chronologies in the current window.
-- [ ] Extend the in-window Inca and Japan records using specialist chronologies and local sources.
+- [ ] Extend the in-window Inca records using specialist chronologies and local sources.
 - [ ] Add further verified authority batches across Oceania, Asia, Africa, Europe, and the Americas from 1526 onward.
 - [ ] Expand coverage beyond M49 to documented historical, Indigenous, territorial, and subnational authorities.
 - [ ] Add independently evidenced territorial extents, competing chronologies and field revisions, and historical policy observations.
@@ -650,3 +650,12 @@
 - [ ] Reconcile early Mutapa and Rozvi reigns, extend traditional jurisdictions and verify the Manyika succession.
 - [ ] Add dated constituency legislative results, reconcile the 2023 National Assembly seat totals, and extend cabinet, vice-presidential and economic and social policy records.
 - [ ] Verify the final Constitutional Court dispositions and track the scope and operation of Act No. 6 of 2026.
+
+## Japan authority history
+
+- [x] Review the imperial, shogunal, regional, occupation and constitutional sources from 1526 onward.
+- [x] Record sourced executives, changing jurisdictions, and the 2026 national parliamentary election returns.
+- [x] Verify the SQLite build and documented queries, refresh the README and publish the batch.
+
+- [ ] Verify court and cabinet calendars, expand domain and local offices and boundaries, and source additional Ryukyu and Indigenous governance records.
+- [ ] Add named proportional representatives, losing district candidates, historical elections, full cabinet appointments, and dated party and policy evidence.

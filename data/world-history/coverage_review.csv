@@ -3,10 +3,10 @@ hist-ancient-egypt,partial,"Regency and royal authority in a segment of the Eigh
 hist-commonwealth,partial,"Both Lords Protector are recorded. Add other governing bodies, authority scope, and exact end dates."
 hist-england,partial,"Selected early entries and a crown chronology for 1066–1707. Earlier reigns, disputed and acting authority, and exact boundary dates need review."
 hist-great-britain,partial,Anne recorded from 1707 to 1714. Extend the chronology through the union with Ireland.
-hist-japan,partial,"Two examples of formal authority. Add the remaining shoguns, imperial reigns and other governing authorities."
+hist-japan,partial,"Imperial succession from the 1526 cutoff, with earlier starts retained. The shogunal and cabinet regimes, regional administrations and changes in jurisdiction have linked records. Verify pre-1526 reigns, court regencies and changes to date conventions."
 hist-mali-empire,partial,"The Mansa Musa record is supplemental. Two later rulers named Mamudu are attested separately in 1534 and 1599, with accession and end unknown. Verify their regnal numbers, succession, territory and reported descent. See docs/mali-history.md."
 hist-republican-england,partial,Parliament recorded for 1649–1653. Research parliamentary transitions before and after the Protectorate.
-m49-392,research-started,Linked shogunal and imperial samples. The wider history and modern offices remain open.
+m49-392,partial,"First in-window review from 1526 onward covers imperial, shogunal, cabinet and occupation authorities, Okinawa and Ryukyu, selected domains and Ainu authority. The 2026 House lower election and cabinet records are sourced. Remaining research includes earlier elections, additional domains and Indigenous governance, local executives, imperial jurisdictions and dated boundaries."
 m49-466,partial,"Initial 1526–November 2026 review. Reuses the Mali and Songhai empires and records Timbuktu pashas, the Bamana, Macina, Tukulor, Kénédougou and Wassoulou authorities, French Sudan, the Mali Federation and the republic. Includes northern interim institutions, Azawad claims, changes of local control and recent government appointments. Verify early successions, smaller jurisdictions, regional control in conflict, official election returns and full party and cabinet records. See docs/mali-history.md."
 m49-818,partial,"Initial review of the 1526–2026 window. Ottoman, dynastic, British and Egyptian national offices and selected local, concurrent and disputed jurisdictions are recorded through November 2026. Check gaps in early Ottoman officeholding, local authority outside the capital, the scope of military occupation and regional offices, and complete electoral returns and affiliations. See docs/egypt-history.md."
 m49-826,research-started,"Linked samples for England, the Commonwealth and Great Britain. The present-day United Kingdom and the other constituent histories need direct records."
@@ -2004,3 +2004,28 @@ hist-zw-southern-rhodesia-company,partial,"Combined company authorities and Sout
 hist-zw-southern-rhodesia,partial,"Responsible government, federal overlap and the continuing British legal position during UDI. Verify constitutional instruments, the restrictive franchise, archives of the colonial cabinet, Parliament, and local authorities."
 hist-zw-rhodesia-udi,partial,"Effective and competing legal authorities, 1965–79. Extend liberation movement institutions, military government functions, electoral rules and local control."
 hist-zw-zimbabwe-rhodesia,partial,"1979 executive offices, effective administration and UK non-recognition. Extend Internal Settlement details, election returns and executive council membership."
+hist-jp-muromachi-bakufu,partial,Formal late Ashikaga appointments and selected rival authorities. Check dates against contemporary Japanese sources and boundaries of effective control.
+hist-jp-azuchi-momoyama,partial,"Selected Oda and Toyotomi authorities and the Council of Five Elders. Extend rival powers, court offices and territorial reach by year."
+hist-jp-tokugawa-bakufu,partial,"Shoguns, selected regents and councillors. Extend city magistrates, subordinate appointments, domain institutions and the late transition."
+hist-jp-early-meiji-government,partial,"Selected interim and Dajō-kan executives. Verify appointments, changing cabinet levels and the timing of the transition."
+hist-jp-imperial-cabinet,partial,"Cabinet succession from 1885, preceding constitutional implementation and continuing through wartime and Allied occupation. Verify full ministries, transitional designations and imperial territorial limits."
+hist-jp-allied-occupation,partial,Supreme commanders and British Commonwealth occupation-command offices. Japanese executives and the emperor also appear in their own records.
+hist-jp-bcof-zone,partial,Three commanders and prefectural area identifiers. Verify changes in zone responsibility and civic jurisdiction.
+hist-jp-ezo-republic,partial,Enomoto’s separate government in 1869. Verify the dates of establishment and surrender and the extent of authority around Hakodate.
+hist-jp-ryukyu-kingdom,partial,"Second Shō dynasty monarchs, regents and the shift to Satsuma supervision, then a short-lived domain. Compare succession calendars and tributary and delegated responsibilities."
+hist-jp-ryukyu-domain,partial,The last Ryukyu king became head of the Japanese domain. Verify office powers and changing boundaries.
+hist-jp-ryukyu-us-administration,partial,"Military governors, civil administrators and high commissioners. Verify jurisdiction by island group and appointment evidence."
+hist-jp-ryukyu-local-government,partial,Early civilian administration and Ryukyu chief executives. Verify assemblies and the jurisdiction of local island offices.
+jp-okinawa-prefecture,partial,"Imperial-era magistrates and governors, post-reversion governors and acting officeholders. Verify latest accession, wartime dates and local jurisdictions."
+hist-jp-aizu-domain,partial,"Daimyō and available succeeding early Meiji governor records. Compare accession calendars, hereditary, regency and delegated responsibilities, and historical boundaries."
+hist-jp-choshu-domain,partial,"Daimyō and available succeeding early Meiji governor records. Compare accession calendars, hereditary, regency and delegated responsibilities, and historical boundaries."
+hist-jp-kaga-domain,partial,"Daimyō and available succeeding early Meiji governor records. Compare accession calendars, hereditary, regency and delegated responsibilities, and historical boundaries."
+hist-jp-matsumae-domain,partial,"Daimyō and available succeeding early Meiji governor records. Compare accession calendars, hereditary, regency and delegated responsibilities, and historical boundaries."
+hist-jp-owari-domain,partial,"Daimyō and available succeeding early Meiji governor records. Compare accession calendars, hereditary, regency and delegated responsibilities, and historical boundaries."
+hist-jp-satsuma-domain,partial,"Daimyō and available succeeding early Meiji governor records. Compare accession calendars, hereditary, regency and delegated responsibilities, and historical boundaries."
+hist-jp-sendai-domain,partial,"Daimyō and available succeeding early Meiji governor records. Compare accession calendars, hereditary, regency and delegated responsibilities, and historical boundaries."
+hist-jp-tosa-domain,partial,"Daimyō and available succeeding early Meiji governor records. Compare accession calendars, hereditary, regency and delegated responsibilities, and historical boundaries."
+hist-jp-tsushima-domain,partial,"Daimyō and available succeeding early Meiji governor records. Compare accession calendars, hereditary, regency and delegated responsibilities, and historical boundaries."
+jp-hokkaido,partial,Governors and selected acting appointments since 1947. Extend earlier local institutions and verify current office terms and election returns.
+jp-tokyo-metropolis,partial,Governors and selected acting appointments since 1947. Extend earlier local institutions and verify current office terms and election returns.
+hist-jp-ainu-hidaka,partial,Named Hidaka chiefs and the documented 1669 alliance. Extend existing Ainu histories through community-based sources and verify leadership dates and changing territorial scope.

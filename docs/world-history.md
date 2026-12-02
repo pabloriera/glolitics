@@ -179,6 +179,10 @@ The [Iraq batch](iraq-history.md) covers Ottoman and Safavid provinces, Mamluk a
 
 The [Paraguay batch](paraguay-history.md) covers Cario-Guaraní chiefs and mission councils, Spanish colonial and national executives, competing wartime administrations, the Chaco, the 2023 election and the 2026 presidential succession.
 
+The [Zimbabwe batch](zimbabwe-history.md) covers linked Mutapa, Manyika, Butua and federal scopes, Shona and Ndebele governments, company and colonial authority, concurrent UDI and British legal authority, independent executives, the 2023 election and the disputed 2026 constitutional amendment.
+
+The [Japan batch](japan-history.md) covers the imperial court, shogunates and daimyo domains, Ryukyu and selected Ainu authority, imperial and postwar executives, occupation administrations, and definitive 2026 election returns.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
@@ -193,5 +197,3 @@ ORDER BY authority_holder;
 This is an inclusive year search for candidate records. A boundary year can include successive or concurrent roles. Negative years denote BCE and there is no year zero. An approximate year is a chronological anchor. A range with `alternative-years` brackets reported alternatives and the display value identifies the alternatives. Unknown ends require individual review for later years. A tenure can appear once per role-and-scope citation in this view, so count distinct tenure IDs for coverage. For evidence on other fields, join `authority_evidence` to `source` using the returned tenure ID. Bibliographic entries and retrieval details are in [source.csv](../data/world-history/source.csv).
 
 The [worldwide data model](data-model.md) describes how to extend the initial SQLite schema to dated geographic extents, competing revisions, and broader government and policy data.
-
-The [Zimbabwe batch](zimbabwe-history.md) covers linked Mutapa, Manyika, Butua and federal scopes, Shona and Ndebele governments, company and colonial authority, concurrent UDI and British legal authority, independent executives, the 2023 election and the disputed 2026 constitutional amendment.
