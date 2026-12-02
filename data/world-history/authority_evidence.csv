@@ -146983,3 +146983,613 @@ ls-senate-member-mawinnie-kanetsi,role-and-scope,ls-senate-roster3,"Members dire
 ls-senate-member-mawinnie-kanetsi,notes,ls-senate-roster3,"Members directory page 3, Hon. 'Mawinnie Kanetsi with title Senator"
 ls-senate-member-mabataung-mokhathali,role-and-scope,ls-senate-roster3,"Members directory page 3, Hon. 'Mabataung Mokhathali with title Senator"
 ls-senate-member-mabataung-mokhathali,notes,ls-senate-roster3,"Members directory page 3, Hon. 'Mabataung Mokhathali with title Senator"
+am-safavid-first-administration,role-and-scope,am-worldstatesmen,"Chronology, creation and Ottoman occupation"
+am-safavid-first-administration,start,am-worldstatesmen,"Chronology, creation and Ottoman occupation"
+am-safavid-first-administration,end,am-worldstatesmen,"Chronology, creation and Ottoman occupation"
+am-safavid-second-administration,role-and-scope,am-iranica-erevan,"Erevan II, the Ottoman–Safavid wars"
+am-safavid-second-administration,start,am-iranica-erevan,"Erevan II, the Ottoman–Safavid wars"
+am-safavid-second-administration,end,am-iranica-erevan,"Erevan II, the Ottoman–Safavid wars"
+am-safavid-third-administration,role-and-scope,am-iranica-erevan,"Erevan II, Safavid restoration, Treaty of Zuhab and later occupation"
+am-safavid-third-administration,start,am-iranica-erevan,"Erevan II, Safavid restoration, Treaty of Zuhab and later occupation"
+am-safavid-third-administration,end,am-iranica-erevan,"Erevan II, Safavid restoration, Treaty of Zuhab and later occupation"
+am-ottoman-admin-1580s,role-and-scope,am-worldstatesmen,First Eyalet of Erivan and Safavid reconquest
+am-ottoman-admin-1580s,start,am-worldstatesmen,First Eyalet of Erivan and Safavid reconquest
+am-ottoman-admin-1580s,end,am-worldstatesmen,First Eyalet of Erivan and Safavid reconquest
+am-ottoman-admin-1580s,notes,am-worldstatesmen,First Eyalet of Erivan and Safavid reconquest
+am-ottoman-admin-1630s,role-and-scope,am-iranica-erevan,"Erevan II, Ottoman capture and reconquest"
+am-ottoman-admin-1630s,start,am-iranica-erevan,"Erevan II, Ottoman capture and reconquest"
+am-ottoman-admin-1630s,end,am-iranica-erevan,"Erevan II, Ottoman capture and reconquest"
+am-ottoman-admin-1720s,role-and-scope,am-iranica-erevan,"Erevan II, Ottoman occupation and Nader’s advance"
+am-ottoman-admin-1720s,start,am-iranica-erevan,"Erevan II, Ottoman occupation and Nader’s advance"
+am-ottoman-admin-1720s,end,am-iranica-erevan,"Erevan II, Ottoman occupation and Nader’s advance"
+am-ottoman-admin-1720s,notes,am-iranica-erevan,"Erevan II, Ottoman occupation and Nader’s advance"
+am-naders-restored-rule,role-and-scope,am-iranica-erevan,"Erevan II, Nader and the formation of the khanate"
+am-naders-restored-rule,start,am-iranica-erevan,"Erevan II, Nader and the formation of the khanate"
+am-naders-restored-rule,end,am-iranica-erevan,"Erevan II, Nader and the formation of the khanate"
+am-safavid-erivan-governor-allahqoli-khan-1695,role-and-scope,am-worldstatesmen,"Governors of Iravan, Allahqoli Khan: 1695 to 1698"
+am-safavid-erivan-governor-allahqoli-khan-1695,start,am-worldstatesmen,"Governors of Iravan, Allahqoli Khan: 1695 to 1698"
+am-safavid-erivan-governor-allahqoli-khan-1695,end,am-worldstatesmen,"Governors of Iravan, Allahqoli Khan: 1695 to 1698"
+am-safavid-erivan-governor-farz-ali-khan-1700,role-and-scope,am-worldstatesmen,"Governors of Iravan, Farz Ali Khan: 1700"
+am-safavid-erivan-governor-farz-ali-khan-1700,start,am-worldstatesmen,"Governors of Iravan, Farz Ali Khan: 1700"
+am-safavid-erivan-governor-mohammad-khan-1704,role-and-scope,am-worldstatesmen,"Governors of Iravan, Mohammad Khan: 1704"
+am-safavid-erivan-governor-mohammad-khan-1704,start,am-worldstatesmen,"Governors of Iravan, Mohammad Khan: 1704"
+am-safavid-erivan-governor-abd-ol-masud-khan-1705,role-and-scope,am-worldstatesmen,"Governors of Iravan, Abd ol-Masud Khan: 1705"
+am-safavid-erivan-governor-abd-ol-masud-khan-1705,start,am-worldstatesmen,"Governors of Iravan, Abd ol-Masud Khan: 1705"
+am-safavid-erivan-governor-mohammad-ali-khan-,role-and-scope,am-worldstatesmen,"Governors of Iravan, Mohammad-Ali Khan:  to 1716"
+am-safavid-erivan-governor-mohammad-ali-khan-,end,am-worldstatesmen,"Governors of Iravan, Mohammad-Ali Khan:  to 1716"
+am-safavid-erivan-governor-mehr-ali-khan-1719,role-and-scope,am-worldstatesmen,"Governors of Iravan, Mehr-Ali Khan: 1719 to 1723"
+am-safavid-erivan-governor-mehr-ali-khan-1719,start,am-worldstatesmen,"Governors of Iravan, Mehr-Ali Khan: 1719 to 1723"
+am-safavid-erivan-governor-mehr-ali-khan-1719,end,am-worldstatesmen,"Governors of Iravan, Mehr-Ali Khan: 1719 to 1723"
+am-safavid-erivan-governor-mahmadqoli-khan-1723,role-and-scope,am-worldstatesmen,"Governors of Iravan, Mahmadqoli Khan: 1723"
+am-safavid-erivan-governor-mahmadqoli-khan-1723,start,am-worldstatesmen,"Governors of Iravan, Mahmadqoli Khan: 1723"
+am-kapan-chief-davit-bek-1722,role-and-scope,am-worldstatesmen,"Chiefs of Kapan in the Syunik revolt, Davit Bek: 1722 to May 1728"
+am-kapan-chief-davit-bek-1722,start,am-worldstatesmen,"Chiefs of Kapan in the Syunik revolt, Davit Bek: 1722 to May 1728"
+am-kapan-chief-davit-bek-1722,end,am-worldstatesmen,"Chiefs of Kapan in the Syunik revolt, Davit Bek: 1722 to May 1728"
+am-kapan-chief-mkhitar-bek-1728,role-and-scope,am-worldstatesmen,"Chiefs of Kapan in the Syunik revolt, Mkhitar Bek: 1728 to 1730"
+am-kapan-chief-mkhitar-bek-1728,start,am-worldstatesmen,"Chiefs of Kapan in the Syunik revolt, Mkhitar Bek: 1728 to 1730"
+am-kapan-chief-mkhitar-bek-1728,end,am-worldstatesmen,"Chiefs of Kapan in the Syunik revolt, Mkhitar Bek: 1728 to 1730"
+am-erivan-khan-mir-mekhti-khan-1747,role-and-scope,am-worldstatesmen,"Khans of Erivan, Mir Mekhti Khan: 1747 to 1752"
+am-erivan-khan-mir-mekhti-khan-1747,start,am-worldstatesmen,"Khans of Erivan, Mir Mekhti Khan: 1747 to 1752"
+am-erivan-khan-mir-mekhti-khan-1747,end,am-worldstatesmen,"Khans of Erivan, Mir Mekhti Khan: 1747 to 1752"
+am-erivan-khan-khalil-khan-1752,role-and-scope,am-worldstatesmen,"Khans of Erivan, Khalil Khan: 1752 to 1755"
+am-erivan-khan-khalil-khan-1752,start,am-worldstatesmen,"Khans of Erivan, Khalil Khan: 1752 to 1755"
+am-erivan-khan-khalil-khan-1752,end,am-worldstatesmen,"Khans of Erivan, Khalil Khan: 1752 to 1755"
+am-erivan-khan-hasan-ali-khan-1755,role-and-scope,am-worldstatesmen,"Khans of Erivan, Hasan Ali Khan: 1755 to 1759"
+am-erivan-khan-hasan-ali-khan-1755,start,am-worldstatesmen,"Khans of Erivan, Hasan Ali Khan: 1755 to 1759"
+am-erivan-khan-hasan-ali-khan-1755,end,am-worldstatesmen,"Khans of Erivan, Hasan Ali Khan: 1755 to 1759"
+am-erivan-khan-huseyn-ali-khan-1759,role-and-scope,am-worldstatesmen,"Khans of Erivan, Huseyn Ali Khan: 1759 to 1783"
+am-erivan-khan-huseyn-ali-khan-1759,start,am-worldstatesmen,"Khans of Erivan, Huseyn Ali Khan: 1759 to 1783"
+am-erivan-khan-huseyn-ali-khan-1759,end,am-worldstatesmen,"Khans of Erivan, Huseyn Ali Khan: 1759 to 1783"
+am-erivan-khan-qulam-ali-khan-1783,role-and-scope,am-worldstatesmen,"Khans of Erivan, Qulam Ali Khan: 1783 to 1784"
+am-erivan-khan-qulam-ali-khan-1783,start,am-worldstatesmen,"Khans of Erivan, Qulam Ali Khan: 1783 to 1784"
+am-erivan-khan-qulam-ali-khan-1783,end,am-worldstatesmen,"Khans of Erivan, Qulam Ali Khan: 1783 to 1784"
+am-erivan-khan-muhammad-khan-1784,role-and-scope,am-worldstatesmen,"Khans of Erivan, Muhammad Khan: 1784 to 1805"
+am-erivan-khan-muhammad-khan-1784,start,am-worldstatesmen,"Khans of Erivan, Muhammad Khan: 1784 to 1805"
+am-erivan-khan-muhammad-khan-1784,end,am-worldstatesmen,"Khans of Erivan, Muhammad Khan: 1784 to 1805"
+am-erivan-khan-mekhti-qulu-khan-1805,role-and-scope,am-worldstatesmen,"Khans of Erivan, Mekhti Qulu Khan: 1805 to 1806"
+am-erivan-khan-mekhti-qulu-khan-1805,start,am-worldstatesmen,"Khans of Erivan, Mekhti Qulu Khan: 1805 to 1806"
+am-erivan-khan-mekhti-qulu-khan-1805,end,am-worldstatesmen,"Khans of Erivan, Mekhti Qulu Khan: 1805 to 1806"
+am-erivan-khan-ahmad-khan-1806,role-and-scope,am-worldstatesmen,"Khans of Erivan, Ahmad Khan: 1806 to Oct 1806"
+am-erivan-khan-ahmad-khan-1806,start,am-worldstatesmen,"Khans of Erivan, Ahmad Khan: 1806 to Oct 1806"
+am-erivan-khan-ahmad-khan-1806,end,am-worldstatesmen,"Khans of Erivan, Ahmad Khan: 1806 to Oct 1806"
+am-erivan-khan-huseyn-qulu-khan-1807,role-and-scope,am-worldstatesmen,"Khans of Erivan, Huseyn Qulu Khan: 1807 to Oct 1827"
+am-erivan-khan-huseyn-qulu-khan-1807,start,am-worldstatesmen,"Khans of Erivan, Huseyn Qulu Khan: 1807 to Oct 1827"
+am-erivan-khan-huseyn-qulu-khan-1807,end,am-worldstatesmen,"Khans of Erivan, Huseyn Qulu Khan: 1807 to Oct 1827"
+am-erivan-khan-huseyn-qulu-khan-1807,notes,am-worldstatesmen,"Khans of Erivan, Huseyn Qulu Khan: 1807 to Oct 1827"
+am-oblast-administrator-afanasiy-krasovskiy-1827,role-and-scope,am-worldstatesmen,"Administrators of the Armenian Oblast and provisional administration, Afanasiy Krasovskiy: 1827 to 1828"
+am-oblast-administrator-afanasiy-krasovskiy-1827,start,am-worldstatesmen,"Administrators of the Armenian Oblast and provisional administration, Afanasiy Krasovskiy: 1827 to 1828"
+am-oblast-administrator-afanasiy-krasovskiy-1827,end,am-worldstatesmen,"Administrators of the Armenian Oblast and provisional administration, Afanasiy Krasovskiy: 1827 to 1828"
+am-oblast-administrator-aleksandr-chavchavadze-1828,role-and-scope,am-worldstatesmen,"Administrators of the Armenian Oblast and provisional administration, Aleksandr Chavchavadze: 1828 to 1830"
+am-oblast-administrator-aleksandr-chavchavadze-1828,start,am-worldstatesmen,"Administrators of the Armenian Oblast and provisional administration, Aleksandr Chavchavadze: 1828 to 1830"
+am-oblast-administrator-aleksandr-chavchavadze-1828,end,am-worldstatesmen,"Administrators of the Armenian Oblast and provisional administration, Aleksandr Chavchavadze: 1828 to 1830"
+am-oblast-administrator-vasiliy-bebutov-1830,role-and-scope,am-worldstatesmen,"Administrators of the Armenian Oblast and provisional administration, Vasiliy Bebutov: 1830 to 1838"
+am-oblast-administrator-vasiliy-bebutov-1830,start,am-worldstatesmen,"Administrators of the Armenian Oblast and provisional administration, Vasiliy Bebutov: 1830 to 1838"
+am-oblast-administrator-vasiliy-bebutov-1830,end,am-worldstatesmen,"Administrators of the Armenian Oblast and provisional administration, Vasiliy Bebutov: 1830 to 1838"
+am-oblast-administrator-andrey-patsovskiy-1838,role-and-scope,am-worldstatesmen,"Administrators of the Armenian Oblast and provisional administration, Andrey Patsovskiy: 1838 to 1839"
+am-oblast-administrator-andrey-patsovskiy-1838,start,am-worldstatesmen,"Administrators of the Armenian Oblast and provisional administration, Andrey Patsovskiy: 1838 to 1839"
+am-oblast-administrator-andrey-patsovskiy-1838,end,am-worldstatesmen,"Administrators of the Armenian Oblast and provisional administration, Andrey Patsovskiy: 1838 to 1839"
+am-yerevan-imperial-governor-ivan-nazorov-1849,role-and-scope,am-worldstatesmen,"Military, civil and provisional administrators of Yerevan Governorate, Ivan Nazorov: 1849 to 1858"
+am-yerevan-imperial-governor-ivan-nazorov-1849,start,am-worldstatesmen,"Military, civil and provisional administrators of Yerevan Governorate, Ivan Nazorov: 1849 to 1858"
+am-yerevan-imperial-governor-ivan-nazorov-1849,end,am-worldstatesmen,"Military, civil and provisional administrators of Yerevan Governorate, Ivan Nazorov: 1849 to 1858"
+am-yerevan-imperial-governor-nikolay-kolyubakin-1858,role-and-scope,am-worldstatesmen,"Military, civil and provisional administrators of Yerevan Governorate, Nikolay Kolyubakin: 1858 to 1860"
+am-yerevan-imperial-governor-nikolay-kolyubakin-1858,start,am-worldstatesmen,"Military, civil and provisional administrators of Yerevan Governorate, Nikolay Kolyubakin: 1858 to 1860"
+am-yerevan-imperial-governor-nikolay-kolyubakin-1858,end,am-worldstatesmen,"Military, civil and provisional administrators of Yerevan Governorate, Nikolay Kolyubakin: 1858 to 1860"
+am-yerevan-imperial-governor-osip-shcherbov-nefedovich-1861,role-and-scope,am-worldstatesmen,"Military, civil and provisional administrators of Yerevan Governorate, Osip Shcherbov-Nefedovich: 1861 to 1864"
+am-yerevan-imperial-governor-osip-shcherbov-nefedovich-1861,start,am-worldstatesmen,"Military, civil and provisional administrators of Yerevan Governorate, Osip Shcherbov-Nefedovich: 1861 to 1864"
+am-yerevan-imperial-governor-osip-shcherbov-nefedovich-1861,end,am-worldstatesmen,"Military, civil and provisional administrators of Yerevan Governorate, Osip Shcherbov-Nefedovich: 1861 to 1864"
+am-yerevan-imperial-governor-mikhail-astafyev-1864,role-and-scope,am-worldstatesmen,"Military, civil and provisional administrators of Yerevan Governorate, Mikhail Astafyev: 1864 to 1869"
+am-yerevan-imperial-governor-mikhail-astafyev-1864,start,am-worldstatesmen,"Military, civil and provisional administrators of Yerevan Governorate, Mikhail Astafyev: 1864 to 1869"
+am-yerevan-imperial-governor-mikhail-astafyev-1864,end,am-worldstatesmen,"Military, civil and provisional administrators of Yerevan Governorate, Mikhail Astafyev: 1864 to 1869"
+am-yerevan-imperial-governor-nikolay-karmalin-20-may-1869,role-and-scope,am-worldstatesmen,"Military, civil and provisional administrators of Yerevan Governorate, Nikolay Karmalin: 20 May 1869 to 26 Jun 1873"
+am-yerevan-imperial-governor-nikolay-karmalin-20-may-1869,start,am-worldstatesmen,"Military, civil and provisional administrators of Yerevan Governorate, Nikolay Karmalin: 20 May 1869 to 26 Jun 1873"
+am-yerevan-imperial-governor-nikolay-karmalin-20-may-1869,end,am-worldstatesmen,"Military, civil and provisional administrators of Yerevan Governorate, Nikolay Karmalin: 20 May 1869 to 26 Jun 1873"
+am-yerevan-imperial-governor-mikhail-roslavlev-jun-1873,role-and-scope,am-worldstatesmen,"Military, civil and provisional administrators of Yerevan Governorate, Mikhail Roslavlev: Jun 1873 to 1880"
+am-yerevan-imperial-governor-mikhail-roslavlev-jun-1873,start,am-worldstatesmen,"Military, civil and provisional administrators of Yerevan Governorate, Mikhail Roslavlev: Jun 1873 to 1880"
+am-yerevan-imperial-governor-mikhail-roslavlev-jun-1873,end,am-worldstatesmen,"Military, civil and provisional administrators of Yerevan Governorate, Mikhail Roslavlev: Jun 1873 to 1880"
+am-yerevan-imperial-governor-mikhail-shalikov-3-apr-1880,role-and-scope,am-worldstatesmen,"Military, civil and provisional administrators of Yerevan Governorate, Mikhail Shalikov: 3 Apr 1880 to 3 Jan 1891"
+am-yerevan-imperial-governor-mikhail-shalikov-3-apr-1880,start,am-worldstatesmen,"Military, civil and provisional administrators of Yerevan Governorate, Mikhail Shalikov: 3 Apr 1880 to 3 Jan 1891"
+am-yerevan-imperial-governor-mikhail-shalikov-3-apr-1880,end,am-worldstatesmen,"Military, civil and provisional administrators of Yerevan Governorate, Mikhail Shalikov: 3 Apr 1880 to 3 Jan 1891"
+am-yerevan-imperial-governor-aleksandr-freze-14-feb-1891,role-and-scope,am-worldstatesmen,"Military, civil and provisional administrators of Yerevan Governorate, Aleksandr Freze: 14 Feb 1891 to 28 Nov 1895"
+am-yerevan-imperial-governor-aleksandr-freze-14-feb-1891,start,am-worldstatesmen,"Military, civil and provisional administrators of Yerevan Governorate, Aleksandr Freze: 14 Feb 1891 to 28 Nov 1895"
+am-yerevan-imperial-governor-aleksandr-freze-14-feb-1891,end,am-worldstatesmen,"Military, civil and provisional administrators of Yerevan Governorate, Aleksandr Freze: 14 Feb 1891 to 28 Nov 1895"
+am-yerevan-imperial-governor-vladimir-von-tizengauzen-3-mar-1896,role-and-scope,am-worldstatesmen,"Military, civil and provisional administrators of Yerevan Governorate, Vladimir von Tizengauzen: 3 Mar 1896 to 1916"
+am-yerevan-imperial-governor-vladimir-von-tizengauzen-3-mar-1896,start,am-worldstatesmen,"Military, civil and provisional administrators of Yerevan Governorate, Vladimir von Tizengauzen: 3 Mar 1896 to 1916"
+am-yerevan-imperial-governor-vladimir-von-tizengauzen-3-mar-1896,end,am-worldstatesmen,"Military, civil and provisional administrators of Yerevan Governorate, Vladimir von Tizengauzen: 3 Mar 1896 to 1916"
+am-yerevan-imperial-governor-arkadiy-strelbitskiy-1916,role-and-scope,am-worldstatesmen,"Military, civil and provisional administrators of Yerevan Governorate, Arkadiy Strelbitskiy: 1916 to Mar 1917"
+am-yerevan-imperial-governor-arkadiy-strelbitskiy-1916,start,am-worldstatesmen,"Military, civil and provisional administrators of Yerevan Governorate, Arkadiy Strelbitskiy: 1916 to Mar 1917"
+am-yerevan-imperial-governor-arkadiy-strelbitskiy-1916,end,am-worldstatesmen,"Military, civil and provisional administrators of Yerevan Governorate, Arkadiy Strelbitskiy: 1916 to Mar 1917"
+am-yerevan-imperial-governor-sahak-torosyan-c-feb-1918,role-and-scope,am-worldstatesmen,"Military, civil and provisional administrators of Yerevan Governorate, Sahak Torosyan: c. Feb 1918"
+am-yerevan-imperial-governor-sahak-torosyan-c-feb-1918,start,am-worldstatesmen,"Military, civil and provisional administrators of Yerevan Governorate, Sahak Torosyan: c. Feb 1918"
+am-yerevan-imperial-governor-sahak-torosyan-c-feb-1918,notes,am-worldstatesmen,"Military, civil and provisional administrators of Yerevan Governorate, Sahak Torosyan: c. Feb 1918"
+am-armenian-national-aharonian,role-and-scope,am-worldstatesmen,"National Council, Tiflis and the July move"
+am-armenian-national-aharonian,start,am-worldstatesmen,"National Council, Tiflis and the July move"
+am-armenian-national-aharonian,end,am-worldstatesmen,"National Council, Tiflis and the July move"
+am-armenian-national-aharonian,notes,am-worldstatesmen,"National Council, Tiflis and the July move"
+am-armenian-national-aharonian,notes,am-arch-national-council,Footnote 1 on diplomatic mission and acting selection
+am-yerevan-council-manukyan,role-and-scope,am-arch-yerevan-council,"Local provisional governing scope, appointment and transfer"
+am-yerevan-council-manukyan,start,am-arch-yerevan-council,"Local provisional governing scope, appointment and transfer"
+am-yerevan-council-manukyan,end,am-arch-yerevan-council,"Local provisional governing scope, appointment and transfer"
+am-national-acting-sahakyan,role-and-scope,am-arch-national-council,"Footnote 1, acting in Tiflis and then movement to Yerevan"
+am-national-acting-sahakyan,start,am-arch-national-council,"Footnote 1, acting in Tiflis and then movement to Yerevan"
+am-national-acting-sahakyan,end,am-arch-national-council,"Footnote 1, acting in Tiflis and then movement to Yerevan"
+am-national-acting-sahakyan,capacity,am-arch-national-council,"Footnote 1, acting in Tiflis and then movement to Yerevan"
+am-national-council-sahakyan,role-and-scope,am-arch-national-council,Council in Yerevan
+am-national-council-sahakyan,start,am-arch-national-council,Council in Yerevan
+am-national-council-sahakyan,end,am-arch-national-council,Council in Yerevan
+am-first-republic-council-sahakyan,role-and-scope,am-arch-council-armenia,Adjournment and ensuing transition from Council to Parliament
+am-first-republic-council-sahakyan,start,am-arch-council-armenia,Adjournment and ensuing transition from Council to Parliament
+am-first-republic-council-sahakyan,end,am-arch-council-armenia,Adjournment and ensuing transition from Council to Parliament
+am-first-parliament-avetik-sahakyan-1-aug-1919,role-and-scope,am-arch-first-parliament,"President and exercised vice-presidential functions, Avetik Sahakyan: 1 Aug 1919 to 5 Aug 1919"
+am-first-parliament-avetik-sahakyan-1-aug-1919,start,am-arch-first-parliament,"President and exercised vice-presidential functions, Avetik Sahakyan: 1 Aug 1919 to 5 Aug 1919"
+am-first-parliament-avetik-sahakyan-1-aug-1919,end,am-arch-first-parliament,"President and exercised vice-presidential functions, Avetik Sahakyan: 1 Aug 1919 to 5 Aug 1919"
+am-first-parliament-avetik-sahakyan-1-aug-1919,notes,am-arch-first-parliament,"President and exercised vice-presidential functions, Avetik Sahakyan: 1 Aug 1919 to 5 Aug 1919"
+am-first-parliament-avetis-aharonyan-5-aug-1919,role-and-scope,am-arch-first-parliament,"President and exercised vice-presidential functions, Avetis Aharonyan: 5 Aug 1919 to 4 Nov 1920"
+am-first-parliament-avetis-aharonyan-5-aug-1919,start,am-arch-first-parliament,"President and exercised vice-presidential functions, Avetis Aharonyan: 5 Aug 1919 to 4 Nov 1920"
+am-first-parliament-avetis-aharonyan-5-aug-1919,end,am-arch-first-parliament,"President and exercised vice-presidential functions, Avetis Aharonyan: 5 Aug 1919 to 4 Nov 1920"
+am-first-parliament-avetis-aharonyan-5-aug-1919,notes,am-arch-first-parliament,"President and exercised vice-presidential functions, Avetis Aharonyan: 5 Aug 1919 to 4 Nov 1920"
+am-first-parliament-sargis-araratyan-5-aug-1919,role-and-scope,am-arch-first-parliament,"President and exercised vice-presidential functions, Sargis Araratyan: 5 Aug 1919 to 10 Aug 1919"
+am-first-parliament-sargis-araratyan-5-aug-1919,start,am-arch-first-parliament,"President and exercised vice-presidential functions, Sargis Araratyan: 5 Aug 1919 to 10 Aug 1919"
+am-first-parliament-sargis-araratyan-5-aug-1919,end,am-arch-first-parliament,"President and exercised vice-presidential functions, Sargis Araratyan: 5 Aug 1919 to 10 Aug 1919"
+am-first-parliament-sargis-araratyan-5-aug-1919,capacity,am-arch-first-parliament,"President and exercised vice-presidential functions, Sargis Araratyan: 5 Aug 1919 to 10 Aug 1919"
+am-first-parliament-hovsep-arghutyan-10-aug-1919,role-and-scope,am-arch-first-parliament,"President and exercised vice-presidential functions, Hovsep Arghutyan: 10 Aug 1919 to 16 Sep 1919"
+am-first-parliament-hovsep-arghutyan-10-aug-1919,start,am-arch-first-parliament,"President and exercised vice-presidential functions, Hovsep Arghutyan: 10 Aug 1919 to 16 Sep 1919"
+am-first-parliament-hovsep-arghutyan-10-aug-1919,end,am-arch-first-parliament,"President and exercised vice-presidential functions, Hovsep Arghutyan: 10 Aug 1919 to 16 Sep 1919"
+am-first-parliament-hovsep-arghutyan-10-aug-1919,capacity,am-arch-first-parliament,"President and exercised vice-presidential functions, Hovsep Arghutyan: 10 Aug 1919 to 16 Sep 1919"
+am-first-parliament-sirakan-tigranyan-16-sep-1919,role-and-scope,am-arch-first-parliament,"President and exercised vice-presidential functions, Sirakan Tigranyan: 16 Sep 1919 to 4 Nov 1919"
+am-first-parliament-sirakan-tigranyan-16-sep-1919,start,am-arch-first-parliament,"President and exercised vice-presidential functions, Sirakan Tigranyan: 16 Sep 1919 to 4 Nov 1919"
+am-first-parliament-sirakan-tigranyan-16-sep-1919,end,am-arch-first-parliament,"President and exercised vice-presidential functions, Sirakan Tigranyan: 16 Sep 1919 to 4 Nov 1919"
+am-first-parliament-sirakan-tigranyan-16-sep-1919,capacity,am-arch-first-parliament,"President and exercised vice-presidential functions, Sirakan Tigranyan: 16 Sep 1919 to 4 Nov 1919"
+am-first-parliament-avetik-sahakyan-6-nov-1919,role-and-scope,am-arch-first-parliament,"President and exercised vice-presidential functions, Avetik Sahakyan: 6 Nov 1919 to 4 Nov 1920"
+am-first-parliament-avetik-sahakyan-6-nov-1919,start,am-arch-first-parliament,"President and exercised vice-presidential functions, Avetik Sahakyan: 6 Nov 1919 to 4 Nov 1920"
+am-first-parliament-avetik-sahakyan-6-nov-1919,end,am-arch-first-parliament,"President and exercised vice-presidential functions, Avetik Sahakyan: 6 Nov 1919 to 4 Nov 1920"
+am-first-parliament-avetik-sahakyan-6-nov-1919,capacity,am-arch-first-parliament,"President and exercised vice-presidential functions, Avetik Sahakyan: 6 Nov 1919 to 4 Nov 1920"
+am-first-parliament-hovhannes-kajaznuni-4-nov-1920,role-and-scope,am-arch-first-parliament,"President and exercised vice-presidential functions, Hovhannes Kajaznuni: 4 Nov 1920 to 2 Dec 1920"
+am-first-parliament-hovhannes-kajaznuni-4-nov-1920,start,am-arch-first-parliament,"President and exercised vice-presidential functions, Hovhannes Kajaznuni: 4 Nov 1920 to 2 Dec 1920"
+am-first-parliament-hovhannes-kajaznuni-4-nov-1920,end,am-arch-first-parliament,"President and exercised vice-presidential functions, Hovhannes Kajaznuni: 4 Nov 1920 to 2 Dec 1920"
+am-first-parliament-sirakan-tigranyan-16-sep-1919,end,am-worldstatesmen,WorldStatesmen dates the period of exercised presiding functions to November 1919. The formal vice-presidency lasted longer.
+am-first-prime-minister-hovhannes-kajaznuni-20-jul-1918,role-and-scope,am-arch-first-executive,"Heads of Government, 1918–1920, Hovhannes Kajaznuni: 20 Jul 1918 to 7 Aug 1919"
+am-first-prime-minister-hovhannes-kajaznuni-20-jul-1918,start,am-arch-first-executive,"Heads of Government, 1918–1920, Hovhannes Kajaznuni: 20 Jul 1918 to 7 Aug 1919"
+am-first-prime-minister-hovhannes-kajaznuni-20-jul-1918,end,am-arch-first-executive,"Heads of Government, 1918–1920, Hovhannes Kajaznuni: 20 Jul 1918 to 7 Aug 1919"
+am-first-prime-minister-hovhannes-kajaznuni-20-jul-1918,notes,am-arch-first-executive,"Heads of Government, 1918–1920, Hovhannes Kajaznuni: 20 Jul 1918 to 7 Aug 1919"
+am-first-prime-minister-aleksandr-khatisyan-7-aug-1919,role-and-scope,am-arch-first-executive,"Heads of Government, 1918–1920, Aleksandr Khatisyan: 7 Aug 1919 to 5 May 1920"
+am-first-prime-minister-aleksandr-khatisyan-7-aug-1919,start,am-arch-first-executive,"Heads of Government, 1918–1920, Aleksandr Khatisyan: 7 Aug 1919 to 5 May 1920"
+am-first-prime-minister-aleksandr-khatisyan-7-aug-1919,end,am-arch-first-executive,"Heads of Government, 1918–1920, Aleksandr Khatisyan: 7 Aug 1919 to 5 May 1920"
+am-first-prime-minister-hamazasp-ohanjanyan-5-may-1920,role-and-scope,am-arch-first-executive,"Heads of Government, 1918–1920, Hamazasp Ohanjanyan: 5 May 1920 to 23 Nov 1920"
+am-first-prime-minister-hamazasp-ohanjanyan-5-may-1920,start,am-arch-first-executive,"Heads of Government, 1918–1920, Hamazasp Ohanjanyan: 5 May 1920 to 23 Nov 1920"
+am-first-prime-minister-hamazasp-ohanjanyan-5-may-1920,end,am-arch-first-executive,"Heads of Government, 1918–1920, Hamazasp Ohanjanyan: 5 May 1920 to 23 Nov 1920"
+am-first-prime-minister-simon-vratsyan-23-nov-1920,role-and-scope,am-arch-first-executive,"Heads of Government, 1918–1920, Simon Vratsyan: 23 Nov 1920 to 2 Dec 1920"
+am-first-prime-minister-simon-vratsyan-23-nov-1920,start,am-arch-first-executive,"Heads of Government, 1918–1920, Simon Vratsyan: 23 Nov 1920 to 2 Dec 1920"
+am-first-prime-minister-simon-vratsyan-23-nov-1920,end,am-arch-first-executive,"Heads of Government, 1918–1920, Simon Vratsyan: 23 Nov 1920 to 2 Dec 1920"
+am-first-acting-khatisyan,role-and-scope,am-worldstatesmen,Government chronology distinguishes acting and later substantive term
+am-first-acting-khatisyan,start,am-worldstatesmen,Government chronology distinguishes acting and later substantive term
+am-first-acting-khatisyan,end,am-worldstatesmen,Government chronology distinguishes acting and later substantive term
+am-first-acting-khatisyan,capacity,am-worldstatesmen,Government chronology distinguishes acting and later substantive term
+am-lori-british-commissioner,role-and-scope,am-worldstatesmen,"Neutral-zone Commissioner, acting until 27 January"
+am-lori-british-commissioner,start,am-worldstatesmen,"Neutral-zone Commissioner, acting until 27 January"
+am-lori-british-commissioner,end,am-worldstatesmen,"Neutral-zone Commissioner, acting until 27 January"
+am-ally-haskell,role-and-scope,am-worldstatesmen,Allied representative and high commissioner
+am-ally-haskell,start,am-worldstatesmen,Allied representative and high commissioner
+am-ally-haskell,end,am-worldstatesmen,Allied representative and high commissioner
+am-ally-haskell,notes,am-worldstatesmen,Allied representative and high commissioner
+am-1920-alexandropol-rebellion,role-and-scope,am-worldstatesmen,Alexandropol May uprising
+am-1920-alexandropol-rebellion,start,am-worldstatesmen,Alexandropol May uprising
+am-1920-alexandropol-rebellion,end,am-worldstatesmen,Alexandropol May uprising
+am-1920-dro-transition,role-and-scope,am-worldstatesmen,Transitional commander during the first republic’s transfer of authority
+am-1920-dro-transition,start,am-worldstatesmen,Transitional commander during the first republic’s transfer of authority
+am-1920-dro-transition,end,am-worldstatesmen,Transitional commander during the first republic’s transfer of authority
+am-zangezur-council-smbat-melik-stepanyan-jul-1918,role-and-scope,am-worldstatesmen,"Zangezur local National Council, Smbat Melik-Stepanyan: Jul 1918 to Mar 1919"
+am-zangezur-council-smbat-melik-stepanyan-jul-1918,start,am-worldstatesmen,"Zangezur local National Council, Smbat Melik-Stepanyan: Jul 1918 to Mar 1919"
+am-zangezur-council-smbat-melik-stepanyan-jul-1918,end,am-worldstatesmen,"Zangezur local National Council, Smbat Melik-Stepanyan: Jul 1918 to Mar 1919"
+am-zangezur-council-mushegh-zakharyan-mar-1919,role-and-scope,am-worldstatesmen,"Zangezur local National Council, Mushegh Zakharyan: Mar 1919 to Jul 1919"
+am-zangezur-council-mushegh-zakharyan-mar-1919,start,am-worldstatesmen,"Zangezur local National Council, Mushegh Zakharyan: Mar 1919 to Jul 1919"
+am-zangezur-council-mushegh-zakharyan-mar-1919,end,am-worldstatesmen,"Zangezur local National Council, Mushegh Zakharyan: Mar 1919 to Jul 1919"
+am-zangezur-council-arshak-shirinyan-jul-1919,role-and-scope,am-worldstatesmen,"Zangezur local National Council, Arshak Shirinyan: Jul 1919 to Nov 1919"
+am-zangezur-council-arshak-shirinyan-jul-1919,start,am-worldstatesmen,"Zangezur local National Council, Arshak Shirinyan: Jul 1919 to Nov 1919"
+am-zangezur-council-arshak-shirinyan-jul-1919,end,am-worldstatesmen,"Zangezur local National Council, Arshak Shirinyan: Jul 1919 to Nov 1919"
+am-zangezur-commissar-arsen-shakhmazyan-6-mar-1919,role-and-scope,am-worldstatesmen,"Zangezur commissars, local and nominal remits, Arsen Shakhmazyan: 6 Mar 1919 to Nov 1919"
+am-zangezur-commissar-arsen-shakhmazyan-6-mar-1919,start,am-worldstatesmen,"Zangezur commissars, local and nominal remits, Arsen Shakhmazyan: 6 Mar 1919 to Nov 1919"
+am-zangezur-commissar-arsen-shakhmazyan-6-mar-1919,end,am-worldstatesmen,"Zangezur commissars, local and nominal remits, Arsen Shakhmazyan: 6 Mar 1919 to Nov 1919"
+am-zangezur-commissar-arsen-shakhmazyan-6-mar-1919,capacity,am-worldstatesmen,"Zangezur commissars, local and nominal remits, Arsen Shakhmazyan: 6 Mar 1919 to Nov 1919"
+am-zangezur-commissar-sarkis-melik-yolchyan-nov-1919,role-and-scope,am-worldstatesmen,"Zangezur commissars, local and nominal remits, Sarkis Melik-Yolchyan: Nov 1919 to Jul 1920"
+am-zangezur-commissar-sarkis-melik-yolchyan-nov-1919,start,am-worldstatesmen,"Zangezur commissars, local and nominal remits, Sarkis Melik-Yolchyan: Nov 1919 to Jul 1920"
+am-zangezur-commissar-sarkis-melik-yolchyan-nov-1919,end,am-worldstatesmen,"Zangezur commissars, local and nominal remits, Sarkis Melik-Yolchyan: Nov 1919 to Jul 1920"
+am-zangezur-commissar-sarkis-melik-yolchyan-nov-1919,notes,am-worldstatesmen,"Zangezur commissars, local and nominal remits, Sarkis Melik-Yolchyan: Nov 1919 to Jul 1920"
+am-zangezur-nzhdeh-dictatorship,role-and-scope,am-worldstatesmen,Zangezur revolts and titles
+am-zangezur-nzhdeh-dictatorship,start,am-worldstatesmen,Zangezur revolts and titles
+am-zangezur-nzhdeh-dictatorship,end,am-worldstatesmen,Zangezur revolts and titles
+am-zangezur-autonomy-governor,role-and-scope,am-worldstatesmen,Local chief and uncertain end month
+am-zangezur-autonomy-governor,start,am-worldstatesmen,Local chief and uncertain end month
+am-zangezur-autonomy-governor,end,am-worldstatesmen,Local chief and uncertain end month
+am-zangezur-mountainous-prime,role-and-scope,am-worldstatesmen,"Proclamation, chief minister, merger and continuing local autonomy to July"
+am-zangezur-mountainous-prime,start,am-worldstatesmen,"Proclamation, chief minister, merger and continuing local autonomy to July"
+am-zangezur-mountainous-prime,end,am-worldstatesmen,"Proclamation, chief minister, merger and continuing local autonomy to July"
+am-zangezur-mountainous-de-facto,role-and-scope,am-worldstatesmen,De facto continuation after declaration of merger
+am-zangezur-mountainous-de-facto,start,am-worldstatesmen,De facto continuation after declaration of merger
+am-zangezur-mountainous-de-facto,end,am-worldstatesmen,De facto continuation after declaration of merger
+am-vratsyan-salvation-yerevan,role-and-scope,am-arch-anti-soviet,Control of Yerevan until 2 April
+am-vratsyan-salvation-yerevan,start,am-arch-anti-soviet,Control of Yerevan until 2 April
+am-vratsyan-salvation-yerevan,end,am-arch-anti-soviet,Control of Yerevan until 2 April
+am-vratsyan-salvation-syunik,role-and-scope,am-arch-anti-soviet,Retreat to southeastern Armenia and dissolution at Tatev
+am-vratsyan-salvation-syunik,start,am-arch-anti-soviet,Retreat to southeastern Armenia and dissolution at Tatev
+am-vratsyan-salvation-syunik,end,am-arch-anti-soviet,Retreat to southeastern Armenia and dissolution at Tatev
+am-vratsyan-rival-government-syunik,role-and-scope,am-arch-anti-soviet,Government in opposition to Soviet Armenian authority
+am-vratsyan-rival-government-syunik,start,am-arch-anti-soviet,Government in opposition to Soviet Armenian authority
+am-vratsyan-rival-government-syunik,end,am-arch-anti-soviet,Government in opposition to Soviet Armenian authority
+am-vratsyan-rival-government-syunik,capacity,am-arch-anti-soviet,Government in opposition to Soviet Armenian authority
+am-revcom-chair-sargis-kasyan-29-nov-1920,role-and-scope,am-arch-revcom,"Chair dates and move to Yerevan, Sargis Kasyan: 29 Nov 1920 to 5? May 1921"
+am-revcom-chair-sargis-kasyan-29-nov-1920,start,am-arch-revcom,"Chair dates and move to Yerevan, Sargis Kasyan: 29 Nov 1920 to 5? May 1921"
+am-revcom-chair-sargis-kasyan-29-nov-1920,end,am-arch-revcom,"Chair dates and move to Yerevan, Sargis Kasyan: 29 Nov 1920 to 5? May 1921"
+am-revcom-chair-sargis-kasyan-29-nov-1920,notes,am-arch-revcom,"Chair dates and move to Yerevan, Sargis Kasyan: 29 Nov 1920 to 5? May 1921"
+am-revcom-chair-aleksandr-myasnikyan-5-may-1921,role-and-scope,am-arch-revcom,"Chair dates and move to Yerevan, Aleksandr Myasnikyan: 5? May 1921 to 21 May 1921"
+am-revcom-chair-aleksandr-myasnikyan-5-may-1921,start,am-arch-revcom,"Chair dates and move to Yerevan, Aleksandr Myasnikyan: 5? May 1921 to 21 May 1921"
+am-revcom-chair-aleksandr-myasnikyan-5-may-1921,end,am-arch-revcom,"Chair dates and move to Yerevan, Aleksandr Myasnikyan: 5? May 1921 to 21 May 1921"
+am-soviet-state-cec-sargis-hambardzumyan-5-feb-1922,role-and-scope,am-arch-soviet-cec,"Central Executive Committee chair chronology, Sargis Hambardzumyan: 5 Feb 1922 to 23 Jun 1925"
+am-soviet-state-cec-sargis-hambardzumyan-5-feb-1922,start,am-arch-soviet-cec,"Central Executive Committee chair chronology, Sargis Hambardzumyan: 5 Feb 1922 to 23 Jun 1925"
+am-soviet-state-cec-sargis-hambardzumyan-5-feb-1922,end,am-arch-soviet-cec,"Central Executive Committee chair chronology, Sargis Hambardzumyan: 5 Feb 1922 to 23 Jun 1925"
+am-soviet-state-cec-artashes-karinyan-23-jun-1925,role-and-scope,am-arch-soviet-cec,"Central Executive Committee chair chronology, Artashes Karinyan: 23 Jun 1925 to 7 Jul 1928"
+am-soviet-state-cec-artashes-karinyan-23-jun-1925,start,am-arch-soviet-cec,"Central Executive Committee chair chronology, Artashes Karinyan: 23 Jun 1925 to 7 Jul 1928"
+am-soviet-state-cec-artashes-karinyan-23-jun-1925,end,am-arch-soviet-cec,"Central Executive Committee chair chronology, Artashes Karinyan: 23 Jun 1925 to 7 Jul 1928"
+am-soviet-state-cec-sargis-kasyan-7-jul-1928,role-and-scope,am-arch-soviet-cec,"Central Executive Committee chair chronology, Sargis Kasyan: 7 Jul 1928 to 18 Feb 1931"
+am-soviet-state-cec-sargis-kasyan-7-jul-1928,start,am-arch-soviet-cec,"Central Executive Committee chair chronology, Sargis Kasyan: 7 Jul 1928 to 18 Feb 1931"
+am-soviet-state-cec-sargis-kasyan-7-jul-1928,end,am-arch-soviet-cec,"Central Executive Committee chair chronology, Sargis Kasyan: 7 Jul 1928 to 18 Feb 1931"
+am-soviet-state-cec-armen-ananyan-18-feb-1931,role-and-scope,am-arch-soviet-cec,"Central Executive Committee chair chronology, Armen Ananyan: 18 Feb 1931 to 23 Apr 1933"
+am-soviet-state-cec-armen-ananyan-18-feb-1931,start,am-arch-soviet-cec,"Central Executive Committee chair chronology, Armen Ananyan: 18 Feb 1931 to 23 Apr 1933"
+am-soviet-state-cec-armen-ananyan-18-feb-1931,end,am-arch-soviet-cec,"Central Executive Committee chair chronology, Armen Ananyan: 18 Feb 1931 to 23 Apr 1933"
+am-soviet-state-cec-sergo-martikyan-23-apr-1933,role-and-scope,am-arch-soviet-cec,"Central Executive Committee chair chronology, Sergo Martikyan: 23 Apr 1933 to 17 Nov 1936"
+am-soviet-state-cec-sergo-martikyan-23-apr-1933,start,am-arch-soviet-cec,"Central Executive Committee chair chronology, Sergo Martikyan: 23 Apr 1933 to 17 Nov 1936"
+am-soviet-state-cec-sergo-martikyan-23-apr-1933,end,am-arch-soviet-cec,"Central Executive Committee chair chronology, Sergo Martikyan: 23 Apr 1933 to 17 Nov 1936"
+am-soviet-state-cec-gevorg-hanesoglyan-17-nov-1936,role-and-scope,am-arch-soviet-cec,"Central Executive Committee chair chronology, Gevorg Hanesoglyan: 17 Nov 1936 to Jul 1937"
+am-soviet-state-cec-gevorg-hanesoglyan-17-nov-1936,start,am-arch-soviet-cec,"Central Executive Committee chair chronology, Gevorg Hanesoglyan: 17 Nov 1936 to Jul 1937"
+am-soviet-state-cec-gevorg-hanesoglyan-17-nov-1936,end,am-arch-soviet-cec,"Central Executive Committee chair chronology, Gevorg Hanesoglyan: 17 Nov 1936 to Jul 1937"
+am-soviet-state-cec-gevorg-hanesoglyan-17-nov-1936,notes,am-arch-soviet-cec,"Central Executive Committee chair chronology, Gevorg Hanesoglyan: 17 Nov 1936 to Jul 1937"
+am-soviet-state-cec-bakhshi-nersesyan-29-jul-1937,role-and-scope,am-arch-soviet-cec,"Central Executive Committee chair chronology, Bakhshi Nersesyan: 29 Jul 1937 to 6 Oct 1937"
+am-soviet-state-cec-bakhshi-nersesyan-29-jul-1937,start,am-arch-soviet-cec,"Central Executive Committee chair chronology, Bakhshi Nersesyan: 29 Jul 1937 to 6 Oct 1937"
+am-soviet-state-cec-bakhshi-nersesyan-29-jul-1937,end,am-arch-soviet-cec,"Central Executive Committee chair chronology, Bakhshi Nersesyan: 29 Jul 1937 to 6 Oct 1937"
+am-soviet-state-cec-bakhshi-nersesyan-29-jul-1937,capacity,am-arch-soviet-cec,"Central Executive Committee chair chronology, Bakhshi Nersesyan: 29 Jul 1937 to 6 Oct 1937"
+am-soviet-state-cec-matsak-papyan-6-oct-1937,role-and-scope,am-arch-soviet-cec,"Central Executive Committee chair chronology, Matsak Papyan: 6 Oct 1937 to 12 Jul 1938"
+am-soviet-state-cec-matsak-papyan-6-oct-1937,start,am-arch-soviet-cec,"Central Executive Committee chair chronology, Matsak Papyan: 6 Oct 1937 to 12 Jul 1938"
+am-soviet-state-cec-matsak-papyan-6-oct-1937,end,am-arch-soviet-cec,"Central Executive Committee chair chronology, Matsak Papyan: 6 Oct 1937 to 12 Jul 1938"
+am-soviet-state-cec-matsak-papyan-6-oct-1937,capacity,am-arch-soviet-cec,"Central Executive Committee chair chronology, Matsak Papyan: 6 Oct 1937 to 12 Jul 1938"
+am-soviet-state-supreme-council-1938,role-and-scope,am-worldstatesmen,Distinct chair before the election of the Presidium
+am-soviet-state-supreme-council-1938,start,am-worldstatesmen,Distinct chair before the election of the Presidium
+am-soviet-state-supreme-council-1938,end,am-worldstatesmen,Distinct chair before the election of the Presidium
+am-soviet-presidium-matsak-papyan-13-jul-1938,role-and-scope,am-arch-soviet-presidium,"Presidium leadership, Matsak Papyan: 13 Jul 1938 to 1 Apr 1954"
+am-soviet-presidium-matsak-papyan-13-jul-1938,start,am-arch-soviet-presidium,"Presidium leadership, Matsak Papyan: 13 Jul 1938 to 1 Apr 1954"
+am-soviet-presidium-matsak-papyan-13-jul-1938,end,am-arch-soviet-presidium,"Presidium leadership, Matsak Papyan: 13 Jul 1938 to 1 Apr 1954"
+am-soviet-presidium-shmavon-arushanyan-1-apr-1954,role-and-scope,am-arch-soviet-presidium,"Presidium leadership, Shmavon Arushanyan: 1 Apr 1954 to 3 Apr 1963"
+am-soviet-presidium-shmavon-arushanyan-1-apr-1954,start,am-arch-soviet-presidium,"Presidium leadership, Shmavon Arushanyan: 1 Apr 1954 to 3 Apr 1963"
+am-soviet-presidium-shmavon-arushanyan-1-apr-1954,end,am-arch-soviet-presidium,"Presidium leadership, Shmavon Arushanyan: 1 Apr 1954 to 3 Apr 1963"
+am-soviet-presidium-nagush-harutyunyan-3-apr-1963,role-and-scope,am-arch-soviet-presidium,"Presidium leadership, Nagush Harutyunyan: 3 Apr 1963 to 3 Jul 1975"
+am-soviet-presidium-nagush-harutyunyan-3-apr-1963,start,am-arch-soviet-presidium,"Presidium leadership, Nagush Harutyunyan: 3 Apr 1963 to 3 Jul 1975"
+am-soviet-presidium-nagush-harutyunyan-3-apr-1963,end,am-arch-soviet-presidium,"Presidium leadership, Nagush Harutyunyan: 3 Apr 1963 to 3 Jul 1975"
+am-soviet-presidium-babken-sarkisov-3-jul-1975,role-and-scope,am-arch-soviet-presidium,"Presidium leadership, Babken Sarkisov: 3 Jul 1975 to 6 Dec 1985"
+am-soviet-presidium-babken-sarkisov-3-jul-1975,start,am-arch-soviet-presidium,"Presidium leadership, Babken Sarkisov: 3 Jul 1975 to 6 Dec 1985"
+am-soviet-presidium-babken-sarkisov-3-jul-1975,end,am-arch-soviet-presidium,"Presidium leadership, Babken Sarkisov: 3 Jul 1975 to 6 Dec 1985"
+am-soviet-presidium-hrant-voskanyan-6-dec-1985,role-and-scope,am-arch-soviet-presidium,"Presidium leadership, Hrant Voskanyan: 6 Dec 1985 to 4 Aug 1990"
+am-soviet-presidium-hrant-voskanyan-6-dec-1985,start,am-arch-soviet-presidium,"Presidium leadership, Hrant Voskanyan: 6 Dec 1985 to 4 Aug 1990"
+am-soviet-presidium-hrant-voskanyan-6-dec-1985,end,am-arch-soviet-presidium,"Presidium leadership, Hrant Voskanyan: 6 Dec 1985 to 4 Aug 1990"
+am-soviet-commissars-aleksandr-myasnikyan-21-may-1921,role-and-scope,am-worldstatesmen,"Soviet Armenia commissars, Aleksandr Myasnikyan: 21 May 1921 to 21 May 1922"
+am-soviet-commissars-aleksandr-myasnikyan-21-may-1921,start,am-worldstatesmen,"Soviet Armenia commissars, Aleksandr Myasnikyan: 21 May 1921 to 21 May 1922"
+am-soviet-commissars-aleksandr-myasnikyan-21-may-1921,end,am-worldstatesmen,"Soviet Armenia commissars, Aleksandr Myasnikyan: 21 May 1921 to 21 May 1922"
+am-soviet-commissars-sarkis-lukashin-21-may-1922,role-and-scope,am-worldstatesmen,"Soviet Armenia commissars, Sarkis Lukashin: 21 May 1922 to 24 Jun 1925"
+am-soviet-commissars-sarkis-lukashin-21-may-1922,start,am-worldstatesmen,"Soviet Armenia commissars, Sarkis Lukashin: 21 May 1922 to 24 Jun 1925"
+am-soviet-commissars-sarkis-lukashin-21-may-1922,end,am-worldstatesmen,"Soviet Armenia commissars, Sarkis Lukashin: 21 May 1922 to 24 Jun 1925"
+am-soviet-commissars-sargis-hambardzumyan-24-jun-1925,role-and-scope,am-worldstatesmen,"Soviet Armenia commissars, Sargis Hambardzumyan: 24 Jun 1925 to 22 Mar 1928"
+am-soviet-commissars-sargis-hambardzumyan-24-jun-1925,start,am-worldstatesmen,"Soviet Armenia commissars, Sargis Hambardzumyan: 24 Jun 1925 to 22 Mar 1928"
+am-soviet-commissars-sargis-hambardzumyan-24-jun-1925,end,am-worldstatesmen,"Soviet Armenia commissars, Sargis Hambardzumyan: 24 Jun 1925 to 22 Mar 1928"
+am-soviet-commissars-sahak-ter-gabrielyan-22-mar-1928,role-and-scope,am-worldstatesmen,"Soviet Armenia commissars, Sahak Ter-Gabrielyan: 22 Mar 1928 to 10 Feb 1935"
+am-soviet-commissars-sahak-ter-gabrielyan-22-mar-1928,start,am-worldstatesmen,"Soviet Armenia commissars, Sahak Ter-Gabrielyan: 22 Mar 1928 to 10 Feb 1935"
+am-soviet-commissars-sahak-ter-gabrielyan-22-mar-1928,end,am-worldstatesmen,"Soviet Armenia commissars, Sahak Ter-Gabrielyan: 22 Mar 1928 to 10 Feb 1935"
+am-soviet-commissars-abram-guloyan-10-feb-1935,role-and-scope,am-worldstatesmen,"Soviet Armenia commissars, Abram Guloyan: 10 Feb 1935 to Feb 1937"
+am-soviet-commissars-abram-guloyan-10-feb-1935,start,am-worldstatesmen,"Soviet Armenia commissars, Abram Guloyan: 10 Feb 1935 to Feb 1937"
+am-soviet-commissars-abram-guloyan-10-feb-1935,end,am-worldstatesmen,"Soviet Armenia commissars, Abram Guloyan: 10 Feb 1935 to Feb 1937"
+am-soviet-commissars-sargis-hambardzumyan-mar-1937,role-and-scope,am-worldstatesmen,"Soviet Armenia commissars, Sargis Hambardzumyan: Mar 1937 to May 1937"
+am-soviet-commissars-sargis-hambardzumyan-mar-1937,start,am-worldstatesmen,"Soviet Armenia commissars, Sargis Hambardzumyan: Mar 1937 to May 1937"
+am-soviet-commissars-sargis-hambardzumyan-mar-1937,end,am-worldstatesmen,"Soviet Armenia commissars, Sargis Hambardzumyan: Mar 1937 to May 1937"
+am-soviet-commissars-stepan-akopov-may-1937,role-and-scope,am-worldstatesmen,"Soviet Armenia commissars, Stepan Akopov: May 1937 to 21 Sep 1937"
+am-soviet-commissars-stepan-akopov-may-1937,start,am-worldstatesmen,"Soviet Armenia commissars, Stepan Akopov: May 1937 to 21 Sep 1937"
+am-soviet-commissars-stepan-akopov-may-1937,end,am-worldstatesmen,"Soviet Armenia commissars, Stepan Akopov: May 1937 to 21 Sep 1937"
+am-soviet-commissars-aram-piruzyan-23-nov-1937,role-and-scope,am-worldstatesmen,"Soviet Armenia commissars, Aram Piruzyan: 23 Nov 1937 to 8 Nov 1943"
+am-soviet-commissars-aram-piruzyan-23-nov-1937,start,am-worldstatesmen,"Soviet Armenia commissars, Aram Piruzyan: 23 Nov 1937 to 8 Nov 1943"
+am-soviet-commissars-aram-piruzyan-23-nov-1937,end,am-worldstatesmen,"Soviet Armenia commissars, Aram Piruzyan: 23 Nov 1937 to 8 Nov 1943"
+am-soviet-commissars-agasi-sarkisyan-8-nov-1943,role-and-scope,am-worldstatesmen,"Soviet Armenia commissars, Agasi Sarkisyan: 8 Nov 1943 to 1946"
+am-soviet-commissars-agasi-sarkisyan-8-nov-1943,start,am-worldstatesmen,"Soviet Armenia commissars, Agasi Sarkisyan: 8 Nov 1943 to 1946"
+am-soviet-commissars-agasi-sarkisyan-8-nov-1943,end,am-worldstatesmen,"Soviet Armenia commissars, Agasi Sarkisyan: 8 Nov 1943 to 1946"
+am-soviet-ministers-agasi-sarkisyan-1946,role-and-scope,am-worldstatesmen,"Soviet Armenia Council of Ministers, Agasi Sarkisyan: 1946 to 29 Mar 1947"
+am-soviet-ministers-agasi-sarkisyan-1946,start,am-worldstatesmen,"Soviet Armenia Council of Ministers, Agasi Sarkisyan: 1946 to 29 Mar 1947"
+am-soviet-ministers-agasi-sarkisyan-1946,end,am-worldstatesmen,"Soviet Armenia Council of Ministers, Agasi Sarkisyan: 1946 to 29 Mar 1947"
+am-soviet-ministers-saak-karapetyan-29-mar-1947,role-and-scope,am-worldstatesmen,"Soviet Armenia Council of Ministers, Saak Karapetyan: 29 Mar 1947 to Nov 1952"
+am-soviet-ministers-saak-karapetyan-29-mar-1947,start,am-worldstatesmen,"Soviet Armenia Council of Ministers, Saak Karapetyan: 29 Mar 1947 to Nov 1952"
+am-soviet-ministers-saak-karapetyan-29-mar-1947,end,am-worldstatesmen,"Soviet Armenia Council of Ministers, Saak Karapetyan: 29 Mar 1947 to Nov 1952"
+am-soviet-ministers-anton-kochinyan-20-nov-1952,role-and-scope,am-worldstatesmen,"Soviet Armenia Council of Ministers, Anton Kochinyan: 20 Nov 1952 to 5 Feb 1966"
+am-soviet-ministers-anton-kochinyan-20-nov-1952,start,am-worldstatesmen,"Soviet Armenia Council of Ministers, Anton Kochinyan: 20 Nov 1952 to 5 Feb 1966"
+am-soviet-ministers-anton-kochinyan-20-nov-1952,end,am-worldstatesmen,"Soviet Armenia Council of Ministers, Anton Kochinyan: 20 Nov 1952 to 5 Feb 1966"
+am-soviet-ministers-badal-muradyan-5-feb-1966,role-and-scope,am-worldstatesmen,"Soviet Armenia Council of Ministers, Badal Muradyan: 5 Feb 1966 to 21 Nov 1972"
+am-soviet-ministers-badal-muradyan-5-feb-1966,start,am-worldstatesmen,"Soviet Armenia Council of Ministers, Badal Muradyan: 5 Feb 1966 to 21 Nov 1972"
+am-soviet-ministers-badal-muradyan-5-feb-1966,end,am-worldstatesmen,"Soviet Armenia Council of Ministers, Badal Muradyan: 5 Feb 1966 to 21 Nov 1972"
+am-soviet-ministers-grigoriy-arzumanyan-21-nov-1972,role-and-scope,am-worldstatesmen,"Soviet Armenia Council of Ministers, Grigoriy Arzumanyan: 21 Nov 1972 to 28 Nov 1976"
+am-soviet-ministers-grigoriy-arzumanyan-21-nov-1972,start,am-worldstatesmen,"Soviet Armenia Council of Ministers, Grigoriy Arzumanyan: 21 Nov 1972 to 28 Nov 1976"
+am-soviet-ministers-grigoriy-arzumanyan-21-nov-1972,end,am-worldstatesmen,"Soviet Armenia Council of Ministers, Grigoriy Arzumanyan: 21 Nov 1972 to 28 Nov 1976"
+am-soviet-ministers-gerasim-martirosyan-28-nov-1976,role-and-scope,am-worldstatesmen,"Soviet Armenia Council of Ministers, Gerasim Martirosyan: 28 Nov 1976 to 17 Jan 1977"
+am-soviet-ministers-gerasim-martirosyan-28-nov-1976,start,am-worldstatesmen,"Soviet Armenia Council of Ministers, Gerasim Martirosyan: 28 Nov 1976 to 17 Jan 1977"
+am-soviet-ministers-gerasim-martirosyan-28-nov-1976,end,am-worldstatesmen,"Soviet Armenia Council of Ministers, Gerasim Martirosyan: 28 Nov 1976 to 17 Jan 1977"
+am-soviet-ministers-gerasim-martirosyan-28-nov-1976,capacity,am-worldstatesmen,"Soviet Armenia Council of Ministers, Gerasim Martirosyan: 28 Nov 1976 to 17 Jan 1977"
+am-soviet-ministers-fadey-sarkisyan-17-jan-1977,role-and-scope,am-worldstatesmen,"Soviet Armenia Council of Ministers, Fadey Sarkisyan: 17 Jan 1977 to 16 Jan 1989"
+am-soviet-ministers-fadey-sarkisyan-17-jan-1977,start,am-worldstatesmen,"Soviet Armenia Council of Ministers, Fadey Sarkisyan: 17 Jan 1977 to 16 Jan 1989"
+am-soviet-ministers-fadey-sarkisyan-17-jan-1977,end,am-worldstatesmen,"Soviet Armenia Council of Ministers, Fadey Sarkisyan: 17 Jan 1977 to 16 Jan 1989"
+am-soviet-ministers-vladimir-markaryants-16-jan-1989,role-and-scope,am-worldstatesmen,"Soviet Armenia Council of Ministers, Vladimir Markaryants: 16 Jan 1989 to 13 Aug 1990"
+am-soviet-ministers-vladimir-markaryants-16-jan-1989,start,am-worldstatesmen,"Soviet Armenia Council of Ministers, Vladimir Markaryants: 16 Jan 1989 to 13 Aug 1990"
+am-soviet-ministers-vladimir-markaryants-16-jan-1989,end,am-worldstatesmen,"Soviet Armenia Council of Ministers, Vladimir Markaryants: 16 Jan 1989 to 13 Aug 1990"
+am-soviet-communist-party-gevork-alikhanyan-10-sep-1920,role-and-scope,am-worldstatesmen,"Soviet Armenia governing party secretaries, Gevork Alikhanyan: 10 Sep 1920 to 19 May 1921"
+am-soviet-communist-party-gevork-alikhanyan-10-sep-1920,start,am-worldstatesmen,"Soviet Armenia governing party secretaries, Gevork Alikhanyan: 10 Sep 1920 to 19 May 1921"
+am-soviet-communist-party-gevork-alikhanyan-10-sep-1920,end,am-worldstatesmen,"Soviet Armenia governing party secretaries, Gevork Alikhanyan: 10 Sep 1920 to 19 May 1921"
+am-soviet-communist-party-sarkis-lukashin-19-may-1921,role-and-scope,am-worldstatesmen,"Soviet Armenia governing party secretaries, Sarkis Lukashin: 19 May 1921 to 29 Apr 1922"
+am-soviet-communist-party-sarkis-lukashin-19-may-1921,start,am-worldstatesmen,"Soviet Armenia governing party secretaries, Sarkis Lukashin: 19 May 1921 to 29 Apr 1922"
+am-soviet-communist-party-sarkis-lukashin-19-may-1921,end,am-worldstatesmen,"Soviet Armenia governing party secretaries, Sarkis Lukashin: 19 May 1921 to 29 Apr 1922"
+am-soviet-communist-party-askanaz-mravyan-29-apr-1922,role-and-scope,am-worldstatesmen,"Soviet Armenia governing party secretaries, Askanaz Mravyan: 29 Apr 1922 to Mar 1923"
+am-soviet-communist-party-askanaz-mravyan-29-apr-1922,start,am-worldstatesmen,"Soviet Armenia governing party secretaries, Askanaz Mravyan: 29 Apr 1922 to Mar 1923"
+am-soviet-communist-party-askanaz-mravyan-29-apr-1922,end,am-worldstatesmen,"Soviet Armenia governing party secretaries, Askanaz Mravyan: 29 Apr 1922 to Mar 1923"
+am-soviet-communist-party-ashot-hovhannisyan-mar-1923,role-and-scope,am-worldstatesmen,"Soviet Armenia governing party secretaries, Ashot Hovhannisyan: Mar 1923 to 6 Jul 1927"
+am-soviet-communist-party-ashot-hovhannisyan-mar-1923,start,am-worldstatesmen,"Soviet Armenia governing party secretaries, Ashot Hovhannisyan: Mar 1923 to 6 Jul 1927"
+am-soviet-communist-party-ashot-hovhannisyan-mar-1923,end,am-worldstatesmen,"Soviet Armenia governing party secretaries, Ashot Hovhannisyan: Mar 1923 to 6 Jul 1927"
+am-soviet-communist-party-haik-osepyan-6-jul-1927,role-and-scope,am-worldstatesmen,"Soviet Armenia governing party secretaries, Haik Osepyan: 6 Jul 1927 to 8 Apr 1928"
+am-soviet-communist-party-haik-osepyan-6-jul-1927,start,am-worldstatesmen,"Soviet Armenia governing party secretaries, Haik Osepyan: 6 Jul 1927 to 8 Apr 1928"
+am-soviet-communist-party-haik-osepyan-6-jul-1927,end,am-worldstatesmen,"Soviet Armenia governing party secretaries, Haik Osepyan: 6 Jul 1927 to 8 Apr 1928"
+am-soviet-communist-party-aykaz-kostanyan-8-apr-1928,role-and-scope,am-worldstatesmen,"Soviet Armenia governing party secretaries, Aykaz Kostanyan: 8 Apr 1928 to 7 May 1930"
+am-soviet-communist-party-aykaz-kostanyan-8-apr-1928,start,am-worldstatesmen,"Soviet Armenia governing party secretaries, Aykaz Kostanyan: 8 Apr 1928 to 7 May 1930"
+am-soviet-communist-party-aykaz-kostanyan-8-apr-1928,end,am-worldstatesmen,"Soviet Armenia governing party secretaries, Aykaz Kostanyan: 8 Apr 1928 to 7 May 1930"
+am-soviet-communist-party-agasi-khanjyan-7-may-1930,role-and-scope,am-worldstatesmen,"Soviet Armenia governing party secretaries, Agasi Khanjyan: 7 May 1930 to 9 Jul 1936"
+am-soviet-communist-party-agasi-khanjyan-7-may-1930,start,am-worldstatesmen,"Soviet Armenia governing party secretaries, Agasi Khanjyan: 7 May 1930 to 9 Jul 1936"
+am-soviet-communist-party-agasi-khanjyan-7-may-1930,end,am-worldstatesmen,"Soviet Armenia governing party secretaries, Agasi Khanjyan: 7 May 1930 to 9 Jul 1936"
+am-soviet-communist-party-amatuni-amatouni-13-jul-1936,role-and-scope,am-worldstatesmen,"Soviet Armenia governing party secretaries, Amatuni Amatouni: 13 Jul 1936 to 21 Sep 1937"
+am-soviet-communist-party-amatuni-amatouni-13-jul-1936,start,am-worldstatesmen,"Soviet Armenia governing party secretaries, Amatuni Amatouni: 13 Jul 1936 to 21 Sep 1937"
+am-soviet-communist-party-amatuni-amatouni-13-jul-1936,end,am-worldstatesmen,"Soviet Armenia governing party secretaries, Amatuni Amatouni: 13 Jul 1936 to 21 Sep 1937"
+am-soviet-communist-party-grigoriy-harutyunyan-24-sep-1937,role-and-scope,am-worldstatesmen,"Soviet Armenia governing party secretaries, Grigoriy Harutyunyan: 24 Sep 1937 to 6 Jun 1938"
+am-soviet-communist-party-grigoriy-harutyunyan-24-sep-1937,start,am-worldstatesmen,"Soviet Armenia governing party secretaries, Grigoriy Harutyunyan: 24 Sep 1937 to 6 Jun 1938"
+am-soviet-communist-party-grigoriy-harutyunyan-24-sep-1937,end,am-worldstatesmen,"Soviet Armenia governing party secretaries, Grigoriy Harutyunyan: 24 Sep 1937 to 6 Jun 1938"
+am-soviet-communist-party-grigoriy-harutyunyan-24-sep-1937,capacity,am-worldstatesmen,"Soviet Armenia governing party secretaries, Grigoriy Harutyunyan: 24 Sep 1937 to 6 Jun 1938"
+am-soviet-communist-party-grigoriy-harutyunyan-6-jun-1938,role-and-scope,am-worldstatesmen,"Soviet Armenia governing party secretaries, Grigoriy Harutyunyan: 6 Jun 1938 to 12 Mar 1953"
+am-soviet-communist-party-grigoriy-harutyunyan-6-jun-1938,start,am-worldstatesmen,"Soviet Armenia governing party secretaries, Grigoriy Harutyunyan: 6 Jun 1938 to 12 Mar 1953"
+am-soviet-communist-party-grigoriy-harutyunyan-6-jun-1938,end,am-worldstatesmen,"Soviet Armenia governing party secretaries, Grigoriy Harutyunyan: 6 Jun 1938 to 12 Mar 1953"
+am-soviet-communist-party-suren-tovmasyan-12-mar-1953,role-and-scope,am-worldstatesmen,"Soviet Armenia governing party secretaries, Suren Tovmasyan: 12 Mar 1953 to 28 Dec 1960"
+am-soviet-communist-party-suren-tovmasyan-12-mar-1953,start,am-worldstatesmen,"Soviet Armenia governing party secretaries, Suren Tovmasyan: 12 Mar 1953 to 28 Dec 1960"
+am-soviet-communist-party-suren-tovmasyan-12-mar-1953,end,am-worldstatesmen,"Soviet Armenia governing party secretaries, Suren Tovmasyan: 12 Mar 1953 to 28 Dec 1960"
+am-soviet-communist-party-yakov-zarobyan-28-dec-1960,role-and-scope,am-worldstatesmen,"Soviet Armenia governing party secretaries, Yakov Zarobyan: 28 Dec 1960 to 5 Feb 1966"
+am-soviet-communist-party-yakov-zarobyan-28-dec-1960,start,am-worldstatesmen,"Soviet Armenia governing party secretaries, Yakov Zarobyan: 28 Dec 1960 to 5 Feb 1966"
+am-soviet-communist-party-yakov-zarobyan-28-dec-1960,end,am-worldstatesmen,"Soviet Armenia governing party secretaries, Yakov Zarobyan: 28 Dec 1960 to 5 Feb 1966"
+am-soviet-communist-party-anton-kochinyan-5-feb-1966,role-and-scope,am-worldstatesmen,"Soviet Armenia governing party secretaries, Anton Kochinyan: 5 Feb 1966 to 27 Nov 1974"
+am-soviet-communist-party-anton-kochinyan-5-feb-1966,start,am-worldstatesmen,"Soviet Armenia governing party secretaries, Anton Kochinyan: 5 Feb 1966 to 27 Nov 1974"
+am-soviet-communist-party-anton-kochinyan-5-feb-1966,end,am-worldstatesmen,"Soviet Armenia governing party secretaries, Anton Kochinyan: 5 Feb 1966 to 27 Nov 1974"
+am-soviet-communist-party-karen-demirchyan-27-nov-1974,role-and-scope,am-worldstatesmen,"Soviet Armenia governing party secretaries, Karen Demirchyan: 27 Nov 1974 to 21 May 1988"
+am-soviet-communist-party-karen-demirchyan-27-nov-1974,start,am-worldstatesmen,"Soviet Armenia governing party secretaries, Karen Demirchyan: 27 Nov 1974 to 21 May 1988"
+am-soviet-communist-party-karen-demirchyan-27-nov-1974,end,am-worldstatesmen,"Soviet Armenia governing party secretaries, Karen Demirchyan: 27 Nov 1974 to 21 May 1988"
+am-soviet-communist-party-suren-harutyunyan-21-may-1988,role-and-scope,am-worldstatesmen,"Soviet Armenia governing party secretaries, Suren Harutyunyan: 21 May 1988 to 6 Apr 1990"
+am-soviet-communist-party-suren-harutyunyan-21-may-1988,start,am-worldstatesmen,"Soviet Armenia governing party secretaries, Suren Harutyunyan: 21 May 1988 to 6 Apr 1990"
+am-soviet-communist-party-suren-harutyunyan-21-may-1988,end,am-worldstatesmen,"Soviet Armenia governing party secretaries, Suren Harutyunyan: 21 May 1988 to 6 Apr 1990"
+am-soviet-communist-party-vladimir-movsisyan-6-apr-1990,role-and-scope,am-worldstatesmen,"Soviet Armenia governing party secretaries, Vladimir Movsisyan: 6 Apr 1990 to 30 Nov 1990"
+am-soviet-communist-party-vladimir-movsisyan-6-apr-1990,start,am-worldstatesmen,"Soviet Armenia governing party secretaries, Vladimir Movsisyan: 6 Apr 1990 to 30 Nov 1990"
+am-soviet-communist-party-vladimir-movsisyan-6-apr-1990,end,am-worldstatesmen,"Soviet Armenia governing party secretaries, Vladimir Movsisyan: 6 Apr 1990 to 30 Nov 1990"
+am-soviet-communist-party-stepan-pogosyan-30-nov-1990,role-and-scope,am-worldstatesmen,"Soviet Armenia governing party secretaries, Stepan Pogosyan: 30 Nov 1990 to 14 May 1991"
+am-soviet-communist-party-stepan-pogosyan-30-nov-1990,start,am-worldstatesmen,"Soviet Armenia governing party secretaries, Stepan Pogosyan: 30 Nov 1990 to 14 May 1991"
+am-soviet-communist-party-stepan-pogosyan-30-nov-1990,end,am-worldstatesmen,"Soviet Armenia governing party secretaries, Stepan Pogosyan: 30 Nov 1990 to 14 May 1991"
+am-soviet-communist-party-aram-sarkisyan-14-may-1991,role-and-scope,am-worldstatesmen,"Soviet Armenia governing party secretaries, Aram Sarkisyan: 14 May 1991 to 7 Sep 1991"
+am-soviet-communist-party-aram-sarkisyan-14-may-1991,start,am-worldstatesmen,"Soviet Armenia governing party secretaries, Aram Sarkisyan: 14 May 1991 to 7 Sep 1991"
+am-soviet-communist-party-aram-sarkisyan-14-may-1991,end,am-worldstatesmen,"Soviet Armenia governing party secretaries, Aram Sarkisyan: 14 May 1991 to 7 Sep 1991"
+am-soviet-communist-party-aram-sarkisyan-14-may-1991,notes,am-worldstatesmen,"Soviet Armenia governing party secretaries, Aram Sarkisyan: 14 May 1991 to 7 Sep 1991"
+am-soviet-supreme-council-1990,role-and-scope,am-arch-transitional-council,Soviet republican council before promulgation of new polity style
+am-soviet-supreme-council-1990,start,am-arch-transitional-council,Soviet republican council before promulgation of new polity style
+am-soviet-supreme-council-1990,end,am-arch-transitional-council,Soviet republican council before promulgation of new polity style
+am-armenia-supreme-council-1990,role-and-scope,am-arch-modern-presidency,"Council chair under the new polity name, before elected presidency"
+am-armenia-supreme-council-1990,start,am-arch-modern-presidency,"Council chair under the new polity name, before elected presidency"
+am-armenia-supreme-council-1990,end,am-arch-modern-presidency,"Council chair under the new polity name, before elected presidency"
+am-soviet-modern-manukyan,role-and-scope,am-worldstatesmen,Transition and appointment
+am-soviet-modern-manukyan,start,am-worldstatesmen,Transition and appointment
+am-soviet-modern-manukyan,end,am-worldstatesmen,Transition and appointment
+am-presidents-levon-ter-petrosyan-11-nov-1991,role-and-scope,am-arch-modern-presidency,"Modern Armenian presidential chronology, Levon Ter-Petrosyan: 11 Nov 1991 to 4 Feb 1998"
+am-presidents-levon-ter-petrosyan-11-nov-1991,start,am-arch-modern-presidency,"Modern Armenian presidential chronology, Levon Ter-Petrosyan: 11 Nov 1991 to 4 Feb 1998"
+am-presidents-levon-ter-petrosyan-11-nov-1991,end,am-arch-modern-presidency,"Modern Armenian presidential chronology, Levon Ter-Petrosyan: 11 Nov 1991 to 4 Feb 1998"
+am-presidents-robert-kocharyan-4-feb-1998,role-and-scope,am-arch-modern-presidency,"Modern Armenian presidential chronology, Robert Kocharyan: 4 Feb 1998 to 9 Apr 1998"
+am-presidents-robert-kocharyan-4-feb-1998,start,am-arch-modern-presidency,"Modern Armenian presidential chronology, Robert Kocharyan: 4 Feb 1998 to 9 Apr 1998"
+am-presidents-robert-kocharyan-4-feb-1998,end,am-arch-modern-presidency,"Modern Armenian presidential chronology, Robert Kocharyan: 4 Feb 1998 to 9 Apr 1998"
+am-presidents-robert-kocharyan-4-feb-1998,capacity,am-arch-modern-presidency,"Modern Armenian presidential chronology, Robert Kocharyan: 4 Feb 1998 to 9 Apr 1998"
+am-presidents-robert-kocharyan-9-apr-1998,role-and-scope,am-arch-modern-presidency,"Modern Armenian presidential chronology, Robert Kocharyan: 9 Apr 1998 to 9 Apr 2008"
+am-presidents-robert-kocharyan-9-apr-1998,start,am-arch-modern-presidency,"Modern Armenian presidential chronology, Robert Kocharyan: 9 Apr 1998 to 9 Apr 2008"
+am-presidents-robert-kocharyan-9-apr-1998,end,am-arch-modern-presidency,"Modern Armenian presidential chronology, Robert Kocharyan: 9 Apr 1998 to 9 Apr 2008"
+am-presidents-serzh-sargsyan-9-apr-2008,role-and-scope,am-arch-modern-presidency,"Modern Armenian presidential chronology, Serzh Sargsyan: 9 Apr 2008 to 9 Apr 2018"
+am-presidents-serzh-sargsyan-9-apr-2008,start,am-arch-modern-presidency,"Modern Armenian presidential chronology, Serzh Sargsyan: 9 Apr 2008 to 9 Apr 2018"
+am-presidents-serzh-sargsyan-9-apr-2008,end,am-arch-modern-presidency,"Modern Armenian presidential chronology, Serzh Sargsyan: 9 Apr 2008 to 9 Apr 2018"
+am-presidents-armen-sarkissian-9-apr-2018,role-and-scope,am-arch-modern-presidency,"Modern Armenian presidential chronology, Armen Sarkissian: 9 Apr 2018 to 1 Feb 2022"
+am-presidents-armen-sarkissian-9-apr-2018,start,am-arch-modern-presidency,"Modern Armenian presidential chronology, Armen Sarkissian: 9 Apr 2018 to 1 Feb 2022"
+am-presidents-armen-sarkissian-9-apr-2018,end,am-arch-modern-presidency,"Modern Armenian presidential chronology, Armen Sarkissian: 9 Apr 2018 to 1 Feb 2022"
+am-presidents-alen-simonyan-1-feb-2022,role-and-scope,am-arch-modern-presidency,"Modern Armenian presidential chronology, Alen Simonyan: 1 Feb 2022 to 13 Mar 2022"
+am-presidents-alen-simonyan-1-feb-2022,start,am-arch-modern-presidency,"Modern Armenian presidential chronology, Alen Simonyan: 1 Feb 2022 to 13 Mar 2022"
+am-presidents-alen-simonyan-1-feb-2022,end,am-arch-modern-presidency,"Modern Armenian presidential chronology, Alen Simonyan: 1 Feb 2022 to 13 Mar 2022"
+am-presidents-alen-simonyan-1-feb-2022,capacity,am-arch-modern-presidency,"Modern Armenian presidential chronology, Alen Simonyan: 1 Feb 2022 to 13 Mar 2022"
+am-modern-pm-vazgen-manukyan-23-aug-1990,role-and-scope,am-worldstatesmen,"Prime ministers and acting holders, Vazgen Manukyan: 23 Aug 1990 to 25 Sep 1991"
+am-modern-pm-vazgen-manukyan-23-aug-1990,start,am-worldstatesmen,"Prime ministers and acting holders, Vazgen Manukyan: 23 Aug 1990 to 25 Sep 1991"
+am-modern-pm-vazgen-manukyan-23-aug-1990,end,am-worldstatesmen,"Prime ministers and acting holders, Vazgen Manukyan: 23 Aug 1990 to 25 Sep 1991"
+am-modern-pm-vazgen-manukyan-23-aug-1990,notes,am-worldstatesmen,"Prime ministers and acting holders, Vazgen Manukyan: 23 Aug 1990 to 25 Sep 1991"
+am-modern-pm-hrant-bagratyan-26-sep-1991,role-and-scope,am-worldstatesmen,"Prime ministers and acting holders, Hrant Bagratyan: 26 Sep 1991 to 22 Nov 1991"
+am-modern-pm-hrant-bagratyan-26-sep-1991,start,am-worldstatesmen,"Prime ministers and acting holders, Hrant Bagratyan: 26 Sep 1991 to 22 Nov 1991"
+am-modern-pm-hrant-bagratyan-26-sep-1991,end,am-worldstatesmen,"Prime ministers and acting holders, Hrant Bagratyan: 26 Sep 1991 to 22 Nov 1991"
+am-modern-pm-hrant-bagratyan-26-sep-1991,capacity,am-worldstatesmen,"Prime ministers and acting holders, Hrant Bagratyan: 26 Sep 1991 to 22 Nov 1991"
+am-modern-pm-gagik-harutyunyan-22-nov-1991,role-and-scope,am-worldstatesmen,"Prime ministers and acting holders, Gagik Harutyunyan: 22 Nov 1991 to 30 Jul 1992"
+am-modern-pm-gagik-harutyunyan-22-nov-1991,start,am-worldstatesmen,"Prime ministers and acting holders, Gagik Harutyunyan: 22 Nov 1991 to 30 Jul 1992"
+am-modern-pm-gagik-harutyunyan-22-nov-1991,end,am-worldstatesmen,"Prime ministers and acting holders, Gagik Harutyunyan: 22 Nov 1991 to 30 Jul 1992"
+am-modern-pm-khosrov-harutyunyan-30-jul-1992,role-and-scope,am-worldstatesmen,"Prime ministers and acting holders, Khosrov Harutyunyan: 30 Jul 1992 to 2 Feb 1993"
+am-modern-pm-khosrov-harutyunyan-30-jul-1992,start,am-worldstatesmen,"Prime ministers and acting holders, Khosrov Harutyunyan: 30 Jul 1992 to 2 Feb 1993"
+am-modern-pm-khosrov-harutyunyan-30-jul-1992,end,am-worldstatesmen,"Prime ministers and acting holders, Khosrov Harutyunyan: 30 Jul 1992 to 2 Feb 1993"
+am-modern-pm-hrant-bagratyan-2-feb-1993,role-and-scope,am-worldstatesmen,"Prime ministers and acting holders, Hrant Bagratyan: 2 Feb 1993 to 12 Feb 1993"
+am-modern-pm-hrant-bagratyan-2-feb-1993,start,am-worldstatesmen,"Prime ministers and acting holders, Hrant Bagratyan: 2 Feb 1993 to 12 Feb 1993"
+am-modern-pm-hrant-bagratyan-2-feb-1993,end,am-worldstatesmen,"Prime ministers and acting holders, Hrant Bagratyan: 2 Feb 1993 to 12 Feb 1993"
+am-modern-pm-hrant-bagratyan-2-feb-1993,capacity,am-worldstatesmen,"Prime ministers and acting holders, Hrant Bagratyan: 2 Feb 1993 to 12 Feb 1993"
+am-modern-pm-hrant-bagratyan-12-feb-1993,role-and-scope,am-worldstatesmen,"Prime ministers and acting holders, Hrant Bagratyan: 12 Feb 1993 to 4 Nov 1996"
+am-modern-pm-hrant-bagratyan-12-feb-1993,start,am-worldstatesmen,"Prime ministers and acting holders, Hrant Bagratyan: 12 Feb 1993 to 4 Nov 1996"
+am-modern-pm-hrant-bagratyan-12-feb-1993,end,am-worldstatesmen,"Prime ministers and acting holders, Hrant Bagratyan: 12 Feb 1993 to 4 Nov 1996"
+am-modern-pm-armen-sarkissian-4-nov-1996,role-and-scope,am-worldstatesmen,"Prime ministers and acting holders, Armen Sarkissian: 4 Nov 1996 to 20 Mar 1997"
+am-modern-pm-armen-sarkissian-4-nov-1996,start,am-worldstatesmen,"Prime ministers and acting holders, Armen Sarkissian: 4 Nov 1996 to 20 Mar 1997"
+am-modern-pm-armen-sarkissian-4-nov-1996,end,am-worldstatesmen,"Prime ministers and acting holders, Armen Sarkissian: 4 Nov 1996 to 20 Mar 1997"
+am-modern-pm-robert-kocharyan-20-mar-1997,role-and-scope,am-worldstatesmen,"Prime ministers and acting holders, Robert Kocharyan: 20 Mar 1997 to 10 Apr 1998"
+am-modern-pm-robert-kocharyan-20-mar-1997,start,am-worldstatesmen,"Prime ministers and acting holders, Robert Kocharyan: 20 Mar 1997 to 10 Apr 1998"
+am-modern-pm-robert-kocharyan-20-mar-1997,end,am-worldstatesmen,"Prime ministers and acting holders, Robert Kocharyan: 20 Mar 1997 to 10 Apr 1998"
+am-modern-pm-armen-darbinyan-10-apr-1998,role-and-scope,am-worldstatesmen,"Prime ministers and acting holders, Armen Darbinyan: 10 Apr 1998 to 11 Jun 1999"
+am-modern-pm-armen-darbinyan-10-apr-1998,start,am-worldstatesmen,"Prime ministers and acting holders, Armen Darbinyan: 10 Apr 1998 to 11 Jun 1999"
+am-modern-pm-armen-darbinyan-10-apr-1998,end,am-worldstatesmen,"Prime ministers and acting holders, Armen Darbinyan: 10 Apr 1998 to 11 Jun 1999"
+am-modern-pm-vazgen-sargsyan-11-jun-1999,role-and-scope,am-worldstatesmen,"Prime ministers and acting holders, Vazgen Sargsyan: 11 Jun 1999 to 27 Oct 1999"
+am-modern-pm-vazgen-sargsyan-11-jun-1999,start,am-worldstatesmen,"Prime ministers and acting holders, Vazgen Sargsyan: 11 Jun 1999 to 27 Oct 1999"
+am-modern-pm-vazgen-sargsyan-11-jun-1999,end,am-worldstatesmen,"Prime ministers and acting holders, Vazgen Sargsyan: 11 Jun 1999 to 27 Oct 1999"
+am-modern-pm-robert-kocharyan-29-oct-1999,role-and-scope,am-worldstatesmen,"Prime ministers and acting holders, Robert Kocharyan: 29 Oct 1999 to 3 Nov 1999"
+am-modern-pm-robert-kocharyan-29-oct-1999,start,am-worldstatesmen,"Prime ministers and acting holders, Robert Kocharyan: 29 Oct 1999 to 3 Nov 1999"
+am-modern-pm-robert-kocharyan-29-oct-1999,end,am-worldstatesmen,"Prime ministers and acting holders, Robert Kocharyan: 29 Oct 1999 to 3 Nov 1999"
+am-modern-pm-robert-kocharyan-29-oct-1999,capacity,am-worldstatesmen,"Prime ministers and acting holders, Robert Kocharyan: 29 Oct 1999 to 3 Nov 1999"
+am-modern-pm-aram-zaveni-sargsyan-3-nov-1999,role-and-scope,am-worldstatesmen,"Prime ministers and acting holders, Aram Zaveni Sargsyan: 3 Nov 1999 to 2 May 2000"
+am-modern-pm-aram-zaveni-sargsyan-3-nov-1999,start,am-worldstatesmen,"Prime ministers and acting holders, Aram Zaveni Sargsyan: 3 Nov 1999 to 2 May 2000"
+am-modern-pm-aram-zaveni-sargsyan-3-nov-1999,end,am-worldstatesmen,"Prime ministers and acting holders, Aram Zaveni Sargsyan: 3 Nov 1999 to 2 May 2000"
+am-modern-pm-robert-kocharyan-2-may-2000,role-and-scope,am-worldstatesmen,"Prime ministers and acting holders, Robert Kocharyan: 2 May 2000 to 12 May 2000"
+am-modern-pm-robert-kocharyan-2-may-2000,start,am-worldstatesmen,"Prime ministers and acting holders, Robert Kocharyan: 2 May 2000 to 12 May 2000"
+am-modern-pm-robert-kocharyan-2-may-2000,end,am-worldstatesmen,"Prime ministers and acting holders, Robert Kocharyan: 2 May 2000 to 12 May 2000"
+am-modern-pm-robert-kocharyan-2-may-2000,capacity,am-worldstatesmen,"Prime ministers and acting holders, Robert Kocharyan: 2 May 2000 to 12 May 2000"
+am-modern-pm-andranik-margaryan-12-may-2000,role-and-scope,am-worldstatesmen,"Prime ministers and acting holders, Andranik Margaryan: 12 May 2000 to 25 Mar 2007"
+am-modern-pm-andranik-margaryan-12-may-2000,start,am-worldstatesmen,"Prime ministers and acting holders, Andranik Margaryan: 12 May 2000 to 25 Mar 2007"
+am-modern-pm-andranik-margaryan-12-may-2000,end,am-worldstatesmen,"Prime ministers and acting holders, Andranik Margaryan: 12 May 2000 to 25 Mar 2007"
+am-modern-pm-serzh-sargsyan-26-mar-2007,role-and-scope,am-worldstatesmen,"Prime ministers and acting holders, Serzh Sargsyan: 26 Mar 2007 to 4 Apr 2007"
+am-modern-pm-serzh-sargsyan-26-mar-2007,start,am-worldstatesmen,"Prime ministers and acting holders, Serzh Sargsyan: 26 Mar 2007 to 4 Apr 2007"
+am-modern-pm-serzh-sargsyan-26-mar-2007,end,am-worldstatesmen,"Prime ministers and acting holders, Serzh Sargsyan: 26 Mar 2007 to 4 Apr 2007"
+am-modern-pm-serzh-sargsyan-26-mar-2007,capacity,am-worldstatesmen,"Prime ministers and acting holders, Serzh Sargsyan: 26 Mar 2007 to 4 Apr 2007"
+am-modern-pm-serzh-sargsyan-4-apr-2007,role-and-scope,am-worldstatesmen,"Prime ministers and acting holders, Serzh Sargsyan: 4 Apr 2007 to 9 Apr 2008"
+am-modern-pm-serzh-sargsyan-4-apr-2007,start,am-worldstatesmen,"Prime ministers and acting holders, Serzh Sargsyan: 4 Apr 2007 to 9 Apr 2008"
+am-modern-pm-serzh-sargsyan-4-apr-2007,end,am-worldstatesmen,"Prime ministers and acting holders, Serzh Sargsyan: 4 Apr 2007 to 9 Apr 2008"
+am-modern-pm-tigran-sargsyan-9-apr-2008,role-and-scope,am-worldstatesmen,"Prime ministers and acting holders, Tigran Sargsyan: 9 Apr 2008 to 13 Apr 2014"
+am-modern-pm-tigran-sargsyan-9-apr-2008,start,am-worldstatesmen,"Prime ministers and acting holders, Tigran Sargsyan: 9 Apr 2008 to 13 Apr 2014"
+am-modern-pm-tigran-sargsyan-9-apr-2008,end,am-worldstatesmen,"Prime ministers and acting holders, Tigran Sargsyan: 9 Apr 2008 to 13 Apr 2014"
+am-modern-pm-hovik-abrahamyan-13-apr-2014,role-and-scope,am-worldstatesmen,"Prime ministers and acting holders, Hovik Abrahamyan: 13 Apr 2014 to 13 Sep 2016"
+am-modern-pm-hovik-abrahamyan-13-apr-2014,start,am-worldstatesmen,"Prime ministers and acting holders, Hovik Abrahamyan: 13 Apr 2014 to 13 Sep 2016"
+am-modern-pm-hovik-abrahamyan-13-apr-2014,end,am-worldstatesmen,"Prime ministers and acting holders, Hovik Abrahamyan: 13 Apr 2014 to 13 Sep 2016"
+am-modern-pm-karen-karapetyan-13-sep-2016,role-and-scope,am-worldstatesmen,"Prime ministers and acting holders, Karen Karapetyan: 13 Sep 2016 to 9 Apr 2018"
+am-modern-pm-karen-karapetyan-13-sep-2016,start,am-worldstatesmen,"Prime ministers and acting holders, Karen Karapetyan: 13 Sep 2016 to 9 Apr 2018"
+am-modern-pm-karen-karapetyan-13-sep-2016,end,am-worldstatesmen,"Prime ministers and acting holders, Karen Karapetyan: 13 Sep 2016 to 9 Apr 2018"
+am-modern-pm-karen-karapetyan-9-apr-2018,role-and-scope,am-worldstatesmen,"Prime ministers and acting holders, Karen Karapetyan: 9 Apr 2018 to 17 Apr 2018"
+am-modern-pm-karen-karapetyan-9-apr-2018,start,am-worldstatesmen,"Prime ministers and acting holders, Karen Karapetyan: 9 Apr 2018 to 17 Apr 2018"
+am-modern-pm-karen-karapetyan-9-apr-2018,end,am-worldstatesmen,"Prime ministers and acting holders, Karen Karapetyan: 9 Apr 2018 to 17 Apr 2018"
+am-modern-pm-karen-karapetyan-9-apr-2018,capacity,am-worldstatesmen,"Prime ministers and acting holders, Karen Karapetyan: 9 Apr 2018 to 17 Apr 2018"
+am-modern-pm-serzh-sargsyan-17-apr-2018,role-and-scope,am-worldstatesmen,"Prime ministers and acting holders, Serzh Sargsyan: 17 Apr 2018 to 23 Apr 2018"
+am-modern-pm-serzh-sargsyan-17-apr-2018,start,am-worldstatesmen,"Prime ministers and acting holders, Serzh Sargsyan: 17 Apr 2018 to 23 Apr 2018"
+am-modern-pm-serzh-sargsyan-17-apr-2018,end,am-worldstatesmen,"Prime ministers and acting holders, Serzh Sargsyan: 17 Apr 2018 to 23 Apr 2018"
+am-modern-pm-karen-karapetyan-23-apr-2018,role-and-scope,am-worldstatesmen,"Prime ministers and acting holders, Karen Karapetyan: 23 Apr 2018 to 8 May 2018"
+am-modern-pm-karen-karapetyan-23-apr-2018,start,am-worldstatesmen,"Prime ministers and acting holders, Karen Karapetyan: 23 Apr 2018 to 8 May 2018"
+am-modern-pm-karen-karapetyan-23-apr-2018,end,am-worldstatesmen,"Prime ministers and acting holders, Karen Karapetyan: 23 Apr 2018 to 8 May 2018"
+am-modern-pm-karen-karapetyan-23-apr-2018,capacity,am-worldstatesmen,"Prime ministers and acting holders, Karen Karapetyan: 23 Apr 2018 to 8 May 2018"
+am-ottoman-farhat-pasha-fortress,role-and-scope,am-iranica-erevan,"Erevan II, 1582–83 construction of the fortress"
+am-ottoman-farhat-pasha-fortress,notes,am-iranica-erevan,"Erevan II, 1582–83 construction of the fortress"
+am-ottoman-erivan-1554,role-and-scope,am-iranica-erevan,"Erevan II, 1554 occupation and burning"
+am-ottoman-erivan-1554,start,am-iranica-erevan,"Erevan II, 1554 occupation and burning"
+am-ottoman-erivan-1554,notes,am-iranica-erevan,"Erevan II, 1554 occupation and burning"
+am-erivan-khan-huseyn-qulu-khan-1807,start,am-iranica-erevan,"Erevan II, Fatḥ-ʿAlī Shah Qajar appointed Ḥosaynqolī Khan in 1807"
+am-modern-pm-hovik-abrahamyan-13-apr-2014,notes,am-former-pm,"The government’s former-prime-minister directory prints an end of 8 September, while the independent office chronology uses 13 September for the transition."
+am-modern-pm-armen-darbinyan-10-apr-1998,notes,am-former-pm,Government directory dates are 1 March 1998 and 30 May 1999. Exact appointment and cessation stages remain open.
+am-ninth-national-assembly,role-and-scope,am-2026-mps-oath-armpress,First sitting when the members took and signed the oath
+am-ninth-national-assembly,start,am-2026-mps-oath-armpress,First sitting when the members took and signed the oath
+am-ninth-national-assembly,end,am-2026-mps-oath-armpress,First sitting when the members took and signed the oath
+am-ninth-national-assembly,role-and-scope,am-2026-ipu-election,First session and parliamentary composition
+am-opening-session-hasanov,role-and-scope,am-2026-mps-oath-armpress,Senior member presided over the sitting and read the oath
+am-opening-session-hasanov,start,am-2026-mps-oath-armpress,Senior member presided over the sitting and read the oath
+am-opening-session-hasanov,end,am-2026-mps-oath-armpress,Senior member presided over the sitting and read the oath
+am-opening-session-hasanov,capacity,am-2026-mps-oath-armpress,Senior member presided over the sitting and read the oath
+am-rubinyan-ninth-speaker,role-and-scope,am-2026-speaker-armpress,3 August election and acceptance
+am-rubinyan-ninth-speaker,start,am-2026-speaker-armpress,3 August election and acceptance
+am-rubinyan-ninth-speaker,end,am-2026-speaker-armpress,3 August election and acceptance
+am-rubinyan-ninth-speaker,accession,am-2026-speaker-armpress,3 August election and acceptance
+am-rubinyan-ninth-speaker,start,am-2026-ipu-election,"First Speaker of new legislature, date elected on 3 August"
+am-deputy-speaker-konjoryan,role-and-scope,am-2026-deputy-konjoryan,Dated election of the deputy speaker and recorded secret ballot
+am-deputy-speaker-konjoryan,start,am-2026-deputy-konjoryan,Dated election of the deputy speaker and recorded secret ballot
+am-deputy-speaker-konjoryan,end,am-2026-deputy-konjoryan,Dated election of the deputy speaker and recorded secret ballot
+am-deputy-speaker-konjoryan,accession,am-2026-deputy-konjoryan,Dated election of the deputy speaker and recorded secret ballot
+am-deputy-speaker-aleksanyan,role-and-scope,am-2026-deputy-aleksanyan,Dated election of the deputy speaker and recorded secret ballot
+am-deputy-speaker-aleksanyan,start,am-2026-deputy-aleksanyan,Dated election of the deputy speaker and recorded secret ballot
+am-deputy-speaker-aleksanyan,end,am-2026-deputy-aleksanyan,Dated election of the deputy speaker and recorded secret ballot
+am-deputy-speaker-aleksanyan,accession,am-2026-deputy-aleksanyan,Dated election of the deputy speaker and recorded secret ballot
+am-deputy-speaker-vardevanyan,role-and-scope,am-2026-deputy-vardevanyan,Dated election of the deputy speaker and recorded secret ballot
+am-deputy-speaker-vardevanyan,start,am-2026-deputy-vardevanyan,Dated election of the deputy speaker and recorded secret ballot
+am-deputy-speaker-vardevanyan,end,am-2026-deputy-vardevanyan,Dated election of the deputy speaker and recorded secret ballot
+am-deputy-speaker-vardevanyan,accession,am-2026-deputy-vardevanyan,Dated election of the deputy speaker and recorded secret ballot
+am-president-vahagn-khachaturyan,role-and-scope,am-arch-modern-presidency,Presidency start date and preceding acting period
+am-president-vahagn-khachaturyan,start,am-arch-modern-presidency,Presidency start date and preceding acting period
+am-president-vahagn-khachaturyan,end,am-arch-modern-presidency,Presidency start date and preceding acting period
+am-president-vahagn-khachaturyan,role-and-scope,am-president-biography,Official president’s biographical profile
+am-pashinyan-executive-nikol-pashinyan-8-may-2018,role-and-scope,am-2026-current-prime-minister,"Official prime minister biography, election, resignation and accession stages, Nikol Pashinyan: 8 May 2018 to 16 Oct 2018"
+am-pashinyan-executive-nikol-pashinyan-8-may-2018,start,am-2026-current-prime-minister,"Official prime minister biography, election, resignation and accession stages, Nikol Pashinyan: 8 May 2018 to 16 Oct 2018"
+am-pashinyan-executive-nikol-pashinyan-8-may-2018,end,am-2026-current-prime-minister,"Official prime minister biography, election, resignation and accession stages, Nikol Pashinyan: 8 May 2018 to 16 Oct 2018"
+am-pashinyan-executive-nikol-pashinyan-16-oct-2018,role-and-scope,am-2026-current-prime-minister,"Official prime minister biography, election, resignation and accession stages, Nikol Pashinyan: 16 Oct 2018 to 14 Jan 2019"
+am-pashinyan-executive-nikol-pashinyan-16-oct-2018,start,am-2026-current-prime-minister,"Official prime minister biography, election, resignation and accession stages, Nikol Pashinyan: 16 Oct 2018 to 14 Jan 2019"
+am-pashinyan-executive-nikol-pashinyan-16-oct-2018,end,am-2026-current-prime-minister,"Official prime minister biography, election, resignation and accession stages, Nikol Pashinyan: 16 Oct 2018 to 14 Jan 2019"
+am-pashinyan-executive-nikol-pashinyan-16-oct-2018,capacity,am-2026-current-prime-minister,"Official prime minister biography, election, resignation and accession stages, Nikol Pashinyan: 16 Oct 2018 to 14 Jan 2019"
+am-pashinyan-executive-nikol-pashinyan-14-jan-2019,role-and-scope,am-2026-current-prime-minister,"Official prime minister biography, election, resignation and accession stages, Nikol Pashinyan: 14 Jan 2019 to 25 Apr 2021"
+am-pashinyan-executive-nikol-pashinyan-14-jan-2019,start,am-2026-current-prime-minister,"Official prime minister biography, election, resignation and accession stages, Nikol Pashinyan: 14 Jan 2019 to 25 Apr 2021"
+am-pashinyan-executive-nikol-pashinyan-14-jan-2019,end,am-2026-current-prime-minister,"Official prime minister biography, election, resignation and accession stages, Nikol Pashinyan: 14 Jan 2019 to 25 Apr 2021"
+am-pashinyan-executive-nikol-pashinyan-25-apr-2021,role-and-scope,am-2026-current-prime-minister,"Official prime minister biography, election, resignation and accession stages, Nikol Pashinyan: 25 Apr 2021 to 2 Aug 2021"
+am-pashinyan-executive-nikol-pashinyan-25-apr-2021,start,am-2026-current-prime-minister,"Official prime minister biography, election, resignation and accession stages, Nikol Pashinyan: 25 Apr 2021 to 2 Aug 2021"
+am-pashinyan-executive-nikol-pashinyan-25-apr-2021,end,am-2026-current-prime-minister,"Official prime minister biography, election, resignation and accession stages, Nikol Pashinyan: 25 Apr 2021 to 2 Aug 2021"
+am-pashinyan-executive-nikol-pashinyan-25-apr-2021,capacity,am-2026-current-prime-minister,"Official prime minister biography, election, resignation and accession stages, Nikol Pashinyan: 25 Apr 2021 to 2 Aug 2021"
+am-pashinyan-executive-nikol-pashinyan-2-aug-2021,role-and-scope,am-2026-current-prime-minister,"Official prime minister biography, election, resignation and accession stages, Nikol Pashinyan: 2 Aug 2021 to 2 Aug 2026"
+am-pashinyan-executive-nikol-pashinyan-2-aug-2021,start,am-2026-current-prime-minister,"Official prime minister biography, election, resignation and accession stages, Nikol Pashinyan: 2 Aug 2021 to 2 Aug 2026"
+am-pashinyan-executive-nikol-pashinyan-2-aug-2021,end,am-2026-current-prime-minister,"Official prime minister biography, election, resignation and accession stages, Nikol Pashinyan: 2 Aug 2021 to 2 Aug 2026"
+am-pashinyan-executive-nikol-pashinyan-2-aug-2021,notes,am-2026-current-prime-minister,"Official prime minister biography, election, resignation and accession stages, Nikol Pashinyan: 2 Aug 2021 to 2 Aug 2026"
+am-pashinyan-executive-nikol-pashinyan-2-aug-2021,end,am-pres-decree-6351,2 August acceptance of the outgoing Government’s resignation
+am-pashinyan-executive-2026,role-and-scope,am-pres-decree-6352,"Presidential decree under Article 149, at the proposal of the parliamentary majority"
+am-pashinyan-executive-2026,start,am-pres-decree-6352,"Presidential decree under Article 149, at the proposal of the parliamentary majority"
+am-pashinyan-executive-2026,end,am-pres-decree-6352,"Presidential decree under Article 149, at the proposal of the parliamentary majority"
+am-pashinyan-executive-2026,notes,am-pres-decree-6352,"Presidential decree under Article 149, at the proposal of the parliamentary majority"
+am-pashinyan-executive-2026,start,am-2026-prime-appointment-pres,"Ceremony, parliamentary majority nomination and signed decree"
+am-pashinyan-government-2026,role-and-scope,am-2026-cabinet-appointments-hetq,Government formed after 14 separate appointment decrees
+am-pashinyan-government-2026,start,am-2026-cabinet-appointments-hetq,Government formed after 14 separate appointment decrees
+am-pashinyan-government-2026,end,am-2026-cabinet-appointments-hetq,Government formed after 14 separate appointment decrees
+am-cabinet-minister-mher-grigoryan,role-and-scope,am-pres-decree-6353,3 August 2026 original signed appointment decree
+am-cabinet-minister-mher-grigoryan,start,am-pres-decree-6353,3 August 2026 original signed appointment decree
+am-cabinet-minister-mher-grigoryan,notes,am-pres-decree-6353,3 August 2026 original signed appointment decree
+am-cabinet-minister-tigran-khachatryan,role-and-scope,am-pres-decree-6354,3 August 2026 original signed appointment decree
+am-cabinet-minister-tigran-khachatryan,start,am-pres-decree-6354,3 August 2026 original signed appointment decree
+am-cabinet-minister-tigran-khachatryan,notes,am-pres-decree-6354,3 August 2026 original signed appointment decree
+am-cabinet-minister-arsen-torosyan,role-and-scope,am-pres-decree-6355,3 August 2026 original signed appointment decree
+am-cabinet-minister-arsen-torosyan,start,am-pres-decree-6355,3 August 2026 original signed appointment decree
+am-cabinet-minister-arsen-torosyan,notes,am-pres-decree-6355,3 August 2026 original signed appointment decree
+am-cabinet-minister-anahit-avanesyan,role-and-scope,am-pres-decree-6356,3 August 2026 original signed appointment decree
+am-cabinet-minister-anahit-avanesyan,start,am-pres-decree-6356,3 August 2026 original signed appointment decree
+am-cabinet-minister-anahit-avanesyan,notes,am-pres-decree-6356,3 August 2026 original signed appointment decree
+am-cabinet-minister-srbuhi-galyan,role-and-scope,am-pres-decree-6357,3 August 2026 original signed appointment decree
+am-cabinet-minister-srbuhi-galyan,start,am-pres-decree-6357,3 August 2026 original signed appointment decree
+am-cabinet-minister-srbuhi-galyan,notes,am-pres-decree-6357,3 August 2026 original signed appointment decree
+am-cabinet-minister-ararat-mirzoyan,role-and-scope,am-pres-decree-6358,3 August 2026 original signed appointment decree
+am-cabinet-minister-ararat-mirzoyan,start,am-pres-decree-6358,3 August 2026 original signed appointment decree
+am-cabinet-minister-ararat-mirzoyan,notes,am-pres-decree-6358,3 August 2026 original signed appointment decree
+am-cabinet-minister-zhanna-andreasyan,role-and-scope,am-pres-decree-6359,3 August 2026 original signed appointment decree
+am-cabinet-minister-zhanna-andreasyan,start,am-pres-decree-6359,3 August 2026 original signed appointment decree
+am-cabinet-minister-zhanna-andreasyan,notes,am-pres-decree-6359,3 August 2026 original signed appointment decree
+am-cabinet-minister-arpine-sargsyan,role-and-scope,am-pres-decree-6360,3 August 2026 original signed appointment decree
+am-cabinet-minister-arpine-sargsyan,start,am-pres-decree-6360,3 August 2026 original signed appointment decree
+am-cabinet-minister-arpine-sargsyan,notes,am-pres-decree-6360,3 August 2026 original signed appointment decree
+am-cabinet-minister-hambardzum-matevosyan,role-and-scope,am-pres-decree-6361,3 August 2026 original signed appointment decree
+am-cabinet-minister-hambardzum-matevosyan,start,am-pres-decree-6361,3 August 2026 original signed appointment decree
+am-cabinet-minister-hambardzum-matevosyan,notes,am-pres-decree-6361,3 August 2026 original signed appointment decree
+am-cabinet-minister-suren-papikyan,role-and-scope,am-pres-decree-6362,3 August 2026 original signed appointment decree
+am-cabinet-minister-suren-papikyan,start,am-pres-decree-6362,3 August 2026 original signed appointment decree
+am-cabinet-minister-suren-papikyan,notes,am-pres-decree-6362,3 August 2026 original signed appointment decree
+am-cabinet-minister-david-khudatyan,role-and-scope,am-pres-decree-6363,3 August 2026 original signed appointment decree
+am-cabinet-minister-david-khudatyan,start,am-pres-decree-6363,3 August 2026 original signed appointment decree
+am-cabinet-minister-david-khudatyan,notes,am-pres-decree-6363,3 August 2026 original signed appointment decree
+am-cabinet-minister-davit-tadevosyan,role-and-scope,am-pres-decree-6364,3 August 2026 original signed appointment decree
+am-cabinet-minister-davit-tadevosyan,start,am-pres-decree-6364,3 August 2026 original signed appointment decree
+am-cabinet-minister-davit-tadevosyan,notes,am-pres-decree-6364,3 August 2026 original signed appointment decree
+am-cabinet-minister-gevorg-papoyan,role-and-scope,am-pres-decree-6365,3 August 2026 original signed appointment decree
+am-cabinet-minister-gevorg-papoyan,start,am-pres-decree-6365,3 August 2026 original signed appointment decree
+am-cabinet-minister-gevorg-papoyan,notes,am-pres-decree-6365,3 August 2026 original signed appointment decree
+am-cabinet-minister-vahe-hovhannisyan,role-and-scope,am-pres-decree-6366,3 August 2026 original signed appointment decree
+am-cabinet-minister-vahe-hovhannisyan,start,am-pres-decree-6366,3 August 2026 original signed appointment decree
+am-cabinet-minister-vahe-hovhannisyan,notes,am-pres-decree-6366,3 August 2026 original signed appointment decree
+am-erivan-melik-yakob-jan,role-and-scope,am-iranica-erevan,"Erevan II, attestation at Nader Shah’s 1736 coronation"
+am-erivan-melik-sahak,role-and-scope,am-iranica-erevan,"Erevan II, identifies Sahak as the last Erivan melik under the khans and describes his civil jurisdiction"
+am-erivan-melik-sahak,notes,am-iranica-erevan,"Erevan II, identifies Sahak as the last Erivan melik under the khans and describes his civil jurisdiction"
+am-yerevan-avinyan-mayor,role-and-scope,am-yerevan-sworn,Public mayoral inauguration and oath
+am-yerevan-avinyan-mayor,start,am-yerevan-sworn,Public mayoral inauguration and oath
+am-yerevan-avinyan-mayor,end,am-yerevan-sworn,Public mayoral inauguration and oath
+am-yerevan-avinyan-mayor,role-and-scope,am-current-yerevan,Official municipal profile lists the mayor
+az-nkr-exile-shahramanyan,notes,am-2026-nagorno-exile-civilnet,Reported 15 April 2025 vote in Yerevan to extend the claimed presidency from exile

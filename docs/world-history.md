@@ -329,6 +329,8 @@ The [Belgium batch](belgium-history.md) covers the Low Countries, principalities
 
 The [Lesotho batch](lesotho-history.md) covers Basotho and local chiefs, successive British and Cape authority, the independent monarchy and executive, official 2022 constituency returns and Assembly oaths, and present national and chiefly offices.
 
+The [Armenia batch](armenia-history.md) covers Iranian, Ottoman and Russian jurisdictions, the First Republic, Soviet and restored governments, bounded Karabakh claims, and the June 2026 election, current parliamentary roster and separate cabinet stages.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
