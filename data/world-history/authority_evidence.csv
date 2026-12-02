@@ -106292,3 +106292,461 @@ er-national-yemane-information,role-and-scope,er-yemane-https,Header and opening
 er-national-yemane-information,notes,er-yemane-https,Header and opening identify the serving information minister
 er-central-region-assembly,role-and-scope,er-central-https,23rd regular meeting and named assembly chair
 er-national-afwerki-president,end,er-isaias-china-https,November 2026 official account names Afwerki as president
+kp-joseon-monarch-jungjong-18-or-19-sep-1506,role-and-scope,kp-joseon-kings-alt,"Kings of Korea, dated accession and termination, Jungjong: 18 or 19 Sep 1506 to 6 Nov 1544"
+kp-joseon-monarch-jungjong-18-or-19-sep-1506,start,kp-joseon-kings-alt,"Kings of Korea, dated accession and termination, Jungjong: 18 or 19 Sep 1506 to 6 Nov 1544"
+kp-joseon-monarch-jungjong-18-or-19-sep-1506,end,kp-joseon-kings-alt,"Kings of Korea, dated accession and termination, Jungjong: 18 or 19 Sep 1506 to 6 Nov 1544"
+kp-joseon-monarch-injong-4-dec-1544,role-and-scope,kp-joseon-kings-alt,"Kings of Korea, dated accession and termination, Injong: 4 Dec 1544 to 7 Aug 1545"
+kp-joseon-monarch-injong-4-dec-1544,start,kp-joseon-kings-alt,"Kings of Korea, dated accession and termination, Injong: 4 Dec 1544 to 7 Aug 1545"
+kp-joseon-monarch-injong-4-dec-1544,end,kp-joseon-kings-alt,"Kings of Korea, dated accession and termination, Injong: 4 Dec 1544 to 7 Aug 1545"
+kp-joseon-monarch-myeongjong-12-aug-1545,role-and-scope,kp-joseon-kings-alt,"Kings of Korea, dated accession and termination, Myeongjong: 12 Aug 1545 to 2 Aug 1567"
+kp-joseon-monarch-myeongjong-12-aug-1545,start,kp-joseon-kings-alt,"Kings of Korea, dated accession and termination, Myeongjong: 12 Aug 1545 to 2 Aug 1567"
+kp-joseon-monarch-myeongjong-12-aug-1545,end,kp-joseon-kings-alt,"Kings of Korea, dated accession and termination, Myeongjong: 12 Aug 1545 to 2 Aug 1567"
+kp-joseon-monarch-seonjo-7-aug-1567,role-and-scope,kp-joseon-kings-alt,"Kings of Korea, dated accession and termination, Seonjo: 7 Aug 1567 to 16 Mar 1608"
+kp-joseon-monarch-seonjo-7-aug-1567,start,kp-joseon-kings-alt,"Kings of Korea, dated accession and termination, Seonjo: 7 Aug 1567 to 16 Mar 1608"
+kp-joseon-monarch-seonjo-7-aug-1567,end,kp-joseon-kings-alt,"Kings of Korea, dated accession and termination, Seonjo: 7 Aug 1567 to 16 Mar 1608"
+kp-joseon-monarch-gwanghaegun-17-mar-1608,role-and-scope,kp-joseon-kings-alt,"Kings of Korea, dated accession and termination, Gwanghaegun: 17 Mar 1608 to 12 Apr 1623"
+kp-joseon-monarch-gwanghaegun-17-mar-1608,start,kp-joseon-kings-alt,"Kings of Korea, dated accession and termination, Gwanghaegun: 17 Mar 1608 to 12 Apr 1623"
+kp-joseon-monarch-gwanghaegun-17-mar-1608,end,kp-joseon-kings-alt,"Kings of Korea, dated accession and termination, Gwanghaegun: 17 Mar 1608 to 12 Apr 1623"
+kp-joseon-monarch-injo-12-apr-1623,role-and-scope,kp-joseon-kings-alt,"Kings of Korea, dated accession and termination, Injo: 12 Apr 1623 to 17 Jun 1649"
+kp-joseon-monarch-injo-12-apr-1623,start,kp-joseon-kings-alt,"Kings of Korea, dated accession and termination, Injo: 12 Apr 1623 to 17 Jun 1649"
+kp-joseon-monarch-injo-12-apr-1623,end,kp-joseon-kings-alt,"Kings of Korea, dated accession and termination, Injo: 12 Apr 1623 to 17 Jun 1649"
+kp-joseon-monarch-hyojong-22-jun-1649,role-and-scope,kp-joseon-kings-alt,"Kings of Korea, dated accession and termination, Hyojong: 22 Jun 1649 to 23 Jun 1659"
+kp-joseon-monarch-hyojong-22-jun-1649,start,kp-joseon-kings-alt,"Kings of Korea, dated accession and termination, Hyojong: 22 Jun 1649 to 23 Jun 1659"
+kp-joseon-monarch-hyojong-22-jun-1649,end,kp-joseon-kings-alt,"Kings of Korea, dated accession and termination, Hyojong: 22 Jun 1649 to 23 Jun 1659"
+kp-joseon-monarch-hyeonjong-28-jun-1659,role-and-scope,kp-joseon-kings-alt,"Kings of Korea, dated accession and termination, Hyeonjong: 28 Jun 1659 to 17 Sep 1674"
+kp-joseon-monarch-hyeonjong-28-jun-1659,start,kp-joseon-kings-alt,"Kings of Korea, dated accession and termination, Hyeonjong: 28 Jun 1659 to 17 Sep 1674"
+kp-joseon-monarch-hyeonjong-28-jun-1659,end,kp-joseon-kings-alt,"Kings of Korea, dated accession and termination, Hyeonjong: 28 Jun 1659 to 17 Sep 1674"
+kp-joseon-monarch-sukjong-22-sep-1674,role-and-scope,kp-joseon-kings-alt,"Kings of Korea, dated accession and termination, Sukjong: 22 Sep 1674 to 12 Jul 1720"
+kp-joseon-monarch-sukjong-22-sep-1674,start,kp-joseon-kings-alt,"Kings of Korea, dated accession and termination, Sukjong: 22 Sep 1674 to 12 Jul 1720"
+kp-joseon-monarch-sukjong-22-sep-1674,end,kp-joseon-kings-alt,"Kings of Korea, dated accession and termination, Sukjong: 22 Sep 1674 to 12 Jul 1720"
+kp-joseon-monarch-gyeongjong-17-jul-1720,role-and-scope,kp-joseon-kings-alt,"Kings of Korea, dated accession and termination, Gyeongjong: 17 Jul 1720 to 11 Oct 1724"
+kp-joseon-monarch-gyeongjong-17-jul-1720,start,kp-joseon-kings-alt,"Kings of Korea, dated accession and termination, Gyeongjong: 17 Jul 1720 to 11 Oct 1724"
+kp-joseon-monarch-gyeongjong-17-jul-1720,end,kp-joseon-kings-alt,"Kings of Korea, dated accession and termination, Gyeongjong: 17 Jul 1720 to 11 Oct 1724"
+kp-joseon-monarch-yeongjo-16-oct-1724,role-and-scope,kp-joseon-kings-alt,"Kings of Korea, dated accession and termination, Yeongjo: 16 Oct 1724 to 22 Apr 1776"
+kp-joseon-monarch-yeongjo-16-oct-1724,start,kp-joseon-kings-alt,"Kings of Korea, dated accession and termination, Yeongjo: 16 Oct 1724 to 22 Apr 1776"
+kp-joseon-monarch-yeongjo-16-oct-1724,end,kp-joseon-kings-alt,"Kings of Korea, dated accession and termination, Yeongjo: 16 Oct 1724 to 22 Apr 1776"
+kp-joseon-monarch-jeongjo-27-apr-1776,role-and-scope,kp-joseon-kings-alt,"Kings of Korea, dated accession and termination, Jeongjo: 27 Apr 1776 to 18 Aug 1800"
+kp-joseon-monarch-jeongjo-27-apr-1776,start,kp-joseon-kings-alt,"Kings of Korea, dated accession and termination, Jeongjo: 27 Apr 1776 to 18 Aug 1800"
+kp-joseon-monarch-jeongjo-27-apr-1776,end,kp-joseon-kings-alt,"Kings of Korea, dated accession and termination, Jeongjo: 27 Apr 1776 to 18 Aug 1800"
+kp-joseon-monarch-sunjo-23-aug-1800,role-and-scope,kp-joseon-kings-alt,"Kings of Korea, dated accession and termination, Sunjo: 23 Aug 1800 to 13 Dec 1834"
+kp-joseon-monarch-sunjo-23-aug-1800,start,kp-joseon-kings-alt,"Kings of Korea, dated accession and termination, Sunjo: 23 Aug 1800 to 13 Dec 1834"
+kp-joseon-monarch-sunjo-23-aug-1800,end,kp-joseon-kings-alt,"Kings of Korea, dated accession and termination, Sunjo: 23 Aug 1800 to 13 Dec 1834"
+kp-joseon-monarch-heonjong-18-dec-1834,role-and-scope,kp-joseon-kings-alt,"Kings of Korea, dated accession and termination, Heonjong: 18 Dec 1834 to 25 Jul 1849"
+kp-joseon-monarch-heonjong-18-dec-1834,start,kp-joseon-kings-alt,"Kings of Korea, dated accession and termination, Heonjong: 18 Dec 1834 to 25 Jul 1849"
+kp-joseon-monarch-heonjong-18-dec-1834,end,kp-joseon-kings-alt,"Kings of Korea, dated accession and termination, Heonjong: 18 Dec 1834 to 25 Jul 1849"
+kp-joseon-monarch-cheoljong-28-jul-1849,role-and-scope,kp-joseon-kings-alt,"Kings of Korea, dated accession and termination, Cheoljong: 28 Jul 1849 to 16 Jan 1864"
+kp-joseon-monarch-cheoljong-28-jul-1849,start,kp-joseon-kings-alt,"Kings of Korea, dated accession and termination, Cheoljong: 28 Jul 1849 to 16 Jan 1864"
+kp-joseon-monarch-cheoljong-28-jul-1849,end,kp-joseon-kings-alt,"Kings of Korea, dated accession and termination, Cheoljong: 28 Jul 1849 to 16 Jan 1864"
+kp-joseon-monarch-gojong-21-jan-1864,role-and-scope,kp-joseon-kings-alt,"Kings of Korea, dated accession and termination, Gojong: 21 Jan 1864 to 12 Oct 1897"
+kp-joseon-monarch-gojong-21-jan-1864,start,kp-joseon-kings-alt,"Kings of Korea, dated accession and termination, Gojong: 21 Jan 1864 to 12 Oct 1897"
+kp-joseon-monarch-gojong-21-jan-1864,end,kp-joseon-kings-alt,"Kings of Korea, dated accession and termination, Gojong: 21 Jan 1864 to 12 Oct 1897"
+kp-joseon-monarch-gwanghaegun-17-mar-1608,end,kp-joseon-annals-index,"광해군일기, final year and opening of 인조실록"
+kp-joseon-monarch-injo-12-apr-1623,start,kp-joseon-kings-alt,"Note 2, the coup and deposition of his predecessor"
+kp-pyongyang-konishi,role-and-scope,kp-source-konishi-pyongyang,Capture of Pyongyang and defeat by the Ming army in early 1593
+kp-pyongyang-konishi,start,kp-source-konishi-pyongyang,Capture of Pyongyang and defeat by the Ming army in early 1593
+kp-pyongyang-konishi,end,kp-source-konishi-pyongyang,Capture of Pyongyang and defeat by the Ming army in early 1593
+kp-joseon-regent-queen-jeongsun-18-aug-1800,role-and-scope,kp-wsm-south,"Royal list, regents, Queen Jeongsun: 18 Aug 1800 to 12 Feb 1804"
+kp-joseon-regent-queen-jeongsun-18-aug-1800,start,kp-wsm-south,"Royal list, regents, Queen Jeongsun: 18 Aug 1800 to 12 Feb 1804"
+kp-joseon-regent-queen-jeongsun-18-aug-1800,end,kp-wsm-south,"Royal list, regents, Queen Jeongsun: 18 Aug 1800 to 12 Feb 1804"
+kp-joseon-regent-queen-jeongsun-18-aug-1800,capacity,kp-wsm-south,"Royal list, regents, Queen Jeongsun: 18 Aug 1800 to 12 Feb 1804"
+kp-joseon-regent-queen-sunwon-13-dec-1834,role-and-scope,kp-wsm-south,"Royal list, regents, Queen Sunwon: 13 Dec 1834 to Jan 1841"
+kp-joseon-regent-queen-sunwon-13-dec-1834,start,kp-wsm-south,"Royal list, regents, Queen Sunwon: 13 Dec 1834 to Jan 1841"
+kp-joseon-regent-queen-sunwon-13-dec-1834,end,kp-wsm-south,"Royal list, regents, Queen Sunwon: 13 Dec 1834 to Jan 1841"
+kp-joseon-regent-queen-sunwon-13-dec-1834,capacity,kp-wsm-south,"Royal list, regents, Queen Sunwon: 13 Dec 1834 to Jan 1841"
+kp-joseon-regent-queen-sunwon-28-jul-1849,role-and-scope,kp-wsm-south,"Royal list, regents, Queen Sunwon: 28 Jul 1849 to Jan 1852"
+kp-joseon-regent-queen-sunwon-28-jul-1849,start,kp-wsm-south,"Royal list, regents, Queen Sunwon: 28 Jul 1849 to Jan 1852"
+kp-joseon-regent-queen-sunwon-28-jul-1849,end,kp-wsm-south,"Royal list, regents, Queen Sunwon: 28 Jul 1849 to Jan 1852"
+kp-joseon-regent-queen-sunwon-28-jul-1849,capacity,kp-wsm-south,"Royal list, regents, Queen Sunwon: 28 Jul 1849 to Jan 1852"
+kp-joseon-regent-queen-sinjeong-21-jan-1864,role-and-scope,kp-wsm-south,"Royal list, regents, Queen Sinjeong: 21 Jan 1864 to 29 Mar 1866"
+kp-joseon-regent-queen-sinjeong-21-jan-1864,start,kp-wsm-south,"Royal list, regents, Queen Sinjeong: 21 Jan 1864 to 29 Mar 1866"
+kp-joseon-regent-queen-sinjeong-21-jan-1864,end,kp-wsm-south,"Royal list, regents, Queen Sinjeong: 21 Jan 1864 to 29 Mar 1866"
+kp-joseon-regent-queen-sinjeong-21-jan-1864,capacity,kp-wsm-south,"Royal list, regents, Queen Sinjeong: 21 Jan 1864 to 29 Mar 1866"
+kp-joseon-regent-heungseon-daewongun-21-jan-1864,role-and-scope,kp-wsm-south,"Royal list, regents, Heungseon Daewongun: 21 Jan 1864 to 22 Dec 1873"
+kp-joseon-regent-heungseon-daewongun-21-jan-1864,start,kp-wsm-south,"Royal list, regents, Heungseon Daewongun: 21 Jan 1864 to 22 Dec 1873"
+kp-joseon-regent-heungseon-daewongun-21-jan-1864,end,kp-wsm-south,"Royal list, regents, Heungseon Daewongun: 21 Jan 1864 to 22 Dec 1873"
+kp-joseon-regent-heungseon-daewongun-21-jan-1864,capacity,kp-wsm-south,"Royal list, regents, Heungseon Daewongun: 21 Jan 1864 to 22 Dec 1873"
+kp-empire-gojong,role-and-scope,kp-korean-empire,"Gojong chronology, imperial accession and imperial decree terminating the reign"
+kp-empire-gojong,start,kp-korean-empire,"Gojong chronology, imperial accession and imperial decree terminating the reign"
+kp-empire-gojong,end,kp-korean-empire,"Gojong chronology, imperial accession and imperial decree terminating the reign"
+kp-empire-gojong,accession,kp-korean-empire,"Gojong chronology, imperial accession and imperial decree terminating the reign"
+kp-empire-gojong,notes,kp-korean-empire,"Gojong chronology, imperial accession and imperial decree terminating the reign"
+kp-empire-sunjong-proxy,role-and-scope,kp-korean-empire,"Note 1, delegation backdated to 18 July and proxy ceremony on 20 July"
+kp-empire-sunjong-proxy,start,kp-korean-empire,"Note 1, delegation backdated to 18 July and proxy ceremony on 20 July"
+kp-empire-sunjong-proxy,end,kp-korean-empire,"Note 1, delegation backdated to 18 July and proxy ceremony on 20 July"
+kp-empire-sunjong-proxy,capacity,kp-korean-empire,"Note 1, delegation backdated to 18 July and proxy ceremony on 20 July"
+kp-empire-sunjong-proxy,accession,kp-korean-empire,"Note 1, delegation backdated to 18 July and proxy ceremony on 20 July"
+kp-empire-sunjong,role-and-scope,kp-korean-empire,"Sunjong chronology and Note 1, change to imperial style and formal enthronement"
+kp-empire-sunjong,start,kp-korean-empire,"Sunjong chronology and Note 1, change to imperial style and formal enthronement"
+kp-empire-sunjong,end,kp-korean-empire,"Sunjong chronology and Note 1, change to imperial style and formal enthronement"
+kp-empire-sunjong,accession,kp-korean-empire,"Sunjong chronology and Note 1, change to imperial style and formal enthronement"
+kp-empire-sunjong,notes,kp-korean-empire,"Sunjong chronology and Note 1, change to imperial style and formal enthronement"
+kp-residency-ito-hirobumi-21-dec-1905,role-and-scope,kp-wsm-south,"Japanese Residents-General, Itō Hirobumi: 21 Dec 1905 to 14 Jun 1909"
+kp-residency-ito-hirobumi-21-dec-1905,start,kp-wsm-south,"Japanese Residents-General, Itō Hirobumi: 21 Dec 1905 to 14 Jun 1909"
+kp-residency-ito-hirobumi-21-dec-1905,end,kp-wsm-south,"Japanese Residents-General, Itō Hirobumi: 21 Dec 1905 to 14 Jun 1909"
+kp-residency-ito-hirobumi-21-dec-1905,accession,kp-wsm-south,"Japanese Residents-General, Itō Hirobumi: 21 Dec 1905 to 14 Jun 1909"
+kp-residency-sone-arasuke-15-jun-1909,role-and-scope,kp-wsm-south,"Japanese Residents-General, Sone Arasuke: 15 Jun 1909 to 30 May 1910"
+kp-residency-sone-arasuke-15-jun-1909,start,kp-wsm-south,"Japanese Residents-General, Sone Arasuke: 15 Jun 1909 to 30 May 1910"
+kp-residency-sone-arasuke-15-jun-1909,end,kp-wsm-south,"Japanese Residents-General, Sone Arasuke: 15 Jun 1909 to 30 May 1910"
+kp-residency-sone-arasuke-15-jun-1909,accession,kp-wsm-south,"Japanese Residents-General, Sone Arasuke: 15 Jun 1909 to 30 May 1910"
+kp-residency-terauchi-masatake-30-may-1910,role-and-scope,kp-wsm-south,"Japanese Residents-General, Terauchi Masatake: 30 May 1910 to 30 Sep 1910"
+kp-residency-terauchi-masatake-30-may-1910,start,kp-wsm-south,"Japanese Residents-General, Terauchi Masatake: 30 May 1910 to 30 Sep 1910"
+kp-residency-terauchi-masatake-30-may-1910,end,kp-wsm-south,"Japanese Residents-General, Terauchi Masatake: 30 May 1910 to 30 Sep 1910"
+kp-residency-terauchi-masatake-30-may-1910,accession,kp-wsm-south,"Japanese Residents-General, Terauchi Masatake: 30 May 1910 to 30 Sep 1910"
+kp-colonial-governor-terauchi-masatake-1-oct-1910,role-and-scope,kp-wsm-south,"Governors-general, Terauchi Masatake: 1 Oct 1910 to 9 Oct 1916"
+kp-colonial-governor-terauchi-masatake-1-oct-1910,start,kp-wsm-south,"Governors-general, Terauchi Masatake: 1 Oct 1910 to 9 Oct 1916"
+kp-colonial-governor-terauchi-masatake-1-oct-1910,end,kp-wsm-south,"Governors-general, Terauchi Masatake: 1 Oct 1910 to 9 Oct 1916"
+kp-colonial-governor-terauchi-masatake-1-oct-1910,accession,kp-wsm-south,"Governors-general, Terauchi Masatake: 1 Oct 1910 to 9 Oct 1916"
+kp-colonial-governor-hasegawa-yoshimichi-16-oct-1916,role-and-scope,kp-wsm-south,"Governors-general, Hasegawa Yoshimichi: 16 Oct 1916 to 12 Aug 1919"
+kp-colonial-governor-hasegawa-yoshimichi-16-oct-1916,start,kp-wsm-south,"Governors-general, Hasegawa Yoshimichi: 16 Oct 1916 to 12 Aug 1919"
+kp-colonial-governor-hasegawa-yoshimichi-16-oct-1916,end,kp-wsm-south,"Governors-general, Hasegawa Yoshimichi: 16 Oct 1916 to 12 Aug 1919"
+kp-colonial-governor-hasegawa-yoshimichi-16-oct-1916,accession,kp-wsm-south,"Governors-general, Hasegawa Yoshimichi: 16 Oct 1916 to 12 Aug 1919"
+kp-colonial-governor-saito-makoto-12-aug-1919,role-and-scope,kp-wsm-south,"Governors-general, Saitō Makoto: 12 Aug 1919 to 10 Dec 1927"
+kp-colonial-governor-saito-makoto-12-aug-1919,start,kp-wsm-south,"Governors-general, Saitō Makoto: 12 Aug 1919 to 10 Dec 1927"
+kp-colonial-governor-saito-makoto-12-aug-1919,end,kp-wsm-south,"Governors-general, Saitō Makoto: 12 Aug 1919 to 10 Dec 1927"
+kp-colonial-governor-saito-makoto-12-aug-1919,accession,kp-wsm-south,"Governors-general, Saitō Makoto: 12 Aug 1919 to 10 Dec 1927"
+kp-colonial-governor-ugaki-kazushige-14-apr-1927,role-and-scope,kp-wsm-south,"Governors-general, Ugaki Kazushige: 14 Apr 1927 to 1 Dec 1927"
+kp-colonial-governor-ugaki-kazushige-14-apr-1927,start,kp-wsm-south,"Governors-general, Ugaki Kazushige: 14 Apr 1927 to 1 Dec 1927"
+kp-colonial-governor-ugaki-kazushige-14-apr-1927,end,kp-wsm-south,"Governors-general, Ugaki Kazushige: 14 Apr 1927 to 1 Dec 1927"
+kp-colonial-governor-ugaki-kazushige-14-apr-1927,capacity,kp-wsm-south,"Governors-general, Ugaki Kazushige: 14 Apr 1927 to 1 Dec 1927"
+kp-colonial-governor-ugaki-kazushige-14-apr-1927,accession,kp-wsm-south,"Governors-general, Ugaki Kazushige: 14 Apr 1927 to 1 Dec 1927"
+kp-colonial-governor-yamanashi-hanzo-10-dec-1927,role-and-scope,kp-wsm-south,"Governors-general, Yamanashi Hanzō: 10 Dec 1927 to 17 Aug 1929"
+kp-colonial-governor-yamanashi-hanzo-10-dec-1927,start,kp-wsm-south,"Governors-general, Yamanashi Hanzō: 10 Dec 1927 to 17 Aug 1929"
+kp-colonial-governor-yamanashi-hanzo-10-dec-1927,end,kp-wsm-south,"Governors-general, Yamanashi Hanzō: 10 Dec 1927 to 17 Aug 1929"
+kp-colonial-governor-yamanashi-hanzo-10-dec-1927,accession,kp-wsm-south,"Governors-general, Yamanashi Hanzō: 10 Dec 1927 to 17 Aug 1929"
+kp-colonial-governor-saito-makoto-17-aug-1929,role-and-scope,kp-wsm-south,"Governors-general, Saitō Makoto: 17 Aug 1929 to 17 Jun 1931"
+kp-colonial-governor-saito-makoto-17-aug-1929,start,kp-wsm-south,"Governors-general, Saitō Makoto: 17 Aug 1929 to 17 Jun 1931"
+kp-colonial-governor-saito-makoto-17-aug-1929,end,kp-wsm-south,"Governors-general, Saitō Makoto: 17 Aug 1929 to 17 Jun 1931"
+kp-colonial-governor-saito-makoto-17-aug-1929,accession,kp-wsm-south,"Governors-general, Saitō Makoto: 17 Aug 1929 to 17 Jun 1931"
+kp-colonial-governor-ugaki-kazushige-17-jun-1931,role-and-scope,kp-wsm-south,"Governors-general, Ugaki Kazushige: 17 Jun 1931 to 5 Aug 1936"
+kp-colonial-governor-ugaki-kazushige-17-jun-1931,start,kp-wsm-south,"Governors-general, Ugaki Kazushige: 17 Jun 1931 to 5 Aug 1936"
+kp-colonial-governor-ugaki-kazushige-17-jun-1931,end,kp-wsm-south,"Governors-general, Ugaki Kazushige: 17 Jun 1931 to 5 Aug 1936"
+kp-colonial-governor-ugaki-kazushige-17-jun-1931,accession,kp-wsm-south,"Governors-general, Ugaki Kazushige: 17 Jun 1931 to 5 Aug 1936"
+kp-colonial-governor-minami-jiro-5-aug-1936,role-and-scope,kp-wsm-south,"Governors-general, Minami Jirō: 5 Aug 1936 to 15 Jun 1942"
+kp-colonial-governor-minami-jiro-5-aug-1936,start,kp-wsm-south,"Governors-general, Minami Jirō: 5 Aug 1936 to 15 Jun 1942"
+kp-colonial-governor-minami-jiro-5-aug-1936,end,kp-wsm-south,"Governors-general, Minami Jirō: 5 Aug 1936 to 15 Jun 1942"
+kp-colonial-governor-minami-jiro-5-aug-1936,accession,kp-wsm-south,"Governors-general, Minami Jirō: 5 Aug 1936 to 15 Jun 1942"
+kp-colonial-governor-koiso-kuniaki-15-jun-1942,role-and-scope,kp-wsm-south,"Governors-general, Koiso Kuniaki: 15 Jun 1942 to 22 Jul 1944"
+kp-colonial-governor-koiso-kuniaki-15-jun-1942,start,kp-wsm-south,"Governors-general, Koiso Kuniaki: 15 Jun 1942 to 22 Jul 1944"
+kp-colonial-governor-koiso-kuniaki-15-jun-1942,end,kp-wsm-south,"Governors-general, Koiso Kuniaki: 15 Jun 1942 to 22 Jul 1944"
+kp-colonial-governor-koiso-kuniaki-15-jun-1942,accession,kp-wsm-south,"Governors-general, Koiso Kuniaki: 15 Jun 1942 to 22 Jul 1944"
+kp-colonial-governor-abe-nobuyuki-25-jul-1944,role-and-scope,kp-wsm-south,"Governors-general, Abe Nobuyuki: 25 Jul 1944 to 9 Sep 1945"
+kp-colonial-governor-abe-nobuyuki-25-jul-1944,start,kp-wsm-south,"Governors-general, Abe Nobuyuki: 25 Jul 1944 to 9 Sep 1945"
+kp-colonial-governor-abe-nobuyuki-25-jul-1944,end,kp-wsm-south,"Governors-general, Abe Nobuyuki: 25 Jul 1944 to 9 Sep 1945"
+kp-colonial-governor-abe-nobuyuki-25-jul-1944,accession,kp-wsm-south,"Governors-general, Abe Nobuyuki: 25 Jul 1944 to 9 Sep 1945"
+kp-colonial-governor-abe-nobuyuki-25-jul-1944,end,kp-chronology,"Northern chronology: Japanese rule ended on 15 August; 9 September denotes formal surrender and southern handover, during different local transfers."
+kp-yuan-director,role-and-scope,kp-wsm-south,Chinese Director-general
+kp-yuan-director,start,kp-wsm-south,Chinese Director-general
+kp-yuan-director,end,kp-wsm-south,Chinese Director-general
+kp-yuan-director,notes,kp-wsm-south,Chinese Director-general
+kp-korean-exile-president-syngman-rhee-11-sep-1919,role-and-scope,kp-wsm-south,"Exiled Korean provisional presidency, Syngman Rhee: 11 Sep 1919 to 23 Mar 1925"
+kp-korean-exile-president-syngman-rhee-11-sep-1919,start,kp-wsm-south,"Exiled Korean provisional presidency, Syngman Rhee: 11 Sep 1919 to 23 Mar 1925"
+kp-korean-exile-president-syngman-rhee-11-sep-1919,end,kp-wsm-south,"Exiled Korean provisional presidency, Syngman Rhee: 11 Sep 1919 to 23 Mar 1925"
+kp-korean-exile-president-lee-dong-nyeong-6-jun-1924,role-and-scope,kp-wsm-south,"Exiled Korean provisional presidency, Lee Dong-nyeong: 6 Jun 1924 to 11 Dec 1924"
+kp-korean-exile-president-lee-dong-nyeong-6-jun-1924,start,kp-wsm-south,"Exiled Korean provisional presidency, Lee Dong-nyeong: 6 Jun 1924 to 11 Dec 1924"
+kp-korean-exile-president-lee-dong-nyeong-6-jun-1924,end,kp-wsm-south,"Exiled Korean provisional presidency, Lee Dong-nyeong: 6 Jun 1924 to 11 Dec 1924"
+kp-korean-exile-president-lee-dong-nyeong-6-jun-1924,capacity,kp-wsm-south,"Exiled Korean provisional presidency, Lee Dong-nyeong: 6 Jun 1924 to 11 Dec 1924"
+kp-korean-exile-president-park-eun-sik-11-dec-1924,role-and-scope,kp-wsm-south,"Exiled Korean provisional presidency, Park Eun-sik: 11 Dec 1924 to 23 Mar 1925"
+kp-korean-exile-president-park-eun-sik-11-dec-1924,start,kp-wsm-south,"Exiled Korean provisional presidency, Park Eun-sik: 11 Dec 1924 to 23 Mar 1925"
+kp-korean-exile-president-park-eun-sik-11-dec-1924,end,kp-wsm-south,"Exiled Korean provisional presidency, Park Eun-sik: 11 Dec 1924 to 23 Mar 1925"
+kp-korean-exile-president-park-eun-sik-11-dec-1924,capacity,kp-wsm-south,"Exiled Korean provisional presidency, Park Eun-sik: 11 Dec 1924 to 23 Mar 1925"
+kp-korean-exile-president-park-eun-sik-23-mar-1925,role-and-scope,kp-wsm-south,"Exiled Korean provisional presidency, Park Eun-sik: 23 Mar 1925 to 7 Apr 1925"
+kp-korean-exile-president-park-eun-sik-23-mar-1925,start,kp-wsm-south,"Exiled Korean provisional presidency, Park Eun-sik: 23 Mar 1925 to 7 Apr 1925"
+kp-korean-exile-president-park-eun-sik-23-mar-1925,end,kp-wsm-south,"Exiled Korean provisional presidency, Park Eun-sik: 23 Mar 1925 to 7 Apr 1925"
+kp-korean-exile-council-kim-gu-22-apr-1944,role-and-scope,kp-wsm-south,"Exiled Korean State Affairs Commission, Kim Gu: 22 Apr 1944 to 3 Mar 1947"
+kp-korean-exile-council-kim-gu-22-apr-1944,start,kp-wsm-south,"Exiled Korean State Affairs Commission, Kim Gu: 22 Apr 1944 to 3 Mar 1947"
+kp-korean-exile-council-kim-gu-22-apr-1944,end,kp-wsm-south,"Exiled Korean State Affairs Commission, Kim Gu: 22 Apr 1944 to 3 Mar 1947"
+kp-korean-exile-council-syngman-rhee-3-mar-1947,role-and-scope,kp-wsm-south,"Exiled Korean State Affairs Commission, Syngman Rhee: 3 Mar 1947 to 15 Aug 1948"
+kp-korean-exile-council-syngman-rhee-3-mar-1947,start,kp-wsm-south,"Exiled Korean State Affairs Commission, Syngman Rhee: 3 Mar 1947 to 15 Aug 1948"
+kp-korean-exile-council-syngman-rhee-3-mar-1947,end,kp-wsm-south,"Exiled Korean State Affairs Commission, Syngman Rhee: 3 Mar 1947 to 15 Aug 1948"
+kp-kpr,role-and-scope,kp-wsm-south,"Chronology, declaration and dissolution by United States forces"
+kp-kpr,start,kp-wsm-south,"Chronology, declaration and dissolution by United States forces"
+kp-kpr,end,kp-wsm-south,"Chronology, declaration and dissolution by United States forces"
+kp-kpr,notes,kp-wsm-south,"Chronology, declaration and dissolution by United States forces"
+kp-kpr-yo,role-and-scope,kp-wsm-south,Chairman of the National People’s Representative Conference prior to the declaration
+kp-kpr-yo,start,kp-wsm-south,Chairman of the National People’s Representative Conference prior to the declaration
+kp-kpr-yo,end,kp-wsm-south,Chairman of the National People’s Representative Conference prior to the declaration
+kp-kpr-ho,role-and-scope,kp-wsm-south,Prime minister of the unrecognized Korean People’s Republic
+kp-kpr-ho,start,kp-wsm-south,Prime minister of the unrecognized Korean People’s Republic
+kp-kpr-ho,end,kp-wsm-south,Prime minister of the unrecognized Korean People’s Republic
+kp-soviet-command-ivan-mikhaylovich-chistyakov-22-aug-1945,role-and-scope,kp-chronology,"Soviet commanders-in-chief, Ivan Mikhaylovich Chistyakov: 22 Aug 1945 to 3 Apr 1947"
+kp-soviet-command-ivan-mikhaylovich-chistyakov-22-aug-1945,start,kp-chronology,"Soviet commanders-in-chief, Ivan Mikhaylovich Chistyakov: 22 Aug 1945 to 3 Apr 1947"
+kp-soviet-command-ivan-mikhaylovich-chistyakov-22-aug-1945,end,kp-chronology,"Soviet commanders-in-chief, Ivan Mikhaylovich Chistyakov: 22 Aug 1945 to 3 Apr 1947"
+kp-soviet-command-gennadiy-petrovich-korotkov-3-apr-1947,role-and-scope,kp-chronology,"Soviet commanders-in-chief, Gennadiy Petrovich Korotkov: 3 Apr 1947 to 8 Sep 1948"
+kp-soviet-command-gennadiy-petrovich-korotkov-3-apr-1947,start,kp-chronology,"Soviet commanders-in-chief, Gennadiy Petrovich Korotkov: 3 Apr 1947 to 8 Sep 1948"
+kp-soviet-command-gennadiy-petrovich-korotkov-3-apr-1947,end,kp-chronology,"Soviet commanders-in-chief, Gennadiy Petrovich Korotkov: 3 Apr 1947 to 8 Sep 1948"
+kp-soviet-civil-andrey-alekseyevich-romanenko-3-oct-1945,role-and-scope,kp-chronology,"Civil Administration, Andrey Alekseyevich Romanenko: 3 Oct 1945 to Mar 1947"
+kp-soviet-civil-andrey-alekseyevich-romanenko-3-oct-1945,start,kp-chronology,"Civil Administration, Andrey Alekseyevich Romanenko: 3 Oct 1945 to Mar 1947"
+kp-soviet-civil-andrey-alekseyevich-romanenko-3-oct-1945,end,kp-chronology,"Civil Administration, Andrey Alekseyevich Romanenko: 3 Oct 1945 to Mar 1947"
+kp-soviet-civil-nikolay-georgiyevich-lebedev-mar-1947,role-and-scope,kp-chronology,"Civil Administration, Nikolay Georgiyevich Lebedev: Mar 1947 to 8 Sep 1948"
+kp-soviet-civil-nikolay-georgiyevich-lebedev-mar-1947,start,kp-chronology,"Civil Administration, Nikolay Georgiyevich Lebedev: Mar 1947 to 8 Sep 1948"
+kp-soviet-civil-nikolay-georgiyevich-lebedev-mar-1947,end,kp-chronology,"Civil Administration, Nikolay Georgiyevich Lebedev: Mar 1947 to 8 Sep 1948"
+kp-shtykov,role-and-scope,kp-chronology,"Head of Civil Administration, separate from the Civil Administration chiefs"
+kp-shtykov,start,kp-chronology,"Head of Civil Administration, separate from the Civil Administration chiefs"
+kp-shtykov,end,kp-chronology,"Head of Civil Administration, separate from the Civil Administration chiefs"
+kp-shtykov,notes,kp-chronology,"Head of Civil Administration, separate from the Civil Administration chiefs"
+kp-cho-political,role-and-scope,kp-chronology,Northern political institutions and named chairmanship chronology
+kp-cho-political,start,kp-chronology,Northern political institutions and named chairmanship chronology
+kp-cho-political,end,kp-chronology,Northern political institutions and named chairmanship chronology
+kp-cho-five-council,role-and-scope,kp-chronology,Northern political institutions and named chairmanship chronology
+kp-cho-five-council,start,kp-chronology,Northern political institutions and named chairmanship chronology
+kp-cho-five-council,end,kp-chronology,Northern political institutions and named chairmanship chronology
+kp-cho-five-bureau,role-and-scope,kp-chronology,Northern political institutions and named chairmanship chronology
+kp-cho-five-bureau,start,kp-chronology,Northern political institutions and named chairmanship chronology
+kp-cho-five-bureau,end,kp-chronology,Northern political institutions and named chairmanship chronology
+kp-kim-du-bong-standing,role-and-scope,kp-chronology,Northern political institutions and named chairmanship chronology
+kp-kim-du-bong-standing,start,kp-chronology,Northern political institutions and named chairmanship chronology
+kp-kim-du-bong-standing,end,kp-chronology,Northern political institutions and named chairmanship chronology
+kp-kim-il-sung-provisional,role-and-scope,kp-arch-north-occupation,"National administration, chair and date ranges"
+kp-kim-il-sung-provisional,start,kp-arch-north-occupation,"National administration, chair and date ranges"
+kp-kim-il-sung-provisional,end,kp-arch-north-occupation,"National administration, chair and date ranges"
+kp-provisional-committee,role-and-scope,kp-arch-north-occupation,"National administration, institutional name and dated chairmanship"
+kp-provisional-committee,start,kp-arch-north-occupation,"National administration, institutional name and dated chairmanship"
+kp-provisional-committee,end,kp-arch-north-occupation,"National administration, institutional name and dated chairmanship"
+kp-kim-il-sung-peoples,role-and-scope,kp-arch-north-occupation,"National administration, chair and date ranges"
+kp-kim-il-sung-peoples,start,kp-arch-north-occupation,"National administration, chair and date ranges"
+kp-kim-il-sung-peoples,end,kp-arch-north-occupation,"National administration, chair and date ranges"
+kp-peoples-committee,role-and-scope,kp-arch-north-occupation,"National administration, institutional name and dated chairmanship"
+kp-peoples-committee,start,kp-arch-north-occupation,"National administration, institutional name and dated chairmanship"
+kp-peoples-committee,end,kp-arch-north-occupation,"National administration, institutional name and dated chairmanship"
+kp-unc-macarthur,role-and-scope,kp-chronology,"United Nations and United States forces occupation dates, within the longer commander-in-chief term"
+kp-unc-macarthur,start,kp-chronology,"United Nations and United States forces occupation dates, within the longer commander-in-chief term"
+kp-unc-macarthur,end,kp-chronology,"United Nations and United States forces occupation dates, within the longer commander-in-chief term"
+kp-unc-macarthur,notes,kp-chronology,"United Nations and United States forces occupation dates, within the longer commander-in-chief term"
+kp-wartime-dprk-south,role-and-scope,kp-chronology,"Chronology, principal period of DPRK advances into southern Korea in 1950"
+kp-wartime-dprk-south,start,kp-chronology,"Chronology, principal period of DPRK advances into southern Korea in 1950"
+kp-wartime-dprk-south,end,kp-chronology,"Chronology, principal period of DPRK advances into southern Korea in 1950"
+kp-wartime-dprk-south,notes,kp-chronology,"Chronology, principal period of DPRK advances into southern Korea in 1950"
+kp-armistice-commission,role-and-scope,kp-usa-armistice,"Article II, paragraphs 19–35; date of entry into force"
+kp-armistice-commission,start,kp-usa-armistice,"Article II, paragraphs 19–35; date of entry into force"
+kp-armistice-commission,notes,kp-usa-armistice,"Article II, paragraphs 19–35; date of entry into force"
+kp-spa-15,role-and-scope,kp-2026-ipu-election,First session and current composition
+kp-spa-15,start,kp-2026-ipu-election,First session and current composition
+kp-spa-15,end,kp-2026-ipu-election,First session and current composition
+kp-spa-15,accession,kp-2026-ipu-election,First session and current composition
+kp-standing-du-bong,role-and-scope,kp-arch-heads,Dated officeholder chronology and capacity
+kp-standing-du-bong,start,kp-arch-heads,Dated officeholder chronology and capacity
+kp-standing-du-bong,end,kp-arch-heads,Dated officeholder chronology and capacity
+kp-standing-choe-yong,role-and-scope,kp-arch-heads,Dated officeholder chronology and capacity
+kp-standing-choe-yong,start,kp-arch-heads,Dated officeholder chronology and capacity
+kp-standing-choe-yong,end,kp-arch-heads,Dated officeholder chronology and capacity
+kp-president-il-sung,role-and-scope,kp-arch-heads,Dated officeholder chronology and capacity
+kp-president-il-sung,start,kp-arch-heads,Dated officeholder chronology and capacity
+kp-president-il-sung,end,kp-arch-heads,Dated officeholder chronology and capacity
+kp-presidium-yong-nam,role-and-scope,kp-arch-heads,Dated officeholder chronology and capacity
+kp-presidium-yong-nam,start,kp-arch-heads,Dated officeholder chronology and capacity
+kp-presidium-yong-nam,end,kp-arch-heads,Dated officeholder chronology and capacity
+kp-presidium-ryong-hae,role-and-scope,kp-arch-heads,Dated officeholder chronology and capacity
+kp-presidium-ryong-hae,start,kp-arch-heads,Dated officeholder chronology and capacity
+kp-presidium-ryong-hae,end,kp-arch-heads,Dated officeholder chronology and capacity
+kp-presidium-ryong-hae,accession,kp-arch-heads,Dated officeholder chronology and capacity
+kp-presidium-ryong-hae,role-and-scope,kp-ipuelection-2019,Assembly first session and reported indirect election
+kp-speaker-jo,role-and-scope,kp-assembly,Dated officeholder chronology and capacity
+kp-speaker-jo,start,kp-assembly,Dated officeholder chronology and capacity
+kp-speaker-jo,end,kp-assembly,Dated officeholder chronology and capacity
+kp-speaker-jo,accession,kp-assembly,Dated officeholder chronology and capacity
+kp-speaker-jo,role-and-scope,kp-2026-ipu-election,Assembly first session and reported indirect election
+kp-speaker-jo,notes,kp-2026-constitution-yonhap,Comparison of the 2023 and 2026 constitutional names for the Assembly office and its functions
+kp-effective-il-sung,role-and-scope,kp-chronology,Supreme leaders chronology
+kp-effective-il-sung,start,kp-chronology,Supreme leaders chronology
+kp-effective-il-sung,end,kp-chronology,Supreme leaders chronology
+kp-effective-il-sung,notes,kp-chronology,Supreme leaders chronology
+kp-effective-jong-il,role-and-scope,kp-chronology,Supreme leaders chronology
+kp-effective-jong-il,start,kp-chronology,Supreme leaders chronology
+kp-effective-jong-il,end,kp-chronology,Supreme leaders chronology
+kp-effective-jong-il,notes,kp-chronology,Supreme leaders chronology
+kp-effective-jong-un,role-and-scope,kp-chronology,Supreme leaders chronology
+kp-effective-jong-un,start,kp-chronology,Supreme leaders chronology
+kp-effective-jong-un,end,kp-chronology,Supreme leaders chronology
+kp-effective-jong-un,notes,kp-chronology,Supreme leaders chronology
+kp-cabinet-chair-kim-il-sung-9-sep-1948,role-and-scope,kp-chronology,"Premiers, before the 1972 constitutional change, Kim Il Sung: 9 Sep 1948 to 28 Dec 1972"
+kp-cabinet-chair-kim-il-sung-9-sep-1948,start,kp-chronology,"Premiers, before the 1972 constitutional change, Kim Il Sung: 9 Sep 1948 to 28 Dec 1972"
+kp-cabinet-chair-kim-il-sung-9-sep-1948,end,kp-chronology,"Premiers, before the 1972 constitutional change, Kim Il Sung: 9 Sep 1948 to 28 Dec 1972"
+kp-administration-council-chair-kim-il-28-dec-1972,role-and-scope,kp-chronology,"Premiers, 1972–1998, including acting stage, Kim Il: 28 Dec 1972 to 29 Apr 1976"
+kp-administration-council-chair-kim-il-28-dec-1972,start,kp-chronology,"Premiers, 1972–1998, including acting stage, Kim Il: 28 Dec 1972 to 29 Apr 1976"
+kp-administration-council-chair-kim-il-28-dec-1972,end,kp-chronology,"Premiers, 1972–1998, including acting stage, Kim Il: 28 Dec 1972 to 29 Apr 1976"
+kp-administration-council-chair-pak-song-chol-29-apr-1976,role-and-scope,kp-chronology,"Premiers, 1972–1998, including acting stage, Pak Song-chol: 29 Apr 1976 to 15 Dec 1977"
+kp-administration-council-chair-pak-song-chol-29-apr-1976,start,kp-chronology,"Premiers, 1972–1998, including acting stage, Pak Song-chol: 29 Apr 1976 to 15 Dec 1977"
+kp-administration-council-chair-pak-song-chol-29-apr-1976,end,kp-chronology,"Premiers, 1972–1998, including acting stage, Pak Song-chol: 29 Apr 1976 to 15 Dec 1977"
+kp-administration-council-chair-ri-jong-ok-15-dec-1977,role-and-scope,kp-chronology,"Premiers, 1972–1998, including acting stage, Ri Jong-ok: 15 Dec 1977 to 27 Jan 1984"
+kp-administration-council-chair-ri-jong-ok-15-dec-1977,start,kp-chronology,"Premiers, 1972–1998, including acting stage, Ri Jong-ok: 15 Dec 1977 to 27 Jan 1984"
+kp-administration-council-chair-ri-jong-ok-15-dec-1977,end,kp-chronology,"Premiers, 1972–1998, including acting stage, Ri Jong-ok: 15 Dec 1977 to 27 Jan 1984"
+kp-administration-council-chair-kang-song-san-27-jan-1984,role-and-scope,kp-chronology,"Premiers, 1972–1998, including acting stage, Kang Song-san: 27 Jan 1984 to 29 Dec 1986"
+kp-administration-council-chair-kang-song-san-27-jan-1984,start,kp-chronology,"Premiers, 1972–1998, including acting stage, Kang Song-san: 27 Jan 1984 to 29 Dec 1986"
+kp-administration-council-chair-kang-song-san-27-jan-1984,end,kp-chronology,"Premiers, 1972–1998, including acting stage, Kang Song-san: 27 Jan 1984 to 29 Dec 1986"
+kp-administration-council-chair-ri-gun-mo-29-dec-1986,role-and-scope,kp-chronology,"Premiers, 1972–1998, including acting stage, Ri Gun-mo: 29 Dec 1986 to 12 Dec 1988"
+kp-administration-council-chair-ri-gun-mo-29-dec-1986,start,kp-chronology,"Premiers, 1972–1998, including acting stage, Ri Gun-mo: 29 Dec 1986 to 12 Dec 1988"
+kp-administration-council-chair-ri-gun-mo-29-dec-1986,end,kp-chronology,"Premiers, 1972–1998, including acting stage, Ri Gun-mo: 29 Dec 1986 to 12 Dec 1988"
+kp-administration-council-chair-yon-hyong-muk-12-dec-1988,role-and-scope,kp-chronology,"Premiers, 1972–1998, including acting stage, Yon Hyong-muk: 12 Dec 1988 to 11 Dec 1992"
+kp-administration-council-chair-yon-hyong-muk-12-dec-1988,start,kp-chronology,"Premiers, 1972–1998, including acting stage, Yon Hyong-muk: 12 Dec 1988 to 11 Dec 1992"
+kp-administration-council-chair-yon-hyong-muk-12-dec-1988,end,kp-chronology,"Premiers, 1972–1998, including acting stage, Yon Hyong-muk: 12 Dec 1988 to 11 Dec 1992"
+kp-administration-council-chair-kang-song-san-11-dec-1992,role-and-scope,kp-chronology,"Premiers, 1972–1998, including acting stage, Kang Song-san: 11 Dec 1992 to 21 Feb 1997"
+kp-administration-council-chair-kang-song-san-11-dec-1992,start,kp-chronology,"Premiers, 1972–1998, including acting stage, Kang Song-san: 11 Dec 1992 to 21 Feb 1997"
+kp-administration-council-chair-kang-song-san-11-dec-1992,end,kp-chronology,"Premiers, 1972–1998, including acting stage, Kang Song-san: 11 Dec 1992 to 21 Feb 1997"
+kp-administration-council-chair-hong-song-nam-21-feb-1997,role-and-scope,kp-chronology,"Premiers, 1972–1998, including acting stage, Hong Song-nam: 21 Feb 1997 to 5 Sep 1998"
+kp-administration-council-chair-hong-song-nam-21-feb-1997,start,kp-chronology,"Premiers, 1972–1998, including acting stage, Hong Song-nam: 21 Feb 1997 to 5 Sep 1998"
+kp-administration-council-chair-hong-song-nam-21-feb-1997,end,kp-chronology,"Premiers, 1972–1998, including acting stage, Hong Song-nam: 21 Feb 1997 to 5 Sep 1998"
+kp-administration-council-chair-hong-song-nam-21-feb-1997,capacity,kp-chronology,"Premiers, 1972–1998, including acting stage, Hong Song-nam: 21 Feb 1997 to 5 Sep 1998"
+kp-cabinet-premier-hong-song-nam-5-sep-1998,role-and-scope,kp-chronology,"Premiers since the 1998 constitutional revision, Hong Song-nam: 5 Sep 1998 to 3 Sep 2003"
+kp-cabinet-premier-hong-song-nam-5-sep-1998,start,kp-chronology,"Premiers since the 1998 constitutional revision, Hong Song-nam: 5 Sep 1998 to 3 Sep 2003"
+kp-cabinet-premier-hong-song-nam-5-sep-1998,end,kp-chronology,"Premiers since the 1998 constitutional revision, Hong Song-nam: 5 Sep 1998 to 3 Sep 2003"
+kp-cabinet-premier-pak-pong-ju-3-sep-2003,role-and-scope,kp-chronology,"Premiers since the 1998 constitutional revision, Pak Pong-ju: 3 Sep 2003 to 11 Apr 2007"
+kp-cabinet-premier-pak-pong-ju-3-sep-2003,start,kp-chronology,"Premiers since the 1998 constitutional revision, Pak Pong-ju: 3 Sep 2003 to 11 Apr 2007"
+kp-cabinet-premier-pak-pong-ju-3-sep-2003,end,kp-chronology,"Premiers since the 1998 constitutional revision, Pak Pong-ju: 3 Sep 2003 to 11 Apr 2007"
+kp-cabinet-premier-kim-yong-il-11-apr-2007,role-and-scope,kp-chronology,"Premiers since the 1998 constitutional revision, Kim Yong-il: 11 Apr 2007 to 7 Jun 2010"
+kp-cabinet-premier-kim-yong-il-11-apr-2007,start,kp-chronology,"Premiers since the 1998 constitutional revision, Kim Yong-il: 11 Apr 2007 to 7 Jun 2010"
+kp-cabinet-premier-kim-yong-il-11-apr-2007,end,kp-chronology,"Premiers since the 1998 constitutional revision, Kim Yong-il: 11 Apr 2007 to 7 Jun 2010"
+kp-cabinet-premier-choe-yong-rim-7-jun-2010,role-and-scope,kp-chronology,"Premiers since the 1998 constitutional revision, Choe Yong-rim: 7 Jun 2010 to 1 Apr 2013"
+kp-cabinet-premier-choe-yong-rim-7-jun-2010,start,kp-chronology,"Premiers since the 1998 constitutional revision, Choe Yong-rim: 7 Jun 2010 to 1 Apr 2013"
+kp-cabinet-premier-choe-yong-rim-7-jun-2010,end,kp-chronology,"Premiers since the 1998 constitutional revision, Choe Yong-rim: 7 Jun 2010 to 1 Apr 2013"
+kp-cabinet-premier-pak-pong-ju-1-apr-2013,role-and-scope,kp-chronology,"Premiers since the 1998 constitutional revision, Pak Pong-ju: 1 Apr 2013 to 11 Apr 2019"
+kp-cabinet-premier-pak-pong-ju-1-apr-2013,start,kp-chronology,"Premiers since the 1998 constitutional revision, Pak Pong-ju: 1 Apr 2013 to 11 Apr 2019"
+kp-cabinet-premier-pak-pong-ju-1-apr-2013,end,kp-chronology,"Premiers since the 1998 constitutional revision, Pak Pong-ju: 1 Apr 2013 to 11 Apr 2019"
+kp-cabinet-premier-kim-jae-ryong-11-apr-2019,role-and-scope,kp-chronology,"Premiers since the 1998 constitutional revision, Kim Jae-ryong: 11 Apr 2019 to 13 Aug 2020"
+kp-cabinet-premier-kim-jae-ryong-11-apr-2019,start,kp-chronology,"Premiers since the 1998 constitutional revision, Kim Jae-ryong: 11 Apr 2019 to 13 Aug 2020"
+kp-cabinet-premier-kim-jae-ryong-11-apr-2019,end,kp-chronology,"Premiers since the 1998 constitutional revision, Kim Jae-ryong: 11 Apr 2019 to 13 Aug 2020"
+kp-cabinet-premier-kim-tok-hun-13-aug-2020,role-and-scope,kp-chronology,"Premiers since the 1998 constitutional revision, Kim Tok-hun: 13 Aug 2020 to 29 Dec 2024"
+kp-cabinet-premier-kim-tok-hun-13-aug-2020,start,kp-chronology,"Premiers since the 1998 constitutional revision, Kim Tok-hun: 13 Aug 2020 to 29 Dec 2024"
+kp-cabinet-premier-kim-tok-hun-13-aug-2020,end,kp-chronology,"Premiers since the 1998 constitutional revision, Kim Tok-hun: 13 Aug 2020 to 29 Dec 2024"
+kp-cabinet-premier-pak-thae-song-29-dec-2024,role-and-scope,kp-chronology,"Premiers since the 1998 constitutional revision, Pak Thae-song: 29 Dec 2024 to 22 Mar 2026"
+kp-cabinet-premier-pak-thae-song-29-dec-2024,start,kp-chronology,"Premiers since the 1998 constitutional revision, Pak Thae-song: 29 Dec 2024 to 22 Mar 2026"
+kp-cabinet-premier-pak-thae-song-29-dec-2024,end,kp-chronology,"Premiers since the 1998 constitutional revision, Pak Thae-song: 29 Dec 2024 to 22 Mar 2026"
+kp-cabinet-premier-pak-pong-ju-1-apr-2013,role-and-scope,kp-ipuelection-2019,"The first session elected Kim Jae-ryong as new Premier, succeeding Pak Pong-ju"
+kp-cabinet-premier-kim-jae-ryong-11-apr-2019,role-and-scope,kp-ipuelection-2019,"The first session elected Kim Jae-ryong as new Premier, succeeding Pak Pong-ju"
+kp-party-kim-il-sung-northern,role-and-scope,kp-chronology,"Party chairmen and generals secretaries, office-specific chronology"
+kp-party-kim-il-sung-northern,start,kp-chronology,"Party chairmen and generals secretaries, office-specific chronology"
+kp-party-kim-il-sung-northern,end,kp-chronology,"Party chairmen and generals secretaries, office-specific chronology"
+kp-party-du-bong,role-and-scope,kp-chronology,"Party chairmen and generals secretaries, office-specific chronology"
+kp-party-du-bong,start,kp-chronology,"Party chairmen and generals secretaries, office-specific chronology"
+kp-party-du-bong,end,kp-chronology,"Party chairmen and generals secretaries, office-specific chronology"
+kp-party-il-sung-chair,role-and-scope,kp-chronology,"Party chairmen and generals secretaries, office-specific chronology"
+kp-party-il-sung-chair,start,kp-chronology,"Party chairmen and generals secretaries, office-specific chronology"
+kp-party-il-sung-chair,end,kp-chronology,"Party chairmen and generals secretaries, office-specific chronology"
+kp-party-il-sung-secretary,role-and-scope,kp-chronology,"Party chairmen and generals secretaries, office-specific chronology"
+kp-party-il-sung-secretary,start,kp-chronology,"Party chairmen and generals secretaries, office-specific chronology"
+kp-party-il-sung-secretary,end,kp-chronology,"Party chairmen and generals secretaries, office-specific chronology"
+kp-party-jong-il-secretary,role-and-scope,kp-chronology,"Party chairmen and generals secretaries, office-specific chronology"
+kp-party-jong-il-secretary,start,kp-chronology,"Party chairmen and generals secretaries, office-specific chronology"
+kp-party-jong-il-secretary,end,kp-chronology,"Party chairmen and generals secretaries, office-specific chronology"
+kp-party-jong-un-first-secretary,role-and-scope,kp-chronology,"Party chairmen and generals secretaries, office-specific chronology"
+kp-party-jong-un-first-secretary,start,kp-chronology,"Party chairmen and generals secretaries, office-specific chronology"
+kp-party-jong-un-first-secretary,end,kp-chronology,"Party chairmen and generals secretaries, office-specific chronology"
+kp-party-jong-un-chair,role-and-scope,kp-chronology,"Party chairmen and generals secretaries, office-specific chronology"
+kp-party-jong-un-chair,start,kp-chronology,"Party chairmen and generals secretaries, office-specific chronology"
+kp-party-jong-un-chair,end,kp-chronology,"Party chairmen and generals secretaries, office-specific chronology"
+kp-party-jong-un-secretary-2021,role-and-scope,kp-chronology,"Party chairmen and generals secretaries, office-specific chronology"
+kp-party-jong-un-secretary-2021,start,kp-chronology,"Party chairmen and generals secretaries, office-specific chronology"
+kp-party-jong-un-secretary-2021,end,kp-chronology,"Party chairmen and generals secretaries, office-specific chronology"
+kp-party-jong-un-secretary-2026,role-and-scope,kp-wpk-congress-ap,"Fourth day of the Ninth Party Congress, delegates’ re-election announced 23 February"
+kp-party-jong-un-secretary-2026,start,kp-wpk-congress-ap,"Fourth day of the Ninth Party Congress, delegates’ re-election announced 23 February"
+kp-party-jong-un-secretary-2026,end,kp-wpk-congress-ap,"Fourth day of the Ninth Party Congress, delegates’ re-election announced 23 February"
+kp-party-jong-un-secretary-2026,accession,kp-wpk-congress-ap,"Fourth day of the Ninth Party Congress, delegates’ re-election announced 23 February"
+kp-ndc-kim-jong-il,role-and-scope,kp-arch-ndc,1993 election and 2011 death in office
+kp-ndc-kim-jong-il,start,kp-arch-ndc,1993 election and 2011 death in office
+kp-ndc-kim-jong-il,end,kp-arch-ndc,1993 election and 2011 death in office
+kp-ndc-kim-jong-il,accession,kp-arch-ndc,1993 election and 2011 death in office
+kp-ndc-kim-jong-un,role-and-scope,kp-arch-ndc,First chairmanship and replacement by State Affairs Commission
+kp-ndc-kim-jong-un,start,kp-arch-ndc,First chairmanship and replacement by State Affairs Commission
+kp-ndc-kim-jong-un,end,kp-arch-ndc,First chairmanship and replacement by State Affairs Commission
+kp-ndc-kim-jong-un,accession,kp-arch-ndc,First chairmanship and replacement by State Affairs Commission
+kp-sac-kim-jong-un-2016,role-and-scope,kp-arch-sac,Dated Assembly session and selection of the State Affairs Commission chair
+kp-sac-kim-jong-un-2016,start,kp-arch-sac,Dated Assembly session and selection of the State Affairs Commission chair
+kp-sac-kim-jong-un-2016,end,kp-arch-sac,Dated Assembly session and selection of the State Affairs Commission chair
+kp-sac-kim-jong-un-2016,accession,kp-arch-sac,Dated Assembly session and selection of the State Affairs Commission chair
+kp-sac-kim-jong-un-2016,notes,kp-arch-sac,Dated Assembly session and selection of the State Affairs Commission chair
+kp-sac-kim-jong-un-2019,role-and-scope,kp-ipuelection-2019,Dated Assembly session and selection of the State Affairs Commission chair
+kp-sac-kim-jong-un-2019,start,kp-ipuelection-2019,Dated Assembly session and selection of the State Affairs Commission chair
+kp-sac-kim-jong-un-2019,end,kp-ipuelection-2019,Dated Assembly session and selection of the State Affairs Commission chair
+kp-sac-kim-jong-un-2019,accession,kp-ipuelection-2019,Dated Assembly session and selection of the State Affairs Commission chair
+kp-sac-kim-jong-un-2019,notes,kp-ipuelection-2019,Dated Assembly session and selection of the State Affairs Commission chair
+kp-sac-kim-jong-un-2026,role-and-scope,kp-2026-ipu-election,Dated Assembly session and selection of the State Affairs Commission chair
+kp-sac-kim-jong-un-2026,start,kp-2026-ipu-election,Dated Assembly session and selection of the State Affairs Commission chair
+kp-sac-kim-jong-un-2026,end,kp-2026-ipu-election,Dated Assembly session and selection of the State Affairs Commission chair
+kp-sac-kim-jong-un-2026,accession,kp-2026-ipu-election,Dated Assembly session and selection of the State Affairs Commission chair
+kp-sac-kim-jong-un-2026,notes,kp-2026-ipu-election,Dated Assembly session and selection of the State Affairs Commission chair
+kp-sac-kim-jong-un-2026,role-and-scope,kp-2026-constitution-yonhap,"Article 86, formal designation as head of state"
+kp-sac-kim-jong-un-2026,role-and-scope,kp-spa-firstday-nknews,22 March election and reporting of the renewed office
+kp-sac-kim-jong-un-2026,role-and-scope,kp-kns-2026-03-23-1-detail-13,"State Affairs Commission list, President"
+kp-speaker-jo,role-and-scope,kp-kns-2026-03-23-1-detail-14,"Standing Committee list, Chairman"
+kp-spa-15,role-and-scope,kp-kns-search-opening,"Opening and date of first sitting, 22 March"
+kp-party-jong-un-secretary-2026,role-and-scope,kp-kns-wpk-sitting,"Fourth-day sitting and election, 22 February"
+kp-effective-jong-un,role-and-scope,kp-kcna-dec02-kim,Current party and state titles in 2 December dispatch
+kp-presidium-ryong-hae,end,kp-kns-search-opening,"Outgoing chair of 14th Assembly and new chair of 15th Assembly, 22 March"
+kp-cabinet-premier-pak-thae-song-29-dec-2024,end,kp-kns-search-opening,"Fresh Assembly selection of Pak Thae Song as Premier, 22 March"
+kp-cabinet-premier-pak-thae-song-2026,role-and-scope,kp-kns-search-opening,"Opening session, election of Premier and oath on behalf of the cabinet"
+kp-cabinet-premier-pak-thae-song-2026,start,kp-kns-search-opening,"Opening session, election of Premier and oath on behalf of the cabinet"
+kp-cabinet-premier-pak-thae-song-2026,end,kp-kns-search-opening,"Opening session, election of Premier and oath on behalf of the cabinet"
+kp-cabinet-premier-pak-thae-song-2026,accession,kp-kns-search-opening,"Opening session, election of Premier and oath on behalf of the cabinet"
+kp-sac-first-vice-2026,role-and-scope,kp-kns-2026-03-23-1-detail-13,"First-session selection list, named office, and opening sitting dated 22 March"
+kp-sac-first-vice-2026,start,kp-kns-2026-03-23-1-detail-13,"First-session selection list, named office, and opening sitting dated 22 March"
+kp-sac-first-vice-2026,accession,kp-kns-2026-03-23-1-detail-13,"First-session selection list, named office, and opening sitting dated 22 March"
+kp-sac-vice-2026,role-and-scope,kp-kns-2026-03-23-1-detail-13,"First-session selection list, named office, and opening sitting dated 22 March"
+kp-sac-vice-2026,start,kp-kns-2026-03-23-1-detail-13,"First-session selection list, named office, and opening sitting dated 22 March"
+kp-sac-vice-2026,accession,kp-kns-2026-03-23-1-detail-13,"First-session selection list, named office, and opening sitting dated 22 March"
+kp-standing-vice-kim-2026,role-and-scope,kp-kns-2026-03-23-1-detail-14,"First-session selection list, named office, and opening sitting dated 22 March"
+kp-standing-vice-kim-2026,start,kp-kns-2026-03-23-1-detail-14,"First-session selection list, named office, and opening sitting dated 22 March"
+kp-standing-vice-kim-2026,accession,kp-kns-2026-03-23-1-detail-14,"First-session selection list, named office, and opening sitting dated 22 March"
+kp-standing-vice-ri-2026,role-and-scope,kp-kns-2026-03-23-1-detail-14,"First-session selection list, named office, and opening sitting dated 22 March"
+kp-standing-vice-ri-2026,start,kp-kns-2026-03-23-1-detail-14,"First-session selection list, named office, and opening sitting dated 22 March"
+kp-standing-vice-ri-2026,accession,kp-kns-2026-03-23-1-detail-14,"First-session selection list, named office, and opening sitting dated 22 March"
+kp-standing-secretary-2026,role-and-scope,kp-kns-2026-03-23-1-detail-14,"First-session selection list, named office, and opening sitting dated 22 March"
+kp-standing-secretary-2026,start,kp-kns-2026-03-23-1-detail-14,"First-session selection list, named office, and opening sitting dated 22 March"
+kp-standing-secretary-2026,accession,kp-kns-2026-03-23-1-detail-14,"First-session selection list, named office, and opening sitting dated 22 March"
+kp-chief-prosecutor-2026,role-and-scope,kp-kns-2026-03-23-1-detail-15,"First-session selection list, named office, and opening sitting dated 22 March"
+kp-chief-prosecutor-2026,start,kp-kns-2026-03-23-1-detail-15,"First-session selection list, named office, and opening sitting dated 22 March"
+kp-chief-prosecutor-2026,accession,kp-kns-2026-03-23-1-detail-15,"First-session selection list, named office, and opening sitting dated 22 March"
+kp-chief-justice-2026,role-and-scope,kp-kns-2026-03-23-1-detail-15,"First-session selection list, named office, and opening sitting dated 22 March"
+kp-chief-justice-2026,start,kp-kns-2026-03-23-1-detail-15,"First-session selection list, named office, and opening sitting dated 22 March"
+kp-chief-justice-2026,accession,kp-kns-2026-03-23-1-detail-15,"First-session selection list, named office, and opening sitting dated 22 March"
+kp-cabinet-first-vice-2026,role-and-scope,kp-kns-search-cabinet,"First-session selection list, named office, and opening sitting dated 22 March"
+kp-cabinet-first-vice-2026,start,kp-kns-search-cabinet,"First-session selection list, named office, and opening sitting dated 22 March"
+kp-cabinet-first-vice-2026,accession,kp-kns-search-cabinet,"First-session selection list, named office, and opening sitting dated 22 March"
+kp-foreign-minister-2026,role-and-scope,kp-kns-search-cabinet,"First-session selection list, named office, and opening sitting dated 22 March"
+kp-foreign-minister-2026,start,kp-kns-search-cabinet,"First-session selection list, named office, and opening sitting dated 22 March"
+kp-foreign-minister-2026,accession,kp-kns-search-cabinet,"First-session selection list, named office, and opening sitting dated 22 March"
+kp-jo-party-organization-2026,role-and-scope,kp-2026-constitution-analysis,Party Leadership Reshuffle and Jo Yong Won’s Return
+kp-jo-party-organization-2026,start,kp-2026-constitution-analysis,Party Leadership Reshuffle and Jo Yong Won’s Return
+kp-jo-party-organization-2026,notes,kp-2026-constitution-analysis,Party Leadership Reshuffle and Jo Yong Won’s Return
+kp-acting-vice-presidents-1,role-and-scope,kp-arch-heads,Vice-presidents ex officiis during the vacancy
+kp-acting-vice-presidents-1,start,kp-arch-heads,Vice-presidents ex officiis during the vacancy
+kp-acting-vice-presidents-1,end,kp-arch-heads,Vice-presidents ex officiis during the vacancy
+kp-acting-vice-presidents-1,capacity,kp-arch-heads,Vice-presidents ex officiis during the vacancy
+kp-acting-vice-presidents-1,notes,kp-arch-heads,Vice-presidents ex officiis during the vacancy
+kp-acting-vice-presidents-2,role-and-scope,kp-arch-heads,Vice-presidents ex officiis during the vacancy
+kp-acting-vice-presidents-2,start,kp-arch-heads,Vice-presidents ex officiis during the vacancy
+kp-acting-vice-presidents-2,end,kp-arch-heads,Vice-presidents ex officiis during the vacancy
+kp-acting-vice-presidents-2,capacity,kp-arch-heads,Vice-presidents ex officiis during the vacancy
+kp-acting-vice-presidents-2,notes,kp-arch-heads,Vice-presidents ex officiis during the vacancy
+kp-acting-vice-presidents-3,role-and-scope,kp-arch-heads,Vice-presidents ex officiis during the vacancy
+kp-acting-vice-presidents-3,start,kp-arch-heads,Vice-presidents ex officiis during the vacancy
+kp-acting-vice-presidents-3,end,kp-arch-heads,Vice-presidents ex officiis during the vacancy
+kp-acting-vice-presidents-3,capacity,kp-arch-heads,Vice-presidents ex officiis during the vacancy
+kp-acting-vice-presidents-3,notes,kp-arch-heads,Vice-presidents ex officiis during the vacancy
+kp-acting-vice-presidents-4,role-and-scope,kp-arch-heads,Vice-presidents ex officiis during the vacancy
+kp-acting-vice-presidents-4,start,kp-arch-heads,Vice-presidents ex officiis during the vacancy
+kp-acting-vice-presidents-4,end,kp-arch-heads,Vice-presidents ex officiis during the vacancy
+kp-acting-vice-presidents-4,capacity,kp-arch-heads,Vice-presidents ex officiis during the vacancy
+kp-acting-vice-presidents-4,notes,kp-arch-heads,Vice-presidents ex officiis during the vacancy
+kp-pyo-party,role-and-scope,kp-kns-pyo-2026,Named office as of the local inauguration ceremony in November 2026
+kp-pyo-party,notes,kp-kns-pyo-2026,Named office as of the local inauguration ceremony in November 2026
+kp-pyo-people,role-and-scope,kp-kns-pyo-2026,Named office as of the local inauguration ceremony in November 2026
+kp-pyo-people,notes,kp-kns-pyo-2026,Named office as of the local inauguration ceremony in November 2026
+kp-ryang-party,role-and-scope,kp-kns-ryanggang-2026,Named office as of the local inauguration ceremony in November 2026
+kp-ryang-party,notes,kp-kns-ryanggang-2026,Named office as of the local inauguration ceremony in November 2026
+kp-ryang-people,role-and-scope,kp-kns-ryanggang-2026,Named office as of the local inauguration ceremony in November 2026
+kp-ryang-people,notes,kp-kns-ryanggang-2026,Named office as of the local inauguration ceremony in November 2026
+kp-pyo-people,notes,kp-kns-pyo-2026,Inauguration address by the named municipal People’s Committee chair
+kp-speaker-history-choe,role-and-scope,kp-assembly,"Speaker, historical data for terms and dates of election"
+kp-speaker-history-choe,start,kp-assembly,"Speaker, historical data for terms and dates of election"
+kp-speaker-history-choe,end,kp-assembly,"Speaker, historical data for terms and dates of election"
+kp-speaker-history-choe,accession,kp-assembly,"Speaker, historical data for terms and dates of election"
+kp-speaker-history-choe,notes,kp-assembly,"Speaker, historical data for terms and dates of election"
+kp-speaker-history-pak-thae,role-and-scope,kp-assembly,"Speaker, historical data for terms and dates of election"
+kp-speaker-history-pak-thae,start,kp-assembly,"Speaker, historical data for terms and dates of election"
+kp-speaker-history-pak-thae,end,kp-assembly,"Speaker, historical data for terms and dates of election"
+kp-speaker-history-pak-thae,accession,kp-assembly,"Speaker, historical data for terms and dates of election"
+kp-speaker-history-pak-thae,notes,kp-assembly,"Speaker, historical data for terms and dates of election"
+kp-speaker-history-pak-in,role-and-scope,kp-assembly,"Speaker, historical data for terms and dates of election"
+kp-speaker-history-pak-in,start,kp-assembly,"Speaker, historical data for terms and dates of election"
+kp-speaker-history-pak-in,end,kp-assembly,"Speaker, historical data for terms and dates of election"
+kp-speaker-history-pak-in,accession,kp-assembly,"Speaker, historical data for terms and dates of election"
+kp-speaker-history-pak-in,notes,kp-assembly,"Speaker, historical data for terms and dates of election"

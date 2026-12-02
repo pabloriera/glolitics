@@ -3119,3 +3119,18 @@ er-central-region,Central Region / Maekel,subnational-jurisdiction,Africa,,,er-c
 er-gash-barka,Gash Barka Region,subnational-jurisdiction,Africa,,,er-gash-https,Official Gash Barka event and named governor
 er-barentu,Barentu sub-zone,subnational-jurisdiction,Africa,,,er-barka-https,Official Barentu notice names the sub-zone administrator
 er-anseba,Anseba Region,subnational-jurisdiction,Africa,,,er-anseba-https,Official Anseba report names the governor
+hist-korea-joseon,Kingdom of Joseon (Chosŏn),historical-polity,Asia,,,kp-joseon-annals-index,Regnal index from Jungjong to Gojong and the division into reign-annals
+hist-korea-empire,Korean Empire (Daehan Jeguk),historical-polity,Asia,,,kp-korean-empire,"Emperors, 1897–1910"
+hist-korea-japanese-protectorate,Japanese Residency-General in Korea,historical-polity,Asia,,,kp-ash-1905-treaty,"Articles I–III, control of foreign affairs and resident-general"
+hist-korea-japanese-colony,Japanese Government-General of Korea (Chōsen),historical-polity,Asia,,,kp-ash-1910-treaty,"Articles I–II and VIII, annexation and publication clauses"
+hist-korea-provisional-republic,Provisional Government of the Republic of Korea,historical-polity,Asia,,,kp-wsm-south,"Korean governments in exile, unified Provisional Government"
+hist-korea-peoples-republic,Korean People’s Republic and independence committees,historical-polity,Asia,,,kp-wsm-south,September 1945 declaration and the Korean People’s Republic
+hist-korea-armistice,Korean Armistice and Demilitarized Zone institutions,historical-polity,Asia,,,kp-usa-armistice,"Article I and Article II, military demarcation and supervision"
+hist-kp-imjin-pyongyang,Japanese wartime occupation of Pyongyang during the Imjin War,historical-polity,Asia,,,kp-source-konishi-pyongyang,"First invasion and capture, then Ming and Joseon recapture of Pyongyang"
+hist-kp-wartime-south,DPRK wartime authority in parts of southern Korea,historical-polity,Asia,,,kp-chronology,Occupation of much of South Korea from June to September 1950
+hist-kp-wartime-unc,United Nations Command in occupied areas of northern Korea,historical-polity,Asia,,,kp-chronology,United Nations and U.S. forces occupation chronology
+hist-kp-soviet-occupation,Soviet occupation zone and Civil Administration in northern Korea,historical-polity,Asia,,,kp-arch-north-occupation,"Soviet military occupation and occupation administration, 1945–1948"
+hist-kp-people-committees,Northern Korean people’s committees and People’s Assembly,historical-polity,Asia,,,kp-arch-north-occupation,"National administration, Provisional People’s Committee and its successor"
+kp-pyongyang-regional,Pyongyang municipal government,subnational-jurisdiction,Asia,,,kp-chronology,Capital and regional context for Pyongyang
+hist-kp-sinuiju-sar,Proposed Sinuiju Special Administrative Region,historical-polity,Asia,,,kp-chronology,"Sinuiju section, 2002 Basic Law, designation and non-implementation"
+kp-ryanggang-regional,Ryanggang Province,subnational-jurisdiction,Asia,,,kp-kns-ryanggang-2026,Hyesan Teachers Training College and provincial party and people’s committee officials

@@ -249,6 +249,8 @@ The [Nicaragua batch](nicaragua-history.md) covers Pacific and Miskitu authoriti
 
 The [Eritrea batch](eritrea-history.md) covers highland and Red Sea authorities, Italian and British administration, federation and annexation, liberation and independence, the primary accounts of the 1993 referendum, and modern national and regional authority.
 
+The [Democratic People’s Republic of Korea batch](north-korea-history.md) covers shared Joseon and Korean Empire authorities, Japanese colonial administration, Soviet occupation and wartime government, modern national and local offices, and the 2026 Assembly election and party congress.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

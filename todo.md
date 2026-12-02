@@ -954,3 +954,12 @@
 
 - [ ] Corroborate early highland and port rosters, Afar authority, regional boundaries and colonial, federal and modern local appointments.
 - [ ] Retrieve the original final 1993 referendum instrument and additional federal and annexation instruments. Verify the last national assembly sitting and extend regional and policy records.
+
+## Korean authority history from 1526
+
+- [x] Review reusable Korean historic authorities, royal succession, Japanese colonial administration, occupation and wartime jurisdictions.
+- [x] Trace DPRK civic and party offices, the 2026 direct election, Assembly selections, and party congress.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Expand provincial and municipal officeholders, Joseon frontier officials, colonial provincial administration, and wartime civilian authority.
+- [ ] Add earlier electoral and local rosters, institutional source texts, and later Assembly, Cabinet and party decisions as documented.
