@@ -794,3 +794,12 @@
 
 - [ ] Verify further historic and subnational mandates, precise territorial and legal changes, and dependency and overseas authority rosters.
 - [ ] Retrieve earlier full national and devolved returns, complete party list rosters and exact cabinet dates. Extend sourced party profiles and social and economic policy observations.
+
+## Romania authority history
+
+- [x] Review Moldavia, Wallachia, Transylvania and other changing jurisdictions, from 1526 onward.
+- [x] Trace the united principalities, the kingdom, wartime overlaps, republican governments, election returns and selected policies.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Verify earlier disputed successions, precise calendar dates, 1848 local and revolutionary authorities, and wartime boundary implementations.
+- [ ] Retrieve the original 2024 presidential and parliamentary returns and the Constitutional Court annulment text when the official sources are accessible. Extend earlier election returns, cabinet tenures, governing affiliations, party platforms and documented policies.

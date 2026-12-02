@@ -213,6 +213,8 @@ The [Guinea batch](guinea-history.md) covers Futa Jallon and local authorities, 
 
 The [United Kingdom batch](united-kingdom-history.md) covers the separate Crowns and parliamentary unions, historic and current executives, devolution, the complete 2024 Commons returns and 2026 Scottish Parliament and Senedd results.
 
+[Romania’s initial review](romania-history.md) covers the overlapping authority of Wallachia, Moldavia and Transylvania, the united principalities and kingdom, regional and wartime jurisdictions, the communist and modern republics, and sourced 2024–2026 election and cabinet records.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
