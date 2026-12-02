@@ -225,6 +225,8 @@ The [Guyana batch](guyana-history.md) covers Indigenous and Maroon authority, th
 
 [Belarus’s initial review](belarus-history.md) covers the Grand Duchy and Commonwealth, regional voivodes and imperial governors, competing 1918 administrations and exile claims, Soviet and wartime authorities, and sourced modern elections and executive offices.
 
+The [Senegal batch](senegal-history.md) covers the Djolof Empire and local kingdoms, overlapping colonial and regional offices, republican and confederal authorities, the 2024 presidential and legislative declarations, and the 2026 cabinet succession.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

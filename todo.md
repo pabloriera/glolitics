@@ -848,3 +848,11 @@
 
 - [ ] Verify earlier and disputed local appointees, district boundaries and military or civil authorities where government overlapped, including the 1920 Slutsk uprising.
 - [ ] Retrieve the original 2025 CEC protocol and Turchin appointment instrument, earlier national and district results and more party and governing policy evidence.
+
+## Senegal authority history
+
+- [x] Review regional kingdoms and political authorities from 1526, changing borders, and distinct colonial and federal jurisdictions.
+- [x] Trace independent and regional authorities and verify the 2024 elections, 2026 office changes and sourced policies.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+- [ ] Corroborate early and alternative royal dates and territorial limits, and extend local, customary, colonial municipal and regional officeholder histories.
+- [ ] Add historical elections and official 2024 polling-station or constituency returns, reconcile repeated deputy names and district assignments, track subsequent cabinet and Assembly changes, and add independent policy outcome evidence.
