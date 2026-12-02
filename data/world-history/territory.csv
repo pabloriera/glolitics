@@ -3292,3 +3292,54 @@ cu-province-granma,Granma,subnational-jurisdiction,Americas,,,cu-cen-process-lis
 cu-province-santiago-de-cuba,Santiago de Cuba,subnational-jurisdiction,Americas,,,cu-cen-process-list,Named geographic jurisdiction in final 2023 election results
 cu-province-guantanamo,Guantánamo,subnational-jurisdiction,Americas,,,cu-cen-process-list,Named geographic jurisdiction in final 2023 election results
 cu-province-isla-de-la-juventud,Isla de la Juventud,subnational-jurisdiction,Americas,,,cu-cen-process-list,Named geographic jurisdiction in final 2023 election results
+hist-gt-colonial-province,Spanish Province and early governorship of Guatemala,historical-polity,Americas,,,gt-chronology,"First lieutenant governors, governors and colonial provincial organization"
+hist-gt-audiencia-confines,Real Audiencia de los Confines and early Audiencia de Guatemala,historical-polity,Americas,,,gt-chronology,Presidents of the Audiencia of the Confines and early Audiencia
+hist-gt-cadiz-province,Province of Guatemala under the Cádiz Constitution,historical-polity,Americas,,,gt-chronology,Province of Guatemala from 1812 and restoration in 1820
+hist-gt-independence-provincial,Province of Guatemala and regional independence transition,historical-polity,Americas,,,gt-arch-polity-1820,Polity style and decrees between 1820 and 1824
+hist-gt-mexican-annexation,Guatemalan and Central American jurisdictions during annexation to Mexico,historical-polity,Americas,,,gt-arch-polity-1820,1822 union with Mexico and subsequent independence
+hist-gt-federal-state,State of Guatemala in the Central American federation,historical-polity,Americas,,,gt-arch-polity-1824,"State constitution, dated executive offices and federal relationship"
+hist-gt-sovereign-state,Sovereign State of Guatemala before the republic,historical-polity,Americas,,,gt-arch-polity-1824,State title and constitutional milestones before 1847
+hist-gt-los-altos-1838,"State of Los Altos, first secession and federal membership",historical-polity,Americas,,,gt-chronology,"Los Altos, 1838 declaration and 1840 occupation"
+hist-gt-los-altos-1848,"Restored State of Los Altos and dissident authority, 1848–1849",historical-polity,Americas,,,gt-chronology,"Los Altos reorganization, occupation and incorporation convention"
+hist-gt-kiche-qumarkaj,K’iche’ authority and former kingdom centred at Q’umarkaj,historical-polity,Americas,,,gt-maya-kiche-kingdom,History of the kingdom and breakdown of central kingship in 1524
+hist-gt-kaqchikel-iximche,Kaqchikel rulers of Iximche and subsequent dispersed resistance,historical-polity,Americas,,,gt-maya-kaqchikel-campaign,"Iximche, alliance in 1524 and concurrent rulers until 1530"
+hist-gt-tzutujil-atitlan,Tz’utujil authority around Lake Atitlán,historical-polity,Americas,,,gt-maya-kaqchikel-campaign,Tz’utujil kingdom around the lake and changes in the 1520s
+hist-gt-mam-zaculeu,Mam authority around Xinabahul and Zaculeu,historical-polity,Americas,,,gt-maya-kaqchikel-campaign,Mam king and the fall of Zaculeu in 1525
+hist-gt-verapaz-qeqchi,"Q’eqchi’, Poqomchi’ and related local authority in Tezulutlán and Verapaz",historical-polity,Americas,,,gt-maya-kaqchikel-campaign,"Highland polities, Verapaz missions and Guatemalan jurisdiction"
+hist-gt-ixil-uspantek,Ixil and Uspantek local authority in the Cuchumatanes,historical-polity,Americas,,,gt-maya-kaqchikel-campaign,"Campaigns against Ixil and Uspantek towns, 1529–1530"
+hist-gt-chorti-borderlands,Ch’orti’ local authorities in the Chiquimula and Copán borderlands,historical-polity,Americas,,,gt-maya-chorti-copan,Geographic distribution near the present-day Guatemala and Honduras frontier
+hist-gt-itza-nojpeten,Itza rulers at Nojpetén and the Petén lakes,historical-polity,Americas,,,gt-maya-itza-conquest,"Itza kingship, distinct ruler attestations and 1697 occupation of Nojpetén"
+hist-gt-kowoj-peten,Kowoj authority east of the Petén lakes,historical-polity,Americas,,,gt-maya-itza-conquest,Kowoj polity near eastern Petén lakes
+hist-gt-yalain-peten,Yalain authorities in eastern Petén and the Tipuj region,historical-polity,Americas,,,gt-maya-itza-conquest,"Yalain, settlement and relationship with Tipuj in present-day Belize"
+hist-gt-manche-chol,Manche Ch’ol communities and their local authority,historical-polity,Americas,,,gt-maya-itza-conquest,Manche Ch’ol jurisdiction and affiliation with Verapaz
+hist-gt-peten-military-colonial,Nojpetén and the early Spanish military administration of Petén,historical-polity,Americas,,,gt-maya-itza-conquest,Occupation of Nojpetén and colonial garrison
+hist-gt-48-cantons,K’iche’ customary authorities of the 48 Cantones of Totonicapán,subnational-jurisdiction,Americas,,,gt-48-org,Community assemblies and boards of the Consejo de Alcaldes Comunales
+hist-gt-provincial-1829-antigua,Rival Guatemalan state authority in Antigua in 1829,historical-polity,Americas,,,gt-arch-chiefs-1824,"Note 4, Mariano Zenteno and the Antigua council"
+hist-gt-liberal-1871,Provisional Liberal government during the 1871 revolution,historical-polity,Americas,,,gt-arch-heads-1847,Overlapping dates of Cerna and García Granados and the provisional title
+hist-gt-chiquimula-1954,Provisional government based at Chiquimula in 1954,historical-polity,Americas,,,gt-arch-heads-1921,"Note 4, Carlos Castillo Armas and provisional government at Chiquimula"
+hist-gt-confederation-1844,Confederation of Central America in 1844,historical-polity,Americas,,,gt-chronology,"Central America, short-lived regional confederation and executive heads"
+hist-gt-federation-1921,"Federation and Republic of Central America, 1921–1922",historical-polity,Americas,,,gt-chronology,"Central American reunification effort, 1921–1922"
+hist-gt-totonicapan-1820,K’iche’ provisional authority in Totonicapán in 1820,historical-polity,Americas,,,gt-1820-tzul-agn,1820 tribute dispute and local K’iche’ government
+hist-gt-constitutional-crisis-1993,Temporary executive and contested succession during the 1993 constitutional crisis,historical-polity,Americas,,,gt-1993-self-coup-constitution,"May suspension of institutions, competing executive powers and June congressional election"
+hist-gt-department-guatemala,Guatemala Department,subnational-jurisdiction,Americas,,,gt-governors-2025,"Departmental list, Guatemala"
+hist-gt-department-el-progreso,El Progreso Department,subnational-jurisdiction,Americas,,,gt-governors-2025,"Departmental list, El Progreso"
+hist-gt-department-sacatepequez,Sacatepéquez Department,subnational-jurisdiction,Americas,,,gt-governors-2025,"Departmental list, Sacatepéquez"
+hist-gt-department-chimaltenango,Chimaltenango Department,subnational-jurisdiction,Americas,,,gt-governors-2025,"Departmental list, Chimaltenango"
+hist-gt-department-escuintla,Escuintla Department,subnational-jurisdiction,Americas,,,gt-governors-2025,"Departmental list, Escuintla"
+hist-gt-department-santa-rosa,Santa Rosa Department,subnational-jurisdiction,Americas,,,gt-governors-2025,"Departmental list, Santa Rosa"
+hist-gt-department-solola,Sololá Department,subnational-jurisdiction,Americas,,,gt-governors-2025,"Departmental list, Sololá"
+hist-gt-department-totonicapan,Totonicapán Department,subnational-jurisdiction,Americas,,,gt-governors-2025,"Departmental list, Totonicapán"
+hist-gt-department-quetzaltenango,Quetzaltenango Department,subnational-jurisdiction,Americas,,,gt-governors-2025,"Departmental list, Quetzaltenango"
+hist-gt-department-retalhuleu,Retalhuleu Department,subnational-jurisdiction,Americas,,,gt-governors-2025,"Departmental list, Retalhuleu"
+hist-gt-department-san-marcos,San Marcos Department,subnational-jurisdiction,Americas,,,gt-governors-2025,"Departmental list, San Marcos"
+hist-gt-department-huehuetenango,Huehuetenango Department,subnational-jurisdiction,Americas,,,gt-governors-2025,"Departmental list, Huehuetenango"
+hist-gt-department-quiche,Quiché Department,subnational-jurisdiction,Americas,,,gt-governors-2025,"Departmental list, Quiché"
+hist-gt-department-baja-verapaz,Baja Verapaz Department,subnational-jurisdiction,Americas,,,gt-governors-2025,"Departmental list, Baja Verapaz"
+hist-gt-department-alta-verapaz,Alta Verapaz Department,subnational-jurisdiction,Americas,,,gt-governors-2025,"Departmental list, Alta Verapaz"
+hist-gt-department-peten,Petén Department,subnational-jurisdiction,Americas,,,gt-governors-2025,"Departmental list, Petén"
+hist-gt-department-izabal,Izabal Department,subnational-jurisdiction,Americas,,,gt-governors-2025,"Departmental list, Izabal"
+hist-gt-department-zacapa,Zacapa Department,subnational-jurisdiction,Americas,,,gt-governors-2025,"Departmental list, Zacapa"
+hist-gt-department-chiquimula,Chiquimula Department,subnational-jurisdiction,Americas,,,gt-governors-2025,"Departmental list, Chiquimula"
+hist-gt-department-jalapa,Jalapa Department,subnational-jurisdiction,Americas,,,gt-governors-2025,"Departmental list, Jalapa"
+hist-gt-department-jutiapa,Jutiapa Department,subnational-jurisdiction,Americas,,,gt-governors-2025,"Departmental list, Jutiapa"
+hist-gt-department-suchitepequez,Suchitepéquez Department,subnational-jurisdiction,Americas,,,gt-governors-2025,"Departmental list, Suchitepéquez"

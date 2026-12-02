@@ -1017,3 +1017,12 @@
 
 - [ ] Corroborate local Indigenous and colonial offices, earlier election cycles and further provincial, municipal and Assembly accessions.
 - [ ] Find numerical 2023 candidate returns, any official reconciliation of the ballot total and additional policy evidence.
+
+## Guatemala authority history
+
+- [x] Review Maya, colonial and federal authorities and their geographic links from 1526 onward.
+- [x] Trace republican, military, national and departmental government, the 2023 election and 2024 transfer, and contemporary policy evidence.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Extend early Indigenous, colonial local, wartime and municipal officeholders, and confirm current succession beyond the dated national and departmental snapshots.
+- [ ] Obtain the original final election agreements and complete territorial and legislative certified returns, and extend party histories and observed policy outcomes.

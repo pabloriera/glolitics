@@ -263,6 +263,8 @@ The [Bulgaria batch](bulgaria-history.md) covers Ottoman and regional administra
 
 The [Cuba batch](cuba-history.md) covers Taíno and colonial authorities, Havana’s British occupation, revolutionary and U.S. administrations, national and provincial successions, and the original 2023 Assembly returns and indirect selections.
 
+The [Guatemala batch](guatemala-history.md) covers Maya and customary authority, the Captaincy General and regional federation, republican and competing executives, departmental offices, and official preliminary and reported certified returns for the 2023 election.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
