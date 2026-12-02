@@ -339,6 +339,8 @@ The [Equatorial Guinea batch](equatorial-guinea-history.md) covers Bubi, Fang an
 
 The [Burundi batch](burundi-history.md) covers the monarchy and regional authorities, shared Ruanda–Urundi, successive republican institutions, original 2025 Assembly and Senate records, and early stages of the 2027 presidential election.
 
+The [Haiti batch](haiti-history.md) covers early Hispaniola, competing colonial and revolutionary authorities, empires and republican governments, the definitive 2016 presidential return, the transitional council and current electoral calendar.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

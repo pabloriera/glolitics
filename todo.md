@@ -1352,3 +1352,12 @@
 
 - [ ] Extend early local authority, provincial appointment and handover records, and the complete nominal parliamentary oaths and replacements.
 - [ ] Recover the original 2027 candidacy decisions, appeal dispositions and final list, and extend cabinet and policy implementation evidence.
+
+## Haiti authority history
+
+- [x] Review local and colonial authorities, independence, competing republics and monarchies, occupations, and succeeding national and territorial institutions.
+- [x] Verify and import archived election results, the contemporary executive transition, current election calendar, and selected public policies.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Extend early and local authority, the exact geography of effective control and historical and current departmental accessions.
+- [ ] Add original earlier and delayed constituency certifications, the upcoming electoral and office records as published, and evidence of policy implementation.

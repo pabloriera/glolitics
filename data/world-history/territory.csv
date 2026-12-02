@@ -4230,3 +4230,18 @@ bi-province-bujumbura,Bujumbura Province (five-province structure),subnational-j
 bi-province-burunga,Burunga Province (five-province structure),subnational-jurisdiction,Africa,,,bi-2025-gov-provinces-sos,2025 five-province reform and names of provincial governors
 bi-province-butanyerera,Butanyerera Province (five-province structure),subnational-jurisdiction,Africa,,,bi-2025-gov-provinces-sos,2025 five-province reform and names of provincial governors
 bi-province-gitega,Gitega Province (five-province structure),subnational-jurisdiction,Africa,,,bi-2025-gov-provinces-sos,2025 five-province reform and names of provincial governors
+hist-ht-tortuga-authorities,Île de la Tortue / Tortuga and adjacent competing colonial authorities,historical-polity,Americas,,,ht-tortue-archaeologie,Tortuga history and archaeological project
+hist-ht-colonial-st-domingue,French Saint-Domingue in western Hispaniola,historical-polity,Americas,,,do-haiti-chronology-2,"Governors, commissioners and constitutional arrangements"
+hist-ht-saint-domingue-revolution,Overlapping revolutionary authorities in Saint-Domingue,historical-polity,Americas,,,do-haiti-chronology-2,"1791–1804 revolution, civil commissioners and military authority"
+hist-ht-british-western-occupation,British occupation of sectors of western Saint-Domingue,historical-polity,Americas,,,do-haiti-chronology-2,1793–1798 occupation and military governors
+hist-ht-independence-first-empire,Independent Haiti and the First Empire,historical-polity,Americas,,,ht-arch-north-polity,"Independence, constitutional name and first imperial government"
+hist-ht-northern-state-kingdom,Northern State and Kingdom of Haiti,historical-polity,Americas,,,ht-arch-north-polity,"Northern state and Kingdom of Haiti, 1807–1820"
+hist-ht-southern-republic,"Early Republic of Haiti and the southern government, 1806–1820",historical-polity,Americas,,,ht-arch-republic-polity,"Republic, competing northern state and unification"
+hist-ht-southern-rival-authorities,Local and rival southern authorities in nineteenth-century Haiti,historical-polity,Americas,,,do-haiti-chronology-2,"Southern secessions, 1840s provincial and Piquet authority"
+hist-ht-second-empire,"Second Empire of Haiti, 1849–1859",historical-polity,Americas,,,ht-arch-republic-imperial,Faustin Soulouque and the Second Empire chronology
+hist-ht-us-occupation-haiti,United States military occupation and high commission in Haiti,historical-polity,Americas,,,do-haiti-chronology-2,1915–1934 occupation and high commissioner established in 1922
+ht-en-bas-saline-taino,Taíno town and chiefly authority at En Bas Saline,subnational-jurisdiction,Americas,,,ht-indigenous-saline,En Bas Saline archaeological location and settlement chronology
+hist-ht-southern-secession-1810,"Department of the South secession, 1810–1812",historical-polity,Americas,,,do-haiti-chronology-2,Department of the South chronology and leaders based in Les Cayes
+hist-ht-north-republic-1868,"Republic of the North, 1868–1869",historical-polity,Americas,,,ht-arch-republic-mid1,Provisional authorities concurrent with Salnave
+hist-ht-south-state-1868,"Southern State of Haiti, 1868–1869",historical-polity,Americas,,,ht-arch-republic-mid1,Provisional authorities concurrent with Salnave
+hist-ht-gonaives-provisional-1858,"Republican provisional government centered in Gonaïves, 1858–1859",historical-polity,Americas,,,ht-arch-republic-mid1,Geffrard’s emergence against the Second Empire in December 1858
