@@ -351,6 +351,8 @@ The [Belize batch](belize-history.md) covers Maya and colonial authority, indepe
 
 The [Israel batch](israel-history.md) covers Ottoman and Mandatory jurisdictions, state and municipal authority, overlapping Jerusalem, West Bank and Gaza administrations, and original 2026 election and separate governing stages.
 
+The [Kuwait batch](kuwait-history.md) covers early Gulf authority and the Al Sabah sheikhdom, Ottoman and British relationships, independence and parallel occupation-era authorities, the 2024 election, and national and local offices.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

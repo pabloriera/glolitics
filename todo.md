@@ -1406,3 +1406,12 @@
 
 - [ ] Extend Ottoman district and customary authority and exact boundaries, Mandate local offices, the governance of Jerusalem and separately documented occupied localities, and historical national election cycles.
 - [ ] Track signed constituency and individual oath instruments, later political affiliations and executive accessions, electoral appeal decisions, and policy implementation.
+
+## Kuwait authority history
+
+- [x] Review early regional and local authority, the Al Sabah sheikhdom, Ottoman and British relationships, independence, parallel 1990–1991 governments and contemporary jurisdictions.
+- [x] Verify and distinguish 2024 Assembly returns, the constitutional orders, recent hereditary and appointed accessions, cabinet and local offices and scoped policies.
+- [x] Verify and push the shared data, coverage notes, country documentation and generated README summary.
+
+- [ ] Corroborate early Gulf authority and exact boundaries, differing local dates, original treaties and offices, and occupation-era and restoration accessions.
+- [ ] Recover complete original election and dissolution documents, earlier ballots and sittings, later local accessions, individual cabinet oaths and enacted policy outcomes.
