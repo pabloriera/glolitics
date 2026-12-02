@@ -381,6 +381,8 @@ The [Cyprus batch](cyprus-history.md) covers Venetian, Ottoman and British autho
 
 The [State of Palestine batch](palestine-history.md) covers dated and overlapping Ottoman, Mandate, Palestinian and neighboring administrations, original national returns and 2026 local turnout and designation stages, and recent office and policy evidence.
 
+The [Brunei Darussalam batch](brunei-darussalam-history.md) covers the sultanate and linked coastal and upriver authorities, British protection, wartime occupations, independence, and separately dated contemporary appointments, oaths and cabinet policies.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

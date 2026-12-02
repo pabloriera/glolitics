@@ -1538,3 +1538,11 @@
 
 - [ ] Extend earlier district, municipality and customary historical succession, original colonial records and current geographically bounded authority.
 - [ ] Extend individual legislative oaths and vacancies, the 2026 local named designations and accessions, original signed election instruments, and policy enactment and implementation.
+
+## Brunei Darussalam authority history
+
+- [x] Review the sultanate, coastal and upriver jurisdictions, British protection and residency, wartime overlap, and independence.
+- [x] Verify recent cabinet and Legislative Council compositions, accessions, and selected policies.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+- [ ] Verify named early inland and coastal authorities and the dates and jurisdiction of early rulers, regencies and competing administrations.
+- [ ] Locate original 1962 and 1965 election declarations, fuller district and local succession, individual council and cabinet oaths or replacements, and policy implementation evidence.

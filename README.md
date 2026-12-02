@@ -18,14 +18,14 @@ Every published fact must lead back to its evidence. The database will preserve 
 | Metric | From 1526 onward | All published history |
 | --- | ---: | ---: |
 | Dated record bounds | 1526 CE to 2026 CE | 1479 BCE to 2026 CE |
-| Authority tenures and claims | 49,090 | 49,725 |
-| Scopes with governing tenures | 4,046 | 4,135 |
-| Distinct authority holders | 37,956 | 38,559 |
-| Distinct collective governing bodies | 1,243 | 1,307 |
-| Ongoing governing tenures | 2,131 | 2,131 |
-| Claims to authority | 801 | 807 |
-| Cited source versions | 4,739 | 4,844 |
-| Average governing tenure | 3.8 years (24,756 tenures) | 3.8 years (24,807 tenures) |
+| Authority tenures and claims | 49,263 | 49,901 |
+| Scopes with governing tenures | 4,056 | 4,146 |
+| Distinct authority holders | 38,079 | 38,685 |
+| Distinct collective governing bodies | 1,245 | 1,311 |
+| Ongoing governing tenures | 2,192 | 2,192 |
+| Claims to authority | 803 | 809 |
+| Cited source versions | 4,751 | 4,856 |
+| Average governing tenure | 3.8 years (24,773 tenures) | 3.8 years (24,824 tenures) |
 | Average collective governing tenure | 6.1 years (704 tenures) | 6.1 years (704 tenures) |
 
 | Region | Countries with direct governing records | Countries in the inventory | Dated records in the current window |
