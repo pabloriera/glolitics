@@ -1116,3 +1116,12 @@
 
 - [ ] Verify settlement-level Indigenous and early colonial authority, regional office dates, and later provincial, comarca and municipal accessions.
 - [ ] Retrieve primary Assembly, district and municipal election returns and final appeals, and extend cabinet and party history and policy implementation.
+
+## Sierra Leone authority history
+
+- [x] Review customary, coastal, colonial, protectorate, national and wartime jurisdictions from 1526 onward.
+- [x] Record national, paramount chief and local elections and officeholding, reporting discrepancies and sourced policies.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Verify earlier customary and local governors, boundaries and wartime administration, plus subsequent local and national office accessions.
+- [ ] Obtain original election Gazette issues, station-level records, full member and oath rosters and earlier electoral cycles, and expand policy outcome evidence.

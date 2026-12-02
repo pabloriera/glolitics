@@ -3626,3 +3626,54 @@ hist-pa-province-bocas-del-toro,Province of Bocas del Toro,subnational-jurisdict
 hist-pa-province-veraguas,Province of Veraguas,subnational-jurisdiction,Americas,,,pa-med-governors,Named provinces and proposed governors
 hist-pa-province-darien,Province of Darién,subnational-jurisdiction,Americas,,,pa-med-governors,Named provinces and proposed governors
 hist-pa-province-cocle,Province of Coclé,subnational-jurisdiction,Americas,,,pa-med-governors,Named provinces and proposed governors
+hist-sl-mane-coastal,Mane settlement and organizing authorities in parts of the Sierra Leone coast,historical-polity,Africa,,,sl-brit-mane,"Western Africa, Mande and Mane expansion"
+hist-sl-koya-temne,Koya-Temne kingdom and Bai authorities,historical-polity,Africa,,,sl-native,"Temne (Koya-Temne), political chronology and customary Bai roster"
+hist-sl-ko-fransa,Ko-Fransa Temne coastal chiefdom,historical-polity,Africa,,,sl-native,"Ko-Fransa chiefdom, rulers and related treaty attestations"
+hist-sl-kasseh,Kasseh customary authority and resistance to British taxation,historical-polity,Africa,,,sl-native,"Temne, Kasseh and Bai Burech roster"
+hist-sl-sherbro-kingdom,Sherbro Kingdom and Bai Sherbro authorities,historical-polity,Africa,,,sl-native,Sherbro Kingdom end and Bai Sherbro roster
+hist-sl-tonko-limba,Tonko Limba customary authority,historical-polity,Africa,,,sl-native,Tonko Limba ruler roster
+hist-sl-biriwa,Biriwa customary authority,historical-polity,Africa,,,sl-native,Biriwa Paramount Chief succession
+hist-sl-kaiyamba,Kaiyamba Mende chiefdom and related confederated authority,historical-polity,Africa,,,sl-native,Kaiyamba and Kpaa Mende rulers
+hist-sl-kpaa-mende,Kpaa Mende confederated authority,historical-polity,Africa,,,sl-native,"Kpaa Mende rulers and regency, ending 1919"
+hist-sl-nongowa,Nongowa customary authority,historical-polity,Africa,,,sl-native,Nongowa Paramount Chief succession and specified regencies
+hist-sl-banana-islands,Banana or Plantain Islands customary and coastal authority,historical-polity,Africa,,,sl-native,"Caulker chiefdoms, Banana Islands chiefs and 1820 cession"
+hist-sl-bumpe,Bumpe / Bompey chiefdom under the Caulker line,historical-polity,Africa,,,sl-native,"Bumpe founding, colonial connection and paramount chiefs"
+hist-sl-kagboro,Shenge / Kagboro chiefdom and Caulker rule,historical-polity,Africa,,,sl-native,"Shenge and successor Kagboro chiefdom, named paramount chiefs"
+hist-sl-province-of-freedom,Province of Freedom and Granville Town settlement,historical-polity,Africa,,,sl-chronology,"Province of Freedom foundation, treaty, abandonment and resettlement"
+hist-sl-sierra-leone-company,Sierra Leone Company and early Freetown Colony,historical-polity,Africa,,,sl-chronology,"Company agents, superintendents and Governors, 1791–1807"
+hist-sl-crown-colony,British Crown Colony of Sierra Leone and its dependencies,historical-polity,Africa,,,sl-chronology,"Crown colony chronology, subordinate settlements and Governors"
+hist-sl-protectorate,British Sierra Leone Protectorate and Native Authorities,historical-polity,Africa,,,sl-chronology,"Hinterland protectorate chronology, 1896–1961 and Chief Commissioners"
+hist-sl-british-west-african-territories,"British West African Territories administered from Freetown, 1821–1850",historical-polity,Africa,,,sl-chronology,"British West Africa, 1821 amalgamation and 1850 dissolution"
+hist-sl-british-west-african-settlements,"British West African Settlements, common administration based in Sierra Leone",historical-polity,Africa,,,sl-chronology,"British West Africa, 1866 establishment, 1874 changes and 1888 dissolution"
+hist-sl-independent-commonwealth-realm,"Independent Sierra Leone as a Commonwealth realm, 1961–1971",historical-polity,Africa,,,sl-independence-act,"Independence Act 1961, appointed day and new constitutional status"
+hist-sl-military-transition-1967,"Military and transitional governments of Sierra Leone, 1967–1968",historical-polity,Africa,,,sl-chronology,"1967 and 1968 office changes, National Reformation and National Interim councils"
+hist-sl-national-provisional-ruling-council,National Provisional Ruling Council (NPRC),historical-polity,Africa,,,sl-chronology,1992 transition and NPRC heads of state and executive councils
+hist-sl-armed-forces-revolutionary-council,"Armed Forces Revolutionary Council and junta government, 1997–1998",historical-polity,Africa,,,sl-chronology,Johnny Paul Koroma and Armed Forces Revolutionary Council chronology
+hist-sl-kabbah-government-in-exile,Government of Ahmad Tejan Kabbah in exile,historical-polity,Africa,,,sl-chronology,May 1997 and February 1998 government transition
+hist-sl-ruf-civil-war,Revolutionary United Front de facto authority in parts of the interior,historical-polity,Africa,,,sl-chronology,"RUF wartime chronology, commanders and acting service"
+hist-sl-ecomog-mission,ECOWAS Monitoring Group’s Sierra Leone mission,historical-polity,Africa,,,sl-chronology,"ECOMOG intervention and commanders, 1998–2000"
+hist-sl-unamsil,United Nations Mission in Sierra Leone (UNAMSIL),historical-polity,Africa,,,sl-chronology,"UNAMSIL mission dates, chiefs of mission and force commanders"
+hist-sl-yenga,"Yenga border locality, competing Sierra Leone and Guinean authorities",historical-polity,Africa,,,sl-chronology,"Territorial Disputes, Makona River and Yenga, 2005, 2012, 2019 and 2021"
+sl-local-kailahun-district-council,Kailahun District Council,subnational-jurisdiction,Africa,,,sl-2023-results-mayors-1.pdf,"Physical p. 1, signed declaration for Kailahun District Council"
+sl-local-kenema-city-council,Kenema City Council,subnational-jurisdiction,Africa,,,sl-2023-results-mayors-1.pdf,"Physical p. 2, signed declaration for Kenema City Council"
+sl-local-kenema-district-council,Kenema District Council,subnational-jurisdiction,Africa,,,sl-2023-results-mayors-1.pdf,"Physical p. 3, signed declaration for Kenema District Council"
+sl-local-koidu-new-sembehun-city-council,Koidu New-Sembehun City Council,subnational-jurisdiction,Africa,,,sl-2023-results-mayors-1.pdf,"Physical p. 4, signed declaration for Koidu New-Sembehun City Council"
+sl-local-kono-district-council,Kono District Council,subnational-jurisdiction,Africa,,,sl-2023-results-mayors-1.pdf,"Physical p. 5, signed declaration for Kono District Council"
+sl-local-makeni-city-council,Makeni City Council,subnational-jurisdiction,Africa,,,sl-2023-results-mayors-1.pdf,"Physical p. 6, signed declaration for Makeni City Council"
+sl-local-bombali-district-council,Bombali District Council,subnational-jurisdiction,Africa,,,sl-2023-results-mayors-1.pdf,"Physical p. 7, signed declaration for Bombali District Council"
+sl-local-falaba-district-council,Falaba District Council,subnational-jurisdiction,Africa,,,sl-2023-results-mayors-1.pdf,"Physical p. 8, signed declaration for Falaba District Council"
+sl-local-koinadugu-district-council,Koinadugu District Council,subnational-jurisdiction,Africa,,,sl-2023-results-mayors-1.pdf,"Physical p. 9, signed declaration for Koinadugu District Council"
+sl-local-tonkolili-district-council,Tonkolili District Council,subnational-jurisdiction,Africa,,,sl-2023-results-mayors-1.pdf,"Physical p. 10, signed declaration for Tonkolili District Council"
+sl-local-kambia-district-council,Kambia District Council,subnational-jurisdiction,Africa,,,sl-2023-results-mayors-1.pdf,"Physical p. 11, signed declaration for Kambia District Council"
+sl-local-karene-district-council,Karene District Council,subnational-jurisdiction,Africa,,,sl-2023-results-mayors-1.pdf,"Physical p. 12, signed declaration for Karene District Council"
+sl-local-port-loko-city-council,Port Loko City Council,subnational-jurisdiction,Africa,,,sl-2023-results-mayors-1.pdf,"Physical p. 13, signed declaration for Port Loko City Council"
+sl-local-port-loko-district-council,Port Loko District Council,subnational-jurisdiction,Africa,,,sl-2023-results-mayors-1.pdf,"Physical p. 14, signed declaration for Port Loko District Council"
+sl-local-bo-city-council,Bo City Council,subnational-jurisdiction,Africa,,,sl-2023-results-mayors-1.pdf,"Physical p. 15, signed declaration for Bo City Council"
+sl-local-bo-district-council,Bo District Council,subnational-jurisdiction,Africa,,,sl-2023-results-mayors-1.pdf,"Physical p. 16, signed declaration for Bo District Council"
+sl-local-bonthe-municipal-council,Bonthe Municipal Council,subnational-jurisdiction,Africa,,,sl-2023-results-mayors-1.pdf,"Physical p. 17, signed declaration for Bonthe Municipal Council"
+sl-local-bonthe-district-council,Bonthe District Council,subnational-jurisdiction,Africa,,,sl-2023-results-mayors-1.pdf,"Physical p. 18, signed declaration for Bonthe District Council"
+sl-local-moyamba-district-council,Moyamba District Council,subnational-jurisdiction,Africa,,,sl-2023-results-mayors-1.pdf,"Physical p. 19, signed declaration for Moyamba District Council"
+sl-local-pujehun-district-council,Pujehun District Council,subnational-jurisdiction,Africa,,,sl-2023-results-mayors-1.pdf,"Physical p. 20, signed declaration for Pujehun District Council"
+sl-local-freetown-city-council,Freetown City Council,subnational-jurisdiction,Africa,,,sl-2023-results-mayors-1.pdf,"Physical p. 21, signed declaration for Freetown City Council"
+sl-local-western-area-rural-district-council,Western Area Rural District Council,subnational-jurisdiction,Africa,,,sl-2023-results-mayors-1.pdf,"Physical p. 22, signed declaration for Western Area Rural District Council"
+hist-sl-bagos-danish-lodge,Danish trading lodge at Bagos and coastal commercial jurisdiction,historical-polity,Africa,,,sl-chronology,"Chronology, Danish lodge at Bagos, 1661 to December 1662"
