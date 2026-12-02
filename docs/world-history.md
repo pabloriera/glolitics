@@ -303,6 +303,8 @@ The [Togo batch](togo-history.md) covers customary and coastal authorities, Germ
 
 The [Croatia batch](croatia-history.md) covers Croatian and Slavonian crowns, the Military Frontier, Adriatic jurisdictions, Yugoslav and concurrent authorities, and certified 2024 parliamentary and 2024–25 presidential returns.
 
+The [Bosnia and Herzegovina batch](bosnia-and-herzegovina-history.md) covers Ottoman and Habsburg rule, Yugoslavia and concurrent wartime authorities, Dayton institutions, and the 2026 election certification and state House oath.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

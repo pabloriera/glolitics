@@ -1196,3 +1196,12 @@
 - [x] Verify and push the shared data, coverage register, country documentation and README summary.
 - [ ] Check Ottoman districts, frontier regiments, Adriatic town and island offices, Ragusan monthly terms, and wartime control at finer geographic resolution.
 - [ ] Recover signed minority certifications and named replacements, earlier and local returns, municipal accession records and independent policy outcome evidence.
+
+## Bosnia and Herzegovina authority history
+
+- [x] Review Ottoman, Habsburg, Yugoslav and wartime jurisdictions, overlapping 1991–1995 authorities and the Dayton transition from 1526 onward.
+- [x] Verify current state, entity, district and international authorities and the 2026 election and accession stages, including contemporary policy.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Recover the separate original 2026 detailed CEC returns, verify current regional and executive changes, and extend earlier election and appointment records.
+- [ ] Verify remaining Ottoman, Habsburg and Yugoslav subregional and wartime authority, local territory controls, and contemporary policy outcomes.
