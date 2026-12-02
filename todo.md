@@ -1256,3 +1256,11 @@
 
 - [ ] Extend Low Countries and provincial successions, local wartime authority, and original Caribbean Indigenous, colonial and public-body records.
 - [ ] Verify earlier and local electoral returns, later House substitutions, additional Kingdom and territorial offices, original Charter and accession instruments, and evidence of policy implementation.
+
+## Switzerland authority history
+
+- [x] Review the Confederacy, subject and allied territories, conflicting jurisdictions, and constitutional transitions from 1526 onward.
+- [x] Verify federal and cantonal executive authority, both chambers’ original 2023 elections, later accessions, and the Schaffhausen rerun.
+- [x] Build and verify the shared data, coverage register, country documentation and README summary.
+
+- [ ] Extend the cantonal, bailiwick and communal rosters, verify the archival gaps and jurisdictional limits, and add federal referendum and programme evidence.
