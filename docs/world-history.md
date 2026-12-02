@@ -313,6 +313,8 @@ The [Dominican Republic batch](dominican-republic-history.md) covers Indigenous 
 
 The [Estonia batch](estonia-history.md) covers Livonian and imperial jurisdictions, wartime overlaps and continuity, restored executives, the complete 2023 election and original opening roll, 2025 municipal mandates, and separately dated presidential and cabinet accessions.
 
+The [Denmark batch](denmark-history.md) covers the Crown, duchies and parliamentary and wartime authorities, separately scoped Faroese and Greenlandic governments, and the 2026 Folketing election, ministry and speakership transitions.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

@@ -1240,3 +1240,10 @@
 
 - [ ] Extend early Livonian estates, towns, colonial and wartime regional appointments, and local institutional boundaries.
 - [ ] Verify individual parliamentary and municipal substitution and assumption dates, earlier election returns and policy outcomes.
+
+## Denmark authority history
+
+- [x] Review monarchy, territorial changes and historical duchies, occupation, constitutional transitions, and differentiated domestic and Kingdom-wide authority.
+- [x] Verify and import the 2026 Folketing results, contemporary accessions and selected public policy stages.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+- [ ] Extend Danish, Faroese and Greenlandic local and wartime offices, recover the definitive Greenland return, verify Folketing mandate approval and substitutions, and gather historical election returns and independently verified policy outcomes.
