@@ -1205,3 +1205,12 @@
 
 - [ ] Recover the separate original 2026 detailed CEC returns, verify current regional and executive changes, and extend earlier election and appointment records.
 - [ ] Verify remaining Ottoman, Habsburg and Yugoslav subregional and wartime authority, local territory controls, and contemporary policy outcomes.
+
+## Costa Rica authority history
+
+- [x] Review documented Indigenous, colonial, local and federally connected authorities from 1526 onward.
+- [x] Trace republican executives, the 1948–49 transition, the certified 2026 elections, separate accessions and selected policies.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Extend the named Indigenous, colonial and municipal offices, nineteenth-century provincial institutions and local boundary and land-use evidence.
+- [ ] Verify historical election results including the disputed 1948 returns, earlier and local polls, public chamber replacement and cabinet appointment instruments, and policy effects.
