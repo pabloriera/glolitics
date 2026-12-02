@@ -293,6 +293,8 @@ The [Ireland batch](ireland-history.md) covers regional lordships, Crown and Con
 
 The [Georgia batch](georgia-history.md) covers regional monarchies, Ottoman, Iranian, imperial Russian and Soviet authorities, modern and rival institutions, and the 2024 parliamentary and presidential electoral and accession stages.
 
+The [Sri Lanka batch](sri-lanka-history.md) adds competing kingdoms, Portuguese, Dutch and British offices, provincial and wartime authorities, the 2024 presidential stages and parliamentary returns, and contemporary offices and policy.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
