@@ -1170,3 +1170,12 @@
 
 - [ ] Extend early duchy, district, municipal and local wartime authority, and continuity and occupation documentation.
 - [ ] Retrieve original commission returns, later membership replacements, individual appointment decrees and policy outcome sources.
+
+## Costa Rica authority history
+
+- [x] Review documented Indigenous, colonial, local and federally connected authorities from 1526 onward.
+- [x] Trace republican executives, the 1948–49 transition, the certified 2026 elections, separate accessions and selected policies.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Extend the named Indigenous, colonial and municipal offices, nineteenth-century provincial institutions and local boundary and land-use evidence.
+- [ ] Verify historical election results including the disputed 1948 returns, earlier and local polls, public chamber replacement and cabinet appointment instruments, and policy effects.
