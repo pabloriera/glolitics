@@ -185,6 +185,8 @@ The [Japan batch](japan-history.md) covers the imperial court, shogunates and da
 
 The [Republic of the Congo batch](republic-of-the-congo-history.md) links Kongo and records Loango and Tio, French colonial and federal offices, independent and wartime executives, and the 2026 presidential vote, oath and cabinet appointments.
 
+The [Malaysia batch](malaysia-history.md) covers Johor–Riau and the Malay states, European and wartime administrations, North Borneo and Sarawak, the federation, all 222 constituencies in the 2022 federal election, and the 2025 Sabah seat allocation.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

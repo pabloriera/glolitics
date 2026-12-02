@@ -668,3 +668,12 @@
 
 - [ ] Verify early Loango and Tio successions, local and wartime territorial authority, and exact AEF acting dates.
 - [ ] Retrieve earlier full national and constituency returns, the September 2022 prime minister appointment document, later cabinet changes and fuller party-policy evidence.
+
+## Malaysia authority history
+
+- [x] Review regional sultanates, European and Japanese administrations, and Malaya and Malaysia’s changing boundaries from 1526 onward.
+- [x] Trace federal and state authorities, government formation, and verified electoral and policy records.
+- [x] Verify and prepare the shared database, source evidence, coverage register, queries and README summary for publication.
+
+- [ ] Verify early sultan and Indigenous authority rosters and local limits, wartime appointments and the federal cabinet and state executive changes.
+- [ ] Retrieve PRU15 certificates and earlier and state election returns, and extend sourced political affiliations and policy evidence.
