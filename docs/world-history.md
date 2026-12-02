@@ -223,6 +223,8 @@ The [Laos batch](laos-history.md) covers Lan Xang and its successor kingdoms, ov
 
 The [Guyana batch](guyana-history.md) covers Indigenous and Maroon authority, the Dutch and British colonies, regional and national successions, the Essequibo proceedings, the 2025 election recount and all 65 gazetted National Assembly members.
 
+[Belarus’s initial review](belarus-history.md) covers the Grand Duchy and Commonwealth, regional voivodes and imperial governors, competing 1918 administrations and exile claims, Soviet and wartime authorities, and sourced modern elections and executive offices.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

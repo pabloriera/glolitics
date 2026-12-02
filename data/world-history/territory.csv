@@ -2775,3 +2775,26 @@ gy-region-9,Upper Takutu–Upper Essequibo (Region 9),subnational-jurisdiction,A
 gy-region-10,Upper Demerara-Berbice (Region 10),subnational-jurisdiction,Americas,,,gy-2025-gecom-index,"Regional Elections, Region 10, official files and council allocations"
 hist-gy-hanau-concession,Proposed Hanau Indies concession,historical-polity,Americas,,,gy-chronology,"Chronology, proposed Hanau Indies lease"
 hist-gy-new-river-triangle,New River Triangle / Tigri disputed land territory,historical-polity,Americas,,,gy-southern-boundary-guy,Positions on the New River Triangle
+hist-by-grand-duchy,"Grand Duchy of Lithuania, Belarusian lands and associated authorities",historical-polity,Europe,,,by-archive-divisions,Administrative division under Lithuania and the Commonwealth
+by-polotsk,Polotsk Voivodeship,subnational-jurisdiction,Europe,,,by-archive-divisions,"1565–1566 reform and later partitions, local administrative divisions"
+by-vitebsk,Vitebsk Voivodeship,subnational-jurisdiction,Europe,,,by-archive-divisions,"1565–1566 reform and later partitions, local administrative divisions"
+by-minsk,Minsk Voivodeship,subnational-jurisdiction,Europe,,,by-archive-divisions,"1565–1566 reform and later partitions, local administrative divisions"
+by-novogrudok,Novogrudok / Nowogródek Voivodeship of the Grand Duchy,subnational-jurisdiction,Europe,,,by-archive-divisions,"1565–1566 reform and later partitions, local administrative divisions"
+by-brest,Brest Litovsk Voivodeship,subnational-jurisdiction,Europe,,,by-archive-divisions,"1565–1566 reform and later partitions, local administrative divisions"
+by-mstislavl,Mstislavl Voivodeship,subnational-jurisdiction,Europe,,,by-archive-divisions,"1565–1566 reform and later partitions, local administrative divisions"
+by-imperial-east,Russian governorates in eastern Belarus,subnational-jurisdiction,Europe,,,by-archive-divisions,"Mogilev, Pskov, Polotsk, Belarus and Vitebsk governorate descriptions"
+by-imperial-minsk,Minsk Governorate and overlapping Russian imperial administrations,subnational-jurisdiction,Europe,,,by-archive-divisions,Minsk gubernia and relations with neighboring imperial offices
+by-imperial-northwest,Russian northwestern governorates in western Belarus,subnational-jurisdiction,Europe,,,by-archive-divisions,"Slonim, Lithuania, Grodno and Vilno gubernias"
+hist-by-french-1812,"French occupation administrations in western Russia, 1812",historical-polity,Europe,,,by-chronology-html,"French departments of Minsk, Grodno and Białystok and military provinces of Vitebsk and Mogilev"
+hist-by-western-region,Bolshevik Western Region and Western Front administration,historical-polity,Europe,,,by-chronology-html,"Minsk Soviet, military-revolutionary committee, Western Region and Western Front"
+hist-by-german-1918,German occupation of Minsk and the 10th Army administration,historical-polity,Europe,,,by-chronology-html,German military occupation from February to December 1918
+hist-by-peoples-republic,"Belarusian People’s Republic and Rada in Belarus, 1918–1920",historical-polity,Europe,,,by-chronology-html,"Congress, charters and Belarusian People’s Republic under German and Polish occupation"
+hist-by-bnr-exile,Rada of the Belarusian People’s Republic in exile,historical-polity,Europe,,,by-chronology-html,"Republic in exile, competing leadership and chairs"
+hist-by-slutsk-1920,Slutsk uprising and provisional anti-Bolshevik authorities,historical-polity,Europe,,,by-chronology-html,November–December 1920 uprising in Slutsk and Bulak-Balakhovich
+hist-by-litbel,Lithuanian–Belarusian Soviet Socialist Republic (Litbel),historical-polity,Europe,,,by-archive-divisions,February 1919 merger and collapse under Polish advance
+hist-by-soviet-republic,Byelorussian Soviet Socialist Republic,historical-polity,Europe,,,by-arch-polityssr,Polity style from re-establishment in 1920 to the Republic of Belarus
+by-interwar-west,Western Belarusian voivodeships of the Second Polish Republic,subnational-jurisdiction,Europe,,,by-archive-divisions,"Treaty of Riga and Białystok, Novogrudok, Polesie and Vilno voivodeships"
+hist-by-german-ww2,"German military and civil occupation in Belarus, 1941–1944",historical-polity,Europe,,,by-chronology-html,"Minsk and Generalbezirk Weissruthenien, with separately governed eastern and southern lands"
+hist-by-central-rada,Belarusian Central Rada under German occupation and in exile,historical-polity,Europe,,,by-chronology-html,Central Rada formed under occupation and retained abroad as a rival to the BNR Rada
+hist-by-soviet-resistance,Belarusian Soviet partisan authorities during German occupation,historical-polity,Europe,,,by-chronology-html,Belarusian Partisan Staff and areas of control during the occupation
+hist-by-opposition-cabinet,United Transitional Cabinet of Belarus in exile,historical-polity,Europe,,,by-opposition-cabinet-rfe,9 August 2022 announcement in Vilnius
