@@ -42190,3 +42190,548 @@ world-si-nova-slovenija-nsi,Nova Slovenija (NSi),political-party,si-gov-coalitio
 world-si-fokus-marka-lotrica-fokus,FOKUS Marka Lotriča (Fokus),political-party,si-gov-coalition-original.pdf,"Coalition agreement and original signed party pages, pp. 35–36"
 world-si-slovenska-ljudska-stranka-sls,Slovenska ljudska stranka (SLS),political-party,si-gov-coalition-original.pdf,"Coalition agreement and original signed party pages, pp. 35–36"
 world-si-marko-lotric,Marko Lotrič,person,si-nat-council-official-focused-01,Direct institutional attestation on 1 December 2026
+world-fj-naulatikau,Naulatikau,person,fj-worldstatesmen,"Bau rulers, Naulatikau:  to 1770"
+world-fj-banuve,Banuve,person,fj-worldstatesmen,"Bau rulers, Banuve: 1770 to Feb 1803"
+world-fj-naulivou,Naulivou,person,fj-worldstatesmen,"Bau rulers, Naulivou: 21 Feb 1803 to 1829"
+world-fj-tanoa-visawaqa,Tanoa Visawaqa,person,fj-worldstatesmen,"Bau rulers, Tanoa Visawaqa: 1829 to 1832"
+world-fj-navuaka-komainaqaranikula-tui-veikoso,Navuaka Komainaqaranikula Tui Veikoso,person,fj-worldstatesmen,"Bau rulers, Navuaka Komainaqaranikula Tui Veikoso: 1832 to 1837"
+world-fj-seru-epenisa-cakobau,Seru Epenisa Cakobau,person,fj-worldstatesmen,"Bau rulers, Seru Epenisa Cakobau: 8 Dec 1852 to 10 Oct 1874"
+world-fj-rawaike,Rawaike,person,fj-worldstatesmen,"Bua rulers, Rawaike: c. 1800"
+world-fj-ra-masima,Ra Masima,person,fj-worldstatesmen,"Bua rulers, Ra Masima:  to 1847"
+world-fj-batinamu,Batinamu,person,fj-worldstatesmen,"Bua rulers, Batinamu: 1847 to 1848"
+world-fj-tamavunisa-peter,Tamavunisa Peter,person,fj-worldstatesmen,"Bua rulers, Tamavunisa Peter: 1848"
+world-fj-george-vakawalitabua,George Vakawalitabua,person,fj-worldstatesmen,"Bua rulers, George Vakawalitabua:  to 10 Oct 1874"
+world-fj-vakamino,Vakamino,person,fj-worldstatesmen,"Cakaudrove rulers, Vakamino: c. 1829"
+world-fj-yavala,Yavala,person,fj-worldstatesmen,"Cakaudrove rulers, Yavala: c. 1829 to 1845?"
+world-fj-lalabavalu-tui-kilakila,Lalabavalu Tui Kilakila,person,fj-worldstatesmen,"Cakaudrove rulers, Lalabavalu Tui Kilakila: c. 1845 to 1845"
+world-fj-ralulu,Ralulu,person,fj-worldstatesmen,"Cakaudrove rulers, Ralulu: 1845 to 1845"
+world-fj-raivalita,Raivalita,person,fj-worldstatesmen,"Cakaudrove rulers, Raivalita: 1854 to 1862"
+world-fj-qoleanavanua,Qoleanavanua,person,fj-worldstatesmen,"Cakaudrove rulers, Qoleanavanua: 1862 to 10 Oct 1874"
+world-fj-niumataiwalu,Niumataiwalu,person,fj-worldstatesmen,"Lakeba, listed rulers and titles before the dated nineteenth-century sequence"
+world-fj-uluilakeba-i,Uluilakeba I,person,fj-worldstatesmen,"Lakeba, listed rulers and titles before the dated nineteenth-century sequence"
+world-fj-lubati-lakeba,Lubati Lakeba,person,fj-worldstatesmen,"Lakeba, listed rulers and titles before the dated nineteenth-century sequence"
+world-fj-rasolo,Rasolo,person,fj-worldstatesmen,"Lakeba, listed rulers and titles before the dated nineteenth-century sequence"
+world-fj-dranivia,Dranivia,person,fj-worldstatesmen,"Lakeba, listed rulers and titles before the dated nineteenth-century sequence"
+world-fj-matawalu,Matawalu,person,fj-worldstatesmen,"Lakeba, listed rulers and titles before the dated nineteenth-century sequence"
+world-fj-malani,Malani,person,fj-worldstatesmen,"Lakeba rulers, Malani:  to 1833"
+world-fj-taltai-tupou,Taltai Tupou,person,fj-worldstatesmen,"Lakeba rulers, Taltai Tupou: 1833"
+world-fj-uluilakeba-ii,Uluilakeba II,person,fj-worldstatesmen,"Lakeba rulers, Uluilakeba II: "
+world-fj-eroni-loganimoce,Eroni Loganimoce,person,fj-worldstatesmen,"Lakeba rulers, Eroni Loganimoce:  to 10 Oct 1874"
+world-fj-mamaca,Mamaca,person,fj-worldstatesmen,"Macuata rulers, Mamaca:  to 1841"
+world-fj-roqiqi,Roqiqi,person,fj-worldstatesmen,"Macuata rulers, Roqiqi: 1841 to 1841"
+world-fj-gigi,Gigi,person,fj-worldstatesmen,"Macuata rulers, Gigi: 1841 to 1841"
+world-fj-bonaveidogo,Bonaveidogo,person,fj-worldstatesmen,"Macuata rulers, Bonaveidogo: 1841 to 1859"
+world-fj-bete,Bete,person,fj-worldstatesmen,"Macuata rulers, Bete: 1859 to 1861"
+world-fj-ritova,Ritova,person,fj-worldstatesmen,"Macuata rulers, Ritova: 1861 to 10 Oct 1874"
+world-fj-roko-tabaivalu,Roko Tabaivalu,person,fj-worldstatesmen,"Rewa rulers and concurrent officeholders, Roko Tabaivalu: 1825 to 1839"
+world-fj-koroitamana,Koroitamana,person,fj-worldstatesmen,"Rewa rulers and concurrent officeholders, Koroitamana: 1839 to 1839"
+world-fj-bativuaka,Bativuaka,person,fj-worldstatesmen,"Rewa rulers and concurrent officeholders, Bativuaka: 1839 to 2 Oct 1839"
+world-fj-macanavai,Macanavai,person,fj-worldstatesmen,"Rewa rulers and concurrent officeholders, Macanavai: 1839 to 1839"
+world-fj-cokanauto,Cokanauto,person,fj-worldstatesmen,"Rewa rulers and concurrent officeholders, Cokanauto: 1839 to 1841"
+world-fj-qaraniqio,Qaraniqio,person,fj-worldstatesmen,"Rewa rulers and concurrent officeholders, Qaraniqio: 1839 to 1840"
+world-fj-banuve-of-rewa,Banuve of Rewa,person,fj-worldstatesmen,"Rewa rulers and concurrent officeholders, Banuve of Rewa: 1839 to 1846"
+world-fj-b-v-rabici,B. V. Rabici,person,fj-worldstatesmen,"Rewa rulers and concurrent officeholders, B. V. Rabici:  to 10 Oct 1874"
+world-fj-general-assembly-of-the-confederacy-of-independent-kingdoms-of-viti,General Assembly of the Confederacy of Independent Kingdoms of Viti,governing-body,fj-worldstatesmen,Confederacy establishment and split
+world-fj-enele-maafuotuitonga,Enele Maʻafuʻotuʻitonga,person,fj-worldstatesmen,"Lau Supreme Chiefs, Enele Maʻafuʻotuʻitonga: 1869 to 1871"
+world-fj-sydney-charles-burt,Sydney Charles Burt,person,fj-worldstatesmen,"Premiers under Cakobau, Sydney Charles Burt: 5 Jun 1871 to 18 May 1872"
+world-fj-george-austin-woods,George Austin Woods,person,fj-worldstatesmen,"Premiers under Cakobau, George Austin Woods: 18 May 1872 to 3 Mar 1874"
+world-fj-john-bates-thurston,John Bates Thurston,person,fj-worldstatesmen,"Premiers under Cakobau, John Bates Thurston: 3 Mar 1874 to 10 Oct 1874"
+world-fj-itutiu-chiefly-institutions,Itutiu chiefly institutions,governing-body,fj-rotuma-districts-howard,"Historical districts and local chieftainship, Itutiu"
+world-fj-itumuta-chiefly-institutions,Itumuta chiefly institutions,governing-body,fj-rotuma-districts-howard,"Historical districts and local chieftainship, Itumuta"
+world-fj-oinafa-chiefly-institutions,Oinafa chiefly institutions,governing-body,fj-rotuma-districts-howard,"Historical districts and local chieftainship, Oinafa"
+world-fj-noatau-chiefly-institutions,Noatau chiefly institutions,governing-body,fj-rotuma-districts-howard,"Historical districts and local chieftainship, Noatau"
+world-fj-malhaha-chiefly-institutions,Malhaha chiefly institutions,governing-body,fj-rotuma-districts-howard,"Historical districts and local chieftainship, Malhaha"
+world-fj-juju-chiefly-institutions,Juju chiefly institutions,governing-body,fj-rotuma-districts-howard,"Historical districts and local chieftainship, Juju"
+world-fj-pepjei-chiefly-institutions,Pepjei chiefly institutions,governing-body,fj-rotuma-districts-howard,"Historical districts and local chieftainship, Pepjei"
+world-fj-rotuman-district-chiefs-meeting-in-council,Rotuman district chiefs meeting in council,governing-body,fj-rotuma-districts-howard,District chiefs met periodically and chose holders of rotating island-wide ritual titles
+world-fj-konao,Konao,person,fj-worldstatesmen,"Rotuma, head chiefs styled fakpure"
+world-fj-solovalu,Solovalu,person,fj-worldstatesmen,"Rotuma, head chiefs styled fakpure"
+world-fj-riamkau,Riamkau,person,fj-worldstatesmen,"Rotuma, head chiefs styled fakpure"
+world-fj-kausiliafe,Kausiliafe,person,fj-worldstatesmen,"Rotuma, head chiefs styled fakpure"
+world-fj-malafu,Malafu,person,fj-worldstatesmen,"Rotuma, head chiefs styled fakpure"
+world-fj-gagafag,Gagafag,person,fj-worldstatesmen,Rotuma sau roster; approximate attestation only
+world-fj-fatafesi,Fatafesi,person,fj-worldstatesmen,Rotuma sau roster; approximate attestation only
+world-fj-fatenefau,Fatenefau,person,fj-worldstatesmen,Rotuma sau roster; approximate attestation only
+world-fj-vuna,Vuna,person,fj-worldstatesmen,Rotuma sau roster; approximate attestation only
+world-fj-otorovao,Otorovao,person,fj-worldstatesmen,Rotuma sau roster; approximate attestation only
+world-fj-ragafua,Ragafua,person,fj-worldstatesmen,Rotuma sau roster; approximate attestation only
+world-fj-vaurasi,Vaurasi,person,fj-worldstatesmen,Rotuma sau roster; approximate attestation only
+world-fj-ufat,Ufat,person,fj-worldstatesmen,Rotuma sau roster; approximate attestation only
+world-fj-marafu,Marafu,person,fj-worldstatesmen,Rotuma sau roster; approximate attestation only
+world-fj-mua,Mua,person,fj-worldstatesmen,Rotuma sau roster; approximate attestation only
+world-fj-tokaniua,Tokaniua,person,fj-worldstatesmen,Rotuma sau roster; approximate attestation only
+world-fj-garagasau,Garagasau,person,fj-worldstatesmen,Rotuma sau roster; approximate attestation only
+world-fj-fakarufono,Fakarufono,person,fj-worldstatesmen,Rotuma sau roster; approximate attestation only
+world-fj-manava,Manava,person,fj-worldstatesmen,Rotuma sau roster; approximate attestation only
+world-fj-vaimanoko,Vaimanoko,person,fj-worldstatesmen,Rotuma sau roster; approximate attestation only
+world-fj-kautane,Kautane,person,fj-worldstatesmen,Rotuma sau roster; approximate attestation only
+world-fj-fonogarotoi,Fonogarotoi,person,fj-worldstatesmen,Rotuma sau roster; approximate attestation only
+world-fj-tiporotu,Tiporotu,person,fj-worldstatesmen,Rotuma sau roster; approximate attestation only
+world-fj-fonmanu,Fonmanu,person,fj-worldstatesmen,Rotuma sau roster; approximate attestation only
+world-fj-tiu,Tiu,person,fj-worldstatesmen,Rotuma sau roster; approximate attestation only
+world-fj-taipo,Taipo,person,fj-worldstatesmen,Rotuma sau roster; approximate attestation only
+world-fj-faoriro,Faoriro,person,fj-worldstatesmen,Rotuma sau roster; approximate attestation only
+world-fj-sarasortau,Sarasortau,person,fj-worldstatesmen,Rotuma sau roster; approximate attestation only
+world-fj-ufagatau,Ufagatau,person,fj-worldstatesmen,Rotuma sau roster; approximate attestation only
+world-fj-kavasakamua,Kavasakamua,person,fj-worldstatesmen,Rotuma sau roster; approximate attestation only
+world-fj-jimi,Jimi,person,fj-worldstatesmen,Rotuma sau roster; approximate attestation only
+world-fj-fonomanu,Fonomanu,person,fj-worldstatesmen,Rotuma sau roster; approximate attestation only
+world-fj-tigarea,Tigarea,person,fj-worldstatesmen,Rotuma sau roster; approximate attestation only
+world-fj-suakamasa,Suakamasa,person,fj-worldstatesmen,Rotuma sau roster; approximate attestation only
+world-fj-lapatemasui,Lapatemasui,person,fj-worldstatesmen,Rotuma list of spiritual chiefs styled mua
+world-fj-tuitupu,Tuitupu,person,fj-worldstatesmen,Rotuma list of spiritual chiefs styled mua
+world-fj-saparere,Saparere,person,fj-worldstatesmen,Rotuma list of spiritual chiefs styled mua
+world-fj-mameata,Mameata,person,fj-worldstatesmen,Rotuma list of spiritual chiefs styled mua
+world-fj-muatoirere,Muatoirere,person,fj-worldstatesmen,Rotuma list of spiritual chiefs styled mua
+world-fj-ipiuri,Ipiuri,person,fj-worldstatesmen,Rotuma list of spiritual chiefs styled mua
+world-fj-ifituga,Ifituga,person,fj-worldstatesmen,Rotuma list of spiritual chiefs styled mua
+world-fj-fisaitu,Fisaitu,person,fj-worldstatesmen,Rotuma list of spiritual chiefs styled mua
+world-fj-niua,Niua,person,fj-worldstatesmen,Rotuma list of spiritual chiefs styled mua
+world-fj-saurotuma,Saurotuma,person,fj-worldstatesmen,Rotuma list of spiritual chiefs styled mua
+world-fj-tafaki,Tafaki,person,fj-worldstatesmen,Rotuma list of spiritual chiefs styled mua
+world-fj-muamea,Muamea,person,fj-worldstatesmen,Rotuma list of spiritual chiefs styled mua
+world-fj-tukumasui,Tukumasui,person,fj-worldstatesmen,Rotuma list of spiritual chiefs styled mua
+world-fj-arthur-john-lewis-gordon,Arthur John Lewis Gordon,person,fj-worldstatesmen,"Rotuma British Deputy Commissioners, Arthur John Lewis Gordon: 11 Nov 1879 to 21 Jun 1880"
+world-fj-francis-peel-murray,Francis Peel Murray,person,fj-worldstatesmen,"Rotuma British Deputy Commissioners, Francis Peel Murray: Jun 1880 to 13 Sep 1880"
+world-fj-hugh-hastings-romilly,Hugh Hastings Romilly,person,fj-worldstatesmen,"Rotuma British Deputy Commissioners, Hugh Hastings Romilly: 17 Sep 1880 to 15 Jan 1881"
+world-fj-william-lamond-allardyce,William Lamond Allardyce,person,fj-worldstatesmen,"Rotuma British Deputy Commissioners, William Lamond Allardyce: Jan 1881 to 1881"
+world-fj-william-m-gordon,William M. Gordon,person,fj-worldstatesmen,"Rotuma resident commissioners and subsequent offices, William M. Gordon: May 1882 to Jul 1884"
+world-fj-alexander-robert-mackay,Alexander Robert Mackay,person,fj-worldstatesmen,"Rotuma resident commissioners and subsequent offices, Alexander Robert Mackay: 1884 to 1889"
+world-fj-francis-bernard-dudley-fuller,Francis Bernard Dudley Fuller,person,fj-worldstatesmen,"Rotuma resident commissioners and subsequent offices, Francis Bernard Dudley Fuller: 1889 to 1891"
+world-fj-henry-ewbank-leefe,Henry Ewbank Leefe,person,fj-worldstatesmen,"Rotuma resident commissioners and subsequent offices, Henry Ewbank Leefe: 1891 to 1901"
+world-fj-john-hill,John Hill,person,fj-worldstatesmen,"Rotuma resident commissioners and subsequent offices, John Hill: 1901 to 1902"
+world-fj-hugh-macdonald,Hugh MacDonald,person,fj-worldstatesmen,"Rotuma resident commissioners and subsequent offices, Hugh MacDonald: 24 Apr 1902 to 1908"
+world-fj-john-halley,John Halley,person,fj-worldstatesmen,"Rotuma resident commissioners and subsequent offices, John Halley: Mar 1908 to May 1909"
+world-fj-william-millar-ramsay,William Millar Ramsay,person,fj-worldstatesmen,"Rotuma resident commissioners and subsequent offices, William Millar Ramsay: 1913 to 1914"
+world-fj-arthur-alban-wright,Arthur Alban Wright,person,fj-worldstatesmen,"Rotuma resident commissioners and subsequent offices, Arthur Alban Wright: 1914 to 1914"
+world-fj-john-farrington,John Farrington,person,fj-worldstatesmen,"Rotuma resident commissioners and subsequent offices, John Farrington: 1915"
+world-fj-j-s-neil,J. S. Neil,person,fj-worldstatesmen,"Rotuma resident commissioners and subsequent offices, J. S. Neil: 1916 to 1918"
+world-fj-a-e-s-howard,A. E. S. Howard,person,fj-worldstatesmen,"Rotuma resident commissioners and subsequent offices, A. E. S. Howard: 1918 to 1918"
+world-fj-robert-cyril-gerard-durant-higginson,Robert Cyril Gerard Durant Higginson,person,fj-worldstatesmen,"Rotuma resident commissioners and subsequent offices, Robert Cyril Gerard Durant Higginson: Dec 1920 to Jan 1921"
+world-fj-w-g-cornish,W. G. Cornish,person,fj-worldstatesmen,"Rotuma resident commissioners and subsequent offices, W. G. Cornish: 10 Jan 1921 to 4 Jul 1921"
+world-fj-william-king-carew,William King Carew,person,fj-worldstatesmen,"Rotuma resident commissioners and subsequent offices, William King Carew: Jan 1924 to 1924"
+world-fj-william-desmond-carew,William Desmond Carew,person,fj-worldstatesmen,"Rotuma resident commissioners and subsequent offices, William Desmond Carew: 1924 to 1926"
+world-fj-william-east-russell,William East Russell,person,fj-worldstatesmen,"Rotuma resident commissioners and subsequent offices, William East Russell: 1926 to 1928"
+world-fj-cyril-john-austin,Cyril John Austin,person,fj-worldstatesmen,"Rotuma resident commissioners and subsequent offices, Cyril John Austin: 1929 to 1930"
+world-fj-charles-a-caldwell,Charles A. Caldwell,person,fj-worldstatesmen,"Rotuma resident commissioners and subsequent offices, Charles A. Caldwell: 1932 to 1933"
+world-fj-william-b-burrows,William B. Burrows,person,fj-worldstatesmen,"Rotuma resident commissioners and subsequent offices, William B. Burrows: 1933 to 1933"
+world-fj-j-mcleod,J. McLeod,person,fj-worldstatesmen,"Rotuma resident commissioners and subsequent offices, J. McLeod: 1933 to 1934"
+world-fj-kenneth-james-allardyce,Kenneth James Allardyce,person,fj-worldstatesmen,"Rotuma resident commissioners and subsequent offices, Kenneth James Allardyce: 1934 to 1934"
+world-fj-alfred-ernest-cornish,Alfred Ernest Cornish,person,fj-worldstatesmen,"Rotuma resident commissioners and subsequent offices, Alfred Ernest Cornish: 1935 to 1935"
+world-fj-hector-gordon-robert-mcalpine,Hector Gordon Robert McAlpine,person,fj-worldstatesmen,"District Officers through 1970, Hector Gordon Robert McAlpine: 1940 to 1943"
+world-fj-humphrey-silvester-evans,Humphrey Silvester Evans,person,fj-worldstatesmen,"District Officers through 1970, Humphrey Silvester Evans: 1943 to 1944"
+world-fj-f-g-forster,F. G. Forster,person,fj-worldstatesmen,"District Officers through 1970, F. G. Forster: 1944 to 1945"
+world-fj-josefa-rigamoto,Josefa Rigamoto,person,fj-worldstatesmen,"District Officers through 1970, Josefa Rigamoto: 1945 to 1946"
+world-fj-william-wainiqolo,William Wainiqolo,person,fj-worldstatesmen,"District Officers through 1970, William Wainiqolo: 1946 to 1947"
+world-fj-fred-ieli,Fred Ieli,person,fj-worldstatesmen,"District Officers through 1970, Fred Ieli: 1949 to 1950"
+world-fj-william-john-eric-eason,William John Eric Eason,person,fj-worldstatesmen,"District Officers through 1970, William John Eric Eason: 1952 to 1952"
+world-fj-w-v-c-baker,W. V. C. Baker,person,fj-worldstatesmen,"District Officers through 1970, W. V. C. Baker: 1952 to 1953"
+world-fj-ratu-w-g-bose,Ratu W. G. Bose,person,fj-worldstatesmen,"District Officers through 1970, Ratu W. G. Bose: 1955 to 1955"
+world-fj-paul-manueli,Paul Manueli,person,fj-worldstatesmen,"District Officers through 1970, Paul Manueli: 1960 to 1960"
+world-fj-aubrey-laurence-parke,Aubrey Laurence Parke,person,fj-worldstatesmen,"District Officers through 1970, Aubrey Laurence Parke: 1964 to 1964"
+world-fj-atalifo-marorue-konrote,Atalifo Marorue Konrote,person,fj-worldstatesmen,"District Officers through 1970, Atalifo Marorue Konrote: 1966 to 1966"
+world-fj-fred-gibson,Fred Gibson,person,fj-worldstatesmen,"District Officers through 1970, Fred Gibson: 1966 to 1968"
+world-fj-henry-gibson,Henry Gibson,person,fj-worldstatesmen,"Rotuma secessionist agitation, dates and claimant"
+world-fj-hercules-robinson,Hercules Robinson,person,fj-worldstatesmen,"Fiji Governors and administrators, Hercules Robinson: 10 Oct 1874 to 1 Sep 1875"
+world-fj-edgar-leopold-layard,Edgar Leopold Layard,person,fj-worldstatesmen,"Fiji Governors and administrators, Edgar Leopold Layard: 14 Oct 1874 to 1 Sep 1875"
+world-fj-arthur-hamilton-gordon,Arthur Hamilton Gordon,person,fj-worldstatesmen,"Fiji Governors and administrators, Arthur Hamilton Gordon: 1 Sep 1875 to 26 Jun 1878"
+world-fj-george-william-des-voeux,George William Des Voeux,person,fj-worldstatesmen,"Fiji Governors and administrators, George William Des Voeux: 26 Jun 1878 to 10 Sep 1879"
+world-fj-henry-spencer-hardtman-berkeley,Henry Spencer Hardtman Berkeley,person,fj-worldstatesmen,"Fiji Governors and administrators, Henry Spencer Hardtman Berkeley: Mar 1895 to Jun 1896"
+world-fj-george-thomas-michael-obrien,George Thomas Michael O’Brien,person,fj-worldstatesmen,"Fiji Governors and administrators, George Thomas Michael O’Brien: 10 Jul 1897 to 18 Jul 1901"
+world-fj-henry-moore-jackson,Henry Moore Jackson,person,fj-worldstatesmen,"Fiji Governors and administrators, Henry Moore Jackson: 10 Sep 1902 to 23 Mar 1904"
+world-fj-charles-henry-major,Charles Henry Major,person,fj-worldstatesmen,"Fiji Governors and administrators, Charles Henry Major: 23 Mar 1904 to 21 Jun 1904"
+world-fj-everard-ferdinand-im-thurn,Everard Ferdinand im Thurn,person,fj-worldstatesmen,"Fiji Governors and administrators, Everard Ferdinand im Thurn: 21 Jun 1904 to 29 Oct 1908"
+world-fj-francis-henry-may,Francis Henry May,person,fj-worldstatesmen,"Fiji Governors and administrators, Francis Henry May: 21 Feb 1911 to Jun 1912"
+world-fj-cecil-hunter-rodwell,Cecil Hunter-Rodwell,person,fj-worldstatesmen,"Fiji Governors and administrators, Cecil Hunter-Rodwell: 10 Oct 1918 to 25 Apr 1925"
+world-fj-alfred-wallace-seymour,Alfred Wallace Seymour,person,fj-worldstatesmen,"Fiji Governors and administrators, Alfred Wallace Seymour: 18 Apr 1929 to 22 Nov 1929"
+world-fj-arthur-george-murchinson-fletcher,Arthur George Murchinson Fletcher,person,fj-worldstatesmen,"Fiji Governors and administrators, Arthur George Murchinson Fletcher: 22 Nov 1929 to 1 May 1936"
+world-fj-cecil-james-juxton-talbot-barton,Cecil James Juxton Talbot Barton,person,fj-worldstatesmen,"Fiji Governors and administrators, Cecil James Juxton Talbot Barton: 1 May 1936 to 28 Nov 1936"
+world-fj-arthur-frederick-richards,Arthur Frederick Richards,person,fj-worldstatesmen,"Fiji Governors and administrators, Arthur Frederick Richards: 28 Nov 1936 to 22 Jul 1938"
+world-fj-harry-charles-luke,Harry Charles Luke,person,fj-worldstatesmen,"Fiji Governors and administrators, Harry Charles Luke: 16 Sep 1938 to 21 Jul 1942"
+world-fj-philip-euen-mitchell,Philip Euen Mitchell,person,fj-worldstatesmen,"Fiji Governors and administrators, Philip Euen Mitchell: 21 Jul 1942 to 12 Jan 1944"
+world-fj-john-dalzell-rankine,John Dalzell Rankine,person,fj-worldstatesmen,"Fiji Governors and administrators, John Dalzell Rankine: 12 Jan 1944 to 4 May 1944"
+world-fj-john-ferns-nicoll,John Ferns Nicoll,person,fj-worldstatesmen,"Fiji Governors and administrators, John Ferns Nicoll: 4 May 1944 to 23 Oct 1944"
+world-fj-alexander-grantham,Alexander Grantham,person,fj-worldstatesmen,"Fiji Governors and administrators, Alexander Grantham: 1 Jan 1945 to 21 Mar 1947"
+world-fj-leslie-brian-freeston,Leslie Brian Freeston,person,fj-worldstatesmen,"Fiji Governors and administrators, Leslie Brian Freeston: 8 Oct 1947 to 6 Oct 1952"
+world-fj-ronald-herbert-garvey,Ronald Herbert Garvey,person,fj-worldstatesmen,"Fiji Governors and administrators, Ronald Herbert Garvey: 6 Oct 1952 to 28 Oct 1958"
+world-fj-kenneth-phipson-maddocks,Kenneth Phipson Maddocks,person,fj-worldstatesmen,"Fiji Governors and administrators, Kenneth Phipson Maddocks: 28 Oct 1958 to 6 Jan 1964"
+world-fj-francis-derek-jakeway,Francis Derek Jakeway,person,fj-worldstatesmen,"Fiji Governors and administrators, Francis Derek Jakeway: 6 Jan 1964 to 15 Nov 1968"
+world-fj-george-peter-lloyd,George Peter Lloyd,person,fj-worldstatesmen,"Fiji Governors and administrators, George Peter Lloyd: 15 Nov 1968 to 20 Dec 1968"
+world-fj-john-gorrie,John Gorrie,person,fj-worldstatesmen,"Fiji record explicitly marks acting High Commission, distinct from acting Governor"
+world-fj-kamisese-mara,Kamisese Mara,person,fj-worldstatesmen,"Fiji internal government, positions preceding independence, Kamisese Mara: 1963 to 20 Sep 1967"
+world-fj-elizabeth-ii,Elizabeth II,person,fj-worldstatesmen,Queen of independent Fiji and change to republic
+world-fj-george-kadavulevu-cakobau,George Kadavulevu Cakobau,person,fj-worldstatesmen,"Governors-General and termination of the office, George Kadavulevu Cakobau: 13 Jan 1973 to 12 Feb 1983"
+world-fj-penaia-ganilau,Penaia Ganilau,person,fj-worldstatesmen,"Governors-General and termination of the office, Penaia Ganilau: 12 Feb 1983 to 6 Oct 1987"
+world-fj-sitiveni-ligamamada-rabuka,Sitiveni Ligamamada Rabuka,person,fj-constitution-coups-anu,The first coup in May 1987
+world-fj-george-speight,George Speight,person,fj-worldstatesmen,"2000 coup, claimed executive and subsequent claimed roles"
+world-fj-timoci-silatolu,Timoci Silatolu,person,fj-worldstatesmen,"2000 rebellion and named competing claims, Timoci Silatolu: 19 May 2000"
+world-fj-jope-seniloli,Jope Seniloli,person,fj-worldstatesmen,"2000 rebellion and named competing claims, Jope Seniloli: 20 May 2000 to 13 Jul 2000"
+world-fj-josaia-voreqe-bainimarama,Josaia Voreqe Bainimarama,person,fj-worldstatesmen,"Military office in the May–July 2000 transition, Josaia Voreqe Bainimarama: 29 May 2000 to 4 Jul 2000"
+world-fj-josefa-iloilo,Josefa Iloilo,person,fj-worldstatesmen,"Republican national presidents and acting stages, Josefa Iloilo: 18 Jul 2000 to 5 Dec 2006"
+world-fj-epeli-nailatikau,Epeli Nailatikau,person,fj-worldstatesmen,"Republican national presidents and acting stages, Epeli Nailatikau: 30 Jul 2009 to 5 Nov 2009"
+world-fj-jioji-konrote,Jioji Konrote,person,fj-worldstatesmen,"Republican national presidents and acting stages, Jioji Konrote: 12 Nov 2015 to 12 Nov 2021"
+world-fj-wiliame-katonivere,Wiliame Katonivere,person,fj-worldstatesmen,"Republican national presidents and acting stages, Wiliame Katonivere: 12 Nov 2021 to 12 Nov 2024"
+world-fj-timoci-bavadra,Timoci Bavadra,person,fj-worldstatesmen,"Parliamentary and interim executives, Timoci Bavadra: 13 Apr 1987 to 14 May 1987"
+world-fj-mahendra-chaudhry,Mahendra Chaudhry,person,fj-worldstatesmen,"Parliamentary and interim executives, Mahendra Chaudhry: 19 May 1999 to 27 May 2000"
+world-fj-tevita-momoedonu,Tevita Momoedonu,person,fj-worldstatesmen,"Parliamentary and interim executives, Tevita Momoedonu: 27 May 2000 to 27 May 2000"
+world-fj-laisenia-qarase,Laisenia Qarase,person,fj-worldstatesmen,"Parliamentary and interim executives, Laisenia Qarase: 4 Jul 2000 to 14 Mar 2001"
+world-fj-jona-senilagakali,Jona Senilagakali,person,fj-worldstatesmen,"Parliamentary and interim executives, Jona Senilagakali: 6 Dec 2006 to 5 Jan 2007"
+world-fj-inia-batikoto-seruiratu,Inia Batikoto Seruiratu,person,fj-worldstatesmen,"Parliamentary and interim executives, Inia Batikoto Seruiratu: c. 9 Jan 2022 to 15 Jan 2022"
+world-fj-aiyaz-sayed-khaiyum,Aiyaz Sayed-Khaiyum,person,fj-worldstatesmen,"Parliamentary and interim executives, Aiyaz Sayed-Khaiyum: 15 Jan 2022 to 1 Mar 2022"
+world-fj-fijifirst,FijiFirst,political-party,fj-2022-official-candidate-national-archive,"Official homepage, final party or independent result option 2 and named row"
+world-fj-the-people-s-alliance,The People's Alliance,political-party,fj-2022-official-candidate-national-archive,"Official homepage, final party or independent result option 11 and named row"
+world-fj-national-federation-party,National Federation Party,political-party,fj-2022-official-candidate-national-archive,"Official homepage, final party or independent result option 6 and named row"
+world-fj-social-democratic-liberal-party,Social Democratic Liberal Party,political-party,fj-2022-official-candidate-national-archive,"Official homepage, final party or independent result option 3 and named row"
+world-fj-unity-fiji,Unity Fiji,political-party,fj-2022-official-candidate-national-archive,"Official homepage, final party or independent result option 7 and named row"
+world-fj-fiji-labour-party,Fiji Labour Party,political-party,fj-2022-official-candidate-national-archive,"Official homepage, final party or independent result option 5 and named row"
+world-fj-we-unite-fiji-party,We Unite Fiji Party,political-party,fj-2022-official-candidate-national-archive,"Official homepage, final party or independent result option 12 and named row"
+world-fj-all-peoples-party,All Peoples Party,political-party,fj-2022-official-candidate-national-archive,"Official homepage, final party or independent result option 15 and named row"
+world-fj-new-generation-party,New Generation Party,political-party,fj-2022-official-candidate-national-archive,"Official homepage, final party or independent result option 13 and named row"
+world-fj-rajendra-sharma,Rajendra Sharma,person,fj-2022-official-candidate-national-archive,"Official homepage, final party or independent result option 16 and named row"
+world-fj-ravinesh-reddy,Ravinesh Reddy,person,fj-2022-official-candidate-national-archive,"Official homepage, final party or independent result option 17 and named row"
+world-fj-lynda-diseru-tabuya,Lynda Diseru Tabuya,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 405
+world-fj-biman-chand-prasad,Biman Chand Prasad,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 427
+world-fj-savenaca-narube,Savenaca Narube,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 342
+world-fj-mahendra-pal-chaudhry,Mahendra Pal Chaudhry,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 385
+world-fj-charan-jeath-singh,Charan Jeath Singh,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 245
+world-fj-filimoni-wainiqolo-rasokisoki-vosarogo,Filimoni Wainiqolo Rasokisoki Vosarogo,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 248
+world-fj-manoa-seru-nakausabaria-kamikamica,Manoa Seru Nakausabaria Kamikamica,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 454
+world-fj-viliame-rogoibulu-gavoka,Viliame Rogoibulu Gavoka,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 402
+world-fj-lenora-salusalu-qereqeretabua,Lenora Salusalu Qereqeretabua,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 433
+world-fj-parveen-kumar-bala,Parveen Kumar Bala,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 478
+world-fj-isikeli-tuiwailevu,Isikeli Tuiwailevu,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 214
+world-fj-iliesa-sovui-vanawalu,Iliesa Sovui Vanawalu,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 383
+world-fj-siromi-dokonivalu-turaga,Siromi Dokonivalu Turaga,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 381
+world-fj-ratu-atonio-rabici-lalabalavu,Ratu Atonio Rabici Lalabalavu,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 491
+world-fj-jese-saukuru,Jese Saukuru,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 243
+world-fj-mahendra-reddy,Mahendra Reddy,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 192
+world-fj-rt-rakuita-solesole-sauramaeva-vakalalabure,RT Rakuita Solesole Sauramaeva Vakalalabure,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 390
+world-fj-maciu-katamotu-nalumisa,Maciu Katamotu Nalumisa,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 254
+world-fj-jovesa-rokuta-vocea,Jovesa Rokuta Vocea,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 453
+world-fj-hem-chand,Hem Chand,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 347
+world-fj-agni-deo-singh,Agni Deo Singh,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 274
+world-fj-pio-tikoduadua,Pio Tikoduadua,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 246
+world-fj-sakiusa-tubuna,Sakiusa Tubuna,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 275
+world-fj-vatimi-tidara-tuinasakea-kaunitawake-rayalu,Vatimi Tidara Tuinasakea Kaunitawake Rayalu,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 240
+world-fj-ro-filipe-qaraniqio-tuisawau,Ro Filipe Qaraniqio Tuisawau,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 479
+world-fj-sashi-kiran,Sashi Kiran,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 207
+world-fj-tomasi-niuvotu-tunabuna,Tomasi Niuvotu Tunabuna,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 363
+world-fj-parmod-chand,Parmod Chand,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 483
+world-fj-ratu-josaia-bulavakarua-niudamu,Ratu Josaia Bulavakarua Niudamu,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 204
+world-fj-sakiasi-raisevu-ditoka,Sakiasi Raisevu Ditoka,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 219
+world-fj-john-charles-fatiaki,John Charles Fatiaki,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 288
+world-fj-esrom-yosef-immanuel,Esrom Yosef Immanuel,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 222
+world-fj-kalaveti-vodo-ravu,Kalaveti Vodo Ravu,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 344
+world-fj-rinesh-rajesh-sharma,Rinesh Rajesh Sharma,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 277
+world-fj-alitia-vakatai-bavou-cirikiyasawa-bainivalu,Alitia Vakatai Bavou Cirikiyasawa Bainivalu,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 173
+world-fj-jone-mesake-vuli-hawea,Jone Mesake Vuli Hawea,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 394
+world-fj-alvick-avhikrit-maharaj,Alvick Avhikrit Maharaj,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 212
+world-fj-inosi-turaga-kuridrani,Inosi Turaga Kuridrani,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 369
+world-fj-tevita-gadrulevu-taginavulau-boseiwaqa,Tevita Gadrulevu Taginavulau Boseiwaqa,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 330
+world-fj-rosy-sofia-akbar,Rosy Sofia Akbar,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 323
+world-fj-vijay-nath,Vijay Nath,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 437
+world-fj-ifereimi-vasu,Ifereimi Vasu,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 223
+world-fj-isireli-koyamaibole-leweniqila,Isireli Koyamaibole Leweniqila,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 461
+world-fj-tevita-namuaira-momoedonu,Tevita Namuaira Momoedonu,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 190
+world-fj-apisalome-vunisa,Apisalome Vunisa,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 335
+world-fj-george-shiu-raj,George Shiu Raj,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 299
+world-fj-tuiloma-tutani-tawaivuna,Tuiloma Tutani Tawaivuna,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 279
+world-fj-peni-naqaqa-drodrolagi-tove,Peni Naqaqa Drodrolagi Tove,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 412
+world-fj-iakoba-jacob-karutake,Iakoba Jacob Karutake,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 366
+world-fj-aseri-masivou-radrodro,Aseri Masivou Radrodro,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 348
+world-fj-parmesh-chand,Parmesh Chand,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 341
+world-fj-ioane-naivalurua,Ioane Naivalurua,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 476
+world-fj-filipe-leigh-dokololo-nainoca,Filipe Leigh Dokololo Nainoca,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 494
+world-fj-adi-teimumu-tupoutu-a-vuikaba,Adi Teimumu Tupoutu'a Vuikaba,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 356
+world-fj-shalen-kumar,Shalen Kumar,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 317
+world-fj-jovilisi-vulailai-suveinakama,Jovilisi Vulailai Suveinakama,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 297
+world-fj-faiyaz-siddiq-koya,Faiyaz Siddiq Koya,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 216
+world-fj-cecil-arthur-cakobau-browne,Cecil Arthur Cakobau Browne,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 403
+world-fj-premila-devi-kumar,Premila Devi Kumar,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 331
+world-fj-napolioni-nasara,Napolioni Nasara,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 285
+world-fj-ratu-peceli-rinakama,Ratu Peceli Rinakama,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 439
+world-fj-semi-goneva-leiwere,Semi Goneva Leiwere,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 441
+world-fj-mere-tuisalalo-naulumatua,Mere Tuisalalo Naulumatua,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 238
+world-fj-jone-usamate,Jone Usamate,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 306
+world-fj-viam-pillay,Viam Pillay,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 388
+world-fj-sanjay-salend-kirpal,Sanjay Salend Kirpal,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 407
+world-fj-joseph-nitya-nand,Joseph Nitya Nand,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 237
+world-fj-ruveni-nadabe-nadalo,Ruveni Nadabe Nadalo,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 464
+world-fj-ratu-tevita-navurelevu-niumataiwalu,Ratu Tevita Navurelevu Niumataiwalu,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 231
+world-fj-dinesh-prasad,Dinesh Prasad,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 408
+world-fj-semi-tuleca-koroilavesau,Semi Tuleca Koroilavesau,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 225
+world-fj-deborah-hadassah-agape-mereoni-duaibe,Deborah Hadassah Agape Mereoni Duaibe,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 444
+world-fj-ifereimi-waqainabete,Ifereimi Waqainabete,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 307
+world-fj-paula-manumanunitoga,Paula Manumanunitoga,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 442
+world-fj-kiniviliame-salabogi-no-4,Kiniviliame Salabogi No. 4,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 325
+world-fj-viliame-naupoto,Viliame Naupoto,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 355
+world-fj-kitione-radrodro,Kitione Radrodro,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 233
+world-fj-liliana-sera-parrott,Liliana Sera Parrott,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 431
+world-fj-adi-sivia-tokadei-qoro,Adi Sivia Tokadei Qoro,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 174
+world-fj-aliki-bia,Aliki Bia,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 200
+world-fj-rajendra-prasad,Rajendra Prasad,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 296
+world-fj-anare-jale,Anare Jale,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 292
+world-fj-peni-no-2-senikarawa,Peni No. 2 Senikarawa,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 264
+world-fj-sila-rokosawa-balawa,Sila Rokosawa Balawa,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 221
+world-fj-sitiveni-naciriyawa-no-2,Sitiveni Naciriyawa No. 2,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 273
+world-fj-baleilevuka-mereseini-gaunavou,Baleilevuka Mereseini Gaunavou,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 370
+world-fj-naiqama-tawakecolati-lalabalavu,Naiqama Tawakecolati Lalabalavu,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 312
+world-fj-prem-singh,Prem Singh,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 336
+world-fj-naisa-tatau-tuinaceva,Naisa Tatau Tuinaceva,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 199
+world-fj-mosese-drecala-bulitavu,Mosese Drecala Bulitavu,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 310
+world-fj-davendra-naidu,Davendra Naidu,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 410
+world-fj-ketan-kirit-lal,Ketan Kirit Lal,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 414
+world-fj-satya-nand-shandil,Satya Nand Shandil,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 508
+world-fj-jope-sulinibau-koroisavou,Jope Sulinibau Koroisavou,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 475
+world-fj-jese-qalirea,Jese Qalirea,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 498
+world-fj-alipate-tuicolo,Alipate. Tuicolo,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 267
+world-fj-peniasi-curuvakadua-lesikimatuku-daveta,Peniasi Curuvakadua Lesikimatuku Daveta,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 493
+world-fj-bimal-prasad-chaudhry,Bimal Prasad Chaudhry,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 281
+world-fj-nacanieli-sautuca,Nacanieli Sautuca,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 209
+world-fj-tanya-marion-waqanika,Tanya Marion Waqanika,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 378
+world-fj-preetam-singh-shokar,Preetam Singh Shokar,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 349
+world-fj-jone-maritino-nemani,Jone Maritino Nemani,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 492
+world-fj-felix-alexander-stanly-magnus,Felix Alexander Stanly Magnus,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 462
+world-fj-ratu-esava-nabuta,Ratu Esava Nabuta,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 263
+world-fj-ana-felicity-likutabua-rokomokoti,Ana Felicity Likutabua Rokomokoti,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 373
+world-fj-amitesh-awen-jeet,Amitesh Awen Jeet,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 472
+world-fj-penioni-koliniwai-ravunawa,Penioni Koliniwai Ravunawa,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 404
+world-fj-virendra-lal,Virendra Lal,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 265
+world-fj-sachida-nand,Sachida Nand,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 426
+world-fj-balmindar-singh,Balmindar Singh,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 413
+world-fj-veena-kumar-bhatnagar,Veena Kumar Bhatnagar,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 432
+world-fj-daniel-leslie-lobendahn,Daniel Leslie Lobendahn,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 474
+world-fj-nitish-sharma,Nitish Sharma,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 235
+world-fj-vijay-krishna-nair,Vijay Krishna Nair,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 202
+world-fj-taito-rokomatu,Taito Rokomatu,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 181
+world-fj-eliane-veena-chandra,Eliane Veena Chandra,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 218
+world-fj-simeli-savutini,Simeli Savutini,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 194
+world-fj-shiudayal-sharma,Shiudayal Sharma,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 391
+world-fj-petero-maria-saunivalu,Petero Maria Saunivalu,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 469
+world-fj-dorsami-naidu,Dorsami Naidu,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 251
+world-fj-milinia-vaqa,Milinia Vaqa,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 429
+world-fj-peceli-waqairatu-vosanibola,Peceli Waqairatu Vosanibola,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 308
+world-fj-basundra-wati-kumar,Basundra Wati Kumar,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 496
+world-fj-mikaele-rokosova-leawere,Mikaele Rokosova Leawere,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 270
+world-fj-kiniviliame-kiliraki,Kiniviliame Kiliraki,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 300
+world-fj-varinava-vutikalulu-tiko,Varinava Vutikalulu Tiko,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 319
+world-fj-ajay-kumar,Ajay Kumar,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 361
+world-fj-koroi-cakacaka-tikoilomaloma,Koroi Cakacaka Tikoilomaloma,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 484
+world-fj-filimoni-batiniu-matawalu,Filimoni Batiniu Matawalu,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 324
+world-fj-ramlingam-mudaliar,Ramlingam Mudaliar,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 500
+world-fj-riddhi-divyesh-damodar,Riddhi Divyesh Damodar,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 505
+world-fj-manoa-veremalua,Manoa Veremalua,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 304
+world-fj-jale-sigarara,Jale Sigarara,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 392
+world-fj-ana-naivou,Ana Naivou,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 187
+world-fj-noa-dabe-seru,Noa Dabe Seru,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 217
+world-fj-ansu-vikashni-lata,Ansu Vikashni Lata,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 305
+world-fj-jiosefa-dulakiverata,Jiosefa Dulakiverata,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 261
+world-fj-felix-randolph-kafoa-parker,Felix Randolph Kafoa Parker,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 280
+world-fj-jayant-kumar,Jayant Kumar,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 409
+world-fj-mohammed-rafiq,Mohammed Rafiq,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 328
+world-fj-lavinia-antoinette-kaumaitotoya,Lavinia Antoinette Kaumaitotoya,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 203
+world-fj-rajendra-raghlu,Rajendra Raghlu,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 206
+world-fj-paula-bolaqace-navunisaravi,Paula Bolaqace Navunisaravi,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 186
+world-fj-adi-meretui-tuvou-ratunabuabua,Adi Meretui Tuvou Ratunabuabua,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 253
+world-fj-iowane-ponipate-tiko,Iowane Ponipate Tiko,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 450
+world-fj-chinsamy,Chinsamy,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 266
+world-fj-semesa-druavesi-karavaki,Semesa Druavesi Karavaki,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 294
+world-fj-lydia-eliana-lazel,Lydia Eliana Lazel,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 182
+world-fj-george-vegnathan,George Vegnathan,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 291
+world-fj-uraia-ratumalumalumu-rasake,Uraia Ratumalumalumu Rasake,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 313
+world-fj-selai-adimaitoga,Selai Adimaitoga,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 242
+world-fj-howard-robin-thomas-politini,Howard Robin Thomas Politini,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 446
+world-fj-bulou-gavidi-jojiana-sevusevuyanawaqa-younnis-draunidalo,Bulou Gavidi Jojiana Sevusevuyanawaqa Younnis Draunidalo,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 276
+world-fj-penijamini-vukivou,Penijamini Vukivou,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 354
+world-fj-alexander-david-o-connor,Alexander David O'Connor,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 252
+world-fj-alan-kaukilevuka-tuinasoni,Alan Kaukilevuka Tuinasoni,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 380
+world-fj-josefa-turibi,Josefa Turibi,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 428
+world-fj-pranal-pravinesh-prasad,Pranal Pravinesh Prasad,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 258
+world-fj-mohammed-zuhayr-khan,Mohammed Zuhayr Khan,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 440
+world-fj-bobby-jainendra-vikash,Bobby Jainendra Vikash,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 357
+world-fj-amen-kumar,Amen Kumar,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 435
+world-fj-sadasivan-naicker,Sadasivan Naicker,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 495
+world-fj-peni-sokia,Peni Sokia,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 379
+world-fj-elizabeth-jessica-bale-naevo,Elizabeth Jessica Bale Naevo,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 424
+world-fj-leba-seni-lutu-nabou,Leba Seni Lutu Nabou,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 490
+world-fj-navitalai-rokotuitai,Navitalai Rokotuitai,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 228
+world-fj-salesh-kumar,Salesh Kumar,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 416
+world-fj-eliki-batirokomoro,Eliki Batirokomoro,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 511
+world-fj-anirudh-singh,Anirudh Singh,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 193
+world-fj-ratu-ilisoni-caucau-cabealawa-vuidreketi,Ratu Ilisoni Caucau Cabealawa Vuidreketi,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 375
+world-fj-alivereti-nabulivou,Alivereti Nabulivou,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 417
+world-fj-livai-naboro,Livai Naboro,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 247
+world-fj-sitiveni-weleilakeba-vodo,Sitiveni Weleilakeba Vodo,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 339
+world-fj-jale-pesi-silimaibau,Jale Pesi Silimaibau,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 338
+world-fj-setefano-osonamoli,Setefano Osonamoli,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 227
+world-fj-joela-cama,Joela Cama,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 430
+world-fj-veniana-devu-katonitabua-naqasima,Veniana Devu Katonitabua Naqasima,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 481
+world-fj-sekaia-muaduaduakibau,Sekaia Muaduaduakibau,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 298
+world-fj-josefa-rauto-vasu-waqavatu-tauleka,Josefa Rauto Vasu Waqavatu Tauleka,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 316
+world-fj-mereoni-viaviase-rakatia,Mereoni Viaviase Rakatia,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 327
+world-fj-vereniki-sauturaga,Vereniki Sauturaga,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 463
+world-fj-prakesh-chand-mudaliar,Prakesh Chand Mudaliar,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 201
+world-fj-ajend-kumar,Ajend Kumar,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 256
+world-fj-mitieli-bulanauca,Mitieli Bulanauca,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 226
+world-fj-tevita-cokanasiga,Tevita Cokanasiga,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 278
+world-fj-ratu-ilisoni-naiteqe,Ratu Ilisoni Naiteqe,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 497
+world-fj-wane-moli-veiba,Wane Moli Veiba,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 447
+world-fj-tiger-chandra-narayan,Tiger Chandra Narayan,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 250
+world-fj-bhawini-devi-narayan,Bhawini Devi Narayan,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 269
+world-fj-sekove-daveta,Sekove Daveta,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 368
+world-fj-eloni-dike,Eloni Dike,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 337
+world-fj-jolame-uludole,Jolame Uludole,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 358
+world-fj-iliesa-raiduduva,Iliesa Raiduduva,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 456
+world-fj-vijay-kumar-lal,Vijay Kumar Lal,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 236
+world-fj-narendra-prasad,Narendra Prasad,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 389
+world-fj-ratu-ralawa-samuela-raleqe-tabakau,Ratu Ralawa Samuela Raleqe Tabakau,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 295
+world-fj-meleti-raimuria,Meleti Raimuria,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 509
+world-fj-pita-tuibau,Pita Tuibau,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 350
+world-fj-atonio-lavekau,Atonio Lavekau,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 487
+world-fj-asesela-wata-cokanacagi,Asesela Wata Cokanacagi,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 377
+world-fj-ratu-jope-naucabalavu-sukanaveita,Ratu Jope Naucabalavu Sukanaveita,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 334
+world-fj-frederick-harol-work,Frederick Harol Work,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 340
+world-fj-jacob-joseph-abraham,Jacob Joseph Abraham,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 353
+world-fj-atunaisa-kurilagi-kaitabu,Atunaisa Kurilagi Kaitabu,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 448
+world-fj-jagdish-chand,Jagdish Chand,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 466
+world-fj-suliasi-kalounisiga-tamanalevu,Suliasi Kalounisiga Tamanalevu,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 443
+world-fj-miriama-salavou-rayawa,Miriama Salavou Rayawa,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 213
+world-fj-vakamoce-jese-volau,Vakamoce Jese Volau,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 398
+world-fj-seveci-tora,Seveci Tora,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 449
+world-fj-rajendra-prasad-sharma,Rajendra Prasad Sharma,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 420
+world-fj-nasoni-mua-rabuka,Nasoni Mua Rabuka,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 322
+world-fj-orisi-leveanakadavu-seruitanoa,Orisi Leveanakadavu Seruitanoa,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 423
+world-fj-josaia-jacent-cakau-gonewai,Josaia Jacent Cakau Gonewai,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 180
+world-fj-surendra-lal,Surendra Lal,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 260
+world-fj-sakiusa-vaka-bolaira,Sakiusa Vaka Bolaira,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 445
+world-fj-taina-rokotabuavukicake,Taina Rokotabuavukicake,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 515
+world-fj-peniasi-rawaidranu,Peniasi Rawaidranu,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 333
+world-fj-bhavick-kapadia,Bhavick Kapadia,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 191
+world-fj-suzie-hirst-tuilau,Suzie Hirst Tuilau,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 309
+world-fj-monica-nalini-raghwan,Monica Nalini Raghwan,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 255
+world-fj-simione-rokomalo-rasova,Simione Rokomalo Rasova,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 396
+world-fj-rakesh-rohit-raju,Rakesh Rohit Raju,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 425
+world-fj-rakesh-chand,Rakesh Chand,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 438
+world-fj-pauliasi-ramudra-matawalu,Pauliasi Ramudra Matawalu,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 345
+world-fj-shaneel-deepak-singh,Shaneel Deepak Singh,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 287
+world-fj-robert-charles-joseph,Robert Charles Joseph,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 224
+world-fj-vijendra-kumar,Vijendra Kumar,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 489
+world-fj-solomoni-faga,Solomoni Faga,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 510
+world-fj-zarina-begum-reece,Zarina Begum Reece,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 382
+world-fj-ratu-ra-solomone-uluimouta-catarogo,Ratu Ra Solomone Uluimouta Catarogo,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 284
+world-fj-petero-savou-vatunitu,Petero Savou Vatunitu,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 343
+world-fj-lasarusa-naisenivalu,Lasarusa Naisenivalu,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 473
+world-fj-desmond-ben-sagaitu,Desmond Ben Sagaitu,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 215
+world-fj-epi-david-robert-qaidamu-ligairi,Epi David Robert Qaidamu Ligairi,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 178
+world-fj-ifereimi-waisale-soata,Ifereimi Waisale Soata,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 352
+world-fj-jope-tavucuilagi,Jope Tavucuilagi,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 359
+world-fj-ratu-tevita-kasikasinabokolawale,Ratu Tevita Kasikasinabokolawale,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 329
+world-fj-peni-verodroa-matanisiga,Peni Verodroa Matanisiga,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 314
+world-fj-akuila-nasi-logaivau,Akuila Nasi Logaivau,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 232
+world-fj-isoa-rayasi-naulumatua,Isoa Rayasi Naulumatua,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 434
+world-fj-atunaisa-tuiwawa-raituku,Atunaisa Tuiwawa Raituku,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 241
+world-fj-dildar-shah,Dildar Shah,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 183
+world-fj-satish-prasad,Satish Prasad,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 318
+world-fj-lutunakali-rokoua-paula,Lutunakali Rokoua Paula,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 286
+world-fj-kirti-patel,Kirti Patel,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 486
+world-fj-jone-rokotuivatu-vakalalavanua,Jone Rokotuivatu Vakalalavanua,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 514
+world-fj-ratu-apenisa-seruisavou-qiolevu,Ratu Apenisa Seruisavou Qiolevu,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 406
+world-fj-makera-makitalena-bui-dawai,Makera Makitalena Bui Dawai,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 205
+world-fj-khazim-mohammed,Khazim Mohammed,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 395
+world-fj-osea-vutikalulu,Osea Vutikalulu,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 176
+world-fj-maretino-iowane-waqaiquma-qiolevu,Maretino Iowane Waqaiquma Qiolevu,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 458
+world-fj-jitendra-kumar,Jitendra Kumar,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 259
+world-fj-himaiyat-ali,Himaiyat Ali,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 504
+world-fj-narendra-sharma,Narendra Sharma,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 321
+world-fj-sunia-kobulu-kunawave,Sunia Kobulu Kunawave,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 367
+world-fj-lisione-aliki,Lisione Aliki,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 411
+world-fj-mosese-moala-bakaniceva,Mosese Moala Bakaniceva,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 195
+world-fj-pauliasi-rawasoi-matawalu,Pauliasi Rawasoi Matawalu,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 289
+world-fj-mesake-saqa,Mesake Saqa,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 371
+world-fj-apenisa-yabakitini-vatuniveivuke,Apenisa Yabakitini Vatuniveivuke,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 401
+world-fj-mesulame-kurinacoba,Mesulame Kurinacoba,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 302
+world-fj-lepani-toko-tawatautau,Lepani Toko Tawatautau,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 230
+world-fj-tevita-toua,Tevita Toua,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 268
+world-fj-divina-loloma,Divina Loloma,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 184
+world-fj-filipe-qio,Filipe Qio,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 419
+world-fj-jone-soko,Jone Soko,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 272
+world-fj-vilimoni-yato,Vilimoni Yato,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 362
+world-fj-inoke-balemila-devo,Inoke Balemila Devo,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 470
+world-fj-jamal-khan,Jamal Khan,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 360
+world-fj-mereani-saivalu,Mereani Saivalu,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 301
+world-fj-aminisitai-tagaga-tuirabe,Aminisitai Tagaga Tuirabe,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 418
+world-fj-haroon-ali-shah,Haroon Ali Shah,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 477
+world-fj-krishneel-kumar,Krishneel Kumar,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 179
+world-fj-shweta-justina-singh,Shweta Justina Singh,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 283
+world-fj-temalesi-serenina-rabalolo,Temalesi Serenina Rabalolo,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 393
+world-fj-mereoni-marama,Mereoni Marama,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 315
+world-fj-mosese-natuilagilagi-waqavakatoga,Mosese Natuilagilagi Waqavakatoga,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 249
+world-fj-waisele-kanavo,Waisele Kanavo,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 399
+world-fj-taniela-wai,Taniela Wai,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 468
+world-fj-rohit-chand,Rohit Chand,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 387
+world-fj-samuela-bainikalou-vunivalu,Samuela Bainikalou Vunivalu,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 211
+world-fj-esala-ramatalava-halafi,Esala Ramatalava Halafi,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 197
+world-fj-ronald-ritesh-pariyasi,Ronald Ritesh Pariyasi,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 455
+world-fj-mesake-utonivaya,Mesake Utonivaya,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 210
+world-fj-litiana-mere-bulivou,Litiana Mere Bulivou,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 175
+world-fj-maca-finau,Maca Finau,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 374
+world-fj-rovil-singh,Rovil Singh,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 467
+world-fj-deo-narain,Deo Narain,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 460
+world-fj-abel-camillo,Abel Camillo,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 303
+world-fj-opetaia-tuinabavatu-matawalu,Opetaia Tuinabavatu Matawalu,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 400
+world-fj-vinay-vikashni-lata,Vinay Vikashni Lata,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 503
+world-fj-ranjina-kaur,Ranjina Kaur,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 384
+world-fj-tazim-ali-khan,Tazim Ali Khan,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 482
+world-fj-timoci-matakiwai,Timoci Matakiwai,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 290
+world-fj-umesh-chand,Umesh Chand,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 421
+world-fj-karam-chand-bidesi,Karam Chand Bidesi,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 501
+world-fj-nazia-nisha-khan,Nazia Nisha Khan,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 257
+world-fj-simione-vuasevuraki-naituku,Simione Vuasevuraki Naituku,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 376
+world-fj-josua-tubunavere-uluiviti,Josua Tubunavere Uluiviti,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 488
+world-fj-joseva-turuva,Joseva Turuva,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 436
+world-fj-rohit-kumar,Rohit Kumar,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 220
+world-fj-satendra-kumar,Satendra Kumar,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 196
+world-fj-ratu-isireli-dausiga,Ratu Isireli Dausiga,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 198
+world-fj-samuela-tupou,Samuela Tupou,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 282
+world-fj-pio-loyola-maitoga,Pio Loyola Maitoga,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 346
+world-fj-brijesh-chandra,Brijesh Chandra,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 422
+world-fj-ratu-naisa-ratubaka,Ratu Naisa Ratubaka,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 512
+world-fj-viliame-waka-takayawa,Viliame Waka Takayawa,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 485
+world-fj-jitendra-kumar-charan,Jitendra Kumar Charan,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 244
+world-fj-watisoni-naqia,Watisoni Naqia,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 332
+world-fj-emosi-silikiwai,Emosi Silikiwai,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 229
+world-fj-aropiame-cavalevu,Aropiame Cavalevu,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 507
+world-fj-ledua-seruvatu,Ledua Seruvatu,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 177
+world-fj-ratu-jale-colatanakadavu,Ratu Jale Colatanakadavu,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 415
+world-fj-jone-lesi,Jone Lesi,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 365
+world-fj-laitia-savai,Laitia Savai,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 262
+world-fj-mohhamed-rieaz-khan,Mohhamed Rieaz Khan,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 320
+world-fj-nadan-nathaniel,Nadan Nathaniel,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 364
+world-fj-ajay-nand,Ajay Nand,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 459
+world-fj-raj-kumar-rattan,Raj Kumar Rattan,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 208
+world-fj-faith-grace,Faith Grace,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 506
+world-fj-michael-fong,Michael Fong,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 465
+world-fj-losena-moce,Losena Moce,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 311
+world-fj-milika-turagaca-nasilivata,Milika Turagaca Nasilivata,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 457
+world-fj-bulou-raijeli-bativunilagi-robinson-kinivuwai,Bulou Raijeli Bativunilagi Robinson-Kinivuwai,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 499
+world-fj-adi-narayan,Adi Narayan,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 189
+world-fj-sefanaia-manoa,Sefanaia Manoa,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 271
+world-fj-akuila-dreudreu-yabaki,Akuila Dreudreu Yabaki,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 326
+world-fj-arvind-ajai-kant,Arvind Ajai Kant,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 502
+world-fj-manasa-konataci,Manasa Konataci,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 471
+world-fj-kamlesh-chandar-lal,Kamlesh Chandar Lal,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 372
+world-fj-manasa-draki,Manasa Draki,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 351
+world-fj-mitieli-loulou,Mitieli Loulou,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 188
+world-fj-sereana-tukairatu,Sereana Tukairatu,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 386
+world-fj-jotish-narayan,Jotish Narayan,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 452
+world-fj-rocky-ritesh-lal,Rocky Ritesh Lal,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 513
+world-fj-acalia-nailoaloa,Acalia Nailoaloa,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 451
+world-fj-anare-saumaki,Anare Saumaki,person,fj-2022-official-candidate-full-archive,Official national candidate result card with ballot number 185
+world-fj-fiji-parliament-elected-in-2022,Fiji Parliament elected in 2022,governing-body,fj-2022-ipu-exact,First session and first Speaker after the election
+world-fj-fiji-coalition-government-led-by-sitiveni-rabuka,Fiji coalition government led by Sitiveni Rabuka,governing-body,fj-2022-native-pm-oath-rnz,Government formation and same-day oath of the Prime Minister
+world-fj-ratu-naiqama-tawake-lalabalavu,Ratu Naiqama Tawake Lalabalavu,person,fj-2024-president-oath-pina,President’s installation and oath
+world-fj-filimone-jitoko,Filimone Jitoko,person,fj-speaker-jitoko-election-fijitimes,Speaker election and results on date of report
+world-fj-rotuma-island-council,Rotuma Island Council,governing-body,fj-2026-rotuma-land-rights-original,26 October 2026 constitutional consultation and name of chartered island council
+world-fj-gagaj-samuela-manav,Gagaj Samuela Manav,person,fj-2026-rotuma-land-rights-original,Chairholder identified by name and role
+world-fj-gagaj-vakatua,Gagaj Vakatua,person,fj-2026-rotuma-fisheries-original,District leader identified in report dated 30 October
+world-fj-ratu-viliame-seruvakula,Ratu Viliame Seruvakula,person,fj-2026-gcc-head-fbc,Reappointment report on November 26 and brief account of continuing authority

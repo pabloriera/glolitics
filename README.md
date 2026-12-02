@@ -13,20 +13,20 @@ Every published fact must lead back to its evidence. The database will preserve 
 ## Published coverage
 
 <!-- coverage-summary:start -->
-**151 of 195 countries** and **9 of 53 other modern areas** have direct governing records in the current window. **0 countries** have been reviewed through their documented source limits.
+**152 of 195 countries** and **9 of 53 other modern areas** have direct governing records in the current window. **0 countries** have been reviewed through their documented source limits.
 
 | Metric | From 1526 onward | All published history |
 | --- | ---: | ---: |
 | Dated record bounds | 1526 CE to 2026 CE | 1479 BCE to 2026 CE |
-| Authority tenures and claims | 46,191 | 46,771 |
-| Scopes with governing tenures | 3,781 | 3,855 |
-| Distinct authority holders | 35,749 | 36,298 |
-| Distinct collective governing bodies | 1,157 | 1,202 |
-| Ongoing governing tenures | 1,692 | 1,692 |
-| Claims to authority | 736 | 742 |
-| Cited source versions | 4,511 | 4,608 |
-| Average governing tenure | 3.8 years (23,638 tenures) | 3.8 years (23,689 tenures) |
-| Average collective governing tenure | 6.0 years (694 tenures) | 6.0 years (694 tenures) |
+| Authority tenures and claims | 46,441 | 47,048 |
+| Scopes with governing tenures | 3,802 | 3,881 |
+| Distinct authority holders | 35,915 | 36,491 |
+| Distinct collective governing bodies | 1,162 | 1,214 |
+| Ongoing governing tenures | 1,703 | 1,703 |
+| Claims to authority | 742 | 748 |
+| Cited source versions | 4,528 | 4,625 |
+| Average governing tenure | 3.8 years (23,722 tenures) | 3.8 years (23,773 tenures) |
+| Average collective governing tenure | 6.0 years (695 tenures) | 6.0 years (695 tenures) |
 
 | Region | Countries with direct governing records | Countries in the inventory | Dated records in the current window |
 | --- | ---: | ---: | ---: |
@@ -34,7 +34,7 @@ Every published fact must lead back to its evidence. The database will preserve 
 | Americas | 25 | 35 | 1526 CE to 2026 CE |
 | Asia | 38 | 48 | 1526 CE to 2026 CE |
 | Europe | 36 | 44 | 1526 CE to 2026 CE |
-| Oceania | 5 | 14 | 1595 CE to 2026 CE |
+| Oceania | 6 | 14 | 1595 CE to 2026 CE |
 
 Date bounds are the earliest and latest dated tenure boundaries and can span gaps. Ongoing tenures have open ends. Direct coverage counts records assigned to the modern jurisdiction. Regional date bounds include linked historical polities. A governing body can have several tenures. The averages use completed governing tenures with two unambiguous day-level dates and retain the full elapsed duration of a tenure that crosses the cutoff.
 <!-- coverage-summary:end -->

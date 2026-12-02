@@ -355,6 +355,8 @@ The [El Salvador batch](el-salvador-history.md) covers Nahua and other local aut
 
 The [Slovenia batch](slovenia-history.md) covers Carniolan and Adriatic authority, Habsburg, wartime and Yugoslav institutions, full official 2026 constituency and candidate returns, and independently dated governing and policy stages.
 
+The [Fiji batch](fiji-history.md) covers chiefly and confederal authorities, separate Rotuma and colonial jurisdiction, independence and concurrent military and constitutional stages, and the original 2022 returns, named mandates and modern accessions.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
