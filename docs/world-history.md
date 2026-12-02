@@ -267,6 +267,8 @@ The [Guatemala batch](guatemala-history.md) covers Maya and customary authority,
 
 The [Iceland batch](iceland-history.md) covers royal and local authority, Denmark–Norway, Home Rule, wartime institutions, republican and municipal government, both 2024 elections, and the 2026 referendum.
 
+The [Jordan batch](jordan-history.md) covers Ottoman and customary authorities, mandate and kingdom, regencies and territorial changes, the two tiers of the 2024 House election and contemporary offices and policy.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

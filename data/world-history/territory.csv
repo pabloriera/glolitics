@@ -3353,3 +3353,19 @@ hist-is-kingdom,Kingdom of Iceland,historical-polity,Europe,,,is-arch-polity,"1 
 hist-is-british-wartime,British wartime military command in Iceland,historical-polity,Europe,,,is-chronology,British command 10 May 1940 to 22 April 1942
 hist-is-us-wartime,United States wartime forces and Iceland Base Command,historical-polity,Europe,,,is-incidents-1941-state,July 1941 Icelandic invitation and accession of U.S. forces
 is-reykjavik-city,City of Reykjavík,subnational-jurisdiction,Europe,,,is-reykjavik-2026-mayor,June 2 2026 accession of new mayor
+hist-jo-ottoman-maan,Ma’an district and the Ottoman route to the Hejaz,historical-polity,Asia,,,jo-chronology,1579 Ma’an sanjak within Damascus and 1925 boundary settlement
+hist-jo-ottoman-karak,Karak kaza and Ottoman Karak mutasarrifate,historical-polity,Asia,,,jo-chronology,"1867 kaza, 1893 mutasarrifate and administrative roster"
+hist-jo-amman-occupation-1918,Allied military occupation of Amman and vicinity in 1918,historical-polity,Asia,,,jo-chronology,"25 September, British and Allied military authorities at Amman"
+hist-jo-1920-ajlun,Temporary Ajloun district authority at Irbid,historical-polity,Asia,,,jo-chronology,"August 1920 local administrative districts, Irbid"
+hist-jo-1920-balqa,Temporary Balqa district authority at As-Salt,historical-polity,Asia,,,jo-chronology,"August 1920 local administrative districts, As-Salt"
+hist-jo-1920-moab,Moabite Arab Government at Karak,historical-polity,Asia,,,jo-chronology,"August 1920 local administrative districts, Karak"
+hist-jo-emirate,Emirate of Transjordan,historical-polity,Asia,,,jo-arch-polity,Transjordan mandate and 1946 monarchic independence
+hist-jo-british-transjordan,"British agency, residency and mandate supervision in Transjordan",historical-polity,Asia,,,jo-mandate-1922,"Mandate for Palestine, Article 25"
+hist-jo-west-bank,"Jordanian administration in the West Bank and East Jerusalem, 1948–1967",historical-polity,Asia,,,jo-brit-west-bank,"History, 1948 war, 1950 union and 1967 occupation"
+hist-jo-west-bank-links,Jordanian legal and administrative links to the West Bank after 1967,historical-polity,Asia,,,jo-brit-west-bank,1967 Israeli military occupation and 1988 Jordanian renunciation
+hist-jo-iraq-jordan-federation,Hashemite Arab Federation of Iraq and Jordan,historical-polity,Asia,,,jo-chronology,14 February to 2 August 1958 federation
+hist-jo-bani-sakhr,Customary leadership of the Bani Sakhr confederation,historical-polity,Asia,,,jo-mithqal-research,"Bani Sakhr, late Ottoman leadership and Hashemite period"
+hist-jo-howeitat-eastern,Eastern Howeitat / Abu Tayi customary authority,historical-polity,Asia,,,jo-auda-research,"Tribal leadership, eastern Howeitat and Abu Tayi branch"
+jo-naour,Naour municipality,subnational-jurisdiction,Asia,,,jo-iec-2022-local-pdf-5,"p. 1, Naour municipality, Capital Governorate, elected chair row"
+jo-capital-governorate,Capital Governorate council,subnational-jurisdiction,Asia,,,jo-iec-2022-local-pdf-6,"p. 1, Capital Governorate, District 1, elected council seat"
+jo-greater-amman,Greater Amman Municipality,subnational-jurisdiction,Asia,,,jo-iec-2022-local-pdf-7,"p. 1, Greater Amman Municipality, al-Madina area, elected council seat"
