@@ -331,6 +331,8 @@ The [Lesotho batch](lesotho-history.md) covers Basotho and local chiefs, success
 
 The [Armenia batch](armenia-history.md) covers Iranian, Ottoman and Russian jurisdictions, the First Republic, Soviet and restored governments, bounded Karabakh claims, and the June 2026 election, current parliamentary roster and separate cabinet stages.
 
+The [Solomon Islands batch](solomon-islands-history.md) covers customary territories, protectorate and wartime jurisdictions, national and provincial offices, 2024 parliamentary returns and declarations, and successive 2026 parliamentary and executive stages.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

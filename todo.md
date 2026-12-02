@@ -1316,3 +1316,12 @@
 
 - [ ] Extend early provincial and community offices and clarify disputed historical jurisdiction and appointment dates.
 - [ ] Recover original detailed CEC results, individual parliamentary mandate and oath stages and later substitutions, and document portfolio changes and policy implementation.
+
+## Solomon Islands authority history
+
+- [x] Review documented island and customary authorities, protectorate and wartime jurisdictions, independence, provinces and the capital.
+- [x] Reconcile the original 2024 national constituency returns and separate declarations, and verify parliamentary and executive accessions and selected policy actions.
+- [x] Build and verify the shared data, coverage notes, country documentation and generated README summary.
+
+- [ ] Extend early customary, island and district authority, and independently date the full parliamentary oath roster, North Malaita declaration and Manele’s formal removal and any caretaker exercise.
+- [ ] Extend provincial appointments, original cabinet instruments and separately documented policy implementation.
