@@ -1529,3 +1529,12 @@
 - [x] Build and query SQLite, verify the generated README, and publish the verified data branch.
 - [ ] Verify additional named local authority, provincial and communal succession, changing military and peacekeeping bounds, and original accession records.
 - [ ] Obtain original House and Northern accession and declaration instruments and document later municipal and cabinet terms, preference-count differences and policy outcomes.
+
+## State of Palestine authority history
+
+- [x] Review Ottoman, Mandate, and subsequent separate Palestinian, Israeli, Jordanian, and Egyptian jurisdictions and overlapping authority.
+- [x] Verify original Palestinian national and local election records and separately sourced governing appointments, office assumption and policy.
+- [x] Verify and push the shared data, coverage notes, country documentation and generated README summary.
+
+- [ ] Extend earlier district, municipality and customary historical succession, original colonial records and current geographically bounded authority.
+- [ ] Extend individual legislative oaths and vacancies, the 2026 local named designations and accessions, original signed election instruments, and policy enactment and implementation.

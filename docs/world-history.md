@@ -379,6 +379,8 @@ The [Lebanon batch](lebanon-history.md) covers Ottoman and Mount Lebanon authori
 
 The [Cyprus batch](cyprus-history.md) covers Venetian, Ottoman and British authority, the Republic and distinct communes, overlapping administrations and the UN and Sovereign Base Areas, with original 2026 Republic and 2025 Northern election returns.
 
+The [State of Palestine batch](palestine-history.md) covers dated and overlapping Ottoman, Mandate, Palestinian and neighboring administrations, original national returns and 2026 local turnout and designation stages, and recent office and policy evidence.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
