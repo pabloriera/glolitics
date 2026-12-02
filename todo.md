@@ -821,3 +821,12 @@
 
 - [ ] Verify earlier disputed successions, precise calendar dates, 1848 local and revolutionary authorities, and wartime boundary implementations.
 - [ ] Retrieve the original 2024 presidential and parliamentary returns and the Constitutional Court annulment text when the official sources are accessible. Extend earlier election returns, cabinet tenures, governing affiliations, party platforms and documented policies.
+
+## Lao People’s Democratic Republic authority history
+
+- [x] Review kingdoms and territorial authorities from 1526, overlapping Siamese, Vietnamese and French administration, and wartime authorities.
+- [x] Trace the monarchy, competing revolutionary governments and the republic, and verify 2026 election and current offices and policies.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Corroborate early Lao regnal dates and frontier scope, local offices across periods, and wartime commands and civilian authority outside the main cities.
+- [ ] Add historic elections, complete 2026 candidate-name transcription and individual vote totals, the replacement resolution and a consolidated post-October cabinet roster. Extend independent policy outcome evidence.

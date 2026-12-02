@@ -219,6 +219,8 @@ The [Ghana batch](ghana-history.md) covers customary authorities, overlapping co
 
 [Romania’s initial review](romania-history.md) covers the overlapping authority of Wallachia, Moldavia and Transylvania, the united principalities and kingdom, regional and wartime jurisdictions, the communist and modern republics, and sourced 2024–2026 election and cabinet records.
 
+The [Laos batch](laos-history.md) covers Lan Xang and its successor kingdoms, overlapping tributary, colonial and wartime authority, rival national governments, and the 175 deputies elected to the National Assembly in 2026.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
