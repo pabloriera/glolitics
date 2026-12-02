@@ -397,6 +397,8 @@ The [São Tomé and Príncipe batch](sao-tome-and-principe-history.md) covers se
 
 The [Bahrain batch](bahrain-history.md) covers island and Gulf authority, Al Khalifa, British protection and constitutional change, both 2022 election rounds and appointment stages, and the separately reported 2026 chamber extension.
 
+The [Dominica batch](dominica-history.md) covers Kalinago, colonial, island and national authorities, all 2022 official candidate and station returns, and separately dated 2026 by-election and general election stages.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

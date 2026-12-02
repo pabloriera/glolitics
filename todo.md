@@ -1618,3 +1618,12 @@
 
 - [ ] Verify earlier local successions, original British instruments and geographic scope on the coasts.
 - [ ] Obtain original electoral sheets, royal and Gazette instruments, full later chamber and cabinet rosters, individual oaths and additional municipal data.
+
+## Dominica authority history
+
+- [x] Review Kalinago and other local governance, colonial and shared island jurisdictions, independence and national office succession from 1526.
+- [x] Verify dated election stages, actual office assumption and current authorities, and record scoped policies.
+- [x] Verify the shared database, coverage register, country documentation and README, then push the batch.
+
+- [ ] Extend Indigenous and Maroon governing records, original colonial commissions and settlements, local council offices, national oaths and cabinet successors.
+- [ ] Verify the legal selection, court dispositions and December 2026 election instruments, final results and actual accessions.
