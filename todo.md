@@ -731,3 +731,12 @@
 
 - [ ] Verify early dynastic and local officeholders, changes in territorial reach, the Buraimi dispute and provincial and municipal authority.
 - [ ] Retrieve Shura candidate vote totals, historical and municipal returns, and the 2026 municipal results after polling. Extend executive rosters and policy outcomes.
+
+## Gabon authority history
+
+- [x] Review early local authorities, coastal institutions, colonial administrations and concurrent jurisdictions from 1526 onward.
+- [x] Trace independent governments, the 2023–2025 transition, the 2026 cabinet and verified electoral and policy records.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Verify earlier customary authorities and territorial limits, more historic local offices and implementation of the Corisco Bay judgment.
+- [ ] Retrieve earlier full national returns and all legislative reruns. Extend detailed party profiles and policy evidence across governments.

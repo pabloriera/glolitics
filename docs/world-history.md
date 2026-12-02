@@ -199,6 +199,8 @@ The [Poland batch](poland-history.md) covers the Crown and Commonwealth, partiti
 
 The [Oman batch](oman-history.md) covers Portuguese and Omani rule, concurrent coastal and inland authorities, links across the Indian Ocean, the modern Sultanate and its Council, and all 90 district winners of the 2023 Shura election.
 
+The [Gabon batch](gabon-history.md) covers customary coastal rulers, local colonial authorities, national and transitional governments, the October 2026 cabinet and the official 2025 presidential returns.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
