@@ -353,6 +353,8 @@ The [Israel batch](israel-history.md) covers Ottoman and Mandatory jurisdictions
 
 The [El Salvador batch](el-salvador-history.md) covers Nahua and other local authority, colonial and federal government, military and civil-war institutions, and the distinct 2024 national, municipal and PARLACEN election and accession stages.
 
+The [Eswatini batch](eswatini-history.md) covers regional and royal authority, separate regencies and colonial administrations, the 2023 election and appointment stages, and contemporary municipal offices and policy evidence.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

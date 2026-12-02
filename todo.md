@@ -1415,3 +1415,12 @@
 
 - [ ] Verify older local and colonial offices, earlier ballots and original transition instruments, civil-war local reach, and historical and current policy outcomes.
 - [ ] Obtain complete signed TSE originals and accession and substitution documents, including regional PARLACEN and individual municipal oaths. Verify latest district and cabinet succession and policy implementation.
+
+## Eswatini authority history
+
+- [x] Review early royal and customary authority, regencies, competing jurisdictions, the protectorate and independent institutions.
+- [x] Verify the 2023 election, distinct House and Senate selection, executive accessions and selected policies with dated sources.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Verify early chiefly accessions and district authority, and expand original evidence for royal, colonial and local proceedings.
+- [ ] Obtain original complete 2023 constituency returns, individual parliamentary and Cabinet oaths, current portfolios, and further municipal succession and policy implementation.
