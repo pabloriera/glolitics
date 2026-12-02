@@ -323,6 +323,8 @@ The [Bhutan batch](bhutan-history.md) covers valley and religious authorities, d
 
 The [Guinea-Bissau batch](guinea-bissau-history.md) covers Kaabu and related inland and coastal authorities, Portuguese administration, parallel independence and national successions, the 2023 election, the 2025 transition and the 2026 referendum and policy.
 
+The [Armenia batch](armenia-history.md) covers Iranian, Ottoman and Russian jurisdictions, the First Republic, Soviet and restored governments, bounded Karabakh claims, and the June 2026 election, current parliamentary roster and separate cabinet stages.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

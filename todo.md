@@ -1281,3 +1281,12 @@
 - [x] Verify and push the shared data, coverage register, country documentation and README summary.
 - [ ] Extend early customary, coastal and regional authorities and verify original colonial and independence instruments and local offices.
 - [ ] Verify earlier ballots, named 2023 Assembly and later transitional service, remaining 2025 and 2026 primary electoral and constitutional instruments and policy implementation.
+
+## Armenia authority history
+
+- [x] Review local, Iranian, Ottoman and Russian jurisdictions, the first republic, Soviet Armenia and successor state, and documented competing authorities.
+- [x] Verify and import the 2026 parliamentary election, parliamentary and executive accessions, and selected contemporary policy.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Extend early provincial and community offices and clarify disputed historical jurisdiction and appointment dates.
+- [ ] Recover original detailed CEC results, individual parliamentary mandate and oath stages and later substitutions, and document portfolio changes and policy implementation.
