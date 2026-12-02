@@ -371,6 +371,8 @@ The [Vanuatu batch](vanuatu-history.md) covers island and kastom authorities, co
 
 The [Qatar batch](qatar-history.md) covers coastal and overlapping authority, Ottoman and British relationships, independence and boundaries, and the 2021 Shura election, 2024 referendum, and separately dated contemporary appointments and oaths.
 
+The [Cyprus batch](cyprus-history.md) covers Venetian, Ottoman and British authority, the Republic and distinct communes, overlapping administrations and the UN and Sovereign Base Areas, with original 2026 Republic and 2025 Northern election returns.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

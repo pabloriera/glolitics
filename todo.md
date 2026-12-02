@@ -1495,3 +1495,11 @@
 
 - [ ] Verify older local and imperial succession, original treaty texts and historical geographic reach, and territorial and maritime implementation.
 - [ ] Obtain original referendum counts and Gazette issue, fuller historical and municipal returns, individual parliamentary and cabinet changes and oaths, and policy implementation.
+
+## Cyprus authority history
+
+- [x] Review Cyprus (surface-area rank 161) within the 1526–present window, including changing communal authority, Venetian and Ottoman administrations, British rule and distinct modern jurisdictions.
+- [x] Verify the 2026 Republic parliamentary and 2025 Northern administration presidential returns and named selection, office and policy evidence.
+- [x] Build and query SQLite, verify the generated README, and publish the verified data branch.
+- [ ] Verify additional named local authority, provincial and communal succession, changing military and peacekeeping bounds, and original accession records.
+- [ ] Obtain original House and Northern accession and declaration instruments and document later municipal and cabinet terms, preference-count differences and policy outcomes.
