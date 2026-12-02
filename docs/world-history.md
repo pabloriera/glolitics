@@ -273,6 +273,8 @@ The [Hungary batch](hungary-history.md) covers the Mohács succession, Habsburg,
 
 The [Portugal batch](portugal-history.md) covers royal, regency and rival authority, the Iberian Union, constitutional and republican governments, Atlantic island jurisdictions, the 2025 Assembly election, and the 2026 presidential election.
 
+The [Jordan batch](jordan-history.md) covers Ottoman and customary authorities, mandate and kingdom, regencies and territorial changes, the two tiers of the 2024 House election and contemporary offices and policy.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

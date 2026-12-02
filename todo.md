@@ -1062,3 +1062,12 @@
 
 - [ ] Verify primary local, regional, regency and civil-war appointments, additional island officeholders and the Revolutionary Council roster.
 - [ ] Extend historical and regional elections, district presidential results, legislative substitutions, cabinet reassignments and evaluated policy outcomes.
+
+## Jordan authority history
+
+- [x] Review Ottoman provincial, regional, customary and local authority, the mandate, emirate and independent kingdom from 1526 onward.
+- [x] Record national and district election returns, certification reporting, office accessions, territorial changes and policy evidence, plus selected 2022 local contests.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Verify earlier customary, provincial and municipal officeholders, 1920 collective membership, wartime scope, West Bank local administration and the 1958 federal cabinet.
+- [ ] Obtain Official Gazette No. 5950 and complete primary local-list and historical returns, verify local office accessions and expand later party, cabinet and policy evidence.
