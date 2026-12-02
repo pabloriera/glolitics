@@ -243,6 +243,8 @@ The [Nepal batch](nepal-history.md) covers the Malla and Gorkha courts, regional
 
 The [Tajikistan batch](tajikistan-history.md) covers Hisor and Pamir authorities, changing boundaries, the imperial and Soviet institutions, civil-war overlaps, the 2020 presidential tally, and lower- and upper-house elections in 2025.
 
+The [Greece batch](greece-history.md) covers mainland and island authorities, independence and territorial change, monarchy and republic, overlapping wartime and military governments, recent national and regional offices, and both 2023 parliamentary election rounds.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
