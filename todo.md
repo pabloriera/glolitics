@@ -917,3 +917,12 @@
 - [x] Verify and push the shared data, coverage register, country documentation and README summary.
 - [ ] Corroborate early and regional dates and boundaries, local titles and capital jurisdictions, and the legal interruptions and cabinet records of each province.
 - [ ] Retrieve and transcribe the signed 110-member proportional roster, extend historic and provincial elections and investigate the final disposition of Dhanusha-1 litigation. Add independent evidence on policy implementation and outcomes.
+
+## Eritrea authority history
+
+- [x] Review highland and Red Sea authorities, Italian and British administration, federation and annexation from 1526 onward.
+- [x] Verify liberation and transition authorities, the 1993 referendum, modern institutions, boundary decisions, and policy evidence.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Corroborate early highland and port rosters, Afar authority, regional boundaries and colonial, federal and modern local appointments.
+- [ ] Retrieve the original final 1993 referendum instrument and additional federal and annexation instruments. Verify the last national assembly sitting and extend regional and policy records.

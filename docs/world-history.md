@@ -241,6 +241,8 @@ The [Tunisia batch](tunisia-history.md) covers late Hafsid and competing Mediter
 
 The [Nepal batch](nepal-history.md) covers the Malla and Gorkha courts, regional authority, Shah monarchy and Rana government, provincial and national successions, and the 2026 direct and proportional election returns.
 
+The [Eritrea batch](eritrea-history.md) covers highland and Red Sea authorities, Italian and British administration, federation and annexation, liberation and independence, the primary accounts of the 1993 referendum, and modern national and regional authority.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
