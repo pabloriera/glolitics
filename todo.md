@@ -830,3 +830,12 @@
 
 - [ ] Corroborate early Lao regnal dates and frontier scope, local offices across periods, and wartime commands and civilian authority outside the main cities.
 - [ ] Add historic elections, complete 2026 candidate-name transcription and individual vote totals, the replacement resolution and a consolidated post-October cabinet roster. Extend independent policy outcome evidence.
+
+## Guyana authority history
+
+- [x] Review Indigenous, colonial, local and national governing authorities from 1526 onward.
+- [x] Trace independence, interlocking jurisdictions, current officials and sourced elections and policies.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Verify earlier Indigenous and Maroon rulers, local administrative bounds, and the precise authority and dates of the Dutch and occupied colonies.
+- [ ] Extend historical national and local election returns and all regional member rosters. Reconcile the published rejected-ballot difference and follow up on the Region 10 chair and deputy selection, party programmes and policy outcomes.
