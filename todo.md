@@ -1460,3 +1460,12 @@
 
 - [ ] Verify older local and colonial offices and actual jurisdictions, including earlier Liurai successions, borders and 1908–1940 Portuguese governors.
 - [ ] Obtain earlier and municipal election returns, original regional enactments, individual parliamentary and cabinet accessions and substitutions, and policy implementation.
+
+## Bahamas authority history
+
+- [x] Review Lucayan and early overlap, proprietary and Crown, inter-island and occupation government, independence and dated local jurisdictions.
+- [x] Verify and distinguish the 2026 original district results, nomination and boundary records, actual office accessions and dated policy evidence.
+- [x] Verify and push the shared data, coverage notes, country documentation and generated README summary.
+
+- [ ] Extend chiefly, island and local district authorities and verify original colonial and local government instruments.
+- [ ] Extend earlier elections and individual legislative accessions, later appointments, enacted fiscal measures and the signed maritime instrument.
