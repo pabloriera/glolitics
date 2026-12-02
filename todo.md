@@ -874,3 +874,12 @@
 
 - [ ] Verify early royal successions and province-level mandates, exact regional and wartime jurisdictions, and the 2026 acting head-of-state period.
 - [ ] Transcribe the original 2023 seat-allocation decision and certified 2024 Senate constituency table. Extend cabinet appointment evidence, earlier electoral returns, party programmes and policy outcomes.
+
+## Uruguay authority history
+
+- [x] Review Indigenous, local, colonial, wartime and national authorities from 1526 onward.
+- [x] Trace republican and departmental successions, the 2024–2025 elections and selected policy.
+- [x] Verify and push improvements to shared data, coverage, country documentation and the README summary.
+
+- [ ] Verify earlier Indigenous leaders, councils and mission governments, exact boundaries for colonial and provincial jurisdictions, and undocumented acting republican and departmental offices.
+- [ ] Add historical elections and local council and municipal results, individual legislative proclamations and more party programmes, and verify policy implementation and outcomes.

@@ -231,6 +231,8 @@ The [Syrian Arab Republic batch](syria-history.md) covers Ottoman and French man
 
 [Cambodia’s initial review](cambodia-history.md) covers the post-Angkor courts, changing regional authority, French and wartime government, the shared Cambodian and United Nations transition, and modern offices and national election returns.
 
+[Uruguay’s initial review](uruguay-history.md) covers documented Indigenous leadership, the colonial frontier, the parallel Oriental and Cisplatine governments, rival republican executives, collegiate and civic-military government, and national and departmental election returns.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
