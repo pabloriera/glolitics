@@ -295,6 +295,8 @@ The [Georgia batch](georgia-history.md) covers regional monarchies, Ottoman, Ira
 
 The [Sri Lanka batch](sri-lanka-history.md) adds competing kingdoms, Portuguese, Dutch and British offices, provincial and wartime authorities, the 2024 presidential stages and parliamentary returns, and contemporary offices and policy.
 
+The [Croatia batch](croatia-history.md) covers Croatian and Slavonian crowns, the Military Frontier, Adriatic jurisdictions, Yugoslav and concurrent authorities, and certified 2024 parliamentary and 2024–25 presidential returns.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

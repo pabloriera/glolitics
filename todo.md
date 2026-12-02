@@ -1161,3 +1161,11 @@
 
 - [ ] Recover original parliamentary membership Gazettes, transcribe district list and preference votes, and extend earlier election cycles and contemporary office successions.
 - [ ] Verify early royal successions and local authority in Sinhala, Tamil and colonial records and extend civil-war, provincial, municipal and policy implementation coverage.
+
+## Croatia authority history
+
+- [x] Review Croatian, Slavonian, Venetian, Ottoman and Adriatic authorities and the changes in regional and national jurisdictions from 1526.
+- [x] Track national and selected local institutions, disputed authority, elections, accessions and selected policy using sourced dates.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+- [ ] Check Ottoman districts, frontier regiments, Adriatic town and island offices, Ragusan monthly terms, and wartime control at finer geographic resolution.
+- [ ] Recover signed minority certifications and named replacements, earlier and local returns, municipal accession records and independent policy outcome evidence.
