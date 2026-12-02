@@ -275,6 +275,8 @@ The [Portugal batch](portugal-history.md) covers royal, regency and rival author
 
 The [Jordan batch](jordan-history.md) covers Ottoman and customary authorities, mandate and kingdom, regencies and territorial changes, the two tiers of the 2024 House election and contemporary offices and policy.
 
+The [Czechia batch](czechia-history.md) covers the Bohemian Crown, Moravia and Silesia, Czechoslovak and wartime authorities, the 2025 Chamber election and recent national and regional accessions.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

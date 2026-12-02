@@ -1071,3 +1071,12 @@
 
 - [ ] Verify earlier customary, provincial and municipal officeholders, 1920 collective membership, wartime scope, West Bank local administration and the 1958 federal cabinet.
 - [ ] Obtain Official Gazette No. 5950 and complete primary local-list and historical returns, verify local office accessions and expand later party, cabinet and policy evidence.
+
+## Czechia authority history
+
+- [x] Review Bohemian Crown, Moravian, Silesian, Habsburg, Czechoslovak and wartime jurisdictions from 1526 onward.
+- [x] Trace republican and regional authorities, the 2025 Chamber election and accessions, and selected policy.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Extend legal, local, regional, wartime and Czechoslovak administrative successions and sources.
+- [ ] Collect earlier election cycles, regional election results and subsequent Chamber memberships, and evaluate policy outcomes.
