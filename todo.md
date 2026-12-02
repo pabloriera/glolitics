@@ -776,3 +776,12 @@
 
 - [ ] Extend early local and customary authority, colonial and departmental records, the 1941 border-war jurisdictions, and municipal and provincial executive changes.
 - [ ] Extend historical, provincial and overseas election returns and investigate the documented 4,078-ballot difference in first-round totals. Verify additional acting and cabinet appointment instruments and party-policy evidence.
+
+## Guinea authority history
+
+- [x] Review Futa Jallon, other local authorities, French territorial rule and concurrent jurisdictions from 1526 onward.
+- [x] Trace the independent republics and transitions, and verify the 2025 constitutional process, presidential election and 2026 legislative evidence.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Extend the 1526–1700 local evidence, provincial and customary authorities in and around Futa Jallon, and exact colonial terms and boundaries.
+- [ ] Retrieve the original court and DGE results for disputed figures and unconfirmed constituency names, and complete earlier, local and upper-chamber returns and cabinet and policy evidence.
