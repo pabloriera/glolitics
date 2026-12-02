@@ -945,3 +945,12 @@
 - [ ] Corroborate Indigenous community tenures, coastal and colonial administrative boundaries, local U.S. authority and historical regional and municipal officeholders.
 - [ ] Add further election cycles, the 2024 regional vote tables, cabinet and party history, and sourced policy outcomes.
 - [ ] Verify later stages of the 2026 constitutional proposals and the official CSE national election calendar.
+
+## Eritrea authority history
+
+- [x] Review highland and Red Sea authorities, Italian and British administration, federation and annexation from 1526 onward.
+- [x] Verify liberation and transition authorities, the 1993 referendum, modern institutions, boundary decisions, and policy evidence.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Corroborate early highland and port rosters, Afar authority, regional boundaries and colonial, federal and modern local appointments.
+- [ ] Retrieve the original final 1993 referendum instrument and additional federal and annexation instruments. Verify the last national assembly sitting and extend regional and policy records.

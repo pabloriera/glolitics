@@ -247,6 +247,8 @@ The [Greece batch](greece-history.md) covers mainland and island authorities, in
 
 The [Nicaragua batch](nicaragua-history.md) covers Pacific and Miskitu authorities, colonial and competing republican governments, national succession, the 2021 and 2024 electoral proclamations, and the transition to a co-presidency.
 
+The [Eritrea batch](eritrea-history.md) covers highland and Red Sea authorities, Italian and British administration, federation and annexation, liberation and independence, the primary accounts of the 1993 referendum, and modern national and regional authority.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
