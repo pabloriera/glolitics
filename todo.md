@@ -1044,3 +1044,12 @@
 
 - [ ] Verify earlier provincial and island authority, Jeju and Yeosu local overlaps, surviving wartime command records, and changing maritime scopes.
 - [ ] Add further election cycles, regional council and municipal results, provincial appointment and oath evidence and broader party and policy history.
+
+## Hungary authority history
+
+- [x] Review the Mohács succession, overlapping royal, Transylvanian and Ottoman jurisdictions, the imperial periods and changed borders from 1526 onward.
+- [x] Trace wartime and rival governments, the socialist party-state and recent national and county offices. Verify the 2026 election and current policy evidence.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Extend the provincial and palatine rosters, common Dual Monarchy ministries and regional, occupation and wartime offices.
+- [ ] Verify remaining current local accessions, individual 2026 parliamentary oath and vacancy records, older election cycles and measurable policy outcomes.

@@ -3386,3 +3386,52 @@ kr-south-gyeongsang,South Gyeongsang Province,subnational-jurisdiction,Asia,,,kr
 kr-jeju,Jeju Special Self-Governing Province,subnational-jurisdiction,Asia,,,kr-2026-official-local-governor-returns,"Official country file, first-level reporting area 제주특별자치도"
 kr-jeonnam-gwangju,Jeonnam–Gwangju Integrated Special Metropolitan City,subnational-jurisdiction,Asia,,,kr-gj-mois,"Current monthly resident-registration geography, integrated city"
 hist-kr-gwangju-uprising-1980,Gwangju citizens’ interim local authority in May 1980,historical-polity,Asia,,,kr-gwangju-1980-brit,Government retreat on 21 May and restoration of military control on 27 May
+hist-hu-kingdom-jagiellon,Kingdom of Hungary at the end of Jagiellonian rule,historical-polity,Europe,,,hu-mohacs-britannica,Mohács and the death of King Louis II
+hist-hu-royal-hungary,Royal Hungary and the Habsburg-ruled Kingdom of Hungary before the Dual Monarchy,historical-polity,Europe,,,hu-habsburg-brit,"Habsburg Hungary, partition and authority from Pressburg and later Buda"
+hist-hu-zapolya-rival-hungary,Szapolyai and Jagiellonian rival kingship in Hungary,historical-polity,Europe,,,hu-mohacs-britannica,Disputed 1526 royal succession and the treaty of 1538
+hist-hu-upper-hungary-thokoly,Thököly’s principality in Upper Hungary,historical-polity,Europe,,,hu-chronology,Prince of Upper Hungary during the 1682–1685 rebellion
+hist-hu-rakoczi-confederation,Hungarian confederation under Francis II Rákóczi,historical-polity,Europe,,,hu-chronology,Revolutionary prince and the Hungarian estates from 1705 to 1711
+hist-hu-budin-eyalet,Ottoman Eyalet of Budin and its local administration,subnational-jurisdiction,Europe,,,hu-chronology,Ottoman governors of Buda and its hinterland
+hist-hu-egri-eyalet,Ottoman Eyalet of Eğri,subnational-jurisdiction,Europe,,,hu-chronology,Ottoman Eger and formation of a separate province
+hist-hu-kanije-eyalet,Ottoman Eyalet of Kanije,subnational-jurisdiction,Europe,,,hu-chronology,Ottoman Kanije and southwestern Hungarian provincial administration
+hist-hu-varad-eyalet,Ottoman Eyalet of Varad and its cross-border jurisdiction,subnational-jurisdiction,Europe,,,hu-chronology,Ottoman provincial geography and warfare outside present-day Hungary
+hist-hu-uyvar-eyalet,Ottoman Eyalet of Uyvar and frontier administration,subnational-jurisdiction,Europe,,,hu-chronology,Ottoman provincial authority centred at Érsekújvár
+hist-hu-revolution-1848,Hungarian constitutional and revolutionary government of 1848–1849,historical-polity,Europe,,,hu-revolutions-1848-archive,Archival record groups for the 1848–1849 Revolution and War of Independence
+hist-hu-imperial-administration-1849,Imperial administration during and after the 1849 Hungarian Revolution,historical-polity,Europe,,,hu-chronology,Austrian military and civil governors and provisional administration after 1849
+hist-hu-austrian-empire,Austrian Empire and common Habsburg imperial authority,historical-polity,Europe,,,hu-habsburg-brit,Habsburg central authority and the Austrian Empire before 1867
+hist-hu-dual-monarchy,Austria-Hungary and its common institutions under the 1867 Compromise,historical-polity,Europe,,,hu-common-austro-hungary,"Austria-Hungary, common monarchy and joint affairs"
+hist-hu-transleithania,Lands of the Hungarian Crown in the Dual Monarchy,historical-polity,Europe,,,hu-common-austro-hungary,Separate Hungarian government and parliament under the 1867 Compromise
+hist-hu-first-republic,"Hungarian National Council and People’s Republic, 1918–1919",historical-polity,Europe,,,hu-arch-01_polity,1918 transition and the proclamation of the people’s republic
+hist-hu-council-republic-1919,Hungarian Council Republic and Revolutionary Governing Council,historical-polity,Europe,,,hu-arch-01_polity,"21 March 1919, council republic and federal structure"
+hist-hu-szeged-counter-government,"Counter-government in Arad and Szeged, 1919",historical-polity,Europe,,,hu-chronology,National government formed in Arad and continued at Szeged
+hist-hu-romanian-occupation-1919,"Romanian military authority in Budapest and parts of Hungary, 1919",historical-polity,Europe,,,hu-chronology,Commanders of Romanian forces stationed in Budapest
+hist-hu-baranya-occupation,Pécs and parts of Baranya under Serbian or Yugoslav occupation,historical-polity,Europe,,,hu-chronology,Serbian and Yugoslav occupation and local authorities in Pécs
+hist-hu-baranya-baja-republic,Serbian–Hungarian Baranya–Baja Republic claim,historical-polity,Europe,,,hu-chronology,The August 1921 proclamation in Pécs
+hist-hu-kingdom-regency,"Kingdom of Hungary under the regency, 1920–1944",historical-polity,Europe,,,hu-arch-01_polity,"Restoration of the monarchy, regency and end of the king’s rights"
+hist-hu-king-karoly-restoration-1921,Charles IV’s restoration claim in Hungary in 1921,historical-polity,Europe,,,hu-chronology,Attempts to resume the throne and royal dissidence in October 1921
+hist-hu-german-occupation,"German occupation and parallel authorities in Hungary, 1944–1945",historical-polity,Europe,,,hu-chronology,German military command and concurrent civilian Hungarian authority
+hist-hu-arrow-cross-government,Hungarian Government of National Unity and Arrow Cross authority,historical-polity,Europe,,,hu-arch-01_polity,Regency rupture and Szálasi’s National Leader office
+hist-hu-provisional-1944,Provisional Hungarian National Assembly and Government in Debrecen and Budapest,historical-polity,Europe,,,hu-arch-01_polity,Formation of the provisional Hungarian authority in December 1944
+hist-hu-allied-control-commission,Soviet occupation and Allied Control Commission in Hungary,historical-polity,Europe,,,hu-chronology,Allied Control Commission and Soviet command of occupied territories
+hist-hu-peoples-republic,Hungarian People’s Republic and socialist party-state,historical-polity,Europe,,,hu-arch-01_polity,1949 constitution and the 1989 change to a republic
+hist-hu-revolution-1956,Hungarian Revolution of 1956 and the concurrent government claims,historical-polity,Europe,,,hu-1956-history,"Nagy’s government, Soviet intervention and Kádár’s government"
+hist-hu-county-budapest,Budapest capital,subnational-jurisdiction,Europe,,,hu-local-government,"Fővárosi és megyei kormányhivatalok, Budapest főváros"
+hist-hu-county-baranya,Baranya County,subnational-jurisdiction,Europe,,,hu-local-government,"Fővárosi és megyei kormányhivatalok, Baranya"
+hist-hu-county-bacs-kiskun,Bács-Kiskun County,subnational-jurisdiction,Europe,,,hu-local-government,"Fővárosi és megyei kormányhivatalok, Bács-Kiskun"
+hist-hu-county-bekes,Békés County,subnational-jurisdiction,Europe,,,hu-local-government,"Fővárosi és megyei kormányhivatalok, Békés"
+hist-hu-county-borsod-abauj-zemplen,Borsod-Abaúj-Zemplén County,subnational-jurisdiction,Europe,,,hu-local-government,"Fővárosi és megyei kormányhivatalok, Borsod-Abaúj-Zemplén"
+hist-hu-county-csongrad-csanad,Csongrád-Csanád County,subnational-jurisdiction,Europe,,,hu-local-government,"Fővárosi és megyei kormányhivatalok, Csongrád-Csanád"
+hist-hu-county-fejer,Fejér County,subnational-jurisdiction,Europe,,,hu-local-government,"Fővárosi és megyei kormányhivatalok, Fejér"
+hist-hu-county-gyor-moson-sopron,Győr-Moson-Sopron County,subnational-jurisdiction,Europe,,,hu-local-government,"Fővárosi és megyei kormányhivatalok, Győr-Moson-Sopron"
+hist-hu-county-hajdu-bihar,Hajdú-Bihar County,subnational-jurisdiction,Europe,,,hu-local-government,"Fővárosi és megyei kormányhivatalok, Hajdú-Bihar"
+hist-hu-county-heves,Heves County,subnational-jurisdiction,Europe,,,hu-local-government,"Fővárosi és megyei kormányhivatalok, Heves"
+hist-hu-county-jasz-nagykun-szolnok,Jász-Nagykun-Szolnok County,subnational-jurisdiction,Europe,,,hu-local-government,"Fővárosi és megyei kormányhivatalok, Jász-Nagykun-Szolnok"
+hist-hu-county-komarom-esztergom,Komárom-Esztergom County,subnational-jurisdiction,Europe,,,hu-local-government,"Fővárosi és megyei kormányhivatalok, Komárom-Esztergom"
+hist-hu-county-nograd,Nógrád County,subnational-jurisdiction,Europe,,,hu-local-government,"Fővárosi és megyei kormányhivatalok, Nógrád"
+hist-hu-county-pest,Pest County,subnational-jurisdiction,Europe,,,hu-local-government,"Fővárosi és megyei kormányhivatalok, Pest"
+hist-hu-county-somogy,Somogy County,subnational-jurisdiction,Europe,,,hu-local-government,"Fővárosi és megyei kormányhivatalok, Somogy"
+hist-hu-county-szabolcs-szatmar-bereg,Szabolcs-Szatmár-Bereg County,subnational-jurisdiction,Europe,,,hu-local-government,"Fővárosi és megyei kormányhivatalok, Szabolcs-Szatmár-Bereg"
+hist-hu-county-tolna,Tolna County,subnational-jurisdiction,Europe,,,hu-local-government,"Fővárosi és megyei kormányhivatalok, Tolna"
+hist-hu-county-vas,Vas County,subnational-jurisdiction,Europe,,,hu-local-government,"Fővárosi és megyei kormányhivatalok, Vas"
+hist-hu-county-veszprem,Veszprém County,subnational-jurisdiction,Europe,,,hu-local-government,"Fővárosi és megyei kormányhivatalok, Veszprém"
+hist-hu-county-zala,Zala County,subnational-jurisdiction,Europe,,,hu-local-government,"Fővárosi és megyei kormányhivatalok, Zala"
