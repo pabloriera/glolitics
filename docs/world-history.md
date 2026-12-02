@@ -335,6 +335,8 @@ The [Solomon Islands batch](solomon-islands-history.md) covers customary territo
 
 The [Albania batch](albania-history.md) covers Ottoman and regional administrations, independence and concurrent wartime authorities, republican institutions, the 2025 Assembly result stages, and independent cabinet oaths and accession policy.
 
+The [Equatorial Guinea batch](equatorial-guinea-history.md) covers Bubi, Fang and Benga political authority, island and mainland colonial jurisdictions, autonomy, independence and republican government, and the 2022 electoral stages, original credential lists and 2026 cabinet.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

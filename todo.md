@@ -1334,3 +1334,12 @@
 
 - [ ] Obtain original Ottoman local succession evidence, complete primary 2025 district certification and named Assembly oath sources, and later cabinet and municipal accessions.
 - [ ] Extend earlier territorial and electoral coverage, individual party affiliations, party programmes and evidence of policy implementation.
+
+## Equatorial Guinea authority history
+
+- [x] Review local, Portuguese, British and Spanish authorities, the autonomy period, independence and successor governments in their documented geographic scopes.
+- [x] Verify and import the 2022 presidential and legislative results, recent office accessions and selected public policies.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Extend early island, village and mainland offices and resolve conflicting named successions and local boundaries.
+- [ ] Trace original 1968 election papers, reconcile final 2022 vote and ballot denominators and verify constituent and later local accessions, recent replacements, and dated policy implementation.
