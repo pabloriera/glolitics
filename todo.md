@@ -704,3 +704,12 @@
 
 - [ ] Extend early county, municipal and customary authority, including eastern Finnmark, Svalbard, Jan Mayen, and pre-statutory Sámi governance.
 - [ ] Add further historical elections, cabinet and parliamentary offices, and sourced economic and social policy by government and party.
+
+## Oman authority history
+
+- [x] Review early coastal and inland authority, competing Omani jurisdictions and connections across the Indian Ocean.
+- [x] Trace modern rulers, executive and Council institutions, and verified elections.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Verify early dynastic and local officeholders, changes in territorial reach, the Buraimi dispute and provincial and municipal authority.
+- [ ] Retrieve Shura candidate vote totals, historical and municipal returns, and the 2026 municipal results after polling. Extend executive rosters and policy outcomes.
