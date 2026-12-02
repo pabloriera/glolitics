@@ -900,3 +900,12 @@
 
 - [ ] Corroborate local and concurrent historical authority, early appointees, protectorate caids, wartime district command and geographic limits.
 - [ ] Add earlier elections, full Assembly and council results and rosters, complete cabinet succession and party evidence, and sourced policy outcomes.
+
+## Greece authority history
+
+- [x] Review Ottoman, Venetian, and local authority, independence and territorial change, monarchy and republic, and overlapping wartime and military authority from 1526.
+- [x] Verify national and regional offices, both 2023 election rounds and the 2023–2026 executive record, and source-linked policies.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Corroborate early Ottoman, Venetian, and local successions, the monastic and ecclesiastical records, and territorial limits during occupations and accessions.
+- [ ] Extend historical and local elections, verify remaining appointment dates and seat replacements, and add party platforms and independent policy outcome evidence.

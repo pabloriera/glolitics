@@ -2962,3 +2962,49 @@ hist-tn-axis-occupation,German and Italian occupation authority in Tunisia,histo
 hist-tn-allied-ww2,Allied military command during the Tunisia campaign,historical-polity,Africa,,,tn-chronology,Allied entry and captures during the Tunisia campaign
 hist-tn-independent-kingdom,Kingdom of Tunisia after independence,historical-polity,Africa,,,tn-chronology,Independence in 1956 and abolition of monarchy in 1957
 hist-tn-2011-transition,Tunisian revolutionary and constituent transition,historical-polity,Africa,,,tn-arch-presidents,2011 interim and constituent offices and constitutional transition
+hist-gr-ottoman-mainland,Ottoman Rumelia and mainland Greek jurisdictions,historical-polity,Europe,,,gr-brit-history,Ottoman administration of parts of present-day Greece
+hist-gr-ottoman-morea,Ottoman Morea / Peloponnese,historical-polity,Europe,,,gr-chronology,Morea eyalet and subsequent governors
+hist-gr-venetian-morea,Venetian Kingdom of the Morea and provincial administration,historical-polity,Europe,,,gr-chronology,"Venetian Morea, 1685–1715"
+hist-gr-mani,Mani peninsula and its autonomous beys,historical-polity,Europe,,,gr-chronology,"Mani, de facto autonomy and local beys"
+hist-gr-ottoman-thessaly,Ottoman Thessaly / Tirhala administration,historical-polity,Europe,,,gr-chronology,"Ottoman Thessaly, boundaries and walis"
+hist-gr-ottoman-selanik,Ottoman Thessaloniki / Selanik administration,historical-polity,Europe,,,gr-chronology,"Ottoman Thessalonica, governors and accession"
+hist-gr-ottoman-yanya,Ottoman Yanya / Ioannina and the semi-autonomous pashalik,historical-polity,Europe,,,gr-chronology,"Epirus, Yanya walis and Ali Pasha"
+hist-gr-western-thrace,"Western Thrace, local provisional and inter-Allied administrations",historical-polity,Europe,,,gr-chronology,"Western Thrace, 1913 and 1919–1920 regimes"
+hist-gr-venetian-candia,Venetian Kingdom of Candia / Crete,historical-polity,Europe,,,gr-chronology,Venetian Dukes and general superintendents of Candia
+hist-gr-ottoman-crete,Ottoman Crete / Girit administration,historical-polity,Europe,,,gr-chronology,"Ottoman Girit, provinces and walis"
+hist-gr-cretan-state,Autonomous Cretan State under the Great Powers and Ottoman suzerainty,historical-polity,Europe,,,gr-chronology,"International Council and Cretan State, 1898–1913"
+hist-gr-venetian-ionian,Venetian Ionian Islands and mainland dependencies,historical-polity,Europe,,,gr-chronology,Ionian dependencies and Venetian general superintendents
+hist-gr-ionian-transitions,"Ionian Islands, French administration and Russo-Ottoman Septinsular Republic",historical-polity,Europe,,,gr-chronology,"French occupations, the Russo-Ottoman protectorate and Septinsular Senate"
+hist-gr-ionian-united-states,"United States of the Ionian Islands, British protectorate and Ionian Senate",historical-polity,Europe,,,gr-chronology,"United States of the Ionian Islands, British administration and Senate"
+hist-gr-duchy-naxos,Duchy of the Archipelago / Naxos and Ottoman succession,historical-polity,Europe,,,gr-chronology,Dukes of the Archipelago and transition to Ottoman rule
+hist-gr-samos,Samos revolutionary administration and autonomous principality,historical-polity,Europe,,,gr-chronology,Military-Political System and later Princes of Samos
+hist-gr-ottoman-dodecanese,Ottoman Rhodes and Dodecanese administration,historical-polity,Europe,,,gr-chronology,"Rhodes, Ottoman rule and provincial administration"
+hist-gr-italian-dodecanese,Italian Rhodes and Dodecanese / Italian Aegean Islands,historical-polity,Europe,,,gr-chronology,"Italian commanders and governors, 1912–1943"
+hist-gr-dodecanese-1943-48,"Dodecanese under German, British and transitional Greek administration",historical-polity,Europe,,,gr-chronology,"Rhodes and Dodecanese, 1943–1948 control and incorporation"
+hist-gr-mount-athos,Mount Athos / Holy Mountain monastic and civil authority,subnational-jurisdiction,Europe,,,gr-greece-law,"Article 105, self-government of the monasteries and state's supervision"
+hist-gr-revolutionary-administration,Provisional Administration and Hellenic State during independence,historical-polity,Europe,,,gr-arch-1822_1833_s,"Revolutionary executives, governor and collective administration"
+hist-gr-peloponnesian-senate,Peloponnesian Senate and revolutionary local administration,historical-polity,Europe,,,gr-chronology,"Greek local insurrectionist administrations, Peloponnese"
+hist-gr-western-greece-senate,Revolutionary Senate of Western Continental Greece,historical-polity,Europe,,,gr-chronology,President at Mesolongi and local insurrectionist administration
+hist-gr-eastern-areopagus,Revolutionary Areopagus of Eastern Continental Greece,historical-polity,Europe,,,gr-chronology,President at Salona and local insurrectionist administration
+hist-gr-kingdom,"Kingdom of Greece, interregna and regencies",historical-polity,Europe,,,gr-archontology,"Kingship, 1833–1924 and 1935–1973"
+hist-gr-second-republic,Second Hellenic Republic,historical-polity,Europe,,,gr-parliament-chronology,1924–1935 republic and constitutional history
+hist-gr-national-defence,Provisional Government of National Defence in Thessaloniki,historical-polity,Europe,,,gr-chronology,National Schism and National Defence government
+hist-gr-government-in-exile,Greek government in exile during the Second World War,historical-polity,Europe,,,gr-chronology,Government-in-exile chronology and named prime ministers
+hist-gr-axis-government,Greek State administration under Axis occupation,historical-polity,Europe,,,gr-arch-1941_1944_s,Heads of government during Axis occupation
+hist-gr-mountain-government,Political Committee of National Liberation / Mountain Government,historical-polity,Europe,,,gr-arch-1944_s,"Political Committee for National Liberation, 1944 presidents"
+hist-gr-provisional-democratic-government,Provisional Democratic Government during the Greek Civil War,historical-polity,Europe,,,gr-arch-1947_49_s,Presidents and territorial limits of rival administration
+hist-gr-military-junta,Military junta and presidency before the restoration of democracy,historical-polity,Europe,,,gr-parliament-chronology,"1967 coup, constitutional and democratic restoration history"
+hist-gr-occupation-zones,"German, Italian and Bulgarian occupation zones of Greece",historical-polity,Europe,,,gr-chronology,"Occupation, 1941–1946, local and military administrations"
+hist-gr-region-attica,Region of Attica,subnational-jurisdiction,Europe,,,gr-regions-archive,"Regional election archive, Attica"
+hist-gr-region-central-greece,Region of Central Greece,subnational-jurisdiction,Europe,,,gr-regions-archive,"Regional election archive, Central Greece"
+hist-gr-region-central-macedonia,Region of Central Macedonia,subnational-jurisdiction,Europe,,,gr-regions-archive,"Regional election archive, Central Macedonia"
+hist-gr-region-crete,Region of Crete,subnational-jurisdiction,Europe,,,gr-regions-archive,"Regional election archive, Crete"
+hist-gr-region-east-macedonia-thrace,Region of Eastern Macedonia and Thrace,subnational-jurisdiction,Europe,,,gr-regions-archive,"Regional election archive, Eastern Macedonia and Thrace"
+hist-gr-region-epirus,Region of Epirus,subnational-jurisdiction,Europe,,,gr-regions-archive,"Regional election archive, Epirus"
+hist-gr-region-ionian,Region of Ionian Islands,subnational-jurisdiction,Europe,,,gr-regions-archive,"Regional election archive, Ionian Islands"
+hist-gr-region-north-aegean,Region of North Aegean,subnational-jurisdiction,Europe,,,gr-regions-archive,"Regional election archive, North Aegean"
+hist-gr-region-peloponnese,Region of Peloponnese,subnational-jurisdiction,Europe,,,gr-regions-archive,"Regional election archive, Peloponnese"
+hist-gr-region-south-aegean,Region of South Aegean,subnational-jurisdiction,Europe,,,gr-regions-archive,"Regional election archive, South Aegean"
+hist-gr-region-thessaly,Region of Thessaly,subnational-jurisdiction,Europe,,,gr-regions-archive,"Regional election archive, Thessaly"
+hist-gr-region-west-greece,Region of Western Greece,subnational-jurisdiction,Europe,,,gr-regions-archive,"Regional election archive, Western Greece"
+hist-gr-region-west-macedonia,Region of Western Macedonia,subnational-jurisdiction,Europe,,,gr-regions-archive,"Regional election archive, Western Macedonia"

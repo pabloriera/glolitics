@@ -237,6 +237,8 @@ The [Suriname batch](suriname-history.md) covers Indigenous and Maroon authority
 
 The [Tunisia batch](tunisia-history.md) covers late Hafsid and competing Mediterranean authorities, the Ottoman regency, the beys and protectorate, wartime overlaps, republican and current offices, and the 2024 presidential tally and aggregation-centre returns.
 
+The [Greece batch](greece-history.md) covers mainland and island authorities, independence and territorial change, monarchy and republic, overlapping wartime and military governments, recent national and regional offices, and both 2023 parliamentary election rounds.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
