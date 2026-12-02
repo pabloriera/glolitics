@@ -1316,3 +1316,12 @@
 
 - [ ] Extend early provincial and community offices and clarify disputed historical jurisdiction and appointment dates.
 - [ ] Recover original detailed CEC results, individual parliamentary mandate and oath stages and later substitutions, and document portfolio changes and policy implementation.
+
+## Burundi authority history
+
+- [x] Review the monarchy, documented local and colonial administrations, republics, concurrent authorities and provincial reorganization.
+- [x] Reconcile the original legislative and Senate records and verify government accessions, future election stages and selected policy actions separately.
+- [x] Build and verify the shared data, coverage notes, country documentation and generated README summary.
+
+- [ ] Extend early local authority, provincial appointment and handover records, and the complete nominal parliamentary oaths and replacements.
+- [ ] Recover the original 2027 candidacy decisions, appeal dispositions and final list, and extend cabinet and policy implementation evidence.

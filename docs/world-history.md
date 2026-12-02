@@ -331,6 +331,8 @@ The [Lesotho batch](lesotho-history.md) covers Basotho and local chiefs, success
 
 The [Armenia batch](armenia-history.md) covers Iranian, Ottoman and Russian jurisdictions, the First Republic, Soviet and restored governments, bounded Karabakh claims, and the June 2026 election, current parliamentary roster and separate cabinet stages.
 
+The [Burundi batch](burundi-history.md) covers the monarchy and regional authorities, shared Ruanda–Urundi, successive republican institutions, original 2025 Assembly and Senate records, and early stages of the 2027 presidential election.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
