@@ -383,6 +383,8 @@ The [State of Palestine batch](palestine-history.md) covers dated and overlappin
 
 The [Brunei Darussalam batch](brunei-darussalam-history.md) covers the sultanate and linked coastal and upriver authorities, British protection, wartime occupations, independence, and separately dated contemporary appointments, oaths and cabinet policies.
 
+The [São Tomé and Príncipe batch](sao-tome-and-principe-history.md) covers separate island captaincies, rival and colonial authorities, independence, and signed 2026 national returns alongside separately documented ministerial, regional and municipal accessions.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
