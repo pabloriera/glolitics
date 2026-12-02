@@ -3962,3 +3962,25 @@ hist-dk-faroe-before-selfgovernment,"Faroe Islands, lawspeakers, royal officials
 hist-dk-faroe-british-wartime,British wartime command in the Faroe Islands,historical-polity,Europe,,,dk-faroe-history,"Allied (British) occupation, maritime and military command"
 hist-dk-greenland-colonial-administrations,"Greenland royal trading, colonial and county administration",historical-polity,Americas,,,dk-greenland-history,"1721 colony, trade administration, northern and southern divisions, county after 1953"
 dk-copenhagen,City of Copenhagen municipal executive,subnational-jurisdiction,Europe,,,dk-2026-copenhagen-mayor,Lord Mayor in Copenhagen municipal government
+hist-nl-habsburg-low-countries,Habsburg Low Countries,historical-polity,Europe,,,nl-brit-history,"Habsburg inheritance, Charles V and the transfer to Philip II"
+hist-nl-duchy-of-guelders,Duchy of Guelders / Hertogdom Gelre,historical-polity,Europe,,,nl-brit-history,Guelders and the Habsburg consolidation of the Low Countries
+hist-nl-utrecht-bishopric,Temporal Prince-Bishopric of Utrecht / Het Sticht,historical-polity,Europe,,,nl-brit-history,Utrecht and the Habsburg consolidation of the Low Countries
+hist-nl-united-provinces,Dutch Republic / United Provinces,historical-polity,Europe,,,nl-ws-htm,1579 Union of Utrecht and 1581 Act of Abjuration through 1795
+hist-nl-holland-zeeland-utrecht,"Stadtholderal authority of Holland, Zeeland and Utrecht",historical-polity,Europe,,,nl-ws-htm,"Collective and separately timed provincial stadtholderal authority, including national military offices"
+hist-nl-friesland-stadtholders,Friesland stadtholderate / Fries stadhouderschap,historical-polity,Europe,,,nl-ws-htm,Friesland’s position in the United Provinces and Orange-Nassau succession
+hist-nl-batavian-republic,Batavian Republic and Batavian Commonwealth,historical-polity,Europe,,,nl-ws-htm,"1795 revolution, 1796 Batavian Republic and successive Commonwealth constitutions"
+hist-nl-kingdom-holland,Napoleonic Kingdom of Holland / Koningrijk Holland,historical-polity,Europe,,,nl-ws-htm,"1806 proclamation, Louis and Louis II, and 1810 annexation"
+hist-nl-french-annexation,French imperial administration in the annexed Netherlands,historical-polity,Europe,,,nl-ws-htm,"1810–1813 French annexation, departmental government and governor-general"
+hist-nl-united-netherlands-1813,"United Netherlands and restoration of sovereign authority, 1813–1815",historical-polity,Europe,,,nl-ws-htm,"General Executive and Sovereign Prince, 1813–1815"
+hist-nl-united-kingdom-netherlands,"Kingdom of the Netherlands including present Belgium, 1815–1830/1839",historical-polity,Europe,,,nl-ws-htm,"1815 foundation, Belgian independence claim and 1839 recognition"
+hist-nl-duchy-limburg,Duchy of Limburg in personal union with the Netherlands,historical-polity,Europe,,,nl-ws-htm,1839–1867 Duchy of Limburg and provincial governors or commissioners
+hist-nl-german-occupation,German occupation of the European Netherlands,historical-polity,Europe,,,nl-ws-htm,"Military governors, Reich commissioner and 1940–1945 occupation"
+hist-nl-wartime-government-exile,"Netherlands government in wartime exile, 1940–1945",historical-polity,Europe,,,nl-ws-htm,Wilhelmina in London and wartime Netherlands government
+hist-nl-kingdom-charter,Charter institutions of the Kingdom of the Netherlands,historical-polity,Europe,,,nl-kingdom-government,Constitutional framework and current constituent countries and special municipalities
+hist-nl-netherlands-antilles,Netherlands Antilles / Nederlandse Antillen,historical-polity,Americas,,,nl-curacao-ws,"Curaçao and the Netherlands Antilles, autonomy under the 1954 Charter and dissolution in 2010"
+hist-nl-thorn-abbey,Imperial Abbey of Thorn / Rijksabdij van Thorn,historical-polity,Europe,,,nl-ws-htm,"States of the Holy Roman Empire in Limburg, Thorn"
+hist-nl-curacao-dependencies,Curaçao and Dependencies / Curaçao en Onderhorigheden,historical-polity,Americas,,,nl-curacao-ws,"Curaçao colonial governors, dependencies and transition to the Netherlands Antilles"
+nl-bonaire,Bonaire public body and predecessor island government,subnational-jurisdiction,Americas,,,nl-ws-bonaire,"Bonaire, island governors and the 2010 transition"
+nl-saba,Saba public body and predecessor island government,subnational-jurisdiction,Americas,,,nl-saba-chronology,"Saba, island governors and the 2010 transition"
+nl-sint-eustatius,Sint Eustatius public body and predecessor island government,subnational-jurisdiction,Americas,,,nl-statia-exact,"Island governors, direct rule and return to self-government"
+nl-overijssel-province,Province of Overijssel,subnational-jurisdiction,Europe,,,nl-ws-prov,Overijssel provincial political history and commissioners

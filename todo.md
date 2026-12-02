@@ -1247,3 +1247,12 @@
 - [x] Verify and import the 2026 Folketing results, contemporary accessions and selected public policy stages.
 - [x] Verify and push the shared data, coverage register, country documentation and README summary.
 - [ ] Extend Danish, Faroese and Greenlandic local and wartime offices, recover the definitive Greenland return, verify Folketing mandate approval and substitutions, and gather historical election returns and independently verified policy outcomes.
+
+## Netherlands authority history
+
+- [x] Review the European Low Countries, constituent provinces, Habsburgs, Republic and French regimes, occupation and exile, and Caribbean changes from 1526 onward.
+- [x] Verify Kingdom and Netherlands offices, the 2025 election and parliamentary accessions, the 2026 cabinet and contemporary policy.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Extend Low Countries and provincial successions, local wartime authority, and original Caribbean Indigenous, colonial and public-body records.
+- [ ] Verify earlier and local electoral returns, later House substitutions, additional Kingdom and territorial offices, original Charter and accession instruments, and evidence of policy implementation.

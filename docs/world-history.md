@@ -315,6 +315,8 @@ The [Estonia batch](estonia-history.md) covers Livonian and imperial jurisdictio
 
 The [Denmark batch](denmark-history.md) covers the Crown, duchies and parliamentary and wartime authorities, separately scoped Faroese and Greenlandic governments, and the 2026 Folketing election, ministry and speakership transitions.
 
+The [Netherlands batch](netherlands-history.md) covers Habsburg and confederal authorities, French and constitutional transitions, concurrent wartime institutions, Caribbean and Kingdom scopes, and the certified 2025 election, named House oaths and 2026 cabinet.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
