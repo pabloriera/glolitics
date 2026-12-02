@@ -1451,3 +1451,12 @@
 
 - [ ] Verify early chiefly accessions and district authority, and expand original evidence for royal, colonial and local proceedings.
 - [ ] Obtain original complete 2023 constituency returns, individual parliamentary and Cabinet oaths, current portfolios, and further municipal succession and policy implementation.
+
+## Timor-Leste authority history
+
+- [x] Review early local authorities, Oecusse and colonial and independent transitions, including concurrent resistance, occupation and UN government.
+- [x] Verify and import the 1999 popular consultation, contemporary elections and office accessions, and selected policy evidence.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Verify older local and colonial offices and actual jurisdictions, including earlier Liurai successions, borders and 1908–1940 Portuguese governors.
+- [ ] Obtain earlier and municipal election returns, original regional enactments, individual parliamentary and cabinet accessions and substitutions, and policy implementation.
