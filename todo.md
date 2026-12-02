@@ -803,3 +803,12 @@
 
 - [ ] Corroborate early kingdom reigns, minor chiefdoms, protectorate district and frontier offices, and post-restoration local institutions, including Bunyoro’s contested management.
 - [ ] Retrieve historical national elections, Kabale Municipality’s official 2026 constituency return and subsequent legislative challenges and reruns. Extend sourced party profiles, government programmes and policy outcomes.
+
+## Ghana authority history
+
+- [x] Review historical, customary, coastal, colonial and national authorities from 1526 onward.
+- [x] Trace independence, constitutional and military successions, verified election returns and selected policy evidence.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Verify earlier customary rulers, scope and dates, extend local and district administrations, and corroborate company and colonial authority at each fort.
+- [ ] Retrieve a certified Ablekuma North presidential return, the official July legislative collation, and earlier full nationwide and regional returns. Extend supporting sources for party programmes and policy outcomes.

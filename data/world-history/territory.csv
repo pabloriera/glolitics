@@ -2674,3 +2674,38 @@ hist-ug-company-concessions,Imperial British East Africa Company authority in Ug
 hist-ug-protectorate,"Uganda Protectorate, commission and colonial government",historical-polity,Africa,,,ug-chronology,"Provisional protection, 1894 Crown protection and territorial enlargement"
 hist-ug-independent-commonwealth,Independent Uganda under a Commonwealth monarchy,historical-polity,Africa,,,ug-chronology,"Independence 9 October 1962, constitutional monarchy and governor-general through 8 October 1963"
 hist-ug-tanzanian-forces,Tanzanian military authority in Uganda after Amin’s overthrow,historical-polity,Africa,,,ug-chronology,"Tanzanian occupation forces, April 1979 to July 1981"
+hist-gh-asante,Asanteman and its customary authorities,historical-polity,Africa,,,ci-ghana-native,"Asanteman, political chronology and Asantehene"
+hist-gh-fante,"Fante Confederation, 1868–1873",historical-polity,Africa,,,ci-ghana-native,Fanti Confederation and 1871 Mankessim constitution
+hist-gh-bono-manso,Bono Manso kingdom,historical-polity,Africa,,,gh-brit-bono-v2,Bono kingdom and its sixteenth-century trade and extent
+hist-gh-bono-techiman,Bono–Techiman customary jurisdiction,historical-polity,Africa,,,ci-ghana-native,Bono-Tekyiman and Tekyimanhene roster
+hist-gh-dagbon,Dagbon state and customary authorities,historical-polity,Africa,,,ci-ghana-native,Dagomba (Dagbon) and Ya-Na roster
+hist-gh-gonja,Gonja state and customary authorities,historical-polity,Africa,,,ci-ghana-native,Gonja political chronology and Yagbongwura roster
+hist-gh-ga,Gã customary authorities in Accra,historical-polity,Africa,,,ci-ghana-native,Gã (Nkran) succession and historical notes
+hist-gh-akyem-abuakwa,Akyem Abuakwa state and customary jurisdiction,historical-polity,Africa,,,ci-ghana-native,Akyem Abuakwa succession and historical notes
+hist-gh-ahanta,Ahanta customary authorities,historical-polity,Africa,,,ci-ghana-native,Ahanta succession and historical notes
+hist-gh-akwamu,Akwamu state and customary authorities,historical-polity,Africa,,,ci-ghana-native,Akwamu succession and historical notes
+hist-gh-akuapem,Akuapem customary authorities,historical-polity,Africa,,,ci-ghana-native,Akuapem succession and historical notes
+hist-gh-denkyira,Denkyira state and customary authorities,historical-polity,Africa,,,ci-ghana-native,Denkyira succession and historical notes
+hist-gh-effutu,Effutu (Simpa) customary jurisdiction,historical-polity,Africa,,,ci-ghana-native,Effutu succession and historical notes
+hist-gh-mamprusi,Mamprusi state and customary authorities,historical-polity,Africa,,,ci-ghana-native,Mamprusi succession and historical notes
+hist-gh-nanumba,Nanumba customary jurisdiction,historical-polity,Africa,,,ci-ghana-native,Nanumba succession and historical notes
+hist-gh-wa,Wa customary authorities,historical-polity,Africa,,,ci-ghana-native,Wa succession and historical notes
+hist-gh-anlo,Anlo Ewe customary authorities,historical-polity,Africa,,,ci-ghana-native,Anlo succession and historical notes
+hist-gh-asogli,Asogli customary authorities,historical-polity,Africa,,,ci-ghana-native,Ho-Asogli succession and historical notes
+hist-gh-krachi,Krachi customary authorities,historical-polity,Africa,,,ci-ghana-native,Krachi succession and historical notes
+hist-gh-portuguese,Portuguese Gold Coast fort administration,historical-polity,Africa,,,se-ghana,Portuguese Gold Coast
+hist-gh-dutch,Dutch Gold Coast forts and trading posts,historical-polity,Africa,,,se-ghana,Dutch Gold Coast
+hist-gh-danish,Danish Gold Coast forts and trading posts,historical-polity,Africa,,,se-ghana,Danish Gold Coast
+hist-gh-prussian,Brandenburg and Prussian Gold Coast forts,historical-polity,Africa,,,se-ghana,Brandenburger/Prussian Gold Coast
+hist-gh-english-posts,English and British Gold Coast company settlements,historical-polity,Africa,,,se-ghana,"Gold Coast, early English/British settlements and their companies"
+hist-gh-gold-coast,British Gold Coast Settlements and Colony,historical-polity,Africa,,,se-ghana,"Gold Coast, crown colony and governors"
+hist-gh-french-anomabu,French fort administration at Anomabu,historical-polity,Africa,,,se-ghana,"Gold Coast chronology, French Fort Annamaboe"
+hist-gh-ashanti-colony,"British Ashanti Protectorate, Colony and Region",historical-polity,Africa,,,se-ghana,Ashanti
+hist-gh-northern-colony,British Northern Territories of the Gold Coast,historical-polity,Africa,,,se-ghana,Northern Territories
+hist-gh-coastal-region,"Gold Coast Colony Region, 1945–1953",historical-polity,Africa,,,se-ghana,Gold Coast Colony Region
+hist-gh-british-togoland,British Togoland and Trans-Volta/Togoland,historical-polity,Africa,,,se-ghana,British Togoland
+hist-gh-german-togoland,Western districts of German Togoland in present Ghana,historical-polity,Africa,,,se-ghana,Dagbon and British Togoland chronology
+hist-gh-western-togo-claim,Western Togoland Restoration Front claim,historical-polity,Africa,,,se-ghana,"British Togoland chronology, contemporary claim"
+gh-northern-region,Northern Region of Ghana,subnational-jurisdiction,Africa,,,se-ghana,"Northern Territories, 1953 region and independence"
+gh-ashanti-region,Ashanti Region of Ghana,subnational-jurisdiction,Africa,,,se-ghana,Ashanti Region from 1953 and incorporation into Ghana
+gh-ablekuma-north,Ablekuma North parliamentary constituency,subnational-jurisdiction,Africa,,,gh-july-rerun,"Rerun report, constituency geography and creation"

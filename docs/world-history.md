@@ -215,6 +215,8 @@ The [United Kingdom batch](united-kingdom-history.md) covers the separate Crowns
 
 The [Uganda batch](uganda-history.md) covers historic and restored kingdoms and local offices, the protectorate, national and overlapping transitional authorities, and the 2026 presidential and parliamentary returns.
 
+The [Ghana batch](ghana-history.md) covers customary authorities, overlapping coastal forts and colonial administrations, Ghanaian independence and republican executives, the British Togoland plebiscite, and verified presidential and parliamentary election returns.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
