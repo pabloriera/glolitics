@@ -48,7 +48,7 @@
 ## Worldwide collection queue
 
 - [ ] Complete the Protectorate, Great Britain, and present-day United Kingdom chronologies in the current window.
-- [ ] Extend the in-window Inca and Japan records using specialist chronologies and local sources.
+- [ ] Extend the in-window Inca records using specialist chronologies and local sources.
 - [ ] Add further verified authority batches across Oceania, Asia, Africa, Europe, and the Americas from 1526 onward.
 - [ ] Expand coverage beyond M49 to documented historical, Indigenous, territorial, and subnational authorities.
 - [ ] Add independently evidenced territorial extents, competing chronologies and field revisions, and historical policy observations.
@@ -631,3 +631,12 @@
 
 - [ ] Verify early provincial rosters and district boundaries, reconcile 1941 and 1968 office dates, and extend Kurdish, tribal and other local authorities.
 - [ ] Extend legislature and cabinet histories, verify earlier elections and the 2025 minority-seat winners, and retrieve regional and provincial returns and policy records.
+
+## Japan authority history
+
+- [x] Review the imperial, shogunal, regional, occupation and constitutional sources from 1526 onward.
+- [x] Record sourced executives, changing jurisdictions, and the 2026 national parliamentary election returns.
+- [x] Verify the SQLite build and documented queries, refresh the README and publish the batch.
+
+- [ ] Verify court and cabinet calendars, expand domain and local offices and boundaries, and source additional Ryukyu and Indigenous governance records.
+- [ ] Add named proportional representatives, losing district candidates, historical elections, full cabinet appointments, and dated party and policy evidence.

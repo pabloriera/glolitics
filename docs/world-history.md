@@ -177,6 +177,8 @@ The [Sweden batch](sweden-history.md) covers Crown and regency, the chancellery 
 
 The [Iraq batch](iraq-history.md) covers Ottoman and Safavid provinces, Mamluk and Kurdish authorities, British administration, the monarchy and republic, federal and regional offices, and certified federal election returns.
 
+The [Japan batch](japan-history.md) covers the imperial court, shogunates and daimyo domains, Ryukyu and selected Ainu authority, imperial and postwar executives, occupation administrations, and definitive 2026 election returns.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
