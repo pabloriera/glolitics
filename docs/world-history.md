@@ -345,6 +345,8 @@ The [Rwanda batch](rwanda-history.md) covers regional and royal authority, local
 
 The [North Macedonia batch](north-macedonia-history.md) covers Ottoman and changing Vardar authorities, wartime overlaps, Yugoslav and independent institutions, the 2024 national returns and accessions, and 2025 municipal returns and subsequent repeat voting.
 
+The [El Salvador batch](el-salvador-history.md) covers Nahua and other local authority, colonial and federal government, military and civil-war institutions, and the distinct 2024 national, municipal and PARLACEN election and accession stages.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
