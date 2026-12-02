@@ -2071,3 +2071,16 @@ hist-pg-bougainville-allied,Allied sectors on Bougainville including Torokina,hi
 hist-pg-tolai-villages,Tolai village authorities of the Gazelle Peninsula,historical-polity,Oceania,,,pg-tolai-community,Political organization and social control
 pg-central-province,Central Province,subnational-jurisdiction,Oceania,,,pg-pm-2022,Central provincial result and authority of the provincial governor
 pg-national-capital-district,National Capital District,subnational-jurisdiction,Oceania,,,pg-ncd-governor,Office of NCD governor and official district reporting
+hist-se-finland,Finland under the Swedish Crown,historical-polity,Europe,,,se-finland-info,"Main outlines of Finnish history, Swedish period and the Finnish War"
+hist-se-estland,Duchy of Estonia under Sweden (Estland),historical-polity,Europe,,,se-ws-estonia,"Swedish Estonia, allegiance of Reval and northern districts, governors and cession"
+hist-se-livland,Swedish Livonia (Livland),historical-polity,Europe,,,se-ws-latvia2,"Riga and western Livonia, Swedish Governors and the Treaty of Nystad"
+hist-se-pomerania,Swedish Pomerania and Rügen,historical-polity,Europe,,,se-ws-germany,"Swedish Pomerania, treaties and governor-general chronology"
+hist-se-norway-union,Kingdom of Norway in personal union with Sweden,historical-polity,Europe,,,se-norway-arch-union,"Norway heads of state, 1814–1905"
+hist-se-scania,Skåne and the Southern Swedish Governor-Generalship,historical-polity,Europe,,,se-ws,"Scania section, cession and governors-general of Skåne, Halland and Blekinge"
+hist-se-gotland,Gotland and its competing administrations,historical-polity,Europe,,,se-ws,"Gotland Island, chronology of Danish, Swedish and Russian authorities"
+hist-se-new-sweden,New Sweden on the Delaware River,historical-polity,Americas,,,se-ushistory-shared,"New Sweden, expeditions, settlements and 1655 Dutch conquest"
+hist-se-gold-coast,Swedish Gold Coast forts and trading posts,historical-polity,Africa,,,se-ghana,"Swedish Gold Coast chronology, territorial descriptions and officer roster"
+hist-se-saint-barthelemy,Saint Barthélemy under Swedish rule,historical-polity,Americas,,,se-ws-st-bart,"Swedish colony, governors and the 1878 retrocession"
+hist-se-hesse-union,Hesse-Kassel under the shared Swedish monarch,historical-polity,Europe,,,se-ws,"Sweden chronology, personal union with Hesse-Kassel, 1730–1751"
+hist-se-ingria,"Swedish Ingria, Narva and Kexholm administration",historical-polity,Europe,,,ru-ws,"Swedish Ingria, Treaty of Stolbovo and subsequent officeholders"
+se-sameting,Sametinget in Sweden,subnational-jurisdiction,Europe,,,se-sameting-law,"Sametingslag (1992:1433), Chapter 1 and Chapter 2"

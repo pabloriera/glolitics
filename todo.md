@@ -594,3 +594,13 @@
 
 - [ ] Trace earlier village and clan authorities in Kiriwina, North Mekeo, Tolai communities, the Highlands and Bougainville. Extend district boundaries and officeholders across colonial, wartime and provincial administrations.
 - [ ] Verify the outcome of the scheduled Bougainville ratification vote, recover full earlier regional and Motu Koita results, and extend the pre-1972 national assembly returns and the incomplete 2007 and 2022 constituency counts.
+
+## Sweden authority history
+
+- [x] Review the Crown, regencies, cabinet and parliamentary authorities from 1526 onward.
+- [x] Trace changing jurisdictions, cross-border overlaps and source-supported electoral results.
+- [x] Verify and publish the shared database, source evidence, coverage register and README summary.
+
+- [ ] Verify the formal 2026 change of government and expand earlier cabinet memberships, caretaker periods and speaker successions.
+- [ ] Extend county, municipal, Indigenous and overseas local authorities, including historical siida and sameby jurisdictions, and research Bremen-Verden and Wismar.
+- [ ] Extend earlier elections and constituency returns, territorial boundaries and original treaty and calendar evidence.
