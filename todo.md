@@ -1546,3 +1546,8 @@
 - [x] Verify and push the shared data, coverage register, country documentation and README summary.
 - [ ] Verify named early inland and coastal authorities and the dates and jurisdiction of early rulers, regencies and competing administrations.
 - [ ] Locate original 1962 and 1965 election declarations, fuller district and local succession, individual council and cabinet oaths or replacements, and policy implementation evidence.
+
+## Initial coverage summary
+
+- [x] Add the coverage register's initial review totals to the generated README.
+- [x] Verify country and other-area totals against the shared SQLite database and publish.
