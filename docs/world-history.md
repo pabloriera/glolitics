@@ -183,6 +183,8 @@ The [Zimbabwe batch](zimbabwe-history.md) covers linked Mutapa, Manyika, Butua a
 
 The [Japan batch](japan-history.md) covers the imperial court, shogunates and daimyo domains, Ryukyu and selected Ainu authority, imperial and postwar executives, occupation administrations, and definitive 2026 election returns.
 
+The [Viet Nam batch](vietnam-history.md) covers dynasties and lordships, French and other wartime administrations, concurrent northern, southern and revolutionary governments, the 2025 provincial reorganization and all 500 elected deputies in 2026.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
