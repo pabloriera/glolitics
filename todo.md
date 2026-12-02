@@ -1116,3 +1116,12 @@
 
 - [ ] Verify settlement-level Indigenous and early colonial authority, regional office dates, and later provincial, comarca and municipal accessions.
 - [ ] Retrieve primary Assembly, district and municipal election returns and final appeals, and extend cabinet and party history and policy implementation.
+
+## Sri Lanka authority history
+
+- [x] Review competing kingdoms, colonial and provincial rule, the Kandyan annexation, national government and wartime authorities from 1526 onward.
+- [x] Verify the 2024 presidential and parliamentary returns and dated contemporary offices and policy. Reconcile the compiled initial parliamentary roster against the signed seat allocations.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Recover original parliamentary membership Gazettes, transcribe district list and preference votes, and extend earlier election cycles and contemporary office successions.
+- [ ] Verify early royal successions and local authority in Sinhala, Tamil and colonial records and extend civil-war, provincial, municipal and policy implementation coverage.

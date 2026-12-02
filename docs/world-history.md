@@ -285,6 +285,8 @@ The [Czechia batch](czechia-history.md) covers the Bohemian Crown, Moravia and S
 
 The [Panama batch](panama-history.md) covers customary, Spanish colonial, Colombian, republican and concurrent Canal Zone authority, and documents the signed 2024 presidential canvass alongside the Assembly and Parlacen results.
 
+The [Sri Lanka batch](sri-lanka-history.md) adds competing kingdoms, Portuguese, Dutch and British offices, provincial and wartime authorities, the 2024 presidential stages and parliamentary returns, and contemporary offices and policy.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
