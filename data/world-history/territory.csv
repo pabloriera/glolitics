@@ -3492,3 +3492,48 @@ hist-rs-vojvodina,Autonomous Province of Vojvodina,historical-polity,Europe,,,rs
 hist-rs-kosovo-unmik,United Nations interim administration in Kosovo,historical-polity,Europe,,,rs-un-resolution-original,"Resolution 1244, international civil and security presences and interim administration"
 hist-rs-kosovo-institutions,Kosovo governing institutions and competing status positions,historical-polity,Europe,,,rs-icj-kosovo,Advisory opinion on 17 February 2008 unilateral declaration of independence
 hist-rs-republic-in-federation,Republic of Serbia within the Yugoslav federation and state union,historical-polity,Europe,,,rs-arch-republic-political,"Republic of Serbia from 28 September 1990, through June 2006 state succession"
+hist-az-shirvanshahs,Shirvanshah court centred at Shamakha before Safavid incorporation,historical-polity,Asia,,,az-history-worldstatesmen,"Azerbaijan chronology, Shirvan and 1538 annexation"
+hist-az-safavid-shirvan,Safavid province and beylerbeylik of Shirvan,historical-polity,Asia,,,az-iranica-islamic-history,Safavid administration and disputed Caucasian boundaries
+hist-az-safavid-karabakh,Safavid province of Qarabagh and Ganja,historical-polity,Asia,,,az-history-worldstatesmen,Safavid Qarabagh beylerbeylik centred at Ganja
+hist-az-ottoman-shirvan,Ottoman Eyalet of Şirvan and local occupation,historical-polity,Asia,,,az-history-worldstatesmen,Ottoman period in Shirvan and neighbouring coast
+hist-az-ottoman-ganja,Ottoman Ganja Eyalet and Qarabagh occupations,historical-polity,Asia,,,az-history-worldstatesmen,Ottoman rule in Ganja and Karabakh in the sixteenth and eighteenth centuries
+hist-az-baku-khanate,Khanate of Baku,historical-polity,Asia,,,az-history-worldstatesmen,"Baku, Caspian port, Russian rule, khans and regents"
+hist-az-ganja-khanate,Khanate of Ganja,historical-polity,Asia,,,az-history-worldstatesmen,Ganja Khans and 1804 conquest
+hist-az-javad-khanate,Khanate of Javad,historical-polity,Asia,,,az-history-worldstatesmen,Javad khanate and Quba dependency
+hist-az-quba-khanate,Khanate of Quba,historical-polity,Asia,,,az-history-worldstatesmen,"Quba, Khudat and multiple neighbouring khanates"
+hist-az-salyan-khanate,Khanate of Salyan,historical-polity,Asia,,,az-history-worldstatesmen,"Salyan Khans, Quba dependency and regents"
+hist-az-shaki-khanate,Khanate of Shaki,historical-polity,Asia,,,az-history-worldstatesmen,"Shakki or Sheki, local rule, vassalages, and 1819 abolition"
+hist-az-shirvan-khanate,Khanate of Shirvan or Shamakha,historical-polity,Asia,,,az-history-worldstatesmen,Shamakha khanate and predecessor early rebellion and divided administrations
+hist-az-old-shamakha,Khanate of Old Shamakha,historical-polity,Asia,,,az-history-worldstatesmen,Khoja Shamakha and Muhammad Said Khan
+hist-az-new-shamakha,Khanate of New Shamakha at Aghsu,historical-polity,Asia,,,az-history-worldstatesmen,Yeni Shamakha and Khans at Aghsu
+hist-az-talysh-khanate,Khanate of Talysh or Lankaran,historical-polity,Asia,,,az-history-worldstatesmen,"Talysh–Mughan chronology, Talysh and Lankaran"
+hist-az-nakhchivan-khanate,Khanate of Nakhchivan,historical-polity,Asia,,,az-history-worldstatesmen,"Nakhichevan, khans and Russian protectorate and incorporation"
+hist-az-karabakh-khanate,Khanate of Karabakh,historical-polity,Asia,,,az-history-worldstatesmen,Qarabagh khans and subdivisions or melikdoms
+hist-az-jar-balakan,Jar–Balakan federation of free societies,historical-polity,Asia,,,az-history-worldstatesmen,"Jar-Balakan, five societies and elected qadis"
+hist-az-ilisu,Sultanate of Ilisu and neighbouring highland authority,historical-polity,Asia,,,az-history-worldstatesmen,Ilisu sultans and 1844 abolition
+hist-az-karabakh-melikdoms,The five Armenian melikdoms of Karabakh and related local offices,historical-polity,Asia,,,az-history-worldstatesmen,"Qarabagh, the five melikdoms, also called Khamsa"
+hist-az-caspian-provinces,"Russian Caspian provinces and garrisons, 1723–1735",historical-polity,Asia,,,az-history-worldstatesmen,Russian commanders-in-chief of the Caspian provinces
+hist-az-caucasus-viceroyalty,Russian imperial regional administration and Viceroyalty of the Caucasus,historical-polity,Asia,,,az-arch-caucasus-governors,"Russian Transcaucasia, administrators and viceroys"
+hist-az-muslim-district,Russian military administration of the Muslim District,historical-polity,Asia,,,az-history-worldstatesmen,Military Administrators of the Muslim District
+hist-az-caspian-oblast,Caspian Oblast under the Russian Empire,historical-polity,Asia,,,az-history-worldstatesmen,"Russian administrators of Caspian Oblast, 1841–1846"
+hist-az-baku-governorate,Shemakha Governorate and successor Baku Governorate,historical-polity,Asia,,,az-history-worldstatesmen,Russian military and civil governors of Shemakha and Baku
+hist-az-yelizavetpol-governorate,Yelizavetpol Governorate centred at Ganja,historical-polity,Asia,,,az-history-worldstatesmen,Russian governors and commissars of Yelizavetpol
+hist-az-transcaucasian-commissariat,Transcaucasian Commissariat and Seim,historical-polity,Asia,,,az-arch-caucasus-governors,1917–1918 regional commissariat and legislative Seim
+hist-az-transcaucasian-federation-1918,Transcaucasian Democratic Federative Republic,historical-polity,Asia,,,az-arch-caucasus-governors,22 April to May 1918 federal arrangement
+hist-az-baku-commune,Baku Soviet and Baku Commune,historical-polity,Asia,,,az-history-worldstatesmen,Baku Governorate Soviet of Deputies and Council of People’s Commissars
+hist-az-central-caspian-dictatorship,Central Caspian Dictatorship in Baku and associated military authority,historical-polity,Asia,,,az-history-worldstatesmen,August–September 1918 Central Caspian provisional government
+hist-az-democratic-republic-1918,"Azerbaijan Democratic Republic and National Council, 1918–1920",historical-polity,Asia,,,az-arch-01_polity1,Proclamation and consolidation of national institutions
+hist-az-mughan-authorities,"Competing Mughan and Lankaran governments, 1918–1919",historical-polity,Asia,,,az-history-worldstatesmen,"Provisional Military Dictatorship, regional board and Mughan Soviet Republic"
+hist-az-azerbaijan-ssr,Azerbaijan Soviet Socialist Republic,historical-polity,Asia,,,az-arch-01_polity2,"Soviet republican and party institutions, 1920–1991"
+hist-az-transcaucasian-sfsr,Transcaucasian SFSR and predecessor Soviet federation,historical-polity,Asia,,,az-arch-caucasus-governors,"Transcaucasian Soviet federation, 1922–1936"
+hist-az-nakhchivan-overlapping-1918,"Nakhchivan and Aras rival authorities, 1918–1921",historical-polity,Asia,,,az-history-worldstatesmen,"Local Muslim council, Turkish and Aras governments, British and Armenian authorities"
+hist-az-nakhchivan-assr,Nakhchivan Soviet and autonomous republican administrations,historical-polity,Asia,,,az-history-worldstatesmen,"Nakhchivan Revolutionary Committee, autonomous oblast and autonomous republic"
+hist-az-nakhchivan-autonomous-republic,Nakhchivan Autonomous Republic within Azerbaijan,subnational-jurisdiction,Asia,,,az-treaty-kars-translation,Article V and the modern territorial lineage of autonomy
+hist-az-karabakh-contested-1918,"Contested Karabakh authorities, 1918–1921",historical-polity,Asia,,,az-history-worldstatesmen,"Armenian National Council, Azerbaijani governor-general and British military presence"
+hist-az-nagorno-karabakh-autonomous-oblast,Nagorno-Karabakh Autonomous Oblast within the Azerbaijan SSR,historical-polity,Asia,,,az-karabakh-britannica,"Establishment, autonomy from 1923 and later dispute"
+hist-az-karabakh-soviet-direct-1989,Special Soviet administration of Nagorno-Karabakh,historical-polity,Asia,,,az-history-worldstatesmen,Special Administration Committee and late Soviet contestation
+hist-az-nagorno-karabakh-de-facto,De facto Nagorno-Karabakh Republic or Republic of Artsakh,historical-polity,Asia,,,az-karabakh-britannica,"Proclaimed entity, practical authority and changes after 2020"
+hist-az-nagorno-karabakh-exile-claims,Nagorno-Karabakh former authorities’ claims from Armenia,historical-polity,Asia,,,az-history-worldstatesmen,Dissolution claims and subsequent statements from exile
+hist-az-karabakh-azerbaijani-special-administration,Azerbaijani special administrations in Karabakh after the 2020 and 2023 changes,subnational-jurisdiction,Asia,,,az-history-worldstatesmen,"Territorial changes, Azerbaijani administration and Russian peacekeeping"
+hist-az-talysh-mughan-1993,Proclaimed Talysh–Mughan Autonomous Republic in 1993,historical-polity,Asia,,,az-history-worldstatesmen,1993 proclaimed authority in districts around Lankaran
+hist-az-baku-city-executive,Baku City Executive Authority,subnational-jurisdiction,Asia,,,az-baku-head,Office of the city executive head

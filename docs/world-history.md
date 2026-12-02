@@ -277,6 +277,8 @@ The [Jordan batch](jordan-history.md) covers Ottoman and customary authorities, 
 
 The [Serbia batch](serbia-history.md) covers Ottoman and Habsburg authority, princely and royal succession, Yugoslav and wartime institutions, regional government, the 2026 Assembly election, and the resulting office transitions.
 
+The [Azerbaijan batch](azerbaijan-history.md) covers regional and khanate authority, Russian imperial and Soviet administrations, republican government, Nakhchivan and overlapping Karabakh jurisdictions, and the 2024 presidential and parliamentary election protocols.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
