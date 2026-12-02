@@ -1325,3 +1325,12 @@
 
 - [ ] Extend early customary, island and district authority, and independently date the full parliamentary oath roster, North Malaita declaration and Manele’s formal removal and any caretaker exercise.
 - [ ] Extend provincial appointments, original cabinet instruments and separately documented policy implementation.
+
+## Rwanda authority history
+
+- [x] Review the Rwandan kingdom and earlier and concurrent authorities, colonial and trusteeship institutions, territorial change, republics, civil war and later governments.
+- [x] Verify distinct 2024 presidential, Assembly election and oath stages, current offices and selected policies with dated sources.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Verify earlier customary and royal chronology, internal territorial bounds, and local authority during the 1994 civil war.
+- [ ] Obtain original 2024 constituency and fixed-list mandate detail, named oath and Senate selection records, subsequent accessions and dated policy implementation.

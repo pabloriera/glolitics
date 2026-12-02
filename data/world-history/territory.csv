@@ -4174,3 +4174,27 @@ sb-rennell-and-bellona-jurisdiction,Rennell and Bellona Province,subnational-jur
 sb-temotu-jurisdiction,Temotu Province,subnational-jurisdiction,Oceania,,,sb-history-provinces-ws,Temotu Province chronology and officials
 sb-western-jurisdiction,Western Province,subnational-jurisdiction,Oceania,,,sb-history-provinces-ws,Western Province chronology and officials
 sb-honiara-jurisdiction,City of Honiara,subnational-jurisdiction,Oceania,,,sb-history-provinces-ws,City of Honiara chronology and officials
+hist-rw-nyiginya-kingdom,Kingdom of Rwanda under the Nyiginya dynasty,historical-polity,Africa,,,rw-chronology,"Kingdom, chronological list of kings and regencies"
+hist-rw-gisaka-kingdom,Gisaka / Kisaka kingdom and its successor local chiefdom,historical-polity,Africa,,,rw-chronology-local,"Gisaka (Kisaka), kings, Rwandan incorporation and later local chiefs"
+hist-rw-bugesera-kingdom,Bugesera / Ubugesera kingdom,historical-polity,Africa,,,rw-chronology-local,"Bugesera, rulers and incorporation during Mibambwe III’s reign"
+hist-rw-ndorwa-kingdom,Ndorwa / Mpororo authority in the northern borderlands,historical-polity,Africa,,,rw-chronology-local,"Ndorwa, the Abashamo dynasty and incomplete king list"
+hist-rw-bushiru,Bushiru customary kingdom,historical-polity,Africa,,,rw-chronology-local,"Bushiru, royal list and changes in administration"
+hist-rw-bukunzi,Bukunzi customary kingdom,historical-polity,Africa,,,rw-chronology-local,"Bukunzi, royal list and changes in administration"
+hist-rw-busozo,Busozo customary kingdom,historical-polity,Africa,,,rw-chronology-local,"Busozo, royal list and changes in administration"
+hist-rw-impara,Impara customary kingdom,historical-polity,Africa,,,rw-chronology-local,"Impara, royal list and changes in administration"
+hist-rw-buhoma,Buhoma customary kingdom,historical-polity,Africa,,,rw-chronology-local,"Buhoma, royal list and changes in administration"
+hist-rw-bukonya,Bukonya customary kingdom,historical-polity,Africa,,,rw-chronology-local,"Bukonya, royal list and changes in administration"
+hist-rw-kibari,Kibari customary kingdom,historical-polity,Africa,,,rw-chronology-local,"Kibari, royal list and changes in administration"
+hist-rw-rwankeri,Rwankeri customary kingdom,historical-polity,Africa,,,rw-chronology-local,"Rwankeri, royal list and changes in administration"
+hist-rw-ndungutse-challenge,Ndungutse’s rival authority in northern Rwanda,historical-polity,Africa,,,rw-chronology,"Ndungutse, 1911–1912 in rebellion"
+hist-rw-german-residency,German administrative residency in Ruanda,historical-polity,Africa,,,rw-chronology,"German protectorate, German East Africa and Rule in Rwanda"
+hist-rw-belgian-residency,Belgian military and civil residency in Ruanda,historical-polity,Africa,,,rw-chronology,"Belgian military residents, residents and the local High Representative"
+hist-rw-gisaka-tanganyika,Gisaka / Kisaka under British Tanganyika administration,historical-polity,Africa,,,rw-chronology,"1919 cession, 22 March 1921 transfer and 1 January 1924 restoration"
+hist-rw-trusteeship-republic,Rwandan provisional government and republic under trusteeship,historical-polity,Africa,,,rw-arch-polity,"Republic proclamation, elections and termination of trusteeship"
+hist-rw-interim-government-1994,Interim Government of Rwanda during the 1994 genocide against the Tutsi,historical-polity,Africa,,,rw-1994-ictr-kambanda,ICTR case summary describing interim prime minister and period
+hist-rw-rpf-civil-war,Rwandan Patriotic Front exercised authority during the civil war,historical-polity,Africa,,,rw-chronology,"Rwandan Patriotic Front, 1994 transition and parallel conflict"
+rw-kigali,City of Kigali,subnational-jurisdiction,Africa,,,rw-kigali-city-focused-02,Municipal or provincial government and its named officeholder
+rw-eastern-province,Eastern Province of Rwanda,subnational-jurisdiction,Africa,,,rw-eastern-province-authority-link-1,Municipal or provincial government and its named officeholder
+rw-northern-province,Northern Province of Rwanda,subnational-jurisdiction,Africa,,,rw-northern-province-authority-link-1,Municipal or provincial government and its named officeholder
+rw-southern-province,Southern Province of Rwanda,subnational-jurisdiction,Africa,,,rw-southern-province-authority-link-2,Municipal or provincial government and its named officeholder
+rw-western-province,Western Province of Rwanda,subnational-jurisdiction,Africa,,,rw-western-province-select-01,Municipal or provincial government and its named officeholder
