@@ -1577,3 +1577,8 @@
 - [x] Build and query SQLite, verify the generated README, and push the source-linked data branch.
 - [ ] Verify earlier fortress and local authority, original boundary instruments and wartime administrative reach.
 - [ ] Transcribe the remaining signed list and candidate counts, earlier legislative and municipal elections, mandates and substitutions, and policy implementation evidence.
+
+## Authority scope region corrections
+
+- [x] Assign the 16 Luxembourg scopes to Europe and the 28 Arabian Peninsula and Red Sea scopes in the Saudi Arabia batch to Asia.
+- [x] Verify that the correction changes only the intended region labels, rebuild SQLite, and check the README.

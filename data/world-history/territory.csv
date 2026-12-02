@@ -422,34 +422,34 @@ hist-cd-zanzibar-trading-rule,Swahili and Zanzibar-linked authority around Stanl
 hist-cd-yaka,Kasongo Luunda / Yaka authority,historical-polity,Africa,,,cd-ws-native,Kasongo Luunda (Yaka) chronology and royal roster
 hist-cd-idjwi,Basibula / Idjwi customary authority,historical-polity,Africa,,,cd-ws-native,Basibula chronology and royal roster
 hist-cd-kabare,Kabare customary authority,historical-polity,Africa,,,cd-ws-native,Kabare chronology and royal roster
-hist-sa-meccan-sharifate,Sharifate of Mecca / شرافة مكة,historical-polity,Africa,,,sa-ws,"Hejaz, chronology and Sharifs and Grand Sharifs of Mecca rosters"
-hist-sa-ottoman-hejaz,Ottoman administration of the Hejaz,historical-polity,Africa,,,sa-ws,"Hejaz, Ottoman Eyalet of Jeddah and Habesh, later Vilayet of Hejaz, and Walis roster"
-hist-sa-egyptian-hejaz,Egyptian administration in the Hejaz,historical-polity,Africa,,,sa-ws,"Hejaz, reconquest in 1812–1813 and Egyptian annexation and withdrawal"
-hist-sa-kingdom-of-hejaz,Kingdom of the Hejaz / مملكة الحجاز,historical-polity,Africa,,,sa-ws,"Hejaz, proclamation of independence and monarchy and rosters"
-hist-sa-hejaz-and-nejd,Kingdom of the Hejaz and Nejd and Dependencies,historical-polity,Africa,,,sa-lon-jeddah,"Treaty of Jeddah, nos. 1658, pp. 153–155, title and articles 1 and 8"
-hist-sa-diriyah,Diriyah and the First Saudi State / الدولة السعودية الأولى,historical-polity,Africa,,,sa-brit-wahhabi,"Origins and early expansion, Muhammad ibn Saud and Diriyah; struggle with the Ottomans"
-hist-sa-second-saudi-state,Second Saudi State in Nejd / الدولة السعودية الثانية,historical-polity,Africa,,,sa-brit-wahhabi,"Second Saudi state, Turki and Faisal in Riyadh"
-hist-sa-jabal-shammar,Emirate of Jabal Shammar / إمارة جبل شمر,historical-polity,Africa,,,sa-ws,"Jebel Shammar (Ha’il), establishment, Emirs roster, 1921 incorporation"
-hist-sa-restored-nejd,Restored Emirate and Sultanate of Nejd / نجد,historical-polity,Africa,,,sa-brit-rashidi,"Ibn Saud and the third Saudi state, recovery of Riyadh and subsequent conquest of central Arabia"
-hist-sa-rashidi-riyadh,Rashidi administration in Riyadh,historical-polity,Africa,,,sa-ws,"Nejd chronology, Jebel Shammar direct rule and Governors roster"
-hist-sa-egyptian-nejd,Egyptian administration and intervention in Nejd,historical-polity,Africa,,,sa-ws,"Nejd, Egyptian occupation of 1818–1824 and administration of 1837–1841"
-hist-sa-ottoman-lahsa,Ottoman administration in Al-Ahsa / لحسا,historical-polity,Africa,,,sa-ws,"al-Hasa, Ottoman beylerbeys, governors-general, and later mutasarrifs and chronology"
-hist-sa-bani-khalid,Bani Khalid Emirate of Al-Ahsa / إمارة بني خالد,historical-polity,Africa,,,sa-ws,"al-Hasa, Bani Khalid chronology and Emirs roster"
-hist-sa-hasa-local,Local authority and successive administrations in Al-Ahsa,historical-polity,Africa,,,sa-ws,"al-Hasa, Diriyah governors, Egyptian governors, Sheiks, and events from 1795 to 1871"
-hist-sa-idrisi-asir,Idrisi authority in Lower Asir / الإمارة الإدريسية,historical-polity,Africa,,,sa-ws-states,"Lower Asir chronology, Imams, Sultans and Emirs rosters"
-hist-sa-upper-asir,Upper Asir and the Al Aidh emirate,historical-polity,Africa,,,sa-ws-states,"Upper Asir chronology, independence from 1916 and emir at Abha"
-hist-sa-jazan-abu-arish,Jazan and Abu Arish authorities,historical-polity,Africa,,,sa-ws-states,"Asir general chronology and Sheikhs roster, Abu Arish and the Jazan region"
-hist-sa-najran,Principality of Najran / نجران,historical-polity,Africa,,,sa-ws-states,"Najran, political chronology and Rulers (Da’ias) roster"
-hist-sa-unayzah,Emirate and local administration of Unayzah,historical-polity,Africa,,,sa-ws-states,"Al-Qasim region, Unayzah chronology"
-hist-sa-buraydah,Emirate and local administration of Buraydah,historical-polity,Africa,,,sa-ws-states,"Al-Qasim region, Buraydah chronology"
-hist-sa-uyayna,Sheikhdom of Al-Uyaynah,historical-polity,Africa,,,sa-ws-states,Ayayna chronology and Sheikhs roster
-hist-sa-manfuha,Sheikhdom of Manfuha,historical-polity,Africa,,,sa-ws-states,Manfuha chronology and Sheikhs roster
-hist-sa-kharj,Emirate of Al-Kharj,historical-polity,Africa,,,sa-ws-states,Khardj chronology and Emirs roster
-hist-sa-mutayr,Mutayr tribal authority,historical-polity,Africa,,,sa-ws-states,"Mutayr chronology, Sheikhs and Emirs roster"
-hist-sa-al-murrah,Bani al-Murrah authority,historical-polity,Africa,,,sa-ws-states,"Bani al-Murrah, area and nineteenth- and twentieth-century chronology"
-hist-sa-saudi-iraqi-neutral-zone,Saudi–Iraqi Neutral Zone,historical-polity,Africa,,,sa-iraq-lon,"Treaty no. 28158, pp. 84–85 and annexed agreed minutes, section I, pp. 89–90"
-hist-sa-saudi-kuwaiti-neutral-zone,Saudi–Kuwaiti Neutral Zone and Partitioned Zone,historical-polity,Africa,,,sa-kuwait-pz,Sections on oil production and the Partitioned Neutral Zone
-hist-sa-tiran-sanafir,Tiran and Sanafir,historical-polity,Africa,,,sa-tiran-history,"Sections on territorial claim, Egyptian and Israeli control and the transfer agreement"
+hist-sa-meccan-sharifate,Sharifate of Mecca / شرافة مكة,historical-polity,Asia,,,sa-ws,"Hejaz, chronology and Sharifs and Grand Sharifs of Mecca rosters"
+hist-sa-ottoman-hejaz,Ottoman administration of the Hejaz,historical-polity,Asia,,,sa-ws,"Hejaz, Ottoman Eyalet of Jeddah and Habesh, later Vilayet of Hejaz, and Walis roster"
+hist-sa-egyptian-hejaz,Egyptian administration in the Hejaz,historical-polity,Asia,,,sa-ws,"Hejaz, reconquest in 1812–1813 and Egyptian annexation and withdrawal"
+hist-sa-kingdom-of-hejaz,Kingdom of the Hejaz / مملكة الحجاز,historical-polity,Asia,,,sa-ws,"Hejaz, proclamation of independence and monarchy and rosters"
+hist-sa-hejaz-and-nejd,Kingdom of the Hejaz and Nejd and Dependencies,historical-polity,Asia,,,sa-lon-jeddah,"Treaty of Jeddah, nos. 1658, pp. 153–155, title and articles 1 and 8"
+hist-sa-diriyah,Diriyah and the First Saudi State / الدولة السعودية الأولى,historical-polity,Asia,,,sa-brit-wahhabi,"Origins and early expansion, Muhammad ibn Saud and Diriyah; struggle with the Ottomans"
+hist-sa-second-saudi-state,Second Saudi State in Nejd / الدولة السعودية الثانية,historical-polity,Asia,,,sa-brit-wahhabi,"Second Saudi state, Turki and Faisal in Riyadh"
+hist-sa-jabal-shammar,Emirate of Jabal Shammar / إمارة جبل شمر,historical-polity,Asia,,,sa-ws,"Jebel Shammar (Ha’il), establishment, Emirs roster, 1921 incorporation"
+hist-sa-restored-nejd,Restored Emirate and Sultanate of Nejd / نجد,historical-polity,Asia,,,sa-brit-rashidi,"Ibn Saud and the third Saudi state, recovery of Riyadh and subsequent conquest of central Arabia"
+hist-sa-rashidi-riyadh,Rashidi administration in Riyadh,historical-polity,Asia,,,sa-ws,"Nejd chronology, Jebel Shammar direct rule and Governors roster"
+hist-sa-egyptian-nejd,Egyptian administration and intervention in Nejd,historical-polity,Asia,,,sa-ws,"Nejd, Egyptian occupation of 1818–1824 and administration of 1837–1841"
+hist-sa-ottoman-lahsa,Ottoman administration in Al-Ahsa / لحسا,historical-polity,Asia,,,sa-ws,"al-Hasa, Ottoman beylerbeys, governors-general, and later mutasarrifs and chronology"
+hist-sa-bani-khalid,Bani Khalid Emirate of Al-Ahsa / إمارة بني خالد,historical-polity,Asia,,,sa-ws,"al-Hasa, Bani Khalid chronology and Emirs roster"
+hist-sa-hasa-local,Local authority and successive administrations in Al-Ahsa,historical-polity,Asia,,,sa-ws,"al-Hasa, Diriyah governors, Egyptian governors, Sheiks, and events from 1795 to 1871"
+hist-sa-idrisi-asir,Idrisi authority in Lower Asir / الإمارة الإدريسية,historical-polity,Asia,,,sa-ws-states,"Lower Asir chronology, Imams, Sultans and Emirs rosters"
+hist-sa-upper-asir,Upper Asir and the Al Aidh emirate,historical-polity,Asia,,,sa-ws-states,"Upper Asir chronology, independence from 1916 and emir at Abha"
+hist-sa-jazan-abu-arish,Jazan and Abu Arish authorities,historical-polity,Asia,,,sa-ws-states,"Asir general chronology and Sheikhs roster, Abu Arish and the Jazan region"
+hist-sa-najran,Principality of Najran / نجران,historical-polity,Asia,,,sa-ws-states,"Najran, political chronology and Rulers (Da’ias) roster"
+hist-sa-unayzah,Emirate and local administration of Unayzah,historical-polity,Asia,,,sa-ws-states,"Al-Qasim region, Unayzah chronology"
+hist-sa-buraydah,Emirate and local administration of Buraydah,historical-polity,Asia,,,sa-ws-states,"Al-Qasim region, Buraydah chronology"
+hist-sa-uyayna,Sheikhdom of Al-Uyaynah,historical-polity,Asia,,,sa-ws-states,Ayayna chronology and Sheikhs roster
+hist-sa-manfuha,Sheikhdom of Manfuha,historical-polity,Asia,,,sa-ws-states,Manfuha chronology and Sheikhs roster
+hist-sa-kharj,Emirate of Al-Kharj,historical-polity,Asia,,,sa-ws-states,Khardj chronology and Emirs roster
+hist-sa-mutayr,Mutayr tribal authority,historical-polity,Asia,,,sa-ws-states,"Mutayr chronology, Sheikhs and Emirs roster"
+hist-sa-al-murrah,Bani al-Murrah authority,historical-polity,Asia,,,sa-ws-states,"Bani al-Murrah, area and nineteenth- and twentieth-century chronology"
+hist-sa-saudi-iraqi-neutral-zone,Saudi–Iraqi Neutral Zone,historical-polity,Asia,,,sa-iraq-lon,"Treaty no. 28158, pp. 84–85 and annexed agreed minutes, section I, pp. 89–90"
+hist-sa-saudi-kuwaiti-neutral-zone,Saudi–Kuwaiti Neutral Zone and Partitioned Zone,historical-polity,Asia,,,sa-kuwait-pz,Sections on oil production and the Partitioned Neutral Zone
+hist-sa-tiran-sanafir,Tiran and Sanafir,historical-polity,Asia,,,sa-tiran-history,"Sections on territorial claim, Egyptian and Israeli control and the transfer agreement"
 hist-mx-governorship-new-spain,Spanish governorship and Audiencias of early New Spain,historical-polity,Americas,,,mx-ws,"New Spain, Royal Governors and Captains General, interim officeholders and first two Audiencias"
 hist-mx-viceroyalty-new-spain,Viceroyalty of New Spain / Virreinato de Nueva España,historical-polity,Americas,,,mx-brit-news,"Establishment in 1535, capital, territorial extent and independence"
 hist-mx-spanish-veracruz,Spanish authority in Veracruz after Mexican independence,historical-polity,Americas,,,mx-ws,"New Spain, capital and superior political chiefs entries from September 1821"
@@ -5134,19 +5134,19 @@ hist-cv-cabo-verde-and-guinea,"Cabo Verde and Guinea, combined Portuguese admini
 hist-cv-portugal-paigc-transition,Cabo Verde Portuguese–PAIGC transitional government,historical-polity,Africa,,,cv-history-gov,"19 December 1974 agreement, transition, assembly election and independence"
 hist-cv-paigc-cross-border,PAIGC leadership for Guinea and Cabo Verde,historical-polity,Africa,,,cv-history-gov,"História, 1956 party foundation and independent transition"
 cv-municipality-praia,Município da Praia,subnational-jurisdiction,Africa,,,cv-2026-government-pm,Profile of Francisco Carvalho documents Praia mayoralty 2020–2026
-hist-lu-older-french-fortress,French occupation of the Luxembourg fortress and surrounding documented authority before 1795,historical-polity,Asia,,,nl-lux-history,"1542, 1543–1544, and Ryswick-era transitions"
-hist-lu-forets-department,French Département des Forêts,historical-polity,Asia,,,nl-lux-history,French revolutionary annexation and French commissioners and prefects
-hist-lu-allied-administration-1814,"Allied Lorraine and Rhine administration in Luxembourg, 1814–1815",historical-polity,Asia,,,nl-lux-history,Lorraine → Middle Rhine → Lower and Middle Rhine
-hist-lu-fortress-luxembourg,Luxembourg city fortress and garrison authority,historical-polity,Asia,,,lu-fortress-original,"Outstanding Universal Value, fortifications and historical changes"
-hist-lu-grand-duchy-personal-union,Grand Duchy of Luxembourg under personal union with the Netherlands,historical-polity,Asia,,,lu-nat-history-official,"Grand Duchy in 1815, German Confederation and Dutch personal union"
-hist-lu-belgian-civil-administration,Belgian Revolutionary and civil administration in Luxembourg outside the fortress,historical-polity,Asia,,,nl-lux-history,"Belgian declaration and effective authority, 1830–1839"
-hist-lu-german-first-world-war,Imperial German military occupation in Luxembourg,historical-polity,Asia,,,nl-lux-history,"German military commanders, 1914–1918"
-hist-lu-german-second-world-war,German military and civil occupation in Luxembourg,historical-polity,Asia,,,nl-lux-history,"German occupation and CdZ-Gebiet in Luxemburg, 1940–1944"
-hist-lu-government-in-exile,Luxembourg sovereign institutions and government in exile,historical-polity,Asia,,,lu-1848-to-2011-governments-original.pdf,Government of 5 November 1937 and 1940–1944 exile
-hist-lu-allied-liberation,Allied military government and Luxembourg liberation authorities,historical-polity,Asia,,,nl-lux-history,Allied occupation and regional officers 1944–1945
-hist-lu-northern-reoccupation,German temporary reoccupation of northern Luxembourg,historical-polity,Asia,,,nl-lux-history,"Northern third reoccupation, 16 December 1944–28 January 1945"
-lu-luxembourg-city,Ville de Luxembourg,subnational-jurisdiction,Asia,,,lu-lcity-mayor-tested,Current municipal college and 2023–2029 term
-lu-circumscription-centre,Electoral circonscription Centre,subnational-jurisdiction,Asia,,,lu-2023-official-final-centre.pdf,"Original signed canvass, PDF p. 1"
-lu-circumscription-est,Electoral circonscription Est,subnational-jurisdiction,Asia,,,lu-2023-official-final-est.pdf,"Original signed canvass, PDF p. 1"
-lu-circumscription-nord,Electoral circonscription Nord,subnational-jurisdiction,Asia,,,lu-2023-official-final-nord.pdf,"Original signed canvass, PDF p. 1"
-lu-circumscription-sud,Electoral circonscription Sud,subnational-jurisdiction,Asia,,,lu-2023-official-final-sud.pdf,"Original signed canvass, PDF p. 1"
+hist-lu-older-french-fortress,French occupation of the Luxembourg fortress and surrounding documented authority before 1795,historical-polity,Europe,,,nl-lux-history,"1542, 1543–1544, and Ryswick-era transitions"
+hist-lu-forets-department,French Département des Forêts,historical-polity,Europe,,,nl-lux-history,French revolutionary annexation and French commissioners and prefects
+hist-lu-allied-administration-1814,"Allied Lorraine and Rhine administration in Luxembourg, 1814–1815",historical-polity,Europe,,,nl-lux-history,Lorraine → Middle Rhine → Lower and Middle Rhine
+hist-lu-fortress-luxembourg,Luxembourg city fortress and garrison authority,historical-polity,Europe,,,lu-fortress-original,"Outstanding Universal Value, fortifications and historical changes"
+hist-lu-grand-duchy-personal-union,Grand Duchy of Luxembourg under personal union with the Netherlands,historical-polity,Europe,,,lu-nat-history-official,"Grand Duchy in 1815, German Confederation and Dutch personal union"
+hist-lu-belgian-civil-administration,Belgian Revolutionary and civil administration in Luxembourg outside the fortress,historical-polity,Europe,,,nl-lux-history,"Belgian declaration and effective authority, 1830–1839"
+hist-lu-german-first-world-war,Imperial German military occupation in Luxembourg,historical-polity,Europe,,,nl-lux-history,"German military commanders, 1914–1918"
+hist-lu-german-second-world-war,German military and civil occupation in Luxembourg,historical-polity,Europe,,,nl-lux-history,"German occupation and CdZ-Gebiet in Luxemburg, 1940–1944"
+hist-lu-government-in-exile,Luxembourg sovereign institutions and government in exile,historical-polity,Europe,,,lu-1848-to-2011-governments-original.pdf,Government of 5 November 1937 and 1940–1944 exile
+hist-lu-allied-liberation,Allied military government and Luxembourg liberation authorities,historical-polity,Europe,,,nl-lux-history,Allied occupation and regional officers 1944–1945
+hist-lu-northern-reoccupation,German temporary reoccupation of northern Luxembourg,historical-polity,Europe,,,nl-lux-history,"Northern third reoccupation, 16 December 1944–28 January 1945"
+lu-luxembourg-city,Ville de Luxembourg,subnational-jurisdiction,Europe,,,lu-lcity-mayor-tested,Current municipal college and 2023–2029 term
+lu-circumscription-centre,Electoral circonscription Centre,subnational-jurisdiction,Europe,,,lu-2023-official-final-centre.pdf,"Original signed canvass, PDF p. 1"
+lu-circumscription-est,Electoral circonscription Est,subnational-jurisdiction,Europe,,,lu-2023-official-final-est.pdf,"Original signed canvass, PDF p. 1"
+lu-circumscription-nord,Electoral circonscription Nord,subnational-jurisdiction,Europe,,,lu-2023-official-final-nord.pdf,"Original signed canvass, PDF p. 1"
+lu-circumscription-sud,Electoral circonscription Sud,subnational-jurisdiction,Europe,,,lu-2023-official-final-sud.pdf,"Original signed canvass, PDF p. 1"
