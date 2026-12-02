@@ -1170,3 +1170,12 @@
 
 - [ ] Extend early duchy, district, municipal and local wartime authority, and continuity and occupation documentation.
 - [ ] Retrieve original commission returns, later membership replacements, individual appointment decrees and policy outcome sources.
+
+## Latvia authority history
+
+- [x] Review Livonian, Danish, Swedish, Commonwealth, Courland and Russian regional governing jurisdictions from 1526 onward.
+- [x] Trace republican, wartime, Soviet and restored governments, Riga municipal authority, both Saeima elections and the 2023 presidential poll, and separate cabinet accession stages.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Extend the Livonian, Courland, regional and parish institutions, cartographic evidence, wartime local authority and most municipal offices.
+- [ ] Check the original name-level preference and seat allocation protocols, deputy substitutions, earlier elections, and party programmes and policy effects.

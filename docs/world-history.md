@@ -297,6 +297,8 @@ The [Sri Lanka batch](sri-lanka-history.md) adds competing kingdoms, Portuguese,
 
 The [Lithuania batch](lithuania-history.md) covers the Grand Duchy, Commonwealth and partition administrations, Vilnius and Klaipėda, occupations and state continuity, and the 2024 election, named oath and subsequent government stages.
 
+The [Latvia batch](latvia-history.md) covers Livonian, Courland, Commonwealth and Russian jurisdictions, wartime overlaps, legal continuity, Soviet and restored executives, two certified Saeima elections and their original opening rolls, and modern cabinet and municipal authority.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
