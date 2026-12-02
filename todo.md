@@ -1406,3 +1406,12 @@
 
 - [ ] Extend Ottoman district and customary authority and exact boundaries, Mandate local offices, the governance of Jerusalem and separately documented occupied localities, and historical national election cycles.
 - [ ] Track signed constituency and individual oath instruments, later political affiliations and executive accessions, electoral appeal decisions, and policy implementation.
+
+## El Salvador authority history
+
+- [x] Review Nahua and other Indigenous authority, Spanish rule, federated and independent governments, military and concurrent jurisdictions, and geographic links.
+- [x] Verify and distinguish the 2024 presidential, legislative, municipal and PARLACEN returns, named offices and accessions, party affiliations and sourced policy stages.
+- [x] Verify and push the shared data, coverage notes, country documentation and generated README summary.
+
+- [ ] Verify older local and colonial offices, earlier ballots and original transition instruments, civil-war local reach, and historical and current policy outcomes.
+- [ ] Obtain complete signed TSE originals and accession and substitution documents, including regional PARLACEN and individual municipal oaths. Verify latest district and cabinet succession and policy implementation.
