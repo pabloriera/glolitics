@@ -327,6 +327,8 @@ The [Republic of Moldova batch](moldova-history.md) covers shared Moldavia, Bess
 
 The [Belgium batch](belgium-history.md) covers the Low Countries, principalities, occupations and exile governments, national and federalized institutions, the original 2024 Chamber workbooks and selected accessions and policy.
 
+The [Lesotho batch](lesotho-history.md) covers Basotho and local chiefs, successive British and Cape authority, the independent monarchy and executive, official 2022 constituency returns and Assembly oaths, and present national and chiefly offices.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
