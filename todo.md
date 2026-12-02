@@ -1256,3 +1256,12 @@
 
 - [ ] Extend Low Countries and provincial successions, local wartime authority, and original Caribbean Indigenous, colonial and public-body records.
 - [ ] Verify earlier and local electoral returns, later House substitutions, additional Kingdom and territorial offices, original Charter and accession instruments, and evidence of policy implementation.
+
+## Republic of Moldova authority history
+
+- [x] Review Moldavian, Ottoman, Russian imperial, Romanian and Soviet authority, independence and competing and autonomous regional institutions.
+- [x] Verify and import the 2024 presidential and referendum results, the 2025 parliamentary results and subsequent accessions, and selected public policies.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Extend early district, municipal and fort records and resolve conflicting imperial dates and local boundaries.
+- [ ] Recover detailed CEC precinct and subsequent named parliamentary records. Verify Gagauzia’s executive and Assembly accessions, the later Transnistrian succession and implementation of the local territorial reform.

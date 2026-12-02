@@ -317,6 +317,8 @@ The [Denmark batch](denmark-history.md) covers the Crown, duchies and parliament
 
 The [Netherlands batch](netherlands-history.md) covers Habsburg and confederal authorities, French and constitutional transitions, concurrent wartime institutions, Caribbean and Kingdom scopes, and the certified 2025 election, named House oaths and 2026 cabinet.
 
+The [Republic of Moldova batch](moldova-history.md) covers shared Moldavia, Bessarabian and Soviet administrations, independence and regional authorities, and the original 2025 mandate validations, 2026 government succession and Gagauzia runoff.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
