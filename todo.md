@@ -1370,3 +1370,12 @@
 
 - [ ] Verify earlier customary and royal chronology, internal territorial bounds, and local authority during the 1994 civil war.
 - [ ] Obtain original 2024 constituency and fixed-list mandate detail, named oath and Senate selection records, subsequent accessions and dated policy implementation.
+
+## Israel authority history
+
+- [x] Review the Ottoman and earlier transition, shared Levantine jurisdictions, the Mandate, state institutions and changing or concurrent regional authorities.
+- [x] Verify and import the 2026 election and separate legislative and executive stages, with documented policy and remaining gaps.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Extend Ottoman district and customary authority and exact boundaries, Mandate local offices, the governance of Jerusalem and separately documented occupied localities, and historical national election cycles.
+- [ ] Track signed constituency and individual oath instruments, later political affiliations and executive accessions, electoral appeal decisions, and policy implementation.

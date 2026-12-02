@@ -4269,3 +4269,24 @@ rw-eastern-province,Eastern Province of Rwanda,subnational-jurisdiction,Africa,,
 rw-northern-province,Northern Province of Rwanda,subnational-jurisdiction,Africa,,,rw-northern-province-authority-link-1,Municipal or provincial government and its named officeholder
 rw-southern-province,Southern Province of Rwanda,subnational-jurisdiction,Africa,,,rw-southern-province-authority-link-2,Municipal or provincial government and its named officeholder
 rw-western-province,Western Province of Rwanda,subnational-jurisdiction,Africa,,,rw-western-province-select-01,Municipal or provincial government and its named officeholder
+hist-il-mamluk-southern-levant,Late Mamluk administration in the southern Levant,historical-polity,Asia,,,eg-ws-israel-htm,Mamluk-to-Ottoman transition in 1516–17
+hist-il-ottoman-jerusalem,Ottoman Jerusalem sanjak and special mutasarrifate,historical-polity,Asia,,,eg-ws-israel-htm,"Jerusalem district, Ottoman mutasarrifs and 1872–74 changes"
+hist-il-ottoman-acre-galilee,Acre and Galilee provincial and local rulers,historical-polity,Asia,,,il-acre-brit,"Ottoman rule, Acre and regional governors"
+hist-il-ottoman-safed-district,Ottoman Safed / Ṣafad district,historical-polity,Asia,,,il-ottoman-palestine,Early districts and Fakhr al-Din’s Safed authority
+hist-il-ottoman-nablus-district,Ottoman Nablus / Nābulus district,historical-polity,Asia,,,il-ottoman-districts-brit,Northern districts and affiliation to Beirut province
+hist-il-ottoman-gaza-district,Ottoman Gaza / Ghazza district,historical-polity,Asia,,,il-ottoman-palestine,Early Gaza district and 17th-century regional elite
+hist-il-ottoman-lajjun-district,Ottoman Lajjūn district,historical-polity,Asia,,,il-ottoman-palestine,Early Lajjun Sanjak and the Turabay dynasty
+hist-il-french-coastal-1799,French expeditionary authority in distinct coastal localities in 1799,historical-polity,Asia,,,eg-ws-israel-htm,French occupation chronology and named towns
+hist-il-oeta-south,British military government and Occupied Enemy Territory Administration South,historical-polity,Asia,,,eg-ws-israel-htm,British military administrators and civil transition
+hist-il-mandatory-palestine,British administration of Palestine and League of Nations Mandate,historical-polity,Asia,,,jo-mandate-1922,"Preamble and Arts. 1–3, 5 and 25"
+hist-il-provisional-state-council,People’s Council and provisional institutions of the State of Israel,historical-polity,Asia,,,il-declaration-archive-yale,Declaration and provisional government clauses
+il-jerusalem-municipality,Jerusalem municipal authorities before and during the Mandate,subnational-jurisdiction,Asia,,,il-jerusalem-mayors-ws,Ottoman and pre-partition municipal offices
+hist-il-east-jerusalem,"East Jerusalem, annexation and concurrent territorial claims",historical-polity,Asia,,,il-jerusalem-mayors-ws,East Jerusalem municipal and governing authorities after 1948
+il-west-jerusalem-municipality,"West Jerusalem municipal authority, 1948–1967",subnational-jurisdiction,Asia,,,il-jerusalem-mayors-ws,West Jerusalem offices before jurisdiction was expanded
+il-jerusalem-israeli-municipality,Israeli Jerusalem municipality after its 1967 expansion,subnational-jurisdiction,Asia,,,il-jerusalem-mayors-ws,June 1967 municipal incorporation and later mayors
+hist-il-coordination-occupied-territories,Israeli coordination of government activities in occupied territories,historical-polity,Asia,,,il-worldstatesmen-palestine,Coordinators and office dating; occupied territories and civil administration
+hist-il-west-bank-israeli-civil-military,Israeli military and civil authority in the occupied West Bank,historical-polity,Asia,,,il-worldstatesmen-palestine,"West Bank authorities, 1967 transition and Civil Administration roster"
+hist-il-palestinian-interim-administration,Palestinian interim self-government in parts of the West Bank and Gaza,historical-polity,Asia,,,il-worldstatesmen-palestine,"Palestinian Authority creation, installation, phased transfers and later changes"
+hist-il-gaza-israeli-military-periods,Israeli military administration and later localized authority in the Gaza Strip,historical-polity,Asia,,,il-worldstatesmen-palestine,"Israeli occupation in 1956–57, June 1967, 2005 withdrawal and renewed military presence after 2023"
+hist-il-gaza-2007-authority,Gaza de facto Palestinian governing institutions after June 2007,historical-polity,Asia,,,il-worldstatesmen-palestine,Separation of Gaza and West Bank authorities beginning in 2007
+hist-il-gaza-ncag-mandate,National Committee for the Administration of Gaza and its documented transitional remit,historical-polity,Asia,,,il-gaza-ncag-official,"About the committee, establishment and authorized governance mandate"

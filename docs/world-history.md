@@ -343,6 +343,8 @@ The [Haiti batch](haiti-history.md) covers early Hispaniola, competing colonial 
 
 The [Rwanda batch](rwanda-history.md) covers regional and royal authority, local colonial administration, wartime overlaps and national governments, published 2024 presidential and legislative stages, and contemporary offices and policy.
 
+The [Israel batch](israel-history.md) covers Ottoman and Mandatory jurisdictions, state and municipal authority, overlapping Jerusalem, West Bank and Gaza administrations, and original 2026 election and separate governing stages.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
