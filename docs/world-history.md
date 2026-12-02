@@ -383,6 +383,8 @@ The [State of Palestine batch](palestine-history.md) covers dated and overlappin
 
 The [Brunei Darussalam batch](brunei-darussalam-history.md) covers the sultanate and linked coastal and upriver authorities, British protection, wartime occupations, independence, and separately dated contemporary appointments, oaths and cabinet policies.
 
+The [Mauritius batch](mauritius-history.md) traces earlier company and colonial governments, Rodrigues and other island authorities, competing Chagos and Tromelin claims, and complete 2024 Assembly returns and independently dated accessions.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
