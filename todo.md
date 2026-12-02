@@ -1188,3 +1188,11 @@
 
 - [ ] Recover the original 2024 National Assembly and 2025 Senate Gazettes, district results, and remaining elected member names and accessions.
 - [ ] Verify early customary successions and territorial powers, regional and municipal elections, and later cabinet and governor changes and policy implementation.
+
+## Slovakia authority history
+
+- [x] Review historical Slovak jurisdictions, linked Hungarian and Czechoslovak authorities, competing wartime government, restoration and federal transition.
+- [x] Verify contemporary authorities, original parliamentary and presidential results, accessions and selected policy.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+- [ ] Extend Ottoman, Hungarian and cross-border district and town histories, wartime local authority, and historical and regional electoral records.
+- [ ] Verify named parliamentary oaths and substitutions, later cabinet decree dates, additional local accessions, and independently documented policy results.

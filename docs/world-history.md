@@ -301,6 +301,8 @@ The [Latvia batch](latvia-history.md) covers Livonian, Courland, Commonwealth an
 
 The [Togo batch](togo-history.md) covers customary and coastal authorities, German and French Togoland, independence, military and republican offices, and the Assembly, Senate and executive accessions under the Fifth Republic.
 
+The [Slovakia batch](slovakia-history.md) links Hungarian and Czechoslovak authority to regional and rival governments, and documents the 2023 parliamentary results, both 2024 presidential rounds and the 2026 Bratislava mayoral accession.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
