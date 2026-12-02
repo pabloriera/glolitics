@@ -1026,3 +1026,12 @@
 
 - [ ] Extend early Indigenous, colonial local, wartime and municipal officeholders, and confirm current succession beyond the dated national and departmental snapshots.
 - [ ] Obtain the original final election agreements and complete territorial and legislative certified returns, and extend party histories and observed policy outcomes.
+
+## Iceland authority history
+
+- [x] Review governing authorities from 1526 onward, including royal, local, Reformation-era, kingdom and wartime jurisdictions.
+- [x] Trace republican and municipal authority, recent cabinet and parliamentary terms, and the 2024 election returns.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Verify primary regional, ecclesiastical and merchant-administration records, the original 1944 referendum instruments and earlier municipal officials.
+- [ ] Collect original electoral commission reports, earlier elections, the full municipal returns and subsequent parliamentary and portfolio changes.

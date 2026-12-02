@@ -265,6 +265,8 @@ The [Cuba batch](cuba-history.md) covers Taíno and colonial authorities, Havana
 
 The [Guatemala batch](guatemala-history.md) covers Maya and customary authority, the Captaincy General and regional federation, republican and competing executives, departmental offices, and official preliminary and reported certified returns for the 2023 election.
 
+The [Iceland batch](iceland-history.md) covers royal and local authority, Denmark–Norway, Home Rule, wartime institutions, republican and municipal government, both 2024 elections, and the 2026 referendum.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
