@@ -207,6 +207,8 @@ The [Burkina Faso batch](burkina-faso-history.md) covers Mossi and other local a
 
 The [Gabon batch](gabon-history.md) covers customary coastal rulers, local colonial authorities, national and transitional governments, the October 2026 cabinet and the official 2025 presidential returns.
 
+The [United Kingdom batch](united-kingdom-history.md) covers the separate Crowns and parliamentary unions, historic and current executives, devolution, the complete 2024 Commons returns and 2026 Scottish Parliament and Senedd results.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
