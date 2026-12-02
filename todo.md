@@ -1495,3 +1495,12 @@
 
 - [ ] Verify older local and imperial succession, original treaty texts and historical geographic reach, and territorial and maritime implementation.
 - [ ] Obtain original referendum counts and Gazette issue, fuller historical and municipal returns, individual parliamentary and cabinet changes and oaths, and policy implementation.
+
+## State of Palestine authority history
+
+- [x] Review Ottoman, Mandate, and subsequent separate Palestinian, Israeli, Jordanian, and Egyptian jurisdictions and overlapping authority.
+- [x] Verify original Palestinian national and local election records and separately sourced governing appointments, office assumption and policy.
+- [x] Verify and push the shared data, coverage notes, country documentation and generated README summary.
+
+- [ ] Extend earlier district, municipality and customary historical succession, original colonial records and current geographically bounded authority.
+- [ ] Extend individual legislative oaths and vacancies, the 2026 local named designations and accessions, original signed election instruments, and policy enactment and implementation.
