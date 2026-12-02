@@ -175,6 +175,8 @@ The [Morocco batch](morocco-history.md) covers overlapping dynastic and regional
 
 The [Sweden batch](sweden-history.md) covers Crown and regency, the chancellery and parliamentary government, connected jurisdictions from Finland and Norway to the Caribbean, and the certified 2022 and 2026 parliamentary results.
 
+The [Iraq batch](iraq-history.md) covers Ottoman and Safavid provinces, Mamluk and Kurdish authorities, British administration, the monarchy and republic, federal and regional offices, and certified federal election returns.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

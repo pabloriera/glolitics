@@ -622,3 +622,12 @@
 - [ ] Verify the formal 2026 change of government and expand earlier cabinet memberships, caretaker periods and speaker successions.
 - [ ] Extend county, municipal, Indigenous and overseas local authorities, including historical siida and sameby jurisdictions, and research Bremen-Verden and Wismar.
 - [ ] Extend earlier elections and constituency returns, territorial boundaries and original treaty and calendar evidence.
+
+## Iraq authority history
+
+- [x] Review Iraqi federal, regional, and historical jurisdiction sources.
+- [x] Add sourced authority tenures and certified election results.
+- [x] Verify the SQLite build, coverage notes, queries and README summary for publication.
+
+- [ ] Verify early provincial rosters and district boundaries, reconcile 1941 and 1968 office dates, and extend Kurdish, tribal and other local authorities.
+- [ ] Extend legislature and cabinet histories, verify earlier elections and the 2025 minority-seat winners, and retrieve regional and provincial returns and policy records.
