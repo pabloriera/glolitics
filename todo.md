@@ -1281,3 +1281,12 @@
 - [x] Verify and push the shared data, coverage register, country documentation and README summary.
 - [ ] Extend early customary, coastal and regional authorities and verify original colonial and independence instruments and local offices.
 - [ ] Verify earlier ballots, named 2023 Assembly and later transitional service, remaining 2025 and 2026 primary electoral and constitutional instruments and policy implementation.
+
+## Republic of Moldova authority history
+
+- [x] Review Moldavian, Ottoman, Russian imperial, Romanian and Soviet authority, independence and competing and autonomous regional institutions.
+- [x] Verify and import the 2024 presidential and referendum results, the 2025 parliamentary results and subsequent accessions, and selected public policies.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Extend early district, municipal and fort records and resolve conflicting imperial dates and local boundaries.
+- [ ] Recover detailed CEC precinct and subsequent named parliamentary records. Verify Gagauzia’s executive and Assembly accessions, the later Transnistrian succession and implementation of the local territorial reform.

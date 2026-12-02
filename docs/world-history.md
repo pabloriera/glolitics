@@ -323,6 +323,8 @@ The [Bhutan batch](bhutan-history.md) covers valley and religious authorities, d
 
 The [Guinea-Bissau batch](guinea-bissau-history.md) covers Kaabu and related inland and coastal authorities, Portuguese administration, parallel independence and national successions, the 2023 election, the 2025 transition and the 2026 referendum and policy.
 
+The [Republic of Moldova batch](moldova-history.md) covers shared Moldavia, Bessarabian and Soviet administrations, independence and regional authorities, and the original 2025 mandate validations, 2026 government succession and Gagauzia runoff.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
