@@ -357,6 +357,8 @@ The [Slovenia batch](slovenia-history.md) covers Carniolan and Adriatic authorit
 
 The [Fiji batch](fiji-history.md) covers chiefly and confederal authorities, separate Rotuma and colonial jurisdiction, independence and concurrent military and constitutional stages, and the original 2022 returns, named mandates and modern accessions.
 
+The [Bahamas batch](bahamas-history.md) covers Lucayan and early island evidence, proprietary, Crown and overlapping occupations, independence and local government, and the original 2026 constituency returns and separate governing and policy stages.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
