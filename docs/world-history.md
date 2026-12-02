@@ -171,6 +171,8 @@ The [Papua New Guinea batch](papua-new-guinea-history.md) covers customary gover
 
 The [Uzbekistan batch](uzbekistan-history.md) covers dynastic appanages, khanates and regencies, Russian imperial and concurrent revolutionary offices, Soviet and modern regional and national institutions, and sourced election and referendum returns.
 
+The [Morocco batch](morocco-history.md) covers overlapping dynastic and regional authorities, coastal enclaves, the protectorates and modern governments, House election returns, and competing claims and administrations in Western Sahara.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

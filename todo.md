@@ -603,3 +603,12 @@
 
 - [ ] Follow up on sixteenth- and seventeenth-century successions, local offices and boundaries, and differences in imperial appointment calendars.
 - [ ] Extend the pre-2016 and subnational election returns and verify 2024 constituency vote totals and the Barak boundary survey.
+
+## Morocco authority history
+
+- [x] Review dynastic, local, protectorate and international administrations from 1526 onward.
+- [x] Trace national executives and elections and document concurrent and disputed territorial authorities.
+- [x] Verify and prepare the shared database, source evidence, coverage register, queries and README summary for publication.
+
+- [ ] Corroborate early and disputed reign dates, extend local and tribal authority rosters, and verify district bounds under the protectorates and through independence.
+- [ ] Retrieve earlier full legislative and local election returns and verify remaining Western Sahara locality-level changes and arrangements after the end of MINURSO’s mandate.
