@@ -203,6 +203,8 @@ The [Italy batch](italy-history.md) covers regional and dynastic authorities, un
 
 The [Philippines batch](philippines-history.md) covers sultanates and local rulers, Spanish, U.S. and Japanese administrations, revolutionary and Commonwealth institutions, independent executives, the 2022 executive and 2025 Senate returns, and the first elected Bangsamoro Parliament in 2026.
 
+The [Burkina Faso batch](burkina-faso-history.md) covers Mossi and other local authorities, colonial and independent Upper Volta, competing transitions, contemporary institutions under the replacement 2026 charter, and the 2015 and 2020 national elections.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
