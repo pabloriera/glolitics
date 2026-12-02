@@ -1222,3 +1222,12 @@
 - [x] Verify and push the shared data, coverage register, country documentation and README summary.
 - [ ] Extend Ottoman, Hungarian and cross-border district and town histories, wartime local authority, and historical and regional electoral records.
 - [ ] Verify named parliamentary oaths and substitutions, later cabinet decree dates, additional local accessions, and independently documented policy results.
+
+## Netherlands authority history
+
+- [x] Review the European Low Countries, constituent provinces, Habsburgs, Republic and French regimes, occupation and exile, and Caribbean changes from 1526 onward.
+- [x] Verify Kingdom and Netherlands offices, the 2025 election and parliamentary accessions, the 2026 cabinet and contemporary policy.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Extend Low Countries and provincial successions, local wartime authority, and original Caribbean Indigenous, colonial and public-body records.
+- [ ] Verify earlier and local electoral returns, later House substitutions, additional Kingdom and territorial offices, original Charter and accession instruments, and evidence of policy implementation.

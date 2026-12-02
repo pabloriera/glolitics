@@ -309,6 +309,8 @@ The [Costa Rica batch](costa-rica-history.md) covers Indigenous and colonial jur
 
 The [Slovakia batch](slovakia-history.md) links Hungarian and Czechoslovak authority to regional and rival governments, and documents the 2023 parliamentary results, both 2024 presidential rounds and the 2026 Bratislava mayoral accession.
 
+The [Netherlands batch](netherlands-history.md) covers Habsburg and confederal authorities, French and constitutional transitions, concurrent wartime institutions, Caribbean and Kingdom scopes, and the certified 2025 election, named House oaths and 2026 cabinet.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
