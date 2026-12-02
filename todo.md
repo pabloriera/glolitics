@@ -1460,3 +1460,12 @@
 
 - [ ] Verify older local and colonial offices and actual jurisdictions, including earlier Liurai successions, borders and 1908–1940 Portuguese governors.
 - [ ] Obtain earlier and municipal election returns, original regional enactments, individual parliamentary and cabinet accessions and substitutions, and policy implementation.
+
+## Jamaica authority history
+
+- [x] Review early Indigenous, Spanish, English, Maroon, colonial, federal, independent and local authority with bounded evidence.
+- [x] Import and verify the original 2025 election figures, nomination and legal counting stages, and contemporary accessions and policy.
+- [x] Verify and push the shared data, coverage notes, country documentation and generated README summary.
+
+- [ ] Extend named Indigenous and Maroon offices, parish history, original colonial commissions and federal and local authority.
+- [ ] Extend historic election, court and local files, later legislative and executive accessions, and separately sourced enactment and implementation.

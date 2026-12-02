@@ -363,6 +363,8 @@ The [Eswatini batch](eswatini-history.md) covers regional and royal authority, s
 
 The [Timor-Leste batch](timor-leste-history.md) covers Liurai and colonial authority, Oe-Cússe, wartime and resistance jurisdictions, the UN handover, original consultation and election results, and separately dated national and regional accessions.
 
+The [Jamaica batch](jamaica-history.md) covers Taíno and colonial authority, separate Maroon and regional federal institutions, independence, local office, and the original 2025 election and separately documented accessions.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
