@@ -1577,3 +1577,11 @@
 - [x] Build and query SQLite, verify the generated README, and push the source-linked data branch.
 - [ ] Verify earlier fortress and local authority, original boundary instruments and wartime administrative reach.
 - [ ] Transcribe the remaining signed list and candidate counts, earlier legislative and municipal elections, mandates and substitutions, and policy implementation evidence.
+
+## Tonga authority history
+
+- [x] Extend Tonga’s 1526–present coverage across the chiefly lines, island jurisdictions, constitutional monarchy, protection, and national and local authority.
+- [x] Verify 2025 popular and nobles’ ballots, independently documented accessions, current membership and policy evidence.
+- [x] Build and query SQLite, verify the generated README, and push the data batch.
+- [ ] Verify earlier named island and chiefly succession, variants and reach, and later local government and historical election series.
+- [ ] Reconcile publication history for the differing Vavaʻu 14 totals and check original individual appointments, replacements, oaths and policy implementation.

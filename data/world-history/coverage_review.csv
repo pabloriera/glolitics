@@ -12,8 +12,8 @@ m49-818,partial,"Initial review of the 1526–2026 window. Ottoman, dynastic, Br
 m49-826,partial,"Initial review for 1526–2026. Separate Crowns, civil wars and Protectorate, Welsh and Irish local authority, the 1707 and 1801 unions, the 1922 territorial transition, the Crown and Cabinet, and devolved executives. Includes the 2024 Commons and 2026 Scottish Parliament and Senedd returns. Verify additional local, historic and devolved offices, dependencies and overseas records, earlier elections, and comparable party and policy data. See docs/united-kingdom-history.md."
 m49-840,partial,"U.S. federal presidencies and election history are loaded. State, territorial, Indigenous and earlier institutions require separate coverage."
 m49-372,partial,"Initial review from 1526 includes Gaelic jurisdictions, former kingdom, union and revolutionary scopes, Free State and republican offices, selected local authority, and recent elections and appointments. Extend local and historical records and later political succession and policy outcomes."
-m49-776,research-started,Linked the nineteenth-century reign of George Tupou I. Earlier Tongan polities and later authority need review.
-hist-tonga-kingdom,partial,George Tupou I is recorded. Extend the chronology and record the changing geographic scope before and after unification.
+m49-776,partial,"Initial 1526–present review of overlapping chiefly lines and islands, unification, protected and constitutional monarchy, and current national and electoral authority. Early effective boundaries, exact chiefly accessions, historical and subnational elections, and policy implementation remain open."
+hist-tonga-kingdom,partial,"Preserves the original George Tupou I record and adds successive constitutional monarchs and premieres, with earlier chiefly and island jurisdictions and concurrent British protection separately represented."
 m49-276,partial,"Federal chancellors from 1990 onward. The register links separate pre-1990 West and East German scopes and German Empire examples. Earlier polities, acting mandates, and territorial and subnational offices still need review."
 hist-west-germany,partial,"All federal chancellors in the official 1949–1990 roster, with Kohl split at reunification. Review exact transitions, acting incumbents, and coalition evidence separately."
 hist-east-germany,partial,Five Council of Ministers tenure records between 1949 and 1990. Fill the 1973–1976 and acting transitions and research the separate State Council and SED leadership.
@@ -5082,3 +5082,31 @@ lu-circumscription-centre,partial,"2023 signed canvass, candidate proclamations 
 lu-circumscription-est,partial,"2023 signed canvass, candidate proclamations and elected seat allocation. Historical district changes remain partial."
 lu-circumscription-nord,partial,"2023 signed canvass, candidate proclamations and elected seat allocation. Historical district changes remain partial."
 lu-circumscription-sud,partial,"2023 signed canvass, candidate proclamations and elected seat allocation. Historical district changes remain partial."
+hist-to-tui-tonga,partial,"Named chiefly rulers and vacancy where dated. Early succession, tributary reach and practical authority vary across sources."
+hist-to-tui-haatakalaua,partial,Attributed delegation and selected chiefly holders. Dates and overlap with the Kanokupolu title remain open.
+hist-to-tui-kanokupolu,partial,Selected chiefly successions and attributed overlap. Exact earlier dates and changes in effective jurisdiction remain partial.
+hist-to-haan-apai-vavau,partial,Named maritime island chiefs and effective overlap. Local succession and exact practical limits remain partial.
+hist-to-haapai-chiefly-rule,partial,Named local ruler and contemporary island transition.
+hist-to-hahake-mua,partial,Named chiefly leverage and associated seats of authority. Hereditary transitions were not consistently dated.
+hist-to-hihifo-west-tongatapu,partial,Selected evidence on effective district authority and disputed title transitions.
+hist-to-niuatoputapu-chiefly-cession,partial,Reported hereditary jurisdiction and cession; names and exact terms require primary evidence.
+hist-to-british-protection,partial,"External treaty powers and named British consular offices, distinct from Tongan Crown and government."
+hist-to-us-wartime-garrison,partial,External military presence. The kingdom and civil government had their own documented continuity.
+hist-to-teleki-minerva-reefs,partial,"Claims and episodes of practical authority, with legal status and continuing dispute separately attributed."
+to-constituency-tongatapu-1,partial,2025 national legislative election district; constituency history and municipal authority remain partial.
+to-constituency-tongatapu-2,partial,2025 national legislative election district; constituency history and municipal authority remain partial.
+to-constituency-tongatapu-3,partial,2025 national legislative election district; constituency history and municipal authority remain partial.
+to-constituency-tongatapu-4,partial,2025 national legislative election district; constituency history and municipal authority remain partial.
+to-constituency-tongatapu-5,partial,2025 national legislative election district; constituency history and municipal authority remain partial.
+to-constituency-tongatapu-6,partial,2025 national legislative election district; constituency history and municipal authority remain partial.
+to-constituency-tongatapu-7,partial,2025 national legislative election district; constituency history and municipal authority remain partial.
+to-constituency-tongatapu-8,partial,2025 national legislative election district; constituency history and municipal authority remain partial.
+to-constituency-tongatapu-9,partial,2025 national legislative election district; constituency history and municipal authority remain partial.
+to-constituency-tongatapu-10,partial,2025 national legislative election district; constituency history and municipal authority remain partial.
+to-constituency-eua-11,partial,2025 national legislative election district; constituency history and municipal authority remain partial.
+to-constituency-haapai-12,partial,2025 national legislative election district; constituency history and municipal authority remain partial.
+to-constituency-haapai-13,partial,2025 national legislative election district; constituency history and municipal authority remain partial.
+to-constituency-vavau-14,partial,2025 national legislative election district; constituency history and municipal authority remain partial.
+to-constituency-vavau-15,partial,2025 national legislative election district; constituency history and municipal authority remain partial.
+to-constituency-vavau-16,partial,2025 national legislative election district; constituency history and municipal authority remain partial.
+to-constituency-ongo-niua-17,partial,2025 national legislative election district; constituency history and municipal authority remain partial.

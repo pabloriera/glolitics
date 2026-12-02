@@ -389,6 +389,8 @@ The [Cabo Verde batch](cabo-verde-history.md) covers island donatarias and colon
 
 The [Luxembourg batch](luxembourg-history.md) covers the historical duchy and fortress, changing and overlapping jurisdictions, constitutional governments, the signed 2023 constituency counts and the separately verified cabinet and grand-ducal transitions.
 
+The [Tonga batch](tonga-history.md) extends the chiefly, island and constitutional chronology and verifies the 2025 People’s and nobles’ results, 2026 by-elections and separately dated executive and parliamentary accessions.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
