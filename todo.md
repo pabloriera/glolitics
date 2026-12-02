@@ -856,3 +856,12 @@
 - [x] Verify and push the shared data, coverage register, country documentation and README summary.
 - [ ] Corroborate early and alternative royal dates and territorial limits, and extend local, customary, colonial municipal and regional officeholder histories.
 - [ ] Add historical elections and official 2024 polling-station or constituency returns, reconcile repeated deputy names and district assignments, track subsequent cabinet and Assembly changes, and add independent policy outcome evidence.
+
+## Syrian Arab Republic authority history
+
+- [x] Review Ottoman, local, mandate, national and concurrent authorities from 1526 onward.
+- [x] Trace recent transitions, documented elected and appointed assembly memberships, constitutional measures and selected policy.
+- [x] Verify and push improvements to shared data, coverage, country documentation and the README summary.
+
+- [ ] Verify earlier Ottoman and local authority, geographic limits and acting service, and the dates of district-level handovers under the mandate and after 2024.
+- [ ] Extend historical and district-level election returns, cabinet and local legislative successions, the later Assembly vacancies and replacements, and documented party programmes and policy outcomes.
