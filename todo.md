@@ -695,3 +695,12 @@
 
 - [ ] Verify early sultan and Indigenous authority rosters and local limits, wartime appointments and the federal cabinet and state executive changes.
 - [ ] Retrieve PRU15 certificates and earlier and state election returns, and extend sourced political affiliations and policy evidence.
+
+## Poland authority history
+
+- [x] Review the Crown, Commonwealth, partitions, successor polities and territory changes from 1526 onward.
+- [x] Trace national executives, exile and wartime authorities, elections and documented policy evidence.
+- [x] Verify and prepare the shared database, source evidence, coverage register, queries and README summary for publication.
+
+- [ ] Verify more local, provincial and wartime authorities and dates, exact cabinet appointment dates, and regional and earlier election and referendum returns.
+- [ ] Extend source-based party affiliations and comparable social and economic policy observations.
