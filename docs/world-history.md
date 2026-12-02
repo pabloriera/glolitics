@@ -315,6 +315,8 @@ The [Estonia batch](estonia-history.md) covers Livonian and imperial jurisdictio
 
 The [Denmark batch](denmark-history.md) covers the Crown, duchies and parliamentary and wartime authorities, separately scoped Faroese and Greenlandic governments, and the 2026 Folketing election, ministry and speakership transitions.
 
+The [Guinea-Bissau batch](guinea-bissau-history.md) covers Kaabu and related inland and coastal authorities, Portuguese administration, parallel independence and national successions, the 2023 election, the 2025 transition and the 2026 referendum and policy.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

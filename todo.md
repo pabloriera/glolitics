@@ -1247,3 +1247,11 @@
 - [x] Verify and import the 2026 Folketing results, contemporary accessions and selected public policy stages.
 - [x] Verify and push the shared data, coverage register, country documentation and README summary.
 - [ ] Extend Danish, Faroese and Greenlandic local and wartime offices, recover the definitive Greenland return, verify Folketing mandate approval and substitutions, and gather historical election returns and independently verified policy outcomes.
+
+## Guinea-Bissau authority history
+
+- [x] Review Kaabu and related inland and coastal authorities, Portuguese administration, parallel independence institutions and republican succession.
+- [x] Verify electoral, legislative and transitional stages, contemporary offices and sourced policy.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+- [ ] Extend early customary, coastal and regional authorities and verify original colonial and independence instruments and local offices.
+- [ ] Verify earlier ballots, named 2023 Assembly and later transitional service, remaining 2025 and 2026 primary electoral and constitutional instruments and policy implementation.
