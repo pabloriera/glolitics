@@ -189,6 +189,8 @@ The [Finland batch](finland-history.md) extends the Swedish-era records with loc
 
 The [Viet Nam batch](vietnam-history.md) covers dynasties and lordships, French and other wartime administrations, concurrent northern, southern and revolutionary governments, the 2025 provincial reorganization and all 500 elected deputies in 2026.
 
+The [Malaysia batch](malaysia-history.md) covers Johor–Riau and the Malay states, European and wartime administrations, North Borneo and Sarawak, the federation, all 222 constituencies in the 2022 federal election, and the 2025 Sabah seat allocation.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

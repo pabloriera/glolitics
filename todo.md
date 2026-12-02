@@ -686,3 +686,12 @@
 
 - [ ] Reconcile dynastic dates, extend Cham and other local succession and verify colonial, wartime and provincial territorial limits.
 - [ ] Retrieve pre-2026 election and referendum returns, individual 2026 candidate totals, local council results and later provincial appointments. Extend cabinet, party and policy evidence.
+
+## Malaysia authority history
+
+- [x] Review regional sultanates, European and Japanese administrations, and Malaya and Malaysia’s changing boundaries from 1526 onward.
+- [x] Trace federal and state authorities, government formation, and verified electoral and policy records.
+- [x] Verify and prepare the shared database, source evidence, coverage register, queries and README summary for publication.
+
+- [ ] Verify early sultan and Indigenous authority rosters and local limits, wartime appointments and the federal cabinet and state executive changes.
+- [ ] Retrieve PRU15 certificates and earlier and state election returns, and extend sourced political affiliations and policy evidence.
