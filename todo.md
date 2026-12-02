@@ -1143,3 +1143,12 @@
 
 - [ ] Verify settlement-level and competing Gaelic and Crown officeholders, parliamentary and wartime jurisdictions, and later municipal tenures.
 - [ ] Extend historical legislative results, full STV transfer sequences, Seanad and local returns, and independently measured implementation of governments’ programmes.
+
+## Georgia authority history
+
+- [x] Review Georgian kingdoms and principalities, overlapping regional sovereignties, and Russian and Soviet transitions from 1526.
+- [x] Trace republican and current authorities, Abkhazia and South Ossetia, 2024 elections and accession stages, and selected policy.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Extend early regional and local successions, primary imperial and Soviet records, and the bounds of parallel authority.
+- [ ] Retrieve original CEC protocols, full municipal returns and member changes, and verify government programmes and implemented policy.

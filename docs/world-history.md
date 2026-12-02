@@ -291,6 +291,8 @@ The [United Arab Emirates batch](uae-history.md) covers documented coastal autho
 
 The [Ireland batch](ireland-history.md) covers regional lordships, Crown and Confederate authority, partition and the Free State, republican and local offices, and the official 2024 Dáil and 2025 presidential elections.
 
+The [Georgia batch](georgia-history.md) covers regional monarchies, Ottoman, Iranian, imperial Russian and Soviet authorities, modern and rival institutions, and the 2024 parliamentary and presidential electoral and accession stages.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
