@@ -349,6 +349,8 @@ The [Djibouti batch](djibouti-history.md) covers Afar and Issa customary authori
 
 The [Belize batch](belize-history.md) covers Maya and colonial authority, independence and territorial claims, official returns for all 31 constituencies, separate parliamentary accessions, later Cabinet portfolios and municipal and policy evidence.
 
+The [Israel batch](israel-history.md) covers Ottoman and Mandatory jurisdictions, state and municipal authority, overlapping Jerusalem, West Bank and Gaza administrations, and original 2026 election and separate governing stages.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

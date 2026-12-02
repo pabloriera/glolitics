@@ -1397,3 +1397,12 @@
 
 - [ ] Extend early Maya and other local succession and corroborate colonial intervals and changing territorial bounds using archival records.
 - [ ] Obtain original complete parliamentary individual oath rolls, municipal accessions, later replacements and policy assent and implementation evidence.
+
+## Israel authority history
+
+- [x] Review the Ottoman and earlier transition, shared Levantine jurisdictions, the Mandate, state institutions and changing or concurrent regional authorities.
+- [x] Verify and import the 2026 election and separate legislative and executive stages, with documented policy and remaining gaps.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Extend Ottoman district and customary authority and exact boundaries, Mandate local offices, the governance of Jerusalem and separately documented occupied localities, and historical national election cycles.
+- [ ] Track signed constituency and individual oath instruments, later political affiliations and executive accessions, electoral appeal decisions, and policy implementation.
