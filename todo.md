@@ -713,3 +713,12 @@
 
 - [ ] Verify the 1526–1580 coverage gap, the founding and succession dates of customary polities, and additional local, colonial and wartime jurisdictions and boundaries.
 - [ ] Retrieve earlier full national and local election returns, a complete later party seat breakdown and names for elected slates. Extend national and local office, party and policy evidence.
+
+## Philippines authority history
+
+- [x] Review the precolonial, colonial, revolutionary, Commonwealth, occupation and concurrent local authorities from 1526 onward.
+- [x] Trace independent executives and Bangsamoro, and verify 2022 and 2025 national candidate canvasses and selected policy evidence.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Corroborate early Sulu and Mindanao succession and local Indigenous authority, including Lanao. Extend Spanish provincial, revolutionary, Commonwealth, occupation and resistance rosters and geographic reach.
+- [ ] Retrieve primary lower-ranked Senate totals and more historical and regional electoral returns, including Bangsamoro district votes and municipal results. Extend vice-presidential and executive rosters and policy outcomes.

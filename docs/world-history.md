@@ -195,6 +195,8 @@ The [Norway batch](norway-history.md) covers Denmark–Norway, the 1814 and 1905
 
 The [Côte d’Ivoire batch](cote-divoire-history.md) covers customary and colonial authorities, overlapping administrations during the 2010–2011 crisis, independent executive succession, the presidential return of 2025 and legislative returns for 205 constituencies, including the two 2026 reruns.
 
+The [Philippines batch](philippines-history.md) covers sultanates and local rulers, Spanish, U.S. and Japanese administrations, revolutionary and Commonwealth institutions, independent executives, the 2022 executive and 2025 Senate returns, and the first elected Bangsamoro Parliament in 2026.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
