@@ -197,6 +197,8 @@ The [Côte d’Ivoire batch](cote-divoire-history.md) covers customary and colon
 
 The [Poland batch](poland-history.md) covers the Crown and Commonwealth, partition-era and wartime governing authorities, the postwar and modern executives, and the 2023 parliamentary and 2025 presidential election returns.
 
+The [Burkina Faso batch](burkina-faso-history.md) covers Mossi and other local authorities, colonial and independent Upper Volta, competing transitions, contemporary institutions under the replacement 2026 charter, and the 2015 and 2020 national elections.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

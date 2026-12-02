@@ -722,3 +722,12 @@
 
 - [ ] Verify more local, provincial and wartime authorities and dates, exact cabinet appointment dates, and regional and earlier election and referendum returns.
 - [ ] Extend source-based party affiliations and comparable social and economic policy observations.
+
+## Burkina Faso authority history
+
+- [x] Review Mossi and other local jurisdictions, colonial Upper Volta and divergent administrations from 1526 onward.
+- [x] Trace independent executives and competing transitions, verified elections and selected policy evidence.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Verify earlier customary rulers and regional boundaries, colonial circle offices, and local appointments.
+- [ ] Retrieve earlier full national returns, official 2020 court PDFs and disaggregated and local results. Extend party and policy evidence, and record later constitutional instruments when published.
