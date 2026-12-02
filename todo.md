@@ -1062,3 +1062,12 @@
 
 - [ ] Verify primary local, regional, regency and civil-war appointments, additional island officeholders and the Revolutionary Council roster.
 - [ ] Extend historical and regional elections, district presidential results, legislative substitutions, cabinet reassignments and evaluated policy outcomes.
+
+## Austria authority history
+
+- [x] Review Habsburg, imperial, provincial, republican, wartime and Allied occupation authorities from 1526 onward.
+- [x] Verify federal and state offices, 2024 National Council voting and accession stages, the 2022 presidential election, the 2025 Vienna council returns and sourced policy decisions.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Verify earlier Habsburg Crown Land, estate and municipal officeholders, and local successions during the 1848, 1918 and 1945 changes in authority.
+- [ ] Expand earlier election and subnational office rosters, verify later parliamentary replacements and cabinet appointments, and collect enacted policy and outcome evidence.

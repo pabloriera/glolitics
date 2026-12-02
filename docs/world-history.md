@@ -273,6 +273,8 @@ The [Hungary batch](hungary-history.md) covers the Mohács succession, Habsburg,
 
 The [Portugal batch](portugal-history.md) covers royal, regency and rival authority, the Iberian Union, constitutional and republican governments, Atlantic island jurisdictions, the 2025 Assembly election, and the 2026 presidential election.
 
+The [Austria batch](austria-history.md) covers Holy Roman, Habsburg and regional authority, the republics, dictatorship and occupation, all 2024 federal vote units and original oaths, and current federal and Land offices.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
