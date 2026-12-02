@@ -990,3 +990,12 @@
 
 - [ ] Corroborate Indigenous community and colonial local offices, jurisdiction of competing governments and later municipal and departmental accessions.
 - [ ] Retrieve the complete 30 December CNE certifications for Congress and municipalities, seat-specific judgments, earlier electoral returns and policy outcomes.
+
+## Liberia authority history
+
+- [x] Review Indigenous authorities, settler and Commonwealth jurisdictions, the independent republic and county institutions from 1526 onward.
+- [x] Verify military, wartime and transitional authority, current national and county offices, the 2023 election and subsequent developments, and selected policy evidence.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Extend the early Indigenous and cross-border chronology, local offices, wartime territorial detail, transitional roster and party policy evidence.
+- [ ] Obtain original election returns, full House district and presidential county candidates and tallies, and the remaining historical and by-election records.

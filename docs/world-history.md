@@ -257,6 +257,8 @@ The [Benin batch](benin-history.md) covers regional courts and competing coastal
 
 The [Honduras batch](honduras-history.md) covers Lenca and Miskitu authorities, colonial and federal government, competing and military executives, Caribbean jurisdictions, and the 2025 and 2026 election and accession stages.
 
+The [Liberia batch](liberia-history.md) covers Indigenous and settler authorities, the republic and counties, wartime and transitional jurisdictions, presidential and legislative results in 2023, and later accessions, by-elections and policy.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
