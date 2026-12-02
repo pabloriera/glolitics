@@ -740,3 +740,12 @@
 
 - [ ] Cross-check early local and customary authorities, shorter terms and regencies, cabinet transitions, and territorial changes during occupation and unification.
 - [ ] Retrieve historical votes and plebiscites, 2022 party-list and candidate vote totals, and complete cabinet, regional, party and policy evidence.
+
+## Ecuador authority history
+
+- [x] Review Indigenous, colonial, territorial and national authorities from 1526 onward.
+- [x] Add sourced successions, the 2025 elections and referendum, and selected policy evidence.
+- [x] Verify SQLite, documented queries and the README summary, and publish the work branch.
+
+- [ ] Extend early local and customary authority, colonial and departmental records, the 1941 border-war jurisdictions, and municipal and provincial executive changes.
+- [ ] Extend historical, provincial and overseas election returns and investigate the documented 4,078-ballot difference in first-round totals. Verify additional acting and cabinet appointment instruments and party-policy evidence.

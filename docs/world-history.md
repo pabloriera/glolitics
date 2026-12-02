@@ -201,6 +201,8 @@ The [Oman batch](oman-history.md) covers Portuguese and Omani rule, concurrent c
 
 The [Italy batch](italy-history.md) covers regional and dynastic authorities, unification, the competing wartime administrations, republican presidents and prime ministers, and selected parliamentary and referendum results.
 
+The [Ecuador batch](ecuador-history.md) covers northern Inca and local authority, the Audiencia of Quito, independence and regional governments, republican and Galápagos successions, and the 2025 elections and referendum.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
