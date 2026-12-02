@@ -251,6 +251,8 @@ The [Eritrea batch](eritrea-history.md) covers highland and Red Sea authorities,
 
 The [Democratic People’s Republic of Korea batch](north-korea-history.md) covers shared Joseon and Korean Empire authorities, Japanese colonial administration, Soviet occupation and wartime government, modern national and local offices, and the 2026 Assembly election and party congress.
 
+The [Malawi batch](malawi-history.md) covers regional and customary authority, Nyasaland and the federation, independence and republican government, the Lake Nyasa dispute, and 2025 and 2026 election returns.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

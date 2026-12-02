@@ -963,3 +963,12 @@
 
 - [ ] Expand provincial and municipal officeholders, Joseon frontier officials, colonial provincial administration, and wartime civilian authority.
 - [ ] Add earlier electoral and local rosters, institutional source texts, and later Assembly, Cabinet and party decisions as documented.
+
+## Malawi authority history
+
+- [x] Review Maravi and Chewa, local authority, protectorate and federation, and the independence transition within the 1526–2026 window.
+- [x] Verify the national succession, current and subnational offices, Lake Malawi/Nyasa and the 2025 MEC election data and selected policies.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Corroborate early and disputed customary successions, local and district officeholders, and territorial limits against appointment, court and archival records.
+- [ ] Complete earlier and 2025 constituency and ward returns, reconcile the official party-seat stages and later substitutions, and collect independent policy outcome evidence.
