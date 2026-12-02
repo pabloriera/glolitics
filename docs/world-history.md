@@ -383,6 +383,8 @@ The [State of Palestine batch](palestine-history.md) covers dated and overlappin
 
 The [Brunei Darussalam batch](brunei-darussalam-history.md) covers the sultanate and linked coastal and upriver authorities, British protection, wartime occupations, independence, and separately dated contemporary appointments, oaths and cabinet policies.
 
+The [Trinidad and Tobago batch](trinidad-and-tobago-history.md) covers Indigenous and distinct island authority, colonial union and federation, republic and Tobago autonomy, all original 2025 national constituency returns, and independent national and Tobago accessions.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
