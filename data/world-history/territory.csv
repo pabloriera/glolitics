@@ -3468,3 +3468,27 @@ hist-jo-howeitat-eastern,Eastern Howeitat / Abu Tayi customary authority,histori
 jo-naour,Naour municipality,subnational-jurisdiction,Asia,,,jo-iec-2022-local-pdf-5,"p. 1, Naour municipality, Capital Governorate, elected chair row"
 jo-capital-governorate,Capital Governorate council,subnational-jurisdiction,Asia,,,jo-iec-2022-local-pdf-6,"p. 1, Capital Governorate, District 1, elected council seat"
 jo-greater-amman,Greater Amman Municipality,subnational-jurisdiction,Asia,,,jo-iec-2022-local-pdf-7,"p. 1, Greater Amman Municipality, al-Madina area, elected council seat"
+hist-rs-smederevo-pashalik,Ottoman Sanjak of Smederevo / Belgrade Pashalik,historical-polity,Europe,,,rs-chronology-alt,"Smederevo from 1459 and Belgrade from 1521, local walis"
+hist-rs-nis,Ottoman Niš / Niş regional administration,historical-polity,Europe,,,rs-chronology-alt,Sanjak of Nish and walis seated at Niš during the Habsburg period
+hist-rs-habsburg-kingdom,Habsburg Kingdom of Serbia and military administrations,historical-polity,Europe,,,rs-chronology-alt,"1717 occupation, 1718 Passarowitz treaty, and September 1739 return"
+hist-rs-northern-frontier,"Northern Serbia, Bačka, Srem and military frontier jurisdictions",historical-polity,Europe,,,rs-chronology-alt,"Vojvodina section, leaders around 1526 and frontier settlements"
+hist-rs-uprisings,Serbian uprisings and provisional governing councils,historical-polity,Europe,,,rs-2026-assembly-history,"History of the Assembly, First and Second Serbian Uprisings"
+hist-rs-belgrade-fortress,Ottoman garrison and governorship at Kalemegdan,historical-polity,Europe,,,rs-chronology-alt,"Ottoman governors of Kalemegdan, 1817 to April 1867"
+hist-rs-principality,Principality of Serbia,historical-polity,Europe,,,rs-arch-principality,"Princely succession 1817–1882, regencies and official style"
+hist-rs-kingdom,Kingdom of Serbia,historical-polity,Europe,,,rs-arch-kingdom,"Kingdom announced in 1882, kings and regencies through 1918"
+hist-rs-ww1-austro-hungarian,Austro-Hungarian World War I occupation administration in Serbia,historical-polity,Europe,,,rs-chronology-alt,"Austro-Hungarian Military Governors-General, 1916–1918"
+hist-rs-ww1-bulgarian-morava,Bulgarian wartime Morava administration,historical-polity,Europe,,,rs-chronology-alt,"Moravian Military Inspection Oblast, 1915–1918"
+hist-rs-yugoslav-kingdom,"Kingdom of Serbs, Croats and Slovenes / Kingdom of Yugoslavia",historical-polity,Europe,,,rs-yugo-king-polity,"1918 unification, 1929 change of polity style and 1941 occupation"
+hist-rs-yugoslav-exile,Yugoslav royal government in exile,historical-polity,Europe,,,rs-chronology-alt,"Yugoslavia, 1941 exile and government succession"
+hist-rs-ww2-german-occupation,German Military Administration in Serbia,historical-polity,Europe,,,rs-ushmm-serbia-occupation,Axis partition and German military occupation of Serbia
+hist-rs-ww2-councils,Serbian commissariat and Government of National Salvation,historical-polity,Europe,,,rs-arch-occupation,"Aćimović, Nedić and failed October 1944 succession"
+hist-rs-ww2-resistance,Partisan and anti-fascist authority in wartime Serbia,historical-polity,Europe,,,rs-chronology-alt,"Resistance to occupation, Užice and the Anti-Fascist Assembly"
+hist-rs-socialist-yugoslavia,"Democratic Federal, Federal People’s and Socialist Federal Republic of Yugoslavia",historical-polity,Europe,,,rs-yugo-social-polity,Yugoslav state styles of 1943–1992
+hist-rs-socialist-serbia,Federal Serbian republic in socialist Yugoslavia,historical-polity,Europe,,,rs-arch-socialist,"Democratic Serbia, People’s Republic and Socialist Republic"
+hist-rs-federal-republic-yugoslavia,"Federal Republic of Yugoslavia, Serbia and Montenegro",historical-polity,Europe,,,rs-chronology-alt,27 April 1992 federation to 4 February 2003 constitutional charter
+hist-rs-serbia-montenegro-union,State Union of Serbia and Montenegro,historical-polity,Europe,,,rs-chronology-alt,4 February 2003 state union and June 2006 dissolution
+hist-rs-serbian-vojvodina,Serbian Vojvodina in 1848 and contemporaneous Habsburg jurisdictions,historical-polity,Europe,,,rs-chronology-alt,"Vojvodina, 1848 Assembly, voivode and Habsburg province"
+hist-rs-vojvodina,Autonomous Province of Vojvodina,historical-polity,Europe,,,rs-2026-assembly-constitution,"Articles 182–184, provincial autonomy"
+hist-rs-kosovo-unmik,United Nations interim administration in Kosovo,historical-polity,Europe,,,rs-un-resolution-original,"Resolution 1244, international civil and security presences and interim administration"
+hist-rs-kosovo-institutions,Kosovo governing institutions and competing status positions,historical-polity,Europe,,,rs-icj-kosovo,Advisory opinion on 17 February 2008 unilateral declaration of independence
+hist-rs-republic-in-federation,Republic of Serbia within the Yugoslav federation and state union,historical-polity,Europe,,,rs-arch-republic-political,"Republic of Serbia from 28 September 1990, through June 2006 state succession"
