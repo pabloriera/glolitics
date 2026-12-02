@@ -2546,7 +2546,7 @@ hist-gh-ashanti-colony,partial,"Check colonial instrument dates, resident appoin
 hist-gh-northern-colony,partial,Compare delimitations and regional and district administrator appointments with colonial records.
 hist-gh-coastal-region,partial,"Verify exact subdivision dates and official delegations of Eastern, Western and Accra offices."
 hist-gh-british-togoland,partial,"Verify the plebiscite administrator’s original returns, district boundaries and appointments, and distinguish the Northern and Southern sections."
-hist-gh-german-togoland,partial,Link the wider German protectorate when the Togo review is published and verify German officers and local boundaries within this scope.
+hist-gh-german-togoland,partial,Linked to the wider German Togoland protectorate. Verify regional officers and local boundary changes within the western districts and each locality’s transition into British Togoland.
 hist-gh-western-togo-claim,partial,"Verify organizational leadership, exact declaration and territorial claims, and avoid attributing independent governing powers without evidence."
 gh-northern-region,partial,Collect post-independence regional ministers and executive records and track the later territorial divisions.
 gh-ashanti-region,partial,Collect regional ministers and district executives and distinguish state powers from customary authority.
@@ -3671,3 +3671,32 @@ hist-lv-central-council,partial,Resistance council and later exile. Territorial 
 hist-lv-continuity-exile,partial,"Diplomatic continuation and sourced acting-presidency claims. Extend constitutional argument, differing recognition and host-country records."
 lv-riga-municipal,partial,"Contemporary mayor and earlier municipal examples on a separate scope. Extend council composition, district offices and municipal electoral results."
 m49-428,partial,"Initial Latvian and English review, with German, Polish and Russian office labels, 1526–2026. Covers named and collective regional authority, duchy and occupations, the republic, Soviet institutions and continuity, restored executives, national and district 2022 and 2026 returns and opening rolls, the 2023 indirect presidential poll and Riga. Extend historical and municipal elections, parish and duchy institutions, official name-level preference and seat allocation protocols, deputy replacement dates and party policy evidence."
+hist-tg-tado,partial,Traditionally dated founding and named succession evidence with numerous undated rulers. Consult local tradition and distinguish the origin accounts and disputed chronology of related coastal states.
+hist-tg-notse,partial,"Selected rulers and the cross-border Ewe political tradition, with precise dates only where the reference gives them. Verify early succession and independent 2026 accession evidence."
+hist-tg-agbanankin,partial,"Named Meto and Houssou rulers, regents and overlaps. Verify early oral chronology and effective jurisdiction through the colonial era."
+hist-tg-glidji,partial,"Named Guin rulers and regents, port dependencies and colonial overlap. Verify exact boundaries and legal powers of contemporary customary office."
+hist-tg-aneho,partial,"Named Ajigo or Adjigo officeholders, concurrent Lawson authority, and continuity in customary office through national independence. Verify succession gaps, local boundaries and each disputed office."
+hist-tg-lolan,partial,"Named rulers and regents, changing official recognition and competing lineage. Verify local and archival written office bounds."
+hist-tg-be,partial,"Dated entries and contemporary customary succession in Bè, now within Lomé. Review earlier officeholders and territorial reach."
+hist-tg-togoville,partial,"Dated chiefly rule and regency, protectorate agreement and continued customary leadership. Verify disputed identities of early Mlapa rulers and the original agreement and representatives."
+hist-tg-porto-seguro,partial,"Selected dated rulers and overlapping coast authorities. Verify founder traditions, specific historical boundaries and successor accessions."
+hist-tg-bassar,partial,"Selected early and colonial-era rulers, succession and customary continuity. Verify earlier chronology and institution powers."
+hist-tg-kabu,partial,"Selected chiefs, regency and earlier and later date uncertainties. Verify constituency, relations with Bassar and political office powers."
+hist-tg-bafilo,partial,Dated and approximate chiefs and regents. Verify earlier chronology and the relation to the Tem sphere and later tenure accessions.
+hist-tg-cokossi,partial,"Named Soma, concurrent rulers and later successors. Verify local oral chronology, independence of chiefly offices and effective territorial change."
+hist-tg-kotokoli,partial,"Selected Tem rulers, regency and a two-period restoration. The reference prints a reversed boundary in the 1920s regency entry. Verify that interval and later jurisdictions."
+hist-tg-kpangalam,partial,Earlier local chiefs and distinct recent authority in Tem region. Verify relationships and possible shared individual officeholders with the Kotokoli roster.
+hist-tg-tchamba,partial,"Named chiefs and overlapping 1940s references as printed. Verify exact dating, effective jurisdiction and contemporary appointments."
+hist-tg-kpessi,partial,Selected datable rulers and continuity. Verify undocumented earlier accessions and constitutional recognition.
+hist-tg-kumde,partial,"One dated ruler reference. Verify local extent, succession and intermediaries."
+hist-tg-german-togoland,partial,"German commissioners, chiefs of territory, governors and the shift to Allied occupation. Verify regional accessions, treaties, named local officials and administrative boundaries."
+hist-tg-allied-togoland,partial,"Records Allied effective authority, its French military administrator and the 1916 zonal division. Verify parallel British command succession and original arrangements."
+hist-tg-french-togoland,partial,"French commissioners, mandate and trusteeship, wartime allegiance and independent transition. Verify changing powers, regional appointments, and the original mandate and UN trusteeship records."
+hist-tg-autonomous-togo,partial,"Nicolas Grunitzky and Sylvanus Olympio govern during the autonomous and late trusteeship periods. Verify assembly membership, 1956 referendum and 1958 results."
+hist-tg-aneho-french-protectorate,partial,"The agreement is documented with no French administration recorded on the ground. Verify the instrument, regional signatories and territorial reach."
+tg-grand-lome,partial,"A named gubernatorial appointee or holder. Verify earlier appointments, inaugural regional councils and subsequent provincial and district changes."
+tg-maritime,partial,"A named gubernatorial appointee or holder. Verify earlier appointments, inaugural regional councils and subsequent provincial and district changes."
+tg-plateaux,partial,"A named gubernatorial appointee or holder. Verify earlier appointments, inaugural regional councils and subsequent provincial and district changes."
+tg-kara,partial,"A named gubernatorial appointee or holder. Verify earlier appointments, inaugural regional councils and subsequent provincial and district changes."
+tg-savanes,partial,"A named gubernatorial appointee or holder. Verify earlier appointments, inaugural regional councils and subsequent provincial and district changes."
+m49-768,partial,"Initial 1526–2026 review with 18 customary jurisdictions, overlapping coastal institutions, German and Allied occupation, French mandate and trusteeship, independent and military government and the Fifth Republic. Includes 2020 and 2025 presidential results, 2024 Assembly and 2025 Senate reporting stages, 20 named Senate appointments, contemporary governing roles and policy. Verify early succession and local territorial powers, latest regional appointments, original court Gazettes and district and named elected mandate returns."

@@ -299,6 +299,8 @@ The [Lithuania batch](lithuania-history.md) covers the Grand Duchy, Commonwealth
 
 The [Latvia batch](latvia-history.md) covers Livonian, Courland, Commonwealth and Russian jurisdictions, wartime overlaps, legal continuity, Soviet and restored executives, two certified Saeima elections and their original opening rolls, and modern cabinet and municipal authority.
 
+The [Togo batch](togo-history.md) covers customary and coastal authorities, German and French Togoland, independence, military and republican offices, and the Assembly, Senate and executive accessions under the Fifth Republic.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

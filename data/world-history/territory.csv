@@ -3789,3 +3789,31 @@ hist-lv-courland-pocket,German-held Courland military pocket (1944–1945),histo
 hist-lv-central-council,Latvian Central Council (Latvijas Centrālā padome),historical-polity,Europe,,,se-ws-latvia2,Resistance to German and Soviet occupation
 hist-lv-continuity-exile,Latvian constitutional continuity and diplomatic service during occupation,historical-polity,Europe,,,se-ws-latvia2,Republic of Latvia in Exile and Heads of Diplomatic Service
 lv-riga-municipal,Riga state-city municipality (Rīgas valstspilsēta),subnational-jurisdiction,Europe,,,lv-riga-chair-profile,Chair profile
+hist-tg-tado,Tado / Tado-Dè Adja traditional authority,historical-polity,Africa,,,tg-ws-native,"Tado, establishment and Dè ruler references"
+hist-tg-notse,Tegbe / Notsé Ewe kingdom and customary authority,historical-polity,Africa,,,tg-ws-native,"Tegbe (Notse), Ewefiaga and Togbé ruler succession"
+hist-tg-agbanankin,Agbanankin / Hulagbêkon customary authority,historical-polity,Africa,,,tg-ws-native,Agbanankin rulers and regencies
+hist-tg-glidji,Genyigba / Glidji Guin customary authority,historical-polity,Africa,,,tg-ws-native,"Genyigba (Gliji), Fio and Ge Fioga"
+hist-tg-aneho,Aného / Petit Popo Adjigo customary authority,historical-polity,Africa,,,tg-ws-native,"Aného, Aputaga of the Adjigo family"
+hist-tg-lolan,Lolan Lawson customary authority at Aného,historical-polity,Africa,,,tg-ws-native,"Lolan, Lawson family, Togbé Ahuawoto"
+hist-tg-be,Bè customary authority,historical-polity,Africa,,,tg-ws-native,"Be, Aveto and Togbé rulers"
+hist-tg-togoville,Togoville / Mlapa customary authority,historical-polity,Africa,,,tg-ws-native,"Togo (Togoville, Mlapa), treaty and Fiaga or Togbé rulers"
+hist-tg-porto-seguro,Porto Seguro / Agbodrafo customary authority,historical-polity,Africa,,,tg-ws-native,"Porto Seguro (Agbodrafo), rulers"
+hist-tg-bassar,Bassar / Bassari customary authority,historical-polity,Africa,,,tg-ws-native,"Bassar, Ouro ruler series"
+hist-tg-kabu,Kabu / Kabou customary authority,historical-polity,Africa,,,tg-ws-native,"Kabu, Oubote ruler series"
+hist-tg-bafilo,Bafilo customary authority,historical-polity,Africa,,,tg-ws-native,"Bafilo, Ladjo and Ouro ruler series"
+hist-tg-cokossi,Cokossi / Tchokossi Anufu customary authority of Sansanné-Mango,historical-polity,Africa,,,tg-ws-native,"Cokossi, Anufu, Soma ruler series"
+hist-tg-kotokoli,Kotokoli / Tem customary authority,historical-polity,Africa,,,tg-ws-native,"Kotokoli, Ouro Esso ruler series"
+hist-tg-kpangalam,Kpangalam customary authority,historical-polity,Africa,,,tg-ws-native,"Kpangalam, Ouro Esso ruler series"
+hist-tg-tchamba,Tchamba / Chamba customary authority,historical-polity,Africa,,,tg-ws-native,"Tchamba, Obwe ruler series"
+hist-tg-kpessi,Kpessi customary authority,historical-polity,Africa,,,tg-ws-native,"Kpessi, Fia ruler series"
+hist-tg-kumde,Kumde customary authority,historical-polity,Africa,,,tg-ws-native,"Kumde, Woru So"
+hist-tg-german-togoland,German Togoland / Schutzgebiet Togo,historical-polity,Africa,,,tg-ws,"German Togoland, Imperial commissioners, regional heads and governors"
+hist-tg-allied-togoland,Anglo-French military occupation of Togoland,historical-polity,Africa,,,tg-ws,"Anglo-French condominium and military occupation, 1914–1916"
+hist-tg-french-togoland,French-administered Togoland / Territoire du Togo,historical-polity,Africa,,,tg-ws,"French Togoland occupation, mandate and trust administration, 1916–1960"
+hist-tg-autonomous-togo,Autonomous Republic of Togo / République autonome du Togo,historical-polity,Africa,,,tg-arch-polity,1956 autonomy and Republic of Togo in 1958
+hist-tg-aneho-french-protectorate,French protectorate agreement with Aného and Glidji,historical-polity,Africa,,,tg-ws-native,"Genyigba (Gliji), 17 April 1885 agreement and 26 October 1886 German takeover"
+tg-grand-lome,District autonome du Grand Lomé,subnational-jurisdiction,Africa,,,tg-governors-named-tp-alt,"23 August 2024 Council of Ministers, Articles 11–15, decree appointments"
+tg-maritime,Maritime Region,subnational-jurisdiction,Africa,,,tg-governors-named-tp-alt,"23 August 2024 Council of Ministers, Articles 11–15, decree appointments"
+tg-plateaux,Plateaux Region,subnational-jurisdiction,Africa,,,tg-governors-named-tp-alt,"23 August 2024 Council of Ministers, Articles 11–15, decree appointments"
+tg-kara,Kara Region,subnational-jurisdiction,Africa,,,tg-governors-named-tp-alt,"23 August 2024 Council of Ministers, Articles 11–15, decree appointments"
+tg-savanes,Savanes Region,subnational-jurisdiction,Africa,,,tg-governors-named-tp-alt,"23 August 2024 Council of Ministers, Articles 11–15, decree appointments"
