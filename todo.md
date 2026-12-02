@@ -749,3 +749,12 @@
 
 - [ ] Corroborate early Sulu and Mindanao succession and local Indigenous authority, including Lanao. Extend Spanish provincial, revolutionary, Commonwealth, occupation and resistance rosters and geographic reach.
 - [ ] Retrieve primary lower-ranked Senate totals and more historical and regional electoral returns, including Bangsamoro district votes and municipal results. Extend vice-presidential and executive rosters and policy outcomes.
+
+## Guinea authority history
+
+- [x] Review Futa Jallon, other local authorities, French territorial rule and concurrent jurisdictions from 1526 onward.
+- [x] Trace the independent republics and transitions, and verify the 2025 constitutional process, presidential election and 2026 legislative evidence.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Extend the 1526–1700 local evidence, provincial and customary authorities in and around Futa Jallon, and exact colonial terms and boundaries.
+- [ ] Retrieve the original court and DGE results for disputed figures and unconfirmed constituency names, and complete earlier, local and upper-chamber returns and cabinet and policy evidence.

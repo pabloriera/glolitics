@@ -203,6 +203,8 @@ The [Italy batch](italy-history.md) covers regional and dynastic authorities, un
 
 The [Philippines batch](philippines-history.md) covers sultanates and local rulers, Spanish, U.S. and Japanese administrations, revolutionary and Commonwealth institutions, independent executives, the 2022 executive and 2025 Senate returns, and the first elected Bangsamoro Parliament in 2026.
 
+The [Guinea batch](guinea-history.md) covers Futa Jallon and local authorities, French territorial rule, independent republics and competing transition authorities, the 2025 constitutional process and presidential election, and the 2026 Assembly returns.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
