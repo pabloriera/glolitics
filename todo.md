@@ -1098,3 +1098,12 @@
 
 - [ ] Verify earlier Habsburg Crown Land, estate and municipal officeholders, and local successions during the 1848, 1918 and 1945 changes in authority.
 - [ ] Expand earlier election and subnational office rosters, verify later parliamentary replacements and cabinet appointments, and collect enacted policy and outcome evidence.
+
+## United Arab Emirates authority history
+
+- [x] Review documented coastal, treaty, foreign and emirate jurisdictions from 1526 onward.
+- [x] Trace the federation and all seven emirates, the 2023 Federal National Council election and appointment stages, and selected policy.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Extend early coastal and inland authority, British archival offices and treaty participation, federal and municipal appointments, and the Buraimi and Gulf islands evidence.
+- [ ] Collect candidate vote totals, earlier certified results, the individual oath and replacement roster, and verified policy implementation and outcomes.
