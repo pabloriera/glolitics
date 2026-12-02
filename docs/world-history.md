@@ -355,6 +355,8 @@ The [El Salvador batch](el-salvador-history.md) covers Nahua and other local aut
 
 The [Slovenia batch](slovenia-history.md) covers Carniolan and Adriatic authority, Habsburg, wartime and Yugoslav institutions, full official 2026 constituency and candidate returns, and independently dated governing and policy stages.
 
+The [Timor-Leste batch](timor-leste-history.md) covers Liurai and colonial authority, Oe-Cússe, wartime and resistance jurisdictions, the UN handover, original consultation and election results, and separately dated national and regional accessions.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
