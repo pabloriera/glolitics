@@ -1205,3 +1205,12 @@
 
 - [ ] Recover the separate original 2026 detailed CEC returns, verify current regional and executive changes, and extend earlier election and appointment records.
 - [ ] Verify remaining Ottoman, Habsburg and Yugoslav subregional and wartime authority, local territory controls, and contemporary policy outcomes.
+
+## Estonia authority history
+
+- [x] Review Livonian, Danish, Swedish, Commonwealth, Russian, wartime and local authorities from 1526 onward.
+- [x] Trace republican and restored institutions, parliamentary results and accessions, later national and local offices and selected policies.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Extend early Livonian estates, towns, colonial and wartime regional appointments, and local institutional boundaries.
+- [ ] Verify individual parliamentary and municipal substitution and assumption dates, earlier election returns and policy outcomes.

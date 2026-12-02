@@ -305,6 +305,8 @@ The [Croatia batch](croatia-history.md) covers Croatian and Slavonian crowns, th
 
 The [Bosnia and Herzegovina batch](bosnia-and-herzegovina-history.md) covers Ottoman and Habsburg rule, Yugoslavia and concurrent wartime authorities, Dayton institutions, and the 2026 election certification and state House oath.
 
+The [Estonia batch](estonia-history.md) covers Livonian and imperial jurisdictions, wartime overlaps and continuity, restored executives, the complete 2023 election and original opening roll, 2025 municipal mandates, and separately dated presidential and cabinet accessions.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
