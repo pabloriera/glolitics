@@ -612,3 +612,13 @@
 
 - [ ] Corroborate early and disputed reign dates, extend local and tribal authority rosters, and verify district bounds under the protectorates and through independence.
 - [ ] Retrieve earlier full legislative and local election returns and verify remaining Western Sahara locality-level changes and arrangements after the end of MINURSO’s mandate.
+
+## Sweden authority history
+
+- [x] Review the Crown, regencies, cabinet and parliamentary authorities from 1526 onward.
+- [x] Trace changing jurisdictions, cross-border overlaps and source-supported electoral results.
+- [x] Verify and publish the shared database, source evidence, coverage register and README summary.
+
+- [ ] Verify the formal 2026 change of government and expand earlier cabinet memberships, caretaker periods and speaker successions.
+- [ ] Extend county, municipal, Indigenous and overseas local authorities, including historical siida and sameby jurisdictions, and research Bremen-Verden and Wismar.
+- [ ] Extend earlier elections and constituency returns, territorial boundaries and original treaty and calendar evidence.

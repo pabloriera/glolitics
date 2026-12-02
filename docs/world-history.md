@@ -173,6 +173,8 @@ The [Uzbekistan batch](uzbekistan-history.md) covers dynastic appanages, khanate
 
 The [Morocco batch](morocco-history.md) covers overlapping dynastic and regional authorities, coastal enclaves, the protectorates and modern governments, House election returns, and competing claims and administrations in Western Sahara.
 
+The [Sweden batch](sweden-history.md) covers Crown and regency, the chancellery and parliamentary government, connected jurisdictions from Finland and Norway to the Caribbean, and the certified 2022 and 2026 parliamentary results.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
