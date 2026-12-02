@@ -1361,3 +1361,12 @@
 
 - [ ] Extend early and local authority, the exact geography of effective control and historical and current departmental accessions.
 - [ ] Add original earlier and delayed constituency certifications, the upcoming electoral and office records as published, and evidence of policy implementation.
+
+## Rwanda authority history
+
+- [x] Review the Rwandan kingdom and earlier and concurrent authorities, colonial and trusteeship institutions, territorial change, republics, civil war and later governments.
+- [x] Verify distinct 2024 presidential, Assembly election and oath stages, current offices and selected policies with dated sources.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Verify earlier customary and royal chronology, internal territorial bounds, and local authority during the 1994 civil war.
+- [ ] Obtain original 2024 constituency and fixed-list mandate detail, named oath and Senate selection records, subsequent accessions and dated policy implementation.

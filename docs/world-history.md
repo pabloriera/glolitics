@@ -341,6 +341,8 @@ The [Burundi batch](burundi-history.md) covers the monarchy and regional authori
 
 The [Haiti batch](haiti-history.md) covers early Hispaniola, competing colonial and revolutionary authorities, empires and republican governments, the definitive 2016 presidential return, the transitional council and current electoral calendar.
 
+The [Rwanda batch](rwanda-history.md) covers regional and royal authority, local colonial administration, wartime overlaps and national governments, published 2024 presidential and legislative stages, and contemporary offices and policy.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
