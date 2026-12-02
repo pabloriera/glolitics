@@ -235,6 +235,8 @@ The [Syrian Arab Republic batch](syria-history.md) covers Ottoman and French man
 
 The [Suriname batch](suriname-history.md) covers Indigenous and Maroon authority, colonial and wartime jurisdictions, autonomy, independent and military government, and the 2025 Assembly election and indirect executive selection.
 
+The [Tunisia batch](tunisia-history.md) covers late Hafsid and competing Mediterranean authorities, the Ottoman regency, the beys and protectorate, wartime overlaps, republican and current offices, and the 2024 presidential tally and aggregation-centre returns.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

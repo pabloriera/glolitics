@@ -891,3 +891,12 @@
 - [x] Verify and push the shared data, coverage register, country documentation and README summary.
 - [ ] Corroborate early Indigenous and Maroon leadership, colonial and district appointments, and territorial bounds. Extend the village-level successions, including Paamaka and Kwinti.
 - [ ] Add historical and local election returns, reconcile Assembly and cabinet replacements, confirm the justice minister's scheduled accession, and add independent policy outcome evidence.
+
+## Tunisia authority history
+
+- [x] Review the Hafsids, concurrent imperial authorities, beys, the protectorate and monarchy from 1526 onward.
+- [x] Trace republican and current government, presidential and legislative elections, and selected policies.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Corroborate local and concurrent historical authority, early appointees, protectorate caids, wartime district command and geographic limits.
+- [ ] Add earlier elections, full Assembly and council results and rosters, complete cabinet succession and party evidence, and sourced policy outcomes.
