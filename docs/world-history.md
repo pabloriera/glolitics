@@ -259,6 +259,8 @@ The [Honduras batch](honduras-history.md) covers Lenca and Miskitu authorities, 
 
 The [Liberia batch](liberia-history.md) covers Indigenous and settler authorities, the republic and counties, wartime and transitional jurisdictions, presidential and legislative results in 2023, and later accessions, by-elections and policy.
 
+The [Bulgaria batch](bulgaria-history.md) covers Ottoman and regional administrations, the principality, kingdom and changing wartime scopes, socialist and modern governments, and the complete 2026 national and district-level returns and elected Assembly roster.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
