@@ -1273,3 +1273,11 @@
 
 - [ ] Extend early valley, district and monastic authority and resolve disputed or missing tenure dates.
 - [ ] Recover the original 2024 detailed electoral returns, the 2023 upper-house named accessions and additional cabinet and municipal instruments, and follow policy implementation.
+
+## Lesotho authority history
+
+- [x] Review early and local authority, the Basotho state and colonial regimes, independence and national succession.
+- [x] Verify the 2022 election reporting stages, contemporary offices and selected policy.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+- [ ] Extend early customary authority, historical locality and chief successions, original colonial and independence appointments, and earlier and local election records.
+- [ ] Verify the original 14 October Gazette, later PR adjudication and named mandates, separate Stadium oath, later cabinet appointments, and implemented policy results.

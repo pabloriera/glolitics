@@ -13,24 +13,24 @@ Every published fact must lead back to its evidence. The database will preserve 
 ## Published coverage
 
 <!-- coverage-summary:start -->
-**134 of 195 countries** and **9 of 53 other modern areas** have direct governing records in the current window. **0 countries** have been reviewed through their documented source limits.
+**135 of 195 countries** and **9 of 53 other modern areas** have direct governing records in the current window. **0 countries** have been reviewed through their documented source limits.
 
 | Metric | From 1526 onward | All published history |
 | --- | ---: | ---: |
 | Dated record bounds | 1526 CE to 2026 CE | 1479 BCE to 2026 CE |
-| Authority tenures and claims | 42,477 | 43,032 |
-| Scopes with governing tenures | 3,461 | 3,525 |
-| Distinct authority holders | 32,857 | 33,383 |
-| Distinct collective governing bodies | 1,033 | 1,071 |
-| Ongoing governing tenures | 1,342 | 1,342 |
+| Authority tenures and claims | 42,723 | 43,279 |
+| Scopes with governing tenures | 3,494 | 3,558 |
+| Distinct authority holders | 33,058 | 33,585 |
+| Distinct collective governing bodies | 1,037 | 1,075 |
+| Ongoing governing tenures | 1,349 | 1,349 |
 | Claims to authority | 697 | 702 |
-| Cited source versions | 4,019 | 4,103 |
-| Average governing tenure | 3.9 years (21,805 tenures) | 3.9 years (21,856 tenures) |
-| Average collective governing tenure | 6.3 years (626 tenures) | 6.3 years (626 tenures) |
+| Cited source versions | 4,118 | 4,202 |
+| Average governing tenure | 3.9 years (21,846 tenures) | 3.9 years (21,897 tenures) |
+| Average collective governing tenure | 6.3 years (627 tenures) | 6.3 years (627 tenures) |
 
 | Region | Countries with direct governing records | Countries in the inventory | Dated records in the current window |
 | --- | ---: | ---: | ---: |
-| Africa | 41 | 54 | 1526 CE to 2026 CE |
+| Africa | 42 | 54 | 1526 CE to 2026 CE |
 | Americas | 22 | 35 | 1526 CE to 2026 CE |
 | Asia | 36 | 48 | 1526 CE to 2026 CE |
 | Europe | 31 | 44 | 1526 CE to 2026 CE |

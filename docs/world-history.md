@@ -321,6 +321,8 @@ The [Switzerland batch](switzerland-history.md) covers confederal, subject and c
 
 The [Bhutan batch](bhutan-history.md) covers valley and religious authorities, dual government and regional rivals, the hereditary and constitutional monarchy, the 2023–24 election stages and the 2026 municipal declarations and accessions.
 
+The [Lesotho batch](lesotho-history.md) covers Basotho and local chiefs, successive British and Cape authority, the independent monarchy and executive, official 2022 constituency returns and Assembly oaths, and present national and chiefly offices.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
