@@ -179,6 +179,8 @@ The [Iraq batch](iraq-history.md) covers Ottoman and Safavid provinces, Mamluk a
 
 The [Paraguay batch](paraguay-history.md) covers Cario-Guaraní chiefs and mission councils, Spanish colonial and national executives, competing wartime administrations, the Chaco, the 2023 election and the 2026 presidential succession.
 
+The [Republic of the Congo batch](republic-of-the-congo-history.md) links Kongo and records Loango and Tio, French colonial and federal offices, independent and wartime executives, and the 2026 presidential vote, oath and cabinet appointments.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

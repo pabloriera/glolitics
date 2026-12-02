@@ -640,3 +640,12 @@
 
 - [ ] Verify named Indigenous chiefs and mission councils, local boundaries and authority through the Chaco and civil wars, and gaps in the colonial administration.
 - [ ] Retrieve the original 2023 TSJE return and 2026 Senate proceedings, extend earlier and subnational election returns, and document party affiliations and policy records.
+
+## Republic of the Congo authority history
+
+- [x] Review Kongo, Loango, Tio, local authorities and the colonial sequence from 1526 onward.
+- [x] Trace independent and competing governments and verify the 2026 presidential election and accession.
+- [x] Verify and prepare the shared database, source evidence, coverage register, queries and README summary for publication.
+
+- [ ] Verify early Loango and Tio successions, local and wartime territorial authority, and exact AEF acting dates.
+- [ ] Retrieve earlier full national and constituency returns, the September 2022 prime minister appointment document, later cabinet changes and fuller party-policy evidence.
