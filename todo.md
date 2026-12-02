@@ -767,3 +767,12 @@
 
 - [ ] Verify earlier customary authorities and territorial limits, more historic local offices and implementation of the Corisco Bay judgment.
 - [ ] Retrieve earlier full national returns and all legislative reruns. Extend detailed party profiles and policy evidence across governments.
+
+## Ecuador authority history
+
+- [x] Review Indigenous, colonial, territorial and national authorities from 1526 onward.
+- [x] Add sourced successions, the 2025 elections and referendum, and selected policy evidence.
+- [x] Verify SQLite, documented queries and the README summary, and publish the work branch.
+
+- [ ] Extend early local and customary authority, colonial and departmental records, the 1941 border-war jurisdictions, and municipal and provincial executive changes.
+- [ ] Extend historical, provincial and overseas election returns and investigate the documented 4,078-ballot difference in first-round totals. Verify additional acting and cabinet appointment instruments and party-policy evidence.

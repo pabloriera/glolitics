@@ -207,6 +207,8 @@ The [Burkina Faso batch](burkina-faso-history.md) covers Mossi and other local a
 
 The [Gabon batch](gabon-history.md) covers customary coastal rulers, local colonial authorities, national and transitional governments, the October 2026 cabinet and the official 2025 presidential returns.
 
+The [Ecuador batch](ecuador-history.md) covers northern Inca and local authority, the Audiencia of Quito, independence and regional governments, republican and Galápagos successions, and the 2025 elections and referendum.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
