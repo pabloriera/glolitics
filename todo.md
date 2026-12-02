@@ -758,3 +758,12 @@
 
 - [ ] Verify earlier customary rulers and regional boundaries, colonial circle offices, and local appointments.
 - [ ] Retrieve earlier full national returns, official 2020 court PDFs and disaggregated and local results. Extend party and policy evidence, and record later constitutional instruments when published.
+
+## Gabon authority history
+
+- [x] Review early local authorities, coastal institutions, colonial administrations and concurrent jurisdictions from 1526 onward.
+- [x] Trace independent governments, the 2023–2025 transition, the 2026 cabinet and verified electoral and policy records.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Verify earlier customary authorities and territorial limits, more historic local offices and implementation of the Corisco Bay judgment.
+- [ ] Retrieve earlier full national returns and all legislative reruns. Extend detailed party profiles and policy evidence across governments.

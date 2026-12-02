@@ -205,6 +205,8 @@ The [Philippines batch](philippines-history.md) covers sultanates and local rule
 
 The [Burkina Faso batch](burkina-faso-history.md) covers Mossi and other local authorities, colonial and independent Upper Volta, competing transitions, contemporary institutions under the replacement 2026 charter, and the 2015 and 2020 national elections.
 
+The [Gabon batch](gabon-history.md) covers customary coastal rulers, local colonial authorities, national and transitional governments, the October 2026 cabinet and the official 2025 presidential returns.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
