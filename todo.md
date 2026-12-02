@@ -1521,3 +1521,11 @@
 
 - [ ] Verify earlier district, mountain and communal succession, territory in wartime and older municipal authorities.
 - [ ] Obtain complete parliamentary list and preference returns, individual accessions and replacements, wider municipal results and policy implementation.
+
+## Luxembourg authority history
+
+- [x] Review governing authorities and changing jurisdictions from 1526, including fortresses, competing wartime offices and current institutions.
+- [x] Reconcile the 2023 published national and constituency election results with original signed canvasses, current membership and verified 2025 royal accession stages.
+- [x] Build and query SQLite, verify the generated README, and push the source-linked data branch.
+- [ ] Verify earlier fortress and local authority, original boundary instruments and wartime administrative reach.
+- [ ] Transcribe the remaining signed list and candidate counts, earlier legislative and municipal elections, mandates and substitutions, and policy implementation evidence.

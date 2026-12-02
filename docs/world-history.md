@@ -377,6 +377,8 @@ The [Jamaica batch](jamaica-history.md) covers Taíno and colonial authority, se
 
 The [Lebanon batch](lebanon-history.md) covers Ottoman and Mount Lebanon authority, the French Mandate and wartime overlaps, original 2022 mandates and 2025 Beirut results, and separately dated executive and parliamentary extension stages.
 
+The [Luxembourg batch](luxembourg-history.md) covers the historical duchy and fortress, changing and overlapping jurisdictions, constitutional governments, the signed 2023 constituency counts and the separately verified cabinet and grand-ducal transitions.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
