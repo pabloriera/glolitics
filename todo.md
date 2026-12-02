@@ -1433,3 +1433,11 @@
 
 - [ ] Extend earlier named chiefs and island authorities, the date and geography of local control, and earlier and wartime administrative rosters.
 - [ ] Extend historical elections and party affiliation, original parliamentary oaths and membership changes, later executive updates and policy implementation.
+
+## Vanuatu authority history
+
+- [x] Review Vanuatu (surface-area rank 156) within the 1526–present window and record documented kastom, overlapping Condominium, independence, and national and local authority.
+- [x] Verify and load the January 2025 national and municipal Gazette returns, named offices and source-linked policy stages.
+- [x] Build and query SQLite, verify the generated README, and publish the verified data branch.
+- [ ] Verify earlier named island and kastom authorities, original colonial instruments, local chiefs and councils, and practical boundaries of concurrent authorities.
+- [ ] Locate original majority 2025 member and ministerial oath records, individual replacement and portfolio accessions, later Port Vila and Torba certified returns, and amendments or proceedings beyond the current review.
