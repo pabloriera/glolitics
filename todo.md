@@ -891,3 +891,12 @@
 - [x] Verify and push the shared data, coverage register, country documentation and README summary.
 - [ ] Corroborate early Indigenous and Maroon leadership, colonial and district appointments, and territorial bounds. Extend the village-level successions, including Paamaka and Kwinti.
 - [ ] Add historical and local election returns, reconcile Assembly and cabinet replacements, confirm the justice minister's scheduled accession, and add independent policy outcome evidence.
+
+## Tajikistan authority history
+
+- [x] Review regional and overlapping authorities, Pamir jurisdictions, imperial rule and Soviet institutions from 1526 onward.
+- [x] Trace independent and concurrent authorities, elected members and officeholder affiliations, and selected policy evidence.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Verify older local and Soviet appointments and territorial limits, civil-war district authority and Gorno-Badakhshan’s reported 2026 succession against appointment documents.
+- [ ] Retrieve final 2025 lower-house and local protocols and the upper-house appointment instrument, reconcile two reported overlapping names, and extend party, cabinet and policy evidence.

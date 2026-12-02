@@ -235,6 +235,8 @@ The [Syrian Arab Republic batch](syria-history.md) covers Ottoman and French man
 
 The [Suriname batch](suriname-history.md) covers Indigenous and Maroon authority, colonial and wartime jurisdictions, autonomy, independent and military government, and the 2025 Assembly election and indirect executive selection.
 
+The [Tajikistan batch](tajikistan-history.md) covers Hisor and Pamir authorities, changing boundaries, the imperial and Soviet institutions, civil-war overlaps, the 2020 presidential tally, and lower- and upper-house elections in 2025.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
