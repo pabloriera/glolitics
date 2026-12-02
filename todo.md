@@ -612,3 +612,12 @@
 
 - [ ] Corroborate early and disputed reign dates, extend local and tribal authority rosters, and verify district bounds under the protectorates and through independence.
 - [ ] Retrieve earlier full legislative and local election returns and verify remaining Western Sahara locality-level changes and arrangements after the end of MINURSO’s mandate.
+
+## Paraguay authority history
+
+- [x] Review Indigenous authorities, missions, colonial jurisdictions and independence from 1526 onward.
+- [x] Trace national executives, disputed and parallel governments, the Chaco and election results.
+- [x] Verify and prepare the shared database, source evidence, coverage register, queries and README summary for publication.
+
+- [ ] Verify named Indigenous chiefs and mission councils, local boundaries and authority through the Chaco and civil wars, and gaps in the colonial administration.
+- [ ] Retrieve the original 2023 TSJE return and 2026 Senate proceedings, extend earlier and subnational election returns, and document party affiliations and policy records.

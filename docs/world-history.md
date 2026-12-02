@@ -173,6 +173,8 @@ The [Uzbekistan batch](uzbekistan-history.md) covers dynastic appanages, khanate
 
 The [Morocco batch](morocco-history.md) covers overlapping dynastic and regional authorities, coastal enclaves, the protectorates and modern governments, House election returns, and competing claims and administrations in Western Sahara.
 
+The [Paraguay batch](paraguay-history.md) covers Cario-Guaraní chiefs and mission councils, Spanish colonial and national executives, competing wartime administrations, the Chaco, the 2023 election and the 2026 presidential succession.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
