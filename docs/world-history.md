@@ -187,6 +187,8 @@ The [Republic of the Congo batch](republic-of-the-congo-history.md) links Kongo 
 
 The [Finland batch](finland-history.md) extends the Swedish-era records with local and wartime authority, covers the Grand Duchy, civil war and republic, and adds Åland and Sámi institutions, cross-border jurisdictions, and certified 2023 parliamentary and 2024 presidential results.
 
+The [Viet Nam batch](vietnam-history.md) covers dynasties and lordships, French and other wartime administrations, concurrent northern, southern and revolutionary governments, the 2025 provincial reorganization and all 500 elected deputies in 2026.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

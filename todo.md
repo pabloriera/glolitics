@@ -677,3 +677,12 @@
 
 - [ ] Verify more early regional, municipal and customary jurisdictions, including Karelia, Petsamo, Åland and pre-statutory Sámi authority.
 - [ ] Expand historical elections, parliamentary and cabinet officeholders, and sourced economic and social policy by government and party.
+
+## Viet Nam authority history
+
+- [x] Review dynastic, colonial, revolutionary, regional and national authorities from 1526 onward.
+- [x] Record sourced successions, the change to 34 provincial-level jurisdictions and the 2026 National Assembly results.
+- [x] Verify the SQLite build and documented queries, refresh the README and publish the batch.
+
+- [ ] Reconcile dynastic dates, extend Cham and other local succession and verify colonial, wartime and provincial territorial limits.
+- [ ] Retrieve pre-2026 election and referendum returns, individual 2026 candidate totals, local council results and later provincial appointments. Extend cabinet, party and policy evidence.
