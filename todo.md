@@ -767,3 +767,12 @@
 
 - [ ] Verify earlier customary authorities and territorial limits, more historic local offices and implementation of the Corisco Bay judgment.
 - [ ] Retrieve earlier full national returns and all legislative reruns. Extend detailed party profiles and policy evidence across governments.
+
+## Uganda authority history
+
+- [x] Review the kingdoms, local and indirect authorities, the protectorate and concurrent jurisdictions from 1526 onward.
+- [x] Trace independent and regional authorities and verify the 2026 presidential and parliamentary classes, current offices and sourced policies.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Corroborate early kingdom reigns, minor chiefdoms, protectorate district and frontier offices, and post-restoration local institutions, including Bunyoro’s contested management.
+- [ ] Retrieve historical national elections, Kabale Municipality’s official 2026 constituency return and subsequent legislative challenges and reruns. Extend sourced party profiles, government programmes and policy outcomes.
