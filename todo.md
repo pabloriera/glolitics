@@ -1299,3 +1299,12 @@
 
 - [ ] Extend early provincial, municipal, colonial and wartime sources, and independently date the full 2024 lower-house oath and later replacements and Senate co-options.
 - [ ] Extend regional and local office series, party and coalition programme evidence, and tracked policy enactment and implementation.
+
+## Albania authority history
+
+- [x] Review Ottoman and local authority, independence and international administration, monarchy, occupation, concurrent wartime authorities and the republican succession.
+- [x] Verify the 2025–2026 election and current office stages, individual accessions and selected public policies.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Obtain original Ottoman local succession evidence, complete primary 2025 district certification and named Assembly oath sources, and later cabinet and municipal accessions.
+- [ ] Extend earlier territorial and electoral coverage, individual party affiliations, party programmes and evidence of policy implementation.

@@ -4105,3 +4105,29 @@ be-region-brussels,Brussels-Capital Region / Région de Bruxelles-Capitale / Bru
 be-community-flemish,Flemish Community / Vlaamse Gemeenschap / Communauté flamande,subnational-jurisdiction,Europe,,,be-constitution-original,"Article 2, Flemish Community"
 be-community-french,French Community / Communauté française (Fédération Wallonie-Bruxelles),subnational-jurisdiction,Europe,,,be-constitution-original,"Article 2, French Community"
 be-community-german,German-speaking Community / Deutschsprachige Gemeinschaft / Communauté germanophone,subnational-jurisdiction,Europe,,,be-constitution-original,"Article 2, German-speaking Community"
+hist-al-ottoman-iskodra,Ottoman İşkodra / Shkodër sanjak and vilayet,historical-polity,Europe,,,al-tdv-iskodra,"İşkodra as Ottoman sanjak seat, Bushati era and Tanzimat vilayet"
+hist-al-ottoman-avlona,Ottoman Avlonya / Vlorë sanjak and transfer to Berat,historical-polity,Europe,,,al-tdv-avlonya,"Avlonya port, sanjak and change in the administrative centre"
+hist-al-bushati-shkoder,Bushati Pashalik of Shkodër,historical-polity,Europe,,,al-chronology,"Semi-autonomous Pashalik of Shkodër, 1768–1831 and Bushati family"
+hist-al-berat-pashalik,Semi-autonomous Pashalik of Berat,historical-polity,Europe,,,al-chronology,"Berat Pashalik, named rulers, and 1808 incorporation into Yanya"
+hist-al-venetian-butrint,Butrint under Venetian protection and its successor authorities,historical-polity,Europe,,,al-chronology,"Butrinto, documentary shifts in local control and Venetian, French and Ottoman stages"
+hist-al-vlore-provisional,Vlorë National Assembly and provisional government of Albania,historical-polity,Europe,,,al-arch-1912-1916,"Proclamation and provisional government of Ismail Qemali, 1912–1914"
+hist-al-serbian-drac-county,"Serbian Drač County, 1912–1913",historical-polity,Europe,,,al-chronology,"Temporarily administered Durrës, Elbasan, Lezhë and Tirana, and district chiefs"
+hist-al-international-control-commission,International Commission of Control and the Principality of Albania,historical-polity,Europe,,,al-arch-1912-1916,"Interim control from January, Prince Wilhelm’s accession and September departure"
+hist-al-central-albania-provisional,Central Albania Council and rival Durrës government,historical-polity,Europe,,,al-chronology,Esat Pashë Toptani and successive Shijak and Durrës authorities
+hist-al-shkoder-international,International and Allied government of Shkodër during the 1910s,historical-polity,Europe,,,al-chronology,"Montenegrin, International Commission, Austrian and Allied occupation phases"
+hist-al-northern-epirus-1914,Northern Epirus autonomous authority and subsequent Greek administration,historical-polity,Europe,,,al-chronology,"Northern Epirus provisional government, Protocol of Corfu and subsequent Greek control"
+hist-al-french-korca,"French administration, autonomous Korçë and succeeding frontier district",historical-polity,Europe,,,al-chronology,"French Korça, 1916 protocol, 1918 autonomy cancellation and May 1920 incorporation"
+hist-al-italian-vlore-1914,Italian Valona / Vlorë occupation and First World War administration,historical-polity,Europe,,,al-chronology,"Italian presence in Vlorë, widened military administration, protectorate proclamation and 1920 transition"
+hist-al-austro-hungarian-albania,Austro-Hungarian military and civilian administration in Albania,historical-polity,Europe,,,al-chronology,Austro-Hungarian First World War commanders and civilian commissioner
+hist-al-bulgarian-occupation-east,Bulgarian wartime occupation of parts of eastern Albania,historical-polity,Europe,,,al-chronology,Bulgarian occupation dates for the east and the Korçë interval
+hist-al-durres-congress-government,"Durrës Congress provisional government, 1918–1920",historical-polity,Europe,,,al-chronology,25 December 1918 Durrës Congress and provisional government
+hist-al-lushnje-high-council,Lushnjë High Council and Albanian State before the republic,historical-polity,Europe,,,al-chronology,"1920 Lushnjë statute, High Council and 1925 republican transition"
+hist-al-mirdita-republic,Mirditë Republic and restored claim in 1921,historical-polity,Europe,,,al-chronology,"Mirditë Republic in July–August and November 1921, Gjon Markagjoni"
+hist-al-first-republic,"First Albanian Republic, 1925–1928",historical-polity,Europe,,,al-arch-polity,Proclamation and polity style of the Albanian Republic
+hist-al-kingdom-zog,"Albanian Kingdom of Zog I, 1928–1939",historical-polity,Europe,,,al-arch-polity,Constitutional proclamation and named monarchy under Zog
+hist-al-italian-union-1939,"Albania under Italian occupation and personal union, 1939–1943",historical-polity,Europe,,,al-arch-1939-1944,"1939 invasion, occupation executive, Crown, lieutenants and Albanian premiership"
+hist-al-greek-occupation-1940,"Greek wartime occupation authority in parts of southern Albania, 1940–1941",historical-polity,Europe,,,al-chronology,Greek commanders in Korçë and Derviçan under Northern Epirus section
+hist-al-german-occupation-1943,"German military and Albanian regency authorities, 1943–1944",historical-polity,Europe,,,al-arch-1939-1944,"German occupation and Albanian provisional executive, High Council and regency"
+hist-al-liberation-government,Anti-Fascist National Liberation Council and parallel government,historical-polity,Europe,,,al-arch-1944-1991,Resistance council and provisional democratic government in 1944
+hist-al-socialist-republic,People’s Republic and People’s Socialist Republic of Albania,historical-polity,Europe,,,al-arch-1944-1991,Postwar parliamentary chairmanship and state-party executive authority
+al-tirana-municipality,Municipality of Tirana,subnational-jurisdiction,Europe,,,al-ddg-tirana-mayor-link-07,Current municipal institution/seat and related mayoral mandate

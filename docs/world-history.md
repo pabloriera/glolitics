@@ -327,6 +327,8 @@ The [Republic of Moldova batch](moldova-history.md) covers shared Moldavia, Bess
 
 The [Belgium batch](belgium-history.md) covers the Low Countries, principalities, occupations and exile governments, national and federalized institutions, the original 2024 Chamber workbooks and selected accessions and policy.
 
+The [Albania batch](albania-history.md) covers Ottoman and regional administrations, independence and concurrent wartime authorities, republican institutions, the 2025 Assembly result stages, and independent cabinet oaths and accession policy.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
