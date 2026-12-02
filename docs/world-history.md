@@ -233,6 +233,8 @@ The [Syrian Arab Republic batch](syria-history.md) covers Ottoman and French man
 
 [Uruguay’s initial review](uruguay-history.md) covers documented Indigenous leadership, the colonial frontier, the parallel Oriental and Cisplatine governments, rival republican executives, collegiate and civic-military government, and national and departmental election returns.
 
+The [Suriname batch](suriname-history.md) covers Indigenous and Maroon authority, colonial and wartime jurisdictions, autonomy, independent and military government, and the 2025 Assembly election and indirect executive selection.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

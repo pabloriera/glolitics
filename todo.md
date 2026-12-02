@@ -883,3 +883,11 @@
 
 - [ ] Verify earlier Indigenous leaders, councils and mission governments, exact boundaries for colonial and provincial jurisdictions, and undocumented acting republican and departmental offices.
 - [ ] Add historical elections and local council and municipal results, individual legislative proclamations and more party programmes, and verify policy implementation and outcomes.
+
+## Suriname authority history
+
+- [x] Review Indigenous and Maroon authority, colonial and interregnum jurisdictions, and autonomy and independence from 1526.
+- [x] Verify national and regional officeholding, the 2025 election and executive selection, and source-linked policies.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+- [ ] Corroborate early Indigenous and Maroon leadership, colonial and district appointments, and territorial bounds. Extend the village-level successions, including Paamaka and Kwinti.
+- [ ] Add historical and local election returns, reconcile Assembly and cabinet replacements, confirm the justice minister's scheduled accession, and add independent policy outcome evidence.
