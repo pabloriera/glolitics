@@ -271,6 +271,8 @@ The [Republic of Korea batch](south-korea-history.md) reuses the shared Korean d
 
 The [Hungary batch](hungary-history.md) covers the Mohács succession, Habsburg, Ottoman and Transylvanian authority, constitutional and wartime governments, recent national and county offices, and the original 2026 final election protocols.
 
+The [Portugal batch](portugal-history.md) covers royal, regency and rival authority, the Iberian Union, constitutional and republican governments, Atlantic island jurisdictions, the 2025 Assembly election, and the 2026 presidential election.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

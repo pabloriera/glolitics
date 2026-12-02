@@ -3435,3 +3435,20 @@ hist-hu-county-tolna,Tolna County,subnational-jurisdiction,Europe,,,hu-local-gov
 hist-hu-county-vas,Vas County,subnational-jurisdiction,Europe,,,hu-local-government,"Fővárosi és megyei kormányhivatalok, Vas"
 hist-hu-county-veszprem,Veszprém County,subnational-jurisdiction,Europe,,,hu-local-government,"Fővárosi és megyei kormányhivatalok, Veszprém"
 hist-hu-county-zala,Zala County,subnational-jurisdiction,Europe,,,hu-local-government,"Fővárosi és megyei kormányhivatalok, Zala"
+hist-pt-aviz-kingdom,Kingdom of Portugal under the House of Aviz,historical-polity,Europe,,,pt-arch-aviz,João III through governadores and defensores of 1580
+hist-pt-iberian-union-portugal,Portuguese Crown during the Iberian Union,historical-polity,Europe,,,pt-arch-iberian,"Filipe I–III, separate Portuguese regnal names, 1580 to 1640"
+hist-pt-antonio-azores,António of Crato’s Portuguese authority and claim,historical-polity,Europe,,,pt-arch-iberian,"António I, dissident monarchy, mostly in the Azores"
+hist-pt-restored-kingdom,Restored Portuguese monarchy and court of Bragança,historical-polity,Europe,,,pt-arch-braganza,Portuguese Crown after the 1640 restoration
+hist-pt-french-administration,French military government in Portugal in 1808,historical-polity,Europe,,,es-ws-pt,"Jean-Andoche Junot, agent exercising French authority"
+hist-pt-liberal-regency,Portuguese Liberal juntas and regencies,historical-polity,Europe,,,es-ws-pt,Porto 1820 revolutionary government and Liberal council in the Azores from 1830
+hist-pt-constitutional-monarchy,Portugal under the constitutional monarchy,historical-polity,Europe,,,pt-arch-constitutional,Pedro IV through Manuel II; constitutional succession from 1826
+hist-pt-miguelist-monarchy,Miguelist Portuguese government,historical-polity,Europe,,,pt-arch-constitutional,"Proclamation and reign of Miguel I, 1828 to 1834"
+hist-pt-first-republic,First Portuguese Republic,historical-polity,Europe,,,pt-arch-republic-head,Heads of state from the October 1910 revolution to the May 1926 coup
+hist-pt-monarchy-of-north,Junta Governativa do Reino de Portugal in the Portuguese north,historical-polity,Europe,,,pt-arch-republic-head,"Footnote 3, 1919 Portuense monarchist junta"
+hist-pt-military-dictatorship,Portuguese military and national dictatorship,historical-polity,Europe,,,pt-arch-republic-head,"Post-coup interim and presidential authorities, May 1926 to 1933"
+hist-pt-estado-novo,Portuguese Estado Novo,historical-polity,Europe,,,pt-arch-republic-pm,Council of Ministers from April 1933 through the April 1974 revolution
+hist-pt-democratic-transition,Portuguese revolutionary and provisional government,historical-polity,Europe,,,pt-arch-democratic-head,"Junta de Salvação Nacional, presidents and provisional period from 1974"
+hist-pt-azores-captaincy,Capitania-Geral dos Açores,historical-polity,Europe,,,pt-azores-hist-scope,"2 August 1766 royal acts, Angra seat, reorganizations in 1799 and 1823"
+hist-pt-madeira-capitanias,Early captaincies of Madeira and Porto Santo,historical-polity,Europe,,,pt-madeira-donatarios,Captaincy jurisdictions and delegated powers
+pt-azores,Autonomous Region of the Azores,subnational-jurisdiction,Europe,,,pt-1976-official-constitution,"Part III, Title VII, autonomous regions"
+pt-madeira,Autonomous Region of Madeira,subnational-jurisdiction,Europe,,,pt-1976-official-constitution,"Part III, Title VII, autonomous regions"
