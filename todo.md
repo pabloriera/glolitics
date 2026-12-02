@@ -839,3 +839,12 @@
 
 - [ ] Verify earlier Indigenous and Maroon rulers, local administrative bounds, and the precise authority and dates of the Dutch and occupied colonies.
 - [ ] Extend historical national and local election returns and all regional member rosters. Reconcile the published rejected-ballot difference and follow up on the Region 10 chair and deputy selection, party programmes and policy outcomes.
+
+## Syrian Arab Republic authority history
+
+- [x] Review Ottoman, local, mandate, national and concurrent authorities from 1526 onward.
+- [x] Trace recent transitions, documented elected and appointed assembly memberships, constitutional measures and selected policy.
+- [x] Verify and push improvements to shared data, coverage, country documentation and the README summary.
+
+- [ ] Verify earlier Ottoman and local authority, geographic limits and acting service, and the dates of district-level handovers under the mandate and after 2024.
+- [ ] Extend historical and district-level election returns, cabinet and local legislative successions, the later Assembly vacancies and replacements, and documented party programmes and policy outcomes.

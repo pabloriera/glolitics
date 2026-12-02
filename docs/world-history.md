@@ -223,6 +223,8 @@ The [Laos batch](laos-history.md) covers Lan Xang and its successor kingdoms, ov
 
 The [Guyana batch](guyana-history.md) covers Indigenous and Maroon authority, the Dutch and British colonies, regional and national successions, the Essequibo proceedings, the 2025 election recount and all 65 gazetted National Assembly members.
 
+The [Syrian Arab Republic batch](syria-history.md) covers Ottoman and French mandate jurisdictions, independent and concurrent authorities, the Egyptian union, the post-2024 transition and the July 2026 Assembly’s elected and appointed members.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
