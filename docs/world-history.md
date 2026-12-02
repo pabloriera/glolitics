@@ -281,6 +281,8 @@ The [Azerbaijan batch](azerbaijan-history.md) covers regional and khanate author
 
 The [Austria batch](austria-history.md) covers Holy Roman, Habsburg and regional authority, the republics, dictatorship and occupation, all 2024 federal vote units and original oaths, and current federal and Land offices.
 
+The [Czechia batch](czechia-history.md) covers the Bohemian Crown, Moravia and Silesia, Czechoslovak and wartime authorities, the 2025 Chamber election and recent national and regional accessions.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

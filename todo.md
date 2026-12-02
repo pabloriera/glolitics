@@ -1098,3 +1098,12 @@
 
 - [ ] Verify earlier Habsburg Crown Land, estate and municipal officeholders, and local successions during the 1848, 1918 and 1945 changes in authority.
 - [ ] Expand earlier election and subnational office rosters, verify later parliamentary replacements and cabinet appointments, and collect enacted policy and outcome evidence.
+
+## Czechia authority history
+
+- [x] Review Bohemian Crown, Moravian, Silesian, Habsburg, Czechoslovak and wartime jurisdictions from 1526 onward.
+- [x] Trace republican and regional authorities, the 2025 Chamber election and accessions, and selected policy.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Extend legal, local, regional, wartime and Czechoslovak administrative successions and sources.
+- [ ] Collect earlier election cycles, regional election results and subsequent Chamber memberships, and evaluate policy outcomes.
