@@ -279,6 +279,8 @@ The [Serbia batch](serbia-history.md) covers Ottoman and Habsburg authority, pri
 
 The [Azerbaijan batch](azerbaijan-history.md) covers regional and khanate authority, Russian imperial and Soviet administrations, republican government, Nakhchivan and overlapping Karabakh jurisdictions, and the 2024 presidential and parliamentary election protocols.
 
+The [Sierra Leone batch](sierra-leone-history.md) covers customary, colonial and military authorities, the modern republic, and the separate 2023 presidential, elected parliamentary, chief MP and local returns.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

@@ -1089,3 +1089,12 @@
 
 - [ ] Verify and extend early provincial, village and minority institutions, regional appointments and capitals, and chronologies across the major territorial transitions.
 - [ ] Reconcile the official legislative precinct archive and ODIHR Annex I, collect earlier elections and later membership changes, and document party programmes and policy implementation.
+
+## Sierra Leone authority history
+
+- [x] Review customary, coastal, colonial, protectorate, national and wartime jurisdictions from 1526 onward.
+- [x] Record national, paramount chief and local elections and officeholding, reporting discrepancies and sourced policies.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Verify earlier customary and local governors, boundaries and wartime administration, plus subsequent local and national office accessions.
+- [ ] Obtain original election Gazette issues, station-level records, full member and oath rosters and earlier electoral cycles, and expand policy outcome evidence.
