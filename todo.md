@@ -1503,3 +1503,12 @@
 - [x] Build and query SQLite, verify the generated README, and publish the verified data branch.
 - [ ] Verify named precolonial local successions, original boundary and colonial instruments, and the exact administrative reach of competing authorities.
 - [ ] Locate original individual Assembly, council and ministerial accessions and later election returns, and verify the legal stages and outcomes of the cited policies.
+
+## Jamaica authority history
+
+- [x] Review early Indigenous, Spanish, English, Maroon, colonial, federal, independent and local authority with bounded evidence.
+- [x] Import and verify the original 2025 election figures, nomination and legal counting stages, and contemporary accessions and policy.
+- [x] Verify and push the shared data, coverage notes, country documentation and generated README summary.
+
+- [ ] Extend named Indigenous and Maroon offices, parish history, original colonial commissions and federal and local authority.
+- [ ] Extend historic election, court and local files, later legislative and executive accessions, and separately sourced enactment and implementation.

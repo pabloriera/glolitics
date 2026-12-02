@@ -373,6 +373,8 @@ The [Qatar batch](qatar-history.md) covers coastal and overlapping authority, Ot
 
 The [Gambia batch](gambia-history.md) covers river kingdoms, overlapping fort and colonial authorities, independence and rival republican succession, original national and local returns, and the recorded stages of the scheduled December 2026 election.
 
+The [Jamaica batch](jamaica-history.md) covers Taíno and colonial authority, separate Maroon and regional federal institutions, independence, local office, and the original 2025 election and separately documented accessions.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
