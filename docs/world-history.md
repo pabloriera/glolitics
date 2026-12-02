@@ -229,6 +229,8 @@ The [Senegal batch](senegal-history.md) covers the Djolof Empire and local kingd
 
 The [Syrian Arab Republic batch](syria-history.md) covers Ottoman and French mandate jurisdictions, independent and concurrent authorities, the Egyptian union, the post-2024 transition and the July 2026 Assembly’s elected and appointed members.
 
+The [Tunisia batch](tunisia-history.md) covers late Hafsid and competing Mediterranean authorities, the Ottoman regency, the beys and protectorate, wartime overlaps, republican and current offices, and the 2024 presidential tally and aggregation-centre returns.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

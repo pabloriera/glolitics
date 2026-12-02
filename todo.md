@@ -865,3 +865,12 @@
 
 - [ ] Verify earlier Ottoman and local authority, geographic limits and acting service, and the dates of district-level handovers under the mandate and after 2024.
 - [ ] Extend historical and district-level election returns, cabinet and local legislative successions, the later Assembly vacancies and replacements, and documented party programmes and policy outcomes.
+
+## Tunisia authority history
+
+- [x] Review the Hafsids, concurrent imperial authorities, beys, the protectorate and monarchy from 1526 onward.
+- [x] Trace republican and current government, presidential and legislative elections, and selected policies.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Corroborate local and concurrent historical authority, early appointees, protectorate caids, wartime district command and geographic limits.
+- [ ] Add earlier elections, full Assembly and council results and rosters, complete cabinet succession and party evidence, and sourced policy outcomes.
