@@ -105,6 +105,14 @@ def render_summary(db):
         JOIN territory_coverage_current_window c USING (territory_id)
         WHERE q.priority_group = 'other-area'
     """).fetchone()
+    initial_review_counts = dict(db.execute("""
+        SELECT priority_group, count(*)
+        FROM territory_research_queue
+        WHERE status IN ('partial', 'reviewed-through-source-limit')
+        GROUP BY priority_group
+    """))
+    initial_countries = initial_review_counts.get("country", 0)
+    initial_areas = initial_review_counts.get("other-area", 0)
     region_bounds = {
         region: date_bounds(earliest, latest, window_start)
         for region, earliest, latest in db.execute("""
@@ -127,7 +135,9 @@ def render_summary(db):
     lines = [
         f"**{country_with_records} of {country_total} countries** and "
         f"**{area_with_records} of {area_total} other modern areas** have direct governing records "
-        f"in the current window. **{reviewed} countries** have been reviewed through their documented source limits.",
+        "in the current window. The coverage register records initial reviews for "
+        f"**{initial_countries} countries** and **{initial_areas} other modern areas**. "
+        f"**{reviewed} countries** have been reviewed through their documented source limits.",
         "",
         f"| Metric | From {window_start} onward | All published history |",
         "| --- | ---: | ---: |",

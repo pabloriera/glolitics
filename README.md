@@ -13,7 +13,7 @@ Every published fact must lead back to its evidence. The database will preserve 
 ## Published coverage
 
 <!-- coverage-summary:start -->
-**163 of 195 countries** and **9 of 53 other modern areas** have direct governing records in the current window. **0 countries** have been reviewed through their documented source limits.
+**163 of 195 countries** and **9 of 53 other modern areas** have direct governing records in the current window. The coverage register records initial reviews for **164 countries** and **10 other modern areas**. **0 countries** have been reviewed through their documented source limits.
 
 | Metric | From 1526 onward | All published history |
 | --- | ---: | ---: |
