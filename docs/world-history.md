@@ -277,6 +277,8 @@ The [Jordan batch](jordan-history.md) covers Ottoman and customary authorities, 
 
 The [Serbia batch](serbia-history.md) covers Ottoman and Habsburg authority, princely and royal succession, Yugoslav and wartime institutions, regional government, the 2026 Assembly election, and the resulting office transitions.
 
+The [Panama batch](panama-history.md) covers customary, Spanish colonial, Colombian, republican and concurrent Canal Zone authority, and documents the signed 2024 presidential canvass alongside the Assembly and Parlacen results.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

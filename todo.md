@@ -1080,3 +1080,12 @@
 
 - [ ] Extend Ottoman, local, wartime, Yugoslav and provincial office successions and Kosovo institutional records.
 - [ ] Collect original individual mandate and replacement decisions, earlier electoral returns, the December presidential result and subsequent appointments when evidenced.
+
+## Panama authority history
+
+- [x] Review Indigenous authorities, Spanish Panama and New Granada, and the isthmus under Colombian rule and separation.
+- [x] Trace the Panamanian republic, military authorities, concurrent Canal Zone and transfers, Indigenous comarcas, current government, and the 2024 elections.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Verify settlement-level Indigenous and early colonial authority, regional office dates, and later provincial, comarca and municipal accessions.
+- [ ] Retrieve primary Assembly, district and municipal election returns and final appeals, and extend cabinet and party history and policy implementation.
