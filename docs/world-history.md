@@ -329,6 +329,8 @@ The [Belgium batch](belgium-history.md) covers the Low Countries, principalities
 
 The [Lesotho batch](lesotho-history.md) covers Basotho and local chiefs, successive British and Cape authority, the independent monarchy and executive, official 2022 constituency returns and Assembly oaths, and present national and chiefly offices.
 
+The [Equatorial Guinea batch](equatorial-guinea-history.md) covers Bubi, Fang and Benga political authority, island and mainland colonial jurisdictions, autonomy, independence and republican government, and the 2022 electoral stages, original credential lists and 2026 cabinet.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

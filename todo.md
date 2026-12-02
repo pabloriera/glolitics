@@ -1307,3 +1307,12 @@
 - [x] Verify and push the shared data, coverage register, country documentation and README summary.
 - [ ] Extend early customary authority, historical locality and chief successions, original colonial and independence appointments, and earlier and local election records.
 - [ ] Verify the original 14 October Gazette, later PR adjudication and named mandates, separate Stadium oath, later cabinet appointments, and implemented policy results.
+
+## Equatorial Guinea authority history
+
+- [x] Review local, Portuguese, British and Spanish authorities, the autonomy period, independence and successor governments in their documented geographic scopes.
+- [x] Verify and import the 2022 presidential and legislative results, recent office accessions and selected public policies.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Extend early island, village and mainland offices and resolve conflicting named successions and local boundaries.
+- [ ] Trace original 1968 election papers, reconcile final 2022 vote and ballot denominators and verify constituent and later local accessions, recent replacements, and dated policy implementation.
