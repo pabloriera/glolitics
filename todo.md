@@ -713,3 +713,12 @@
 
 - [ ] Verify the 1526–1580 coverage gap, the founding and succession dates of customary polities, and additional local, colonial and wartime jurisdictions and boundaries.
 - [ ] Retrieve earlier full national and local election returns, a complete later party seat breakdown and names for elected slates. Extend national and local office, party and policy evidence.
+
+## Poland authority history
+
+- [x] Review the Crown, Commonwealth, partitions, successor polities and territory changes from 1526 onward.
+- [x] Trace national executives, exile and wartime authorities, elections and documented policy evidence.
+- [x] Verify and prepare the shared database, source evidence, coverage register, queries and README summary for publication.
+
+- [ ] Verify more local, provincial and wartime authorities and dates, exact cabinet appointment dates, and regional and earlier election and referendum returns.
+- [ ] Extend source-based party affiliations and comparable social and economic policy observations.
