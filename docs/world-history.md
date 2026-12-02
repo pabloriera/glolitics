@@ -241,6 +241,8 @@ The [Tunisia batch](tunisia-history.md) covers late Hafsid and competing Mediter
 
 The [Nepal batch](nepal-history.md) covers the Malla and Gorkha courts, regional authority, Shah monarchy and Rana government, provincial and national successions, and the 2026 direct and proportional election returns.
 
+The [Tajikistan batch](tajikistan-history.md) covers Hisor and Pamir authorities, changing boundaries, the imperial and Soviet institutions, civil-war overlaps, the 2020 presidential tally, and lower- and upper-house elections in 2025.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
