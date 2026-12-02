@@ -2908,3 +2908,26 @@ uy-dept-san-jose,Departamento de San José,subnational-jurisdiction,Americas,,,u
 uy-dept-soriano,Departamento de Soriano,subnational-jurisdiction,Americas,,,uy-dept-partner-directory,"Gobiernos Departamentales, Soriano"
 uy-dept-tacuarembo,Departamento de Tacuarembó,subnational-jurisdiction,Americas,,,uy-dept-partner-directory,"Gobiernos Departamentales, Tacuarembó"
 uy-dept-treinta-y-tres,Departamento de Treinta y Tres,subnational-jurisdiction,Americas,,,uy-dept-partner-directory,"Gobiernos Departamentales, Treinta y Tres"
+hist-np-kantipur,Malla kingdom of Kantipur / Kathmandu,historical-polity,Asia,,,np-hist-nepal-brit,"History, successor principalities and conquest"
+hist-np-lalitpur,Malla kingdom of Lalitpur / Patan,historical-polity,Asia,,,np-hist-nepal-brit,"History, division of the Malla realms and Shah consolidation"
+hist-np-bhaktapur,Malla kingdom of Bhaktapur / Bhadgaon,historical-polity,Asia,,,np-hist-nepal-brit,"History, the Malla dynasty and the independent successor courts"
+hist-np-banepa,Malla Banepa / Banikapura and its local court,historical-polity,Asia,,,np-malla-kingdom,"Later Malla period, Rama Malla and annexation in 1649"
+hist-np-gorkha,Gorkha kingdom and predecessor local authorities,historical-polity,Asia,,,np-gorkha-kingdom,Kingdom origins and regional chronology
+hist-np-jumla,Jumla Kingdom and western Baise principalities,historical-polity,Asia,,,np-jumla-kingdom,"Jumla Kingdom, Kalyal succession and links to the Karnali region"
+hist-np-lo-mustang,Kingdom of Lo / Mustang and later customary monarchy,historical-polity,Asia,,,np-chronology,"Mustang, independent or vassal rule and later retained kingship"
+hist-np-limbuwan,Limbuwan / Yakthung customary and state authorities,historical-polity,Asia,,,np-limbuwan-kirat,Treaty era and authorities of the eastern region
+hist-np-shah-kingdom,Shah Kingdom of Nepal,historical-polity,Asia,,,np-malla-arch-historical,Kingship after the Kathmandu conquest and ultimate abolition
+hist-np-rana-executive,Rana hereditary executive government under the Shah monarchy,historical-polity,Asia,,,np-hist-nepal-brit,"Political history, Rana family regime and continuing monarchy"
+hist-np-constitutional-monarchy,"Constitutional and directly governed phases of the Nepalese monarchy, 1951–2007",historical-polity,Asia,,,np-hist-nepal-brit,"History, fall of the Rana regime, constitutional reforms and royal direct rule"
+hist-np-interim-transition,"Nepal interim constitutional transition, 2007–2008",historical-polity,Asia,,,np-chronology,Interim constitution and Constituent Assembly resolution
+hist-np-himalayan-extensions,Shah-era extensions into Himalayan border principalities,historical-polity,Asia,,,np-chronology,"Chronology of short-lived authority in Sikkim, Garhwal and other Himalayan principalities"
+hist-np-bagmati,Bagmati Province of Nepal,subnational-jurisdiction,Asia,,,np-province-ws,"Bagmati, status and province officeholder chronology"
+hist-np-gandaki,Gandaki Province of Nepal,subnational-jurisdiction,Asia,,,np-province-ws,"Gandaki, status and province officeholder chronology"
+hist-np-karnali,Karnali Province of Nepal,subnational-jurisdiction,Asia,,,np-province-ws,"Karnali, status and province officeholder chronology"
+hist-np-koshi,Koshi Province of Nepal,subnational-jurisdiction,Asia,,,np-province-ws,"Koshi, status and province officeholder chronology"
+hist-np-lumbini,Lumbini Province of Nepal,subnational-jurisdiction,Asia,,,np-province-ws,"Lumbini, status and province officeholder chronology"
+hist-np-madhesh,Madhesh Province of Nepal,subnational-jurisdiction,Asia,,,np-province-ws,"Madhesh, status and province officeholder chronology"
+hist-np-sudurpashchim,Sudurpashchim Province of Nepal,subnational-jurisdiction,Asia,,,np-province-ws,"Sudurpashchim, status and province officeholder chronology"
+hist-np-palpa-sen,Sen Kingdom of Palpa and adjoining western territories,historical-polity,Asia,,,np-mukunda-sen,Mukunda Sen reign and later division
+hist-np-makwanpur-sen,Sen Kingdom of Makwanpur,historical-polity,Asia,,,np-makwanpur-senas,"Senas of Makwanpur, tribute and conquest"
+hist-np-morang-bijaypur,Morang / Bijaypur court within historical Limbuwan,historical-polity,Asia,,,np-limbuwan-chronology,Sen dynasty and Limbu governing offices

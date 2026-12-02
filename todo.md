@@ -883,3 +883,11 @@
 
 - [ ] Verify earlier Indigenous leaders, councils and mission governments, exact boundaries for colonial and provincial jurisdictions, and undocumented acting republican and departmental offices.
 - [ ] Add historical elections and local council and municipal results, individual legislative proclamations and more party programmes, and verify policy implementation and outcomes.
+
+## Nepal authority history
+
+- [x] Review Malla and regional jurisdictions, Gorkha consolidation, the monarchy and Rana authority, and overlapping regional and national offices from 1526.
+- [x] Verify constitutional, federal and provincial authority and the 2026 direct and proportional election returns, accessions and policy evidence.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+- [ ] Corroborate early and regional dates and boundaries, local titles and capital jurisdictions, and the legal interruptions and cabinet records of each province.
+- [ ] Retrieve and transcribe the signed 110-member proportional roster, extend historic and provincial elections and investigate the final disposition of Dhanusha-1 litigation. Add independent evidence on policy implementation and outcomes.

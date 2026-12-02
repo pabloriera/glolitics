@@ -233,6 +233,8 @@ The [Syrian Arab Republic batch](syria-history.md) covers Ottoman and French man
 
 [Uruguay’s initial review](uruguay-history.md) covers documented Indigenous leadership, the colonial frontier, the parallel Oriental and Cisplatine governments, rival republican executives, collegiate and civic-military government, and national and departmental election returns.
 
+The [Nepal batch](nepal-history.md) covers the Malla and Gorkha courts, regional authority, Shah monarchy and Rana government, provincial and national successions, and the 2026 direct and proportional election returns.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
