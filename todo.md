@@ -1196,3 +1196,12 @@
 - [x] Verify and push the shared data, coverage register, country documentation and README summary.
 - [ ] Check Ottoman districts, frontier regiments, Adriatic town and island offices, Ragusan monthly terms, and wartime control at finer geographic resolution.
 - [ ] Recover signed minority certifications and named replacements, earlier and local returns, municipal accession records and independent policy outcome evidence.
+
+## Dominican Republic authority history
+
+- [x] Review documented Indigenous and colonial authority, French and Haitian transitions, the republic, occupation and competing authorities from 1526 onward.
+- [x] Verify contemporary offices and the 2024 elections, named mandates, accession dates and government policy.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Recover the separate detailed JCE national and municipal returns, and independently date the remaining Senate, vice-presidential and PARLACEN accessions and latest lower-house replacements.
+- [ ] Extend Indigenous, maroon, municipal and colonial appointment records and evaluate contemporary policy implementation.

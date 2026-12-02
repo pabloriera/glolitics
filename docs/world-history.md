@@ -303,6 +303,8 @@ The [Togo batch](togo-history.md) covers customary and coastal authorities, Germ
 
 The [Croatia batch](croatia-history.md) covers Croatian and Slavonian crowns, the Military Frontier, Adriatic jurisdictions, Yugoslav and concurrent authorities, and certified 2024 parliamentary and 2024–25 presidential returns.
 
+The [Dominican Republic batch](dominican-republic-history.md) covers Indigenous and colonial authority, Haitian and Spanish transitions, independence and occupation, and the original 2024 Senate and PARLACEN proclamations and lower-house oath.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
