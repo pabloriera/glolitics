@@ -848,3 +848,12 @@
 
 - [ ] Verify earlier and disputed local appointees, district boundaries and military or civil authorities where government overlapped, including the 1920 Slutsk uprising.
 - [ ] Retrieve the original 2025 CEC protocol and Turchin appointment instrument, earlier national and district results and more party and governing policy evidence.
+
+## Uruguay authority history
+
+- [x] Review Indigenous, local, colonial, wartime and national authorities from 1526 onward.
+- [x] Trace republican and departmental successions, the 2024–2025 elections and selected policy.
+- [x] Verify and push improvements to shared data, coverage, country documentation and the README summary.
+
+- [ ] Verify earlier Indigenous leaders, councils and mission governments, exact boundaries for colonial and provincial jurisdictions, and undocumented acting republican and departmental offices.
+- [ ] Add historical elections and local council and municipal results, individual legislative proclamations and more party programmes, and verify policy implementation and outcomes.

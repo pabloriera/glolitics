@@ -225,6 +225,8 @@ The [Guyana batch](guyana-history.md) covers Indigenous and Maroon authority, th
 
 [Belarus’s initial review](belarus-history.md) covers the Grand Duchy and Commonwealth, regional voivodes and imperial governors, competing 1918 administrations and exile claims, Soviet and wartime authorities, and sourced modern elections and executive offices.
 
+[Uruguay’s initial review](uruguay-history.md) covers documented Indigenous leadership, the colonial frontier, the parallel Oriental and Cisplatine governments, rival republican executives, collegiate and civic-military government, and national and departmental election returns.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
