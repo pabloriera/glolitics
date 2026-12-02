@@ -731,3 +731,12 @@
 
 - [ ] Verify early dynastic and local officeholders, changes in territorial reach, the Buraimi dispute and provincial and municipal authority.
 - [ ] Retrieve Shura candidate vote totals, historical and municipal returns, and the 2026 municipal results after polling. Extend executive rosters and policy outcomes.
+
+## Italy authority history
+
+- [x] Review pre-unification, unified, parallel wartime and republican authorities from 1526 onward.
+- [x] Record sourced successions, selected policy evidence, and official election and referendum returns.
+- [x] Verify SQLite, documented queries and the README summary, and publish the work branch.
+
+- [ ] Cross-check early local and customary authorities, shorter terms and regencies, cabinet transitions, and territorial changes during occupation and unification.
+- [ ] Retrieve historical votes and plebiscites, 2022 party-list and candidate vote totals, and complete cabinet, regional, party and policy evidence.
