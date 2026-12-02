@@ -197,6 +197,8 @@ The [Côte d’Ivoire batch](cote-divoire-history.md) covers customary and colon
 
 The [Poland batch](poland-history.md) covers the Crown and Commonwealth, partition-era and wartime governing authorities, the postwar and modern executives, and the 2023 parliamentary and 2025 presidential election returns.
 
+The [Oman batch](oman-history.md) covers Portuguese and Omani rule, concurrent coastal and inland authorities, links across the Indian Ocean, the modern Sultanate and its Council, and all 90 district winners of the 2023 Shura election.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

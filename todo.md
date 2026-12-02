@@ -722,3 +722,12 @@
 
 - [ ] Verify more local, provincial and wartime authorities and dates, exact cabinet appointment dates, and regional and earlier election and referendum returns.
 - [ ] Extend source-based party affiliations and comparable social and economic policy observations.
+
+## Oman authority history
+
+- [x] Review early coastal and inland authority, competing Omani jurisdictions and connections across the Indian Ocean.
+- [x] Trace modern rulers, executive and Council institutions, and verified elections.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Verify early dynastic and local officeholders, changes in territorial reach, the Buraimi dispute and provincial and municipal authority.
+- [ ] Retrieve Shura candidate vote totals, historical and municipal returns, and the 2026 municipal results after polling. Extend executive rosters and policy outcomes.
