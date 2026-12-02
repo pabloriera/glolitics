@@ -713,3 +713,12 @@
 
 - [ ] Verify the 1526–1580 coverage gap, the founding and succession dates of customary polities, and additional local, colonial and wartime jurisdictions and boundaries.
 - [ ] Retrieve earlier full national and local election returns, a complete later party seat breakdown and names for elected slates. Extend national and local office, party and policy evidence.
+
+## Italy authority history
+
+- [x] Review pre-unification, unified, parallel wartime and republican authorities from 1526 onward.
+- [x] Record sourced successions, selected policy evidence, and official election and referendum returns.
+- [x] Verify SQLite, documented queries and the README summary, and publish the work branch.
+
+- [ ] Cross-check early local and customary authorities, shorter terms and regencies, cabinet transitions, and territorial changes during occupation and unification.
+- [ ] Retrieve historical votes and plebiscites, 2022 party-list and candidate vote totals, and complete cabinet, regional, party and policy evidence.
