@@ -981,3 +981,12 @@
 
 - [ ] Corroborate early and customary court successions, the scope of competing coastal offices, and historical departmental and municipal tenures.
 - [ ] Add further election cycles and party histories, 2026 communal results, Senate appointments, and primary records of vice-presidential and cabinet accession.
+
+## Honduras authority history
+
+- [x] Review Indigenous, coastal, colonial and federal authorities from 1526 onward.
+- [x] Trace independent, military, national and departmental government, the 2025 election declarations and 2026 accessions.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Corroborate Indigenous community and colonial local offices, jurisdiction of competing governments and later municipal and departmental accessions.
+- [ ] Retrieve the complete 30 December CNE certifications for Congress and municipalities, seat-specific judgments, earlier electoral returns and policy outcomes.
