@@ -263,6 +263,8 @@ The [Bulgaria batch](bulgaria-history.md) covers Ottoman and regional administra
 
 The [Cuba batch](cuba-history.md) covers Taíno and colonial authorities, Havana’s British occupation, revolutionary and U.S. administrations, national and provincial successions, and the original 2023 Assembly returns and indirect selections.
 
+The [Hungary batch](hungary-history.md) covers the Mohács succession, Habsburg, Ottoman and Transylvanian authority, constitutional and wartime governments, recent national and county offices, and the original 2026 final election protocols.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

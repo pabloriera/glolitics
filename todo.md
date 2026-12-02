@@ -1017,3 +1017,12 @@
 
 - [ ] Corroborate local Indigenous and colonial offices, earlier election cycles and further provincial, municipal and Assembly accessions.
 - [ ] Find numerical 2023 candidate returns, any official reconciliation of the ballot total and additional policy evidence.
+
+## Hungary authority history
+
+- [x] Review the Mohács succession, overlapping royal, Transylvanian and Ottoman jurisdictions, the imperial periods and changed borders from 1526 onward.
+- [x] Trace wartime and rival governments, the socialist party-state and recent national and county offices. Verify the 2026 election and current policy evidence.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Extend the provincial and palatine rosters, common Dual Monarchy ministries and regional, occupation and wartime offices.
+- [ ] Verify remaining current local accessions, individual 2026 parliamentary oath and vacancy records, older election cycles and measurable policy outcomes.
