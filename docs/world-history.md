@@ -255,6 +255,8 @@ The [Malawi batch](malawi-history.md) covers regional and customary authority, N
 
 The [Benin batch](benin-history.md) covers regional courts and competing coastal forts, French and independent governments, the new Senate, and the 2026 presidential and legislative judgments and district returns.
 
+The [Cuba batch](cuba-history.md) covers Taíno and colonial authorities, Havana’s British occupation, revolutionary and U.S. administrations, national and provincial successions, and the original 2023 Assembly returns and indirect selections.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

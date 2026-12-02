@@ -981,3 +981,12 @@
 
 - [ ] Corroborate early and customary court successions, the scope of competing coastal offices, and historical departmental and municipal tenures.
 - [ ] Add further election cycles and party histories, 2026 communal results, Senate appointments, and primary records of vice-presidential and cabinet accession.
+
+## Cuba authority history
+
+- [x] Review Indigenous, early colonial, occupation, independent, and competing authorities from 1526 onward.
+- [x] Trace republican and revolutionary transitions, national and provincial offices, and the 2023 election and indirect accessions.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Corroborate local Indigenous and colonial offices, earlier election cycles and further provincial, municipal and Assembly accessions.
+- [ ] Find numerical 2023 candidate returns, any official reconciliation of the ballot total and additional policy evidence.
