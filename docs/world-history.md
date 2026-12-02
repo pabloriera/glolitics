@@ -337,6 +337,8 @@ The [Albania batch](albania-history.md) covers Ottoman and regional administrati
 
 The [Equatorial Guinea batch](equatorial-guinea-history.md) covers Bubi, Fang and Benga political authority, island and mainland colonial jurisdictions, autonomy, independence and republican government, and the 2022 electoral stages, original credential lists and 2026 cabinet.
 
+The [Djibouti batch](djibouti-history.md) covers Afar and Issa customary authority, French and wartime jurisdictions, independence, republican and local offices, and the original 2023 and 2026 election stages.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

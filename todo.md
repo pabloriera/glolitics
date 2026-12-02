@@ -1343,3 +1343,12 @@
 
 - [ ] Extend early island, village and mainland offices and resolve conflicting named successions and local boundaries.
 - [ ] Trace original 1968 election papers, reconcile final 2022 vote and ballot denominators and verify constituent and later local accessions, recent replacements, and dated policy implementation.
+
+## Djibouti authority history
+
+- [x] Review Afar, Issa, regional and French jurisdictions, territorial change, independence, concurrent claims and local authorities.
+- [x] Reconcile the original legislative and presidential records and independently verify qualification, oath and current policy stages.
+- [x] Verify and push the shared data, coverage notes, country documentation and generated README summary.
+
+- [ ] Verify older local and colonial offices, original territorial instruments and bounds, customary successions, and the reported civil-war and Doumeira authority stages.
+- [ ] Locate earlier election and referendum returns, verify individually declared and seated Assembly mandates and latest local accessions, and expand party platforms and documented policy outcomes.
