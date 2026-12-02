@@ -201,6 +201,8 @@ The [Oman batch](oman-history.md) covers Portuguese and Omani rule, concurrent c
 
 The [Italy batch](italy-history.md) covers regional and dynastic authorities, unification, the competing wartime administrations, republican presidents and prime ministers, and selected parliamentary and referendum results.
 
+The [Philippines batch](philippines-history.md) covers sultanates and local rulers, Spanish, U.S. and Japanese administrations, revolutionary and Commonwealth institutions, independent executives, the 2022 executive and 2025 Senate returns, and the first elected Bangsamoro Parliament in 2026.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
