@@ -229,6 +229,8 @@ The [Senegal batch](senegal-history.md) covers the Djolof Empire and local kingd
 
 The [Syrian Arab Republic batch](syria-history.md) covers Ottoman and French mandate jurisdictions, independent and concurrent authorities, the Egyptian union, the post-2024 transition and the July 2026 Assembly’s elected and appointed members.
 
+[Cambodia’s initial review](cambodia-history.md) covers the post-Angkor courts, changing regional authority, French and wartime government, the shared Cambodian and United Nations transition, and modern offices and national election returns.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

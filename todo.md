@@ -865,3 +865,12 @@
 
 - [ ] Verify earlier Ottoman and local authority, geographic limits and acting service, and the dates of district-level handovers under the mandate and after 2024.
 - [ ] Extend historical and district-level election returns, cabinet and local legislative successions, the later Assembly vacancies and replacements, and documented party programmes and policy outcomes.
+
+## Cambodia authority history
+
+- [x] Review post-Angkor courts, changing borders, and overlapping regional and imperial authorities from 1526 onward.
+- [x] Trace Cambodian and UN transitional authority, independent governments, the Assembly and Senate returns, and selected policy evidence.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Verify early royal successions and province-level mandates, exact regional and wartime jurisdictions, and the 2026 acting head-of-state period.
+- [ ] Transcribe the original 2023 seat-allocation decision and certified 2024 Senate constituency table. Extend cabinet appointment evidence, earlier electoral returns, party programmes and policy outcomes.
