@@ -387,6 +387,8 @@ The [Trinidad and Tobago batch](trinidad-and-tobago-history.md) covers Indigenou
 
 The [Cabo Verde batch](cabo-verde-history.md) covers island donatarias and colonial authority, shared Guinea jurisdictions, independence, and separately sourced 2026 mandates, accessions and policy.
 
+The [Luxembourg batch](luxembourg-history.md) covers the historical duchy and fortress, changing and overlapping jurisdictions, constitutional governments, the signed 2023 constituency counts and the separately verified cabinet and grand-ducal transitions.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

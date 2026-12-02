@@ -1569,3 +1569,11 @@
 
 - [ ] Extend original Portuguese and local office sources, historic and municipal returns, actual accessions and institutional succession.
 - [ ] Verify individual Assembly oaths and changes, signed Acórdão 117/2026, the December presidential oath after accession, and the budget’s statutory and implementation stages.
+
+## Luxembourg authority history
+
+- [x] Review governing authorities and changing jurisdictions from 1526, including fortresses, competing wartime offices and current institutions.
+- [x] Reconcile the 2023 published national and constituency election results with original signed canvasses, current membership and verified 2025 royal accession stages.
+- [x] Build and query SQLite, verify the generated README, and push the source-linked data branch.
+- [ ] Verify earlier fortress and local authority, original boundary instruments and wartime administrative reach.
+- [ ] Transcribe the remaining signed list and candidate counts, earlier legislative and municipal elections, mandates and substitutions, and policy implementation evidence.
