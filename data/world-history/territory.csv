@@ -2650,3 +2650,27 @@ uk-devolved-scotland,Devolved Scotland,subnational-jurisdiction,Europe,,,uk-devo
 uk-devolved-wales,Devolved Wales,subnational-jurisdiction,Europe,,,uk-devolution-primer,Welsh Government and Senedd Cymru
 uk-devolved-northern-ireland,Devolved Northern Ireland under the Belfast Agreement,subnational-jurisdiction,Europe,,,uk-devolution-primer,Northern Ireland Assembly and Executive
 hist-uk-ireland-commonwealth,Parliamentarian and Commonwealth administration of Ireland,historical-polity,Europe,,,uk-ireland-ws,"Irish parliamentary commissioners, Cromwellian conquest and Commonwealth"
+hist-ug-early-buganda,Kingdom of Buganda before company and British rule,historical-polity,Africa,,,ug-buganda-history,"The kingdom’s origins, expansion and colonial transition"
+hist-ug-buganda-protectorate,Kingdom and indirect authorities of Buganda under the protectorate,historical-polity,Africa,,,ug-chronology,"Buganda, company and British protectorate and local offices"
+hist-ug-buganda-federal,Buganda as a federal kingdom in independent Uganda,historical-polity,Africa,,,ug-chronology,"Buganda, federal kingdom and 1966 disruption"
+hist-ug-buganda-cultural,Restored Kingdom of Buganda and cultural institutions,subnational-jurisdiction,Africa,,,ug-buganda-kingdom,The reigning Kabaka and current administration
+hist-ug-bunyoro-kitara,Bunyoro-Kitara kingdom before British protection,historical-polity,Africa,,,ug-brit-bunyoro,"Kingdom, extent and lineage"
+hist-ug-bunyoro-protectorate,Bunyoro-Kitara under the Uganda Protectorate,historical-polity,Africa,,,ug-chronology,"Bunyoro, June 1896 and local authorities"
+hist-ug-bunyoro-federal,Bunyoro-Kitara as a federal kingdom in independent Uganda,historical-polity,Africa,,,ug-chronology,"Bunyoro, federal period 1962–1967"
+hist-ug-bunyoro-cultural,Restored Bunyoro-Kitara Kingdom cultural institution,subnational-jurisdiction,Africa,,,ug-bunyoro-leadership-2026,2026 overview of the court and contested institutional leadership
+hist-ug-old-tooro,Kingdom of Tooro before British protection,historical-polity,Africa,,,ug-tooro-history-official,Founding and restoration of Tooro
+hist-ug-tooro-protectorate,Tooro under British protection and as a federal kingdom,historical-polity,Africa,,,ug-chronology,"Tooro, protection and 1962–1967 federal period"
+hist-ug-tooro-cultural,Restored Tooro Kingdom and cultural institutions,subnational-jurisdiction,Africa,,,ug-tooro-new-monarch,"Royal archive, reigning Omukama"
+hist-ug-nkore,Nkore and neighbouring states before consolidation into Ankole,historical-polity,Africa,,,ug-ankole-historical,History and formation of Ankole
+hist-ug-ankole,Consolidated Ankole under protection and federal rule,historical-polity,Africa,,,ug-chronology,"Ankole, 1901 consolidation and 1962–1967 federal status"
+hist-ug-ankole-cultural-claim,Ankole claimants to restoration,historical-polity,Africa,,,ug-chronology,"Ankole, 1993 annulment and subsequent claimants"
+hist-ug-busoga-confederation,"Busoga confederation, council and Kyabazinga authority, including its federal period",historical-polity,Africa,,,ug-busoga-kyabazinga-history,Formation of the confederation and elected office
+hist-ug-busoga-cultural,Restored Busoga confederation and cultural institutions,subnational-jurisdiction,Africa,,,ug-native-states,"Busoga, post-restoration Kyabazinga succession and claimants"
+hist-ug-rwenzururu-movement,Rwenzururu movement and unrecognized governing authorities,historical-polity,Africa,,,ug-chronology,"Rwenzururu claims of 1962, rulers and 1982 reversal"
+hist-ug-rwenzururu-cultural,Restored Rwenzururu kingdom and cultural authorities,subnational-jurisdiction,Africa,,,ug-chronology,Rwenzururu restoration of 2007 and government recognition in 2009
+hist-ug-acholi-regional,"Acholi regional council, local authority and succeeding cultural institutions",subnational-jurisdiction,Africa,,,ug-native-states,"Acholi, Lawirwodi and the Ker Kwaro Acholi"
+hist-ug-alur-chiefdoms,Alur chiefdoms and successive Alur cultural institutions,historical-polity,Africa,,,ug-native-states,"Alur, Rwoth Obima lineage and union of chiefdoms"
+hist-ug-company-concessions,Imperial British East Africa Company authority in Uganda and Buganda,historical-polity,Africa,,,ug-chronology,"Company, protectorate and local authorities, 1890–1893"
+hist-ug-protectorate,"Uganda Protectorate, commission and colonial government",historical-polity,Africa,,,ug-chronology,"Provisional protection, 1894 Crown protection and territorial enlargement"
+hist-ug-independent-commonwealth,Independent Uganda under a Commonwealth monarchy,historical-polity,Africa,,,ug-chronology,"Independence 9 October 1962, constitutional monarchy and governor-general through 8 October 1963"
+hist-ug-tanzanian-forces,Tanzanian military authority in Uganda after Amin’s overthrow,historical-polity,Africa,,,ug-chronology,"Tanzanian occupation forces, April 1979 to July 1981"

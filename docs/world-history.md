@@ -213,6 +213,8 @@ The [Guinea batch](guinea-history.md) covers Futa Jallon and local authorities, 
 
 The [United Kingdom batch](united-kingdom-history.md) covers the separate Crowns and parliamentary unions, historic and current executives, devolution, the complete 2024 Commons returns and 2026 Scottish Parliament and Senedd results.
 
+The [Uganda batch](uganda-history.md) covers historic and restored kingdoms and local offices, the protectorate, national and overlapping transitional authorities, and the 2026 presidential and parliamentary returns.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
