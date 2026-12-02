@@ -622,3 +622,13 @@
 - [ ] Verify the formal 2026 change of government and expand earlier cabinet memberships, caretaker periods and speaker successions.
 - [ ] Extend county, municipal, Indigenous and overseas local authorities, including historical siida and sameby jurisdictions, and research Bremen-Verden and Wismar.
 - [ ] Extend earlier elections and constituency returns, territorial boundaries and original treaty and calendar evidence.
+
+## Zimbabwe authority history
+
+- [x] Review historical, customary and overlapping authorities from 1526 onward.
+- [x] Trace company, colonial, federal, UDI and independence institutions and sourced electoral and constitutional changes.
+- [x] Verify and publish the shared database, source evidence, coverage register and README summary.
+
+- [ ] Reconcile early Mutapa and Rozvi reigns, extend traditional jurisdictions and verify the Manyika succession.
+- [ ] Add dated constituency legislative results, reconcile the 2023 National Assembly seat totals, and extend cabinet, vice-presidential and economic and social policy records.
+- [ ] Verify the final Constitutional Court dispositions and track the scope and operation of Act No. 6 of 2026.
