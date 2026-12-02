@@ -1582,3 +1582,12 @@
 
 - [x] Assign the 16 Luxembourg scopes to Europe and the 28 Arabian Peninsula and Red Sea scopes in the Saudi Arabia batch to Asia.
 - [x] Verify that the correction changes only the intended region labels, rebuild SQLite, and check the README.
+
+## Bahrain authority history
+
+- [x] Review Bahrain (surface-area rank 171) from 1526 onward, including island and Gulf coastal regimes, local and dynastic offices, British treaty authority, and independence and constitutional change.
+- [x] Verify the 2022 elected and appointed chamber stages, later executive and chamber roles, the 2026 term-extension report, and contemporary policy evidence.
+- [x] Build and query SQLite, verify the generated README, and publish the verified data branch.
+
+- [ ] Verify earlier local successions, original British instruments and geographic scope on the coasts.
+- [ ] Obtain original electoral sheets, royal and Gazette instruments, full later chamber and cabinet rosters, individual oaths and additional municipal data.
