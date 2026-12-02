@@ -209,6 +209,8 @@ The [Gabon batch](gabon-history.md) covers customary coastal rulers, local colon
 
 The [Ecuador batch](ecuador-history.md) covers northern Inca and local authority, the Audiencia of Quito, independence and regional governments, republican and Galápagos successions, and the 2025 elections and referendum.
 
+The [Ghana batch](ghana-history.md) covers customary authorities, overlapping coastal forts and colonial administrations, Ghanaian independence and republican executives, the British Togoland plebiscite, and verified presidential and parliamentary election returns.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

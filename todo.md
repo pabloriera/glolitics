@@ -776,3 +776,12 @@
 
 - [ ] Extend early local and customary authority, colonial and departmental records, the 1941 border-war jurisdictions, and municipal and provincial executive changes.
 - [ ] Extend historical, provincial and overseas election returns and investigate the documented 4,078-ballot difference in first-round totals. Verify additional acting and cabinet appointment instruments and party-policy evidence.
+
+## Ghana authority history
+
+- [x] Review historical, customary, coastal, colonial and national authorities from 1526 onward.
+- [x] Trace independence, constitutional and military successions, verified election returns and selected policy evidence.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Verify earlier customary rulers, scope and dates, extend local and district administrations, and corroborate company and colonial authority at each fort.
+- [ ] Retrieve a certified Ablekuma North presidential return, the official July legislative collation, and earlier full nationwide and regional returns. Extend supporting sources for party programmes and policy outcomes.
