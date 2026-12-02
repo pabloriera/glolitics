@@ -704,3 +704,12 @@
 
 - [ ] Extend early county, municipal and customary authority, including eastern Finnmark, Svalbard, Jan Mayen, and pre-statutory Sámi governance.
 - [ ] Add further historical elections, cabinet and parliamentary offices, and sourced economic and social policy by government and party.
+
+## Côte d’Ivoire authority history
+
+- [x] Review historical, customary, colonial, parallel and national authorities from 1526 onward.
+- [x] Add sourced authorities and the recent presidential and legislative election returns, including reruns.
+- [x] Verify the SQLite build and documented queries, refresh the README and publish the work branch.
+
+- [ ] Verify the 1526–1580 coverage gap, the founding and succession dates of customary polities, and additional local, colonial and wartime jurisdictions and boundaries.
+- [ ] Retrieve earlier full national and local election returns, a complete later party seat breakdown and names for elected slates. Extend national and local office, party and policy evidence.

@@ -193,6 +193,8 @@ The [Malaysia batch](malaysia-history.md) covers Johor–Riau and the Malay stat
 
 The [Norway batch](norway-history.md) covers Denmark–Norway, the 1814 and 1905 constitutional transitions, concurrent wartime authorities, the national executive and Crown, Svalbard and Sámi institutions, and the official 2025 Storting and Sámi Parliament returns.
 
+The [Côte d’Ivoire batch](cote-divoire-history.md) covers customary and colonial authorities, overlapping administrations during the 2010–2011 crisis, independent executive succession, the presidential return of 2025 and legislative returns for 205 constituencies, including the two 2026 reruns.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
