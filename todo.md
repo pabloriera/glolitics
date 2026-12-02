@@ -1170,3 +1170,12 @@
 
 - [ ] Extend early duchy, district, municipal and local wartime authority, and continuity and occupation documentation.
 - [ ] Retrieve original commission returns, later membership replacements, individual appointment decrees and policy outcome sources.
+
+## Bosnia and Herzegovina authority history
+
+- [x] Review Ottoman, Habsburg, Yugoslav and wartime jurisdictions, overlapping 1991–1995 authorities and the Dayton transition from 1526 onward.
+- [x] Verify current state, entity, district and international authorities and the 2026 election and accession stages, including contemporary policy.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Recover the separate original 2026 detailed CEC returns, verify current regional and executive changes, and extend earlier election and appointment records.
+- [ ] Verify remaining Ottoman, Habsburg and Yugoslav subregional and wartime authority, local territory controls, and contemporary policy outcomes.

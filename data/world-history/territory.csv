@@ -3762,3 +3762,34 @@ hist-lt-1941-provisional-government,Lithuanian Provisional Government of June–
 hist-lt-diplomatic-continuity,Lithuanian Diplomatic Service and continuity abroad,historical-polity,Europe,,,lt-chronology-lower,"Republic of Lithuania in Exile, Heads of the Diplomatic Service"
 hist-lt-resistance-continuity,Lithuanian resistance and Freedom Fighting Movement,historical-polity,Europe,,,lt-chronology-lower,Resistance to German and Soviet Occupation and council chairs
 lt-vilnius-city,Vilnius City Municipality,subnational-jurisdiction,Europe,,,lt-chronology-lower,Vilnius municipal history and jurisdiction
+hist-ba-bosnia-sanjak,Ottoman Sanjak of Bosnia / Bosanski sandžak,historical-polity,Europe,,,ba-chronology,Sanjak Beys and 1463–1580 chronology
+hist-ba-bosnia-eyalet,Ottoman Eyalet of Bosnia / Bosanski pašaluk,historical-polity,Europe,,,ba-ottoman-bs,"Osnivanje and territorial administration, including sanjaks"
+hist-ba-bosnia-vilayet,Ottoman Bosnia Vilayet / Bosanski vilajet,historical-polity,Europe,,,ba-chronology,"1864 vilayet, walis and later Austro-Hungarian occupation"
+hist-ba-herzegovina-eyalet,Ottoman Eyalet of Herzegovina / Hercegovački pašaluk,historical-polity,Europe,,,ba-ottoman-herzegovina-bs,Establishment in 1833 and termination in 1851
+hist-ba-gradascevic-revolt,Bosnian autonomy movement under Husein-kapetan Gradaščević,historical-polity,Europe,,,ba-chronology,1831–1832 revolt and vizier entry
+hist-ba-jajce-banate,Hungarian-administered Banate of Jajce,historical-polity,Europe,,,ba-chronology,Jajce remained Hungarian-held until Ottoman acquisition in January 1528
+hist-ba-austro-hungarian-occupation,Austria-Hungary’s administration of occupied Bosnia and Herzegovina,historical-polity,Europe,,,ba-chronology,"Occupation in 1878, nominal Ottoman sovereignty and joint Finance Ministry"
+hist-ba-austro-hungarian-annexed,Annexed Austro-Hungarian Bosnia and Herzegovina,historical-polity,Europe,,,ba-chronology,"Annexation in 1908, Land Statute and dissolution in 1918"
+hist-ba-bosnia-provincial-yugoslavia,Bosnia and Herzegovina provincial government during Yugoslav unification,historical-polity,Europe,,,ba-chronology,1918 National Council and subsequent provincial government and commissioner
+hist-ba-drina-banovina,Drina Banovina / Drinska banovina,historical-polity,Europe,,,ba-chronology,"Bans of the Drina, based in Sarajevo"
+hist-ba-vrbas-banovina,Vrbas Banovina / Vrbaska banovina,historical-polity,Europe,,,ba-chronology,"Bans of the Vrbas, based in Banja Luka"
+hist-ba-antifascist-bosnia,ZAVNOBiH and wartime federal Bosnia and Herzegovina,historical-polity,Europe,,,ba-chronology,25–29 November 1943 anti-fascist council and 1944–1945 succession
+hist-ba-yugoslav-bosnia,People’s and Socialist Republic of Bosnia and Herzegovina,historical-polity,Europe,,,ba-chronology,"Federal Bosnia and Herzegovina, 1945–1992 party and republic offices"
+hist-ba-republic-of-bosnia,Republic of Bosnia and Herzegovina during independence and the 1992–1995 war,historical-polity,Europe,,,ba-chronology,"1990–1995 national Presidency and wartime government, 1992 independence and Dayton"
+hist-ba-wartime-rs,Wartime Republika Srpska and predecessor Bosnian Serb institutions,historical-polity,Europe,,,ba-chronology,"Serb Assembly, proclamation and secession claims, wartime executive offices"
+hist-ba-herceg-bosna,Croatian Community and Republic of Herceg-Bosna,historical-polity,Europe,,,ba-chronology,"18 November 1991 community, 1992 Croatian Defence Council and later republic"
+hist-ba-western-bosnia,Autonomous Province and claimed Republic of Western Bosnia,historical-polity,Europe,,,ba-chronology,"Western Bosnia, Velika Kladuša, interrupted wartime authority 1993–1995"
+ba-federation,Federation of Bosnia and Herzegovina,subnational-jurisdiction,Europe,,,ba-dayton-annex4,"Articles I and III, entity membership and responsibilities"
+ba-republika-srpska,Republika Srpska constitutional entity,subnational-jurisdiction,Europe,,,ba-dayton-annex4,"Articles I and III, entity membership and responsibilities"
+ba-brcko-district,Brčko District of Bosnia and Herzegovina,subnational-jurisdiction,Europe,,,ba-dayton-brcko,"Final Award Annex, district organization and supervision"
+hist-ba-axis-administration-bosnia,Axis occupation and Independent State of Croatia administration in Bosnia and Herzegovina,historical-polity,Europe,,,ba-chronology,"German occupation from April 1941, incorporation into the Independent State of Croatia and local changes until 1945"
+ba-una-sana,Una-Sana Canton / Unsko-sanski kanton,subnational-jurisdiction,Europe,,,ba-2026-cec-final.pdf,"Article 1(1)(f), canton assembly list"
+ba-posavina,Posavina Canton / Posavski kanton,subnational-jurisdiction,Europe,,,ba-2026-cec-final.pdf,"Article 1(1)(f), canton assembly list"
+ba-tuzla,Tuzla Canton / Tuzlanski kanton,subnational-jurisdiction,Europe,,,ba-2026-cec-final.pdf,"Article 1(1)(f), canton assembly list"
+ba-zenica-doboj,Zenica-Doboj Canton / Zeničko-dobojski kanton,subnational-jurisdiction,Europe,,,ba-2026-cec-final.pdf,"Article 1(1)(f), canton assembly list"
+ba-bosnian-podrinje,Bosnian-Podrinje Canton Goražde / Bosansko-podrinjski kanton Goražde,subnational-jurisdiction,Europe,,,ba-2026-cec-final.pdf,"Article 1(1)(f), canton assembly list"
+ba-central-bosnia,Central Bosnia Canton / Srednjobosanski kanton,subnational-jurisdiction,Europe,,,ba-2026-cec-final.pdf,"Article 1(1)(f), canton assembly list"
+ba-herzegovina-neretva,Herzegovina-Neretva Canton / Hercegovačko-neretvanski kanton,subnational-jurisdiction,Europe,,,ba-2026-cec-final.pdf,"Article 1(1)(f), canton assembly list"
+ba-west-herzegovina,West Herzegovina Canton / Zapadnohercegovački kanton,subnational-jurisdiction,Europe,,,ba-2026-cec-final.pdf,"Article 1(1)(f), canton assembly list"
+ba-sarajevo,Sarajevo Canton / Kanton Sarajevo,subnational-jurisdiction,Europe,,,ba-2026-cec-final.pdf,"Article 1(1)(f), canton assembly list"
+ba-canton-10,Canton 10 / Kanton 10,subnational-jurisdiction,Europe,,,ba-2026-cec-final.pdf,"Article 1(1)(f), canton assembly list"
