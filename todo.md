@@ -1521,3 +1521,12 @@
 
 - [ ] Verify earlier district, mountain and communal succession, territory in wartime and older municipal authorities.
 - [ ] Obtain complete parliamentary list and preference returns, individual accessions and replacements, wider municipal results and policy implementation.
+
+## Trinidad and Tobago authority history
+
+- [x] Review Trinidad and Tobago (surface-area rank 164) within the 1526–present window, including Indigenous, separate island, colonial, union, federal, national and Tobago authority.
+- [x] Verify original 2025 parliamentary results, both preliminary stages and recounts, 2026 Tobago results and office accessions, and current named office and policy evidence.
+- [x] Build and query SQLite, verify the generated README, and publish the verified data branch.
+
+- [ ] Verify earlier Indigenous leadership and geographic bounds, colonial commissions and legislative accessions, municipal officers, and additional policy implementation.
+- [ ] Obtain full candidate results in the other 13 Tobago Assembly districts, exact executive and intervening Senate appointments, and older national and municipal returns.
