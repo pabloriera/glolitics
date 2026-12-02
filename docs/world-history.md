@@ -171,6 +171,8 @@ The [Papua New Guinea batch](papua-new-guinea-history.md) covers customary gover
 
 The [Uzbekistan batch](uzbekistan-history.md) covers dynastic appanages, khanates and regencies, Russian imperial and concurrent revolutionary offices, Soviet and modern regional and national institutions, and sourced election and referendum returns.
 
+The [Iraq batch](iraq-history.md) covers Ottoman and Safavid provinces, Mamluk and Kurdish authorities, British administration, the monarchy and republic, federal and regional offices, and certified federal election returns.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

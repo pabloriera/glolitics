@@ -603,3 +603,12 @@
 
 - [ ] Follow up on sixteenth- and seventeenth-century successions, local offices and boundaries, and differences in imperial appointment calendars.
 - [ ] Extend the pre-2016 and subnational election returns and verify 2024 constituency vote totals and the Barak boundary survey.
+
+## Iraq authority history
+
+- [x] Review Iraqi federal, regional, and historical jurisdiction sources.
+- [x] Add sourced authority tenures and certified election results.
+- [x] Verify the SQLite build, coverage notes, queries and README summary for publication.
+
+- [ ] Verify early provincial rosters and district boundaries, reconcile 1941 and 1968 office dates, and extend Kurdish, tribal and other local authorities.
+- [ ] Extend legislature and cabinet histories, verify earlier elections and the 2025 minority-seat winners, and retrieve regional and provincial returns and policy records.

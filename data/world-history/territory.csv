@@ -2084,3 +2084,21 @@ hist-uz-karakalpak-soviet,Kara-Kalpak Autonomous Oblast and Karakalpak ASSR,hist
 hist-uz-uzbek-ssr,Uzbek Soviet Socialist Republic / O‘zbekiston SSR,historical-polity,Asia,,,tm-ws-uzbek,Uzbek Soviet Socialist Republic; founding and government
 uz-karakalpakstan,Republic of Karakalpakstan / Qaraqalpaqstan Respublikası,subnational-jurisdiction,Asia,,,uz-karakalpak-law,Constitution of the Republic of Karakalpakstan; status and government institutions
 uz-barak,Barak former Kyrgyz exclave and border exchange,subnational-jurisdiction,Asia,,,uz-barak-rferl,Transfer of Barak and exchange for a parcel of Andijon Province
+hist-iq-baghdad-province,Baghdad provincial authority,historical-polity,Asia,,,iq-chronology,"Iraq, Persian governors and Walis of Baghdad"
+hist-iq-basra-province,Basra provincial authority,historical-polity,Asia,,,iq-chronology,"Iraq, Walis and lieutenant-governors of Basra"
+hist-iq-mosul-province,Mosul provincial and district authority,historical-polity,Asia,,,iq-chronology,"Kurdistan Region, chronology and Walis of Mosul"
+hist-iq-mamluk-baghdad,Baghdad Mamluk government,historical-polity,Asia,,,iq-chronology,"Iraq, Beys and Walis of Baghdad"
+hist-iq-baban,Baban emirate,historical-polity,Asia,,,iq-chronology,"Kurdistan Region, Emirs of Baban"
+hist-iq-soran,Soran emirate,historical-polity,Asia,,,iq-soran-overview,Soran and Rawanduz; Muhammad Pasha’s expansion
+hist-iq-mesopotamia-occupation,British occupation administration in Mesopotamia,historical-polity,Asia,,,iq-chronology,"Iraq, 1914–1920 chronology and Commissioners"
+hist-iq-iraq-british-mandate,British supervisory authority in mandate-period Iraq,historical-polity,Asia,,,iq-chronology,"Iraq, chronology and High Commissioners"
+hist-iq-iraq-kingdom,Hashemite Kingdom of Iraq,historical-polity,Asia,,,iq-chronology,"Iraq, Kings, regents and prime ministers"
+hist-iq-sulaymaniyah-barzinji,Sheikh Mahmud Barzinji’s Sulaymaniyah authorities,historical-polity,Asia,,,iq-chronology,Kurdistan chronology and Governor (Hikimdar) of Sulaymaniyah
+hist-iq-iraq-republic-1958,Iraqi Republic before the 2003 transition,historical-polity,Asia,,,iq-chronology,"Iraq, Presidents and Prime ministers"
+hist-iq-coalition-provisional,Coalition occupation administration of Iraq,historical-polity,Asia,,,iq-chronology,"Iraq, 2003–2004 chronology and administrators"
+hist-iq-iraq-interim,Iraqi interim and transitional governments,historical-polity,Asia,,,iq-chronology,"Iraq, post-occupation presidents and prime ministers"
+hist-iq-kurdish-autonomy-1974,Iraqi state’s Kurdish autonomous administration,historical-polity,Asia,,,iq-chronology,"Kurdistan Region, 1974–1991 chronology and councils"
+iq-kurdistan-region,Kurdistan Region of Iraq,subnational-jurisdiction,Asia,,,iq-constitution,"Constitution, Articles 117, 120 and 121"
+hist-iq-kdp-erbil,KDP-led Kurdish government at Erbil,historical-polity,Asia,,,iq-chronology,"Kurdistan Region, de facto rulers and KDP prime ministers"
+hist-iq-puk-sulaymaniyah,PUK-led Kurdish government at Sulaymaniyah,historical-polity,Asia,,,iq-chronology,"Kurdistan Region, de facto rulers and PUK prime ministers"
+hist-iq-mosul-islamic-state,Mosul under Islamic State control,historical-polity,Asia,,,iq-chronology,"Iraq chronology, Islamic State control of Iraqi cities 2014–2017"
