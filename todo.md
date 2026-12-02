@@ -1388,3 +1388,12 @@
 
 - [ ] Verify older local and colonial offices, original territorial instruments and bounds, customary successions, and the reported civil-war and Doumeira authority stages.
 - [ ] Locate earlier election and referendum returns, verify individually declared and seated Assembly mandates and latest local accessions, and expand party platforms and documented policy outcomes.
+
+## Slovenia authority history
+
+- [x] Review Habsburg, early modern local and maritime, contested boundaries, wartime and Yugoslav authorities as distinct periods and scopes.
+- [x] Verify the 2026 Assembly election, mandate and accession stages, governing coalition, previous and current offices and source-based policies.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Extend early provincial and municipal succession, legal boundary and territorial changes, and detailed wartime and Yugoslav sources.
+- [ ] Obtain original Assembly accession and replacement records, full historical and modern local election stages, and fuller individual cabinet changes and policy implementation.

@@ -347,6 +347,8 @@ The [North Macedonia batch](north-macedonia-history.md) covers Ottoman and chang
 
 The [Djibouti batch](djibouti-history.md) covers Afar and Issa customary authority, French and wartime jurisdictions, independence, republican and local offices, and the original 2023 and 2026 election stages.
 
+The [Slovenia batch](slovenia-history.md) covers Carniolan and Adriatic authority, Habsburg, wartime and Yugoslav institutions, full official 2026 constituency and candidate returns, and independently dated governing and policy stages.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
