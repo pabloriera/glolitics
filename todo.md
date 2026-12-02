@@ -1256,3 +1256,12 @@
 
 - [ ] Extend Low Countries and provincial successions, local wartime authority, and original Caribbean Indigenous, colonial and public-body records.
 - [ ] Verify earlier and local electoral returns, later House substitutions, additional Kingdom and territorial offices, original Charter and accession instruments, and evidence of policy implementation.
+
+## Belgium authority history
+
+- [x] Review the principalities, Low Countries jurisdictions, 1830–31 transition, wartime overlaps and federal territorial institutions.
+- [x] Reconcile the original 2024 federal returns and candidate classes, verify accessions independently, and record current officials and sourced policy decisions.
+- [x] Build and verify the shared data, coverage notes, country documentation and generated README summary.
+
+- [ ] Extend early provincial, municipal, colonial and wartime sources, and independently date the full 2024 lower-house oath and later replacements and Senate co-options.
+- [ ] Extend regional and local office series, party and coalition programme evidence, and tracked policy enactment and implementation.

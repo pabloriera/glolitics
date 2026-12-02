@@ -317,6 +317,8 @@ The [Denmark batch](denmark-history.md) covers the Crown, duchies and parliament
 
 The [Netherlands batch](netherlands-history.md) covers Habsburg and confederal authorities, French and constitutional transitions, concurrent wartime institutions, Caribbean and Kingdom scopes, and the certified 2025 election, named House oaths and 2026 cabinet.
 
+The [Belgium batch](belgium-history.md) covers the Low Countries, principalities, occupations and exile governments, national and federalized institutions, the original 2024 Chamber workbooks and selected accessions and policy.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
