@@ -1214,3 +1214,10 @@
 
 - [ ] Extend the named Indigenous, colonial and municipal offices, nineteenth-century provincial institutions and local boundary and land-use evidence.
 - [ ] Verify historical election results including the disputed 1948 returns, earlier and local polls, public chamber replacement and cabinet appointment instruments, and policy effects.
+
+## Denmark authority history
+
+- [x] Review monarchy, territorial changes and historical duchies, occupation, constitutional transitions, and differentiated domestic and Kingdom-wide authority.
+- [x] Verify and import the 2026 Folketing results, contemporary accessions and selected public policy stages.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+- [ ] Extend Danish, Faroese and Greenlandic local and wartime offices, recover the definitive Greenland return, verify Folketing mandate approval and substitutions, and gather historical election returns and independently verified policy outcomes.

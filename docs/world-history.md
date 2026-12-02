@@ -307,6 +307,8 @@ The [Bosnia and Herzegovina batch](bosnia-and-herzegovina-history.md) covers Ott
 
 The [Costa Rica batch](costa-rica-history.md) covers Indigenous and colonial jurisdictions, Nicoya and federal accession, countervailing civil and military authority, the 1948–49 transition, the certified 2026 elections, separate oaths and selected municipal offices and policy.
 
+The [Denmark batch](denmark-history.md) covers the Crown, duchies and parliamentary and wartime authorities, separately scoped Faroese and Greenlandic governments, and the 2026 Folketing election, ministry and speakership transitions.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
