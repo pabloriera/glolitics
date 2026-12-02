@@ -3626,3 +3626,29 @@ hist-pa-province-bocas-del-toro,Province of Bocas del Toro,subnational-jurisdict
 hist-pa-province-veraguas,Province of Veraguas,subnational-jurisdiction,Americas,,,pa-med-governors,Named provinces and proposed governors
 hist-pa-province-darien,Province of Darién,subnational-jurisdiction,Americas,,,pa-med-governors,Named provinces and proposed governors
 hist-pa-province-cocle,Province of Coclé,subnational-jurisdiction,Americas,,,pa-med-governors,Named provinces and proposed governors
+hist-ge-kartli,Kingdom of Kartli,historical-polity,Asia,,,ge-iranica,Late medieval fragmentation and eastern kingdoms
+hist-ge-kakheti,Kingdom of Kakheti,historical-polity,Asia,,,ge-iranica,Late medieval fragmentation and eastern kingdoms
+hist-ge-kartli-kakheti,United Kingdom of Kartli and Kakheti,historical-polity,Asia,,,az-arch-caucasus-governors,"Kartli and Kakheti, 1762 personal union and Russian annexation"
+hist-ge-imereti,Kingdom of Imereti,historical-polity,Asia,,,az-arch-caucasus-governors,"Imereti: kingdom, Ottoman suzerainty and Russian annexation"
+hist-ge-samtskhe,Samtskhe-Saatabago / Principality of Samtskhe,historical-polity,Asia,,,ge-iranica,Fragmentation and Treaty of Amasya
+hist-ge-cildir,Ottoman Eyalet of Çıldır / Childir,historical-polity,Asia,,,az-arch-caucasus-governors,"Kartli, Ottoman Eyalet of Çıldır and annexation"
+hist-ge-guria,Principality of Guria,historical-polity,Asia,,,az-arch-caucasus-governors,Guria chronology and hereditary princes
+hist-ge-mingrelia,Principality of Mingrelia / Odishi,historical-polity,Asia,,,az-arch-caucasus-governors,Mingrelia / Megrelia: local princes and Russian incorporation
+hist-ge-svaneti,Principality of Svaneti,historical-polity,Asia,,,az-arch-caucasus-governors,"Svania / Svaneti: origins, princes and Russian change"
+hist-ge-abkhazia-principality,Principality of Abkhazia,historical-polity,Asia,,,az-arch-caucasus-governors,"Abkhazia: local princes, Ottoman and Russian relationships"
+hist-ge-poti,Poti port and changing imperial control,historical-polity,Asia,,,az-arch-caucasus-governors,"Imereti, wartime occupation and 1829 cession of Poti"
+hist-ge-tiflis-governorate,"Governorate of Georgia, Georgia–Imereti and Tiflis",historical-polity,Asia,,,az-arch-caucasus-governors,"Georgia governorate, subsequent names and reorganizations"
+hist-ge-kutaisi-governorate,Imereti oblast and Kutaisi governorate,historical-polity,Asia,,,az-arch-caucasus-governors,"Kutaisi governorate, 1811 region, 1847 governorate and rosters"
+hist-ge-guria-republic,Gurian peasant self-government during the 1905 Revolution,historical-polity,Asia,,,az-arch-caucasus-governors,"Guria, 1905–1906 local revolution"
+hist-ge-democratic-republic,"Democratic Republic of Georgia, 1918–1921",historical-polity,Asia,,,ge-arch-polity1,Polity Style and its dated newspaper documentation
+hist-ge-georgian-ssr,Georgian Soviet Socialist Republic,historical-polity,Asia,,,ge-arch-polity2,"Polity Style, 1921–1990"
+hist-ge-republic-exile,National Government of Georgia in exile,historical-polity,Asia,,,az-arch-caucasus-governors,"National Government of Georgia in exile, 1921–1954"
+hist-ge-zugdidi-counter-government,Zugdidi counter-government during the Georgian civil war,historical-polity,Asia,,,az-arch-caucasus-governors,"Note 1, September–November 1993 rival government"
+ge-adjara,Autonomous Republic of Adjara,subnational-jurisdiction,Asia,,,az-arch-caucasus-governors,Adjara administrative history and governors
+hist-ge-abkhazia-soviet,Abkhazian Soviet Republic and autonomous Soviet administration,historical-polity,Asia,,,az-arch-caucasus-governors,"Abkhazia, 1921 union treaty and 1931 autonomy"
+hist-ge-abkhazia-de-facto,Abkhazia authorities based in Sukhumi,historical-polity,Asia,,,az-arch-caucasus-governors,"Abkhazia, 1990s conflict and local authorities"
+ge-abkhazia-georgian-autonomy,Georgian Government of the Autonomous Republic of Abkhazia,subnational-jurisdiction,Asia,,,az-arch-caucasus-governors,"Government of the Autonomous Republic of Abkhazia, Sukhumi, Tbilisi and Chkhalta"
+hist-ge-south-ossetia-oblast,South Ossetian Soviet Autonomous Oblast,historical-polity,Asia,,,az-arch-caucasus-governors,"South Ossetia, Soviet oblast and abolition"
+hist-ge-south-ossetia-de-facto,South Ossetia authorities based in Tskhinvali,historical-polity,Asia,,,az-arch-caucasus-governors,"South Ossetia, separatist polity styles, claims and accessions"
+ge-south-ossetia-provisional,Georgian Provisional Administration for South Ossetia,subnational-jurisdiction,Asia,,,az-arch-caucasus-governors,"Provisional administrative entity in South Ossetia, Kurta and Tbilisi"
+ge-tbilisi,Tbilisi municipality,subnational-jurisdiction,Asia,,,az-arch-caucasus-governors,Tbilisi city leadership and municipal administration
