@@ -341,6 +341,8 @@ The [Burundi batch](burundi-history.md) covers the monarchy and regional authori
 
 The [Haiti batch](haiti-history.md) covers early Hispaniola, competing colonial and revolutionary authorities, empires and republican governments, the definitive 2016 presidential return, the transitional council and current electoral calendar.
 
+The [Belize batch](belize-history.md) covers Maya and colonial authority, independence and territorial claims, official returns for all 31 constituencies, separate parliamentary accessions, later Cabinet portfolios and municipal and policy evidence.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
