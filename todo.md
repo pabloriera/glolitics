@@ -926,3 +926,12 @@
 
 - [ ] Verify older local and Soviet appointments and territorial limits, civil-war district authority and Gorno-Badakhshan’s reported 2026 succession against appointment documents.
 - [ ] Retrieve final 2025 lower-house and local protocols and the upper-house appointment instrument, reconcile two reported overlapping names, and extend party, cabinet and policy evidence.
+
+## Malawi authority history
+
+- [x] Review Maravi and Chewa, local authority, protectorate and federation, and the independence transition within the 1526–2026 window.
+- [x] Verify the national succession, current and subnational offices, Lake Malawi/Nyasa and the 2025 MEC election data and selected policies.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Corroborate early and disputed customary successions, local and district officeholders, and territorial limits against appointment, court and archival records.
+- [ ] Complete earlier and 2025 constituency and ward returns, reconcile the official party-seat stages and later substitutions, and collect independent policy outcome evidence.

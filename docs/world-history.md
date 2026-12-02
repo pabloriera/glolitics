@@ -243,6 +243,8 @@ The [Nepal batch](nepal-history.md) covers the Malla and Gorkha courts, regional
 
 The [Tajikistan batch](tajikistan-history.md) covers Hisor and Pamir authorities, changing boundaries, the imperial and Soviet institutions, civil-war overlaps, the 2020 presidential tally, and lower- and upper-house elections in 2025.
 
+The [Malawi batch](malawi-history.md) covers regional and customary authority, Nyasaland and the federation, independence and republican government, the Lake Nyasa dispute, and 2025 and 2026 election returns.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
