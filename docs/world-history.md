@@ -311,6 +311,8 @@ The [Slovakia batch](slovakia-history.md) links Hungarian and Czechoslovak autho
 
 The [Dominican Republic batch](dominican-republic-history.md) covers Indigenous and colonial authority, Haitian and Spanish transitions, independence and occupation, and the original 2024 Senate and PARLACEN proclamations and lower-house oath.
 
+The [Switzerland batch](switzerland-history.md) covers confederal, subject and cantonal jurisdictions, Helvetic and federal authorities, both original 2023 chamber results, later accessions, and the Schaffhausen rerun.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
