@@ -211,6 +211,8 @@ The [Ecuador batch](ecuador-history.md) covers northern Inca and local authority
 
 The [Guinea batch](guinea-history.md) covers Futa Jallon and local authorities, French territorial rule, independent republics and competing transition authorities, the 2025 constitutional process and presidential election, and the 2026 Assembly returns.
 
+The [United Kingdom batch](united-kingdom-history.md) covers the separate Crowns and parliamentary unions, historic and current executives, devolution, the complete 2024 Commons returns and 2026 Scottish Parliament and Senedd results.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

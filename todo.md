@@ -785,3 +785,12 @@
 
 - [ ] Extend the 1526–1700 local evidence, provincial and customary authorities in and around Futa Jallon, and exact colonial terms and boundaries.
 - [ ] Retrieve the original court and DGE results for disputed figures and unconfirmed constituency names, and complete earlier, local and upper-chamber returns and cabinet and policy evidence.
+
+## United Kingdom authority history
+
+- [x] Review the separate Crowns, unions, constitutional changes, overseas relationships and devolution from 1526 onward.
+- [x] Trace executive and devolved offices, current appointments, election returns and selected policy evidence.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Verify further historic and subnational mandates, precise territorial and legal changes, and dependency and overseas authority rosters.
+- [ ] Retrieve earlier full national and devolved returns, complete party list rosters and exact cabinet dates. Extend sourced party profiles and social and economic policy observations.
