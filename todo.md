@@ -1222,3 +1222,12 @@
 - [x] Verify and push the shared data, coverage register, country documentation and README summary.
 - [ ] Extend Ottoman, Hungarian and cross-border district and town histories, wartime local authority, and historical and regional electoral records.
 - [ ] Verify named parliamentary oaths and substitutions, later cabinet decree dates, additional local accessions, and independently documented policy results.
+
+## Dominican Republic authority history
+
+- [x] Review documented Indigenous and colonial authority, French and Haitian transitions, the republic, occupation and competing authorities from 1526 onward.
+- [x] Verify contemporary offices and the 2024 elections, named mandates, accession dates and government policy.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Recover the separate detailed JCE national and municipal returns, and independently date the remaining Senate, vice-presidential and PARLACEN accessions and latest lower-house replacements.
+- [ ] Extend Indigenous, maroon, municipal and colonial appointment records and evaluate contemporary policy implementation.
