@@ -1026,3 +1026,12 @@
 
 - [ ] Extend early Indigenous, colonial local, wartime and municipal officeholders, and confirm current succession beyond the dated national and departmental snapshots.
 - [ ] Obtain the original final election agreements and complete territorial and legislative certified returns, and extend party histories and observed policy outcomes.
+
+## Portugal authority history
+
+- [x] Review royal, Iberian Union, restoration and constitutional authorities from 1526 onward.
+- [x] Trace republican, democratic, national and regional government, the 2025 and 2026 elections, accession dates and policy evidence.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Verify primary local, regional, regency and civil-war appointments, additional island officeholders and the Revolutionary Council roster.
+- [ ] Extend historical and regional elections, district presidential results, legislative substitutions, cabinet reassignments and evaluated policy outcomes.

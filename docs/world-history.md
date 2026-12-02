@@ -265,6 +265,8 @@ The [Cuba batch](cuba-history.md) covers Taíno and colonial authorities, Havana
 
 The [Guatemala batch](guatemala-history.md) covers Maya and customary authority, the Captaincy General and regional federation, republican and competing executives, departmental offices, and official preliminary and reported certified returns for the 2023 election.
 
+The [Portugal batch](portugal-history.md) covers royal, regency and rival authority, the Iberian Union, constitutional and republican governments, Atlantic island jurisdictions, the 2025 Assembly election, and the 2026 presidential election.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
