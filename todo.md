@@ -668,3 +668,12 @@
 
 - [ ] Verify early Loango and Tio successions, local and wartime territorial authority, and exact AEF acting dates.
 - [ ] Retrieve earlier full national and constituency returns, the September 2022 prime minister appointment document, later cabinet changes and fuller party-policy evidence.
+
+## Finland authority history
+
+- [x] Review Swedish-era scope, the Grand Duchy, civil-war authorities and related jurisdictions.
+- [x] Trace independent executive offices and official recent electoral returns.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Verify more early regional, municipal and customary jurisdictions, including Karelia, Petsamo, Åland and pre-statutory Sámi authority.
+- [ ] Expand historical elections, parliamentary and cabinet officeholders, and sourced economic and social policy by government and party.

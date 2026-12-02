@@ -185,6 +185,8 @@ The [Japan batch](japan-history.md) covers the imperial court, shogunates and da
 
 The [Republic of the Congo batch](republic-of-the-congo-history.md) links Kongo and records Loango and Tio, French colonial and federal offices, independent and wartime executives, and the 2026 presidential vote, oath and cabinet appointments.
 
+The [Finland batch](finland-history.md) extends the Swedish-era records with local and wartime authority, covers the Grand Duchy, civil war and republic, and adds Åland and Sámi institutions, cross-border jurisdictions, and certified 2023 parliamentary and 2024 presidential results.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
