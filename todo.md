@@ -1290,3 +1290,12 @@
 
 - [ ] Extend early district, municipal and fort records and resolve conflicting imperial dates and local boundaries.
 - [ ] Recover detailed CEC precinct and subsequent named parliamentary records. Verify Gagauzia’s executive and Assembly accessions, the later Transnistrian succession and implementation of the local territorial reform.
+
+## Solomon Islands authority history
+
+- [x] Review documented island and customary authorities, protectorate and wartime jurisdictions, independence, provinces and the capital.
+- [x] Reconcile the original 2024 national constituency returns and separate declarations, and verify parliamentary and executive accessions and selected policy actions.
+- [x] Build and verify the shared data, coverage notes, country documentation and generated README summary.
+
+- [ ] Extend early customary, island and district authority, and independently date the full parliamentary oath roster, North Malaita declaration and Manele’s formal removal and any caretaker exercise.
+- [ ] Extend provincial appointments, original cabinet instruments and separately documented policy implementation.

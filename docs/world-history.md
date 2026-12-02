@@ -325,6 +325,8 @@ The [Guinea-Bissau batch](guinea-bissau-history.md) covers Kaabu and related inl
 
 The [Republic of Moldova batch](moldova-history.md) covers shared Moldavia, Bessarabian and Soviet administrations, independence and regional authorities, and the original 2025 mandate validations, 2026 government succession and Gagauzia runoff.
 
+The [Solomon Islands batch](solomon-islands-history.md) covers customary territories, protectorate and wartime jurisdictions, national and provincial offices, 2024 parliamentary returns and declarations, and successive 2026 parliamentary and executive stages.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
