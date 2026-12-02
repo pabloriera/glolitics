@@ -269,6 +269,8 @@ The [Iceland batch](iceland-history.md) covers royal and local authority, Denmar
 
 The [Republic of Korea batch](south-korea-history.md) reuses the shared Korean dynastic and wartime scopes, adds southern military and republican offices, and documents both 2024 legislative ballot tiers, the 2025 presidential vote and 2026 regional returns and accession dates.
 
+The [Azerbaijan batch](azerbaijan-history.md) covers regional and khanate authority, Russian imperial and Soviet administrations, republican government, Nakhchivan and overlapping Karabakh jurisdictions, and the 2024 presidential and parliamentary election protocols.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

@@ -1044,3 +1044,12 @@
 
 - [ ] Verify earlier provincial and island authority, Jeju and Yeosu local overlaps, surviving wartime command records, and changing maritime scopes.
 - [ ] Add further election cycles, regional council and municipal results, provincial appointment and oath evidence and broader party and policy history.
+
+## Azerbaijan authority history
+
+- [x] Review Safavid, regional and khanate authorities, Russian imperial and Soviet administrations, and the 1918 republic from 1526 onward.
+- [x] Trace national and Nakhchivan governments and concurrent Karabakh and regional authorities. Verify the 2024 elections, accession dates and contemporary policy evidence.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Verify and extend early provincial, village and minority institutions, regional appointments and capitals, and chronologies across the major territorial transitions.
+- [ ] Reconcile the official legislative precinct archive and ODIHR Annex I, collect earlier elections and later membership changes, and document party programmes and policy implementation.
