@@ -245,6 +245,8 @@ The [Tajikistan batch](tajikistan-history.md) covers Hisor and Pamir authorities
 
 The [Greece batch](greece-history.md) covers mainland and island authorities, independence and territorial change, monarchy and republic, overlapping wartime and military governments, recent national and regional offices, and both 2023 parliamentary election rounds.
 
+The [Nicaragua batch](nicaragua-history.md) covers Pacific and Miskitu authorities, colonial and competing republican governments, national succession, the 2021 and 2024 electoral proclamations, and the transition to a co-presidency.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

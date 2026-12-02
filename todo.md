@@ -935,3 +935,13 @@
 
 - [ ] Corroborate early Ottoman, Venetian, and local successions, the monastic and ecclesiastical records, and territorial limits during occupations and accessions.
 - [ ] Extend historical and local elections, verify remaining appointment dates and seat replacements, and add party platforms and independent policy outcome evidence.
+
+## Nicaragua authority history
+
+- [x] Review Indigenous, coastal, colonial, federal and competing republican authorities from 1526 onward.
+- [x] Trace the Somoza period, revolution, restored elections and current constitutional and electoral stages.
+- [x] Verify and push improvements to shared data, coverage, country documentation and the README summary.
+
+- [ ] Corroborate Indigenous community tenures, coastal and colonial administrative boundaries, local U.S. authority and historical regional and municipal officeholders.
+- [ ] Add further election cycles, the 2024 regional vote tables, cabinet and party history, and sourced policy outcomes.
+- [ ] Verify later stages of the 2026 constitutional proposals and the official CSE national election calendar.
