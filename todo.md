@@ -1521,3 +1521,11 @@
 
 - [ ] Verify earlier district, mountain and communal succession, territory in wartime and older municipal authorities.
 - [ ] Obtain complete parliamentary list and preference returns, individual accessions and replacements, wider municipal results and policy implementation.
+
+## Cyprus authority history
+
+- [x] Review Cyprus (surface-area rank 161) within the 1526–present window, including changing communal authority, Venetian and Ottoman administrations, British rule and distinct modern jurisdictions.
+- [x] Verify the 2026 Republic parliamentary and 2025 Northern administration presidential returns and named selection, office and policy evidence.
+- [x] Build and query SQLite, verify the generated README, and publish the verified data branch.
+- [ ] Verify additional named local authority, provincial and communal succession, changing military and peacekeeping bounds, and original accession records.
+- [ ] Obtain original House and Northern accession and declaration instruments and document later municipal and cabinet terms, preference-count differences and policy outcomes.
