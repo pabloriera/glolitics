@@ -153664,7 +153664,7 @@ si-assembly-speaker-stevanovic,accession,si-2026-ipu-election,"First Speaker of 
 si-assembly-speaker-stevanovic,notes,si-2026-ipu-election,"First Speaker of new legislature, date and affiliation"
 si-cabinet-historical-1,role-and-scope,si-gov-cabinet-1,"Official cabinet archive, date range in title"
 si-cabinet-historical-1,start,si-gov-cabinet-1,"Official cabinet archive, date range in title"
-si-cabinet-historical-1,end,si-gov-cabinet-1,"Official cabinet archive, date range in title"
+si-cabinet-historical-1,end,si-chronology,25 June 1991 independence declaration changes territorial scope. Original cabinet dates retain its continuous life.
 si-cabinet-historical-1,notes,si-gov-cabinet-1,"Official cabinet archive, date range in title"
 si-prior-premier-cabinet-1,role-and-scope,si-gov-cabinet-1,"Official archive or prime minister biography, formation and dates"
 si-prior-premier-cabinet-1,start,si-gov-cabinet-1,"Official archive or prime minister biography, formation and dates"
@@ -153877,3 +153877,7 @@ si-current-cabinet-suzana-lep-simenko,notes,si-2026-dvk-live-data.json,March 202
 si-national-council-president-lotric,role-and-scope,si-nat-council-official-focused-01,Direct institutional attestation on 1 December 2026
 si-national-council-president-lotric,end,si-nat-council-official-focused-01,Direct institutional attestation on 1 December 2026
 si-national-council-president-lotric,notes,si-nat-council-official-focused-01,Direct institutional attestation on 1 December 2026
+si-cabinet-first-independent,role-and-scope,si-gov-cabinet-1,Named official executive and cabinet life from 16 May 1990 to 14 May 1992
+si-cabinet-first-independent,start,si-chronology,25 June 1991 declaration of independence and later moratorium
+si-cabinet-first-independent,end,si-gov-cabinet-1,End of the first government as dated in official archive title
+si-cabinet-first-independent,notes,si-chronology,Succession of the executive council and distinct stage of the moratorium
