@@ -900,3 +900,12 @@
 
 - [ ] Corroborate local and concurrent historical authority, early appointees, protectorate caids, wartime district command and geographic limits.
 - [ ] Add earlier elections, full Assembly and council results and rosters, complete cabinet succession and party evidence, and sourced policy outcomes.
+
+## Bangladesh authority history
+
+- [x] Review Sultanate, Mughal, nawab, frontier and colonial authorities from 1526 onward.
+- [x] Reuse existing East Bengal, East Pakistan and provisional government records. Trace independent executives and 2026 election and referendum outcomes.
+- [x] Verify and push improvements to shared data, coverage, country documentation and the README summary.
+
+- [ ] Verify earlier customary and local tenures, frontier boundaries, remaining Mughal and colonial officeholders, and wartime district authority.
+- [ ] Import historical district election results and official polling-centre counts, verify the Chattogram court and certification records and individual assumption dates, and extend party programmes and policy outcomes.

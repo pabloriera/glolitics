@@ -237,6 +237,8 @@ The [Suriname batch](suriname-history.md) covers Indigenous and Maroon authority
 
 The [Tunisia batch](tunisia-history.md) covers late Hafsid and competing Mediterranean authorities, the Ottoman regency, the beys and protectorate, wartime overlaps, republican and current offices, and the 2024 presidential tally and aggregation-centre returns.
 
+[Bangladesh’s initial review](bangladesh-history.md) covers the Bengal sultans, Mughal and nawab rule, customary hill authority, colonial and provincial offices, competing 1971 administrations, the independent republic and the verified 2026 election and referendum stages.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
