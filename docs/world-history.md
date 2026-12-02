@@ -311,6 +311,8 @@ The [Slovakia batch](slovakia-history.md) links Hungarian and Czechoslovak autho
 
 The [Dominican Republic batch](dominican-republic-history.md) covers Indigenous and colonial authority, Haitian and Spanish transitions, independence and occupation, and the original 2024 Senate and PARLACEN proclamations and lower-house oath.
 
+The [Estonia batch](estonia-history.md) covers Livonian and imperial jurisdictions, wartime overlaps and continuity, restored executives, the complete 2023 election and original opening roll, 2025 municipal mandates, and separately dated presidential and cabinet accessions.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

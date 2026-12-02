@@ -1231,3 +1231,12 @@
 
 - [ ] Recover the separate detailed JCE national and municipal returns, and independently date the remaining Senate, vice-presidential and PARLACEN accessions and latest lower-house replacements.
 - [ ] Extend Indigenous, maroon, municipal and colonial appointment records and evaluate contemporary policy implementation.
+
+## Estonia authority history
+
+- [x] Review Livonian, Danish, Swedish, Commonwealth, Russian, wartime and local authorities from 1526 onward.
+- [x] Trace republican and restored institutions, parliamentary results and accessions, later national and local offices and selected policies.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Extend early Livonian estates, towns, colonial and wartime regional appointments, and local institutional boundaries.
+- [ ] Verify individual parliamentary and municipal substitution and assumption dates, earlier election returns and policy outcomes.
