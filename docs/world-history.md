@@ -359,6 +359,8 @@ The [Fiji batch](fiji-history.md) covers chiefly and confederal authorities, sep
 
 The [Kuwait batch](kuwait-history.md) covers early Gulf authority and the Al Sabah sheikhdom, Ottoman and British relationships, independence and parallel occupation-era authorities, the 2024 election, and national and local offices.
 
+The [Eswatini batch](eswatini-history.md) covers regional and royal authority, separate regencies and colonial administrations, the 2023 election and appointment stages, and contemporary municipal offices and policy evidence.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

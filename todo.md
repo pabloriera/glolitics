@@ -1442,3 +1442,12 @@
 
 - [ ] Corroborate early Gulf authority and exact boundaries, differing local dates, original treaties and offices, and occupation-era and restoration accessions.
 - [ ] Recover complete original election and dissolution documents, earlier ballots and sittings, later local accessions, individual cabinet oaths and enacted policy outcomes.
+
+## Eswatini authority history
+
+- [x] Review early royal and customary authority, regencies, competing jurisdictions, the protectorate and independent institutions.
+- [x] Verify the 2023 election, distinct House and Senate selection, executive accessions and selected policies with dated sources.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Verify early chiefly accessions and district authority, and expand original evidence for royal, colonial and local proceedings.
+- [ ] Obtain original complete 2023 constituency returns, individual parliamentary and Cabinet oaths, current portfolios, and further municipal succession and policy implementation.
