@@ -1044,3 +1044,12 @@
 
 - [ ] Verify earlier provincial and island authority, Jeju and Yeosu local overlaps, surviving wartime command records, and changing maritime scopes.
 - [ ] Add further election cycles, regional council and municipal results, provincial appointment and oath evidence and broader party and policy history.
+
+## Serbia authority history
+
+- [x] Review Ottoman, Habsburg, early Serbian, kingdom and wartime jurisdictions from 1526 onward.
+- [x] Trace federal, republican and regional authorities, the 2026 Assembly election and accessions, and selected policy.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Extend Ottoman, local, wartime, Yugoslav and provincial office successions and Kosovo institutional records.
+- [ ] Collect original individual mandate and replacement decisions, earlier electoral returns, the December presidential result and subsequent appointments when evidenced.
