@@ -1264,3 +1264,12 @@
 - [x] Build and verify the shared data, coverage register, country documentation and README summary.
 
 - [ ] Extend the cantonal, bailiwick and communal rosters, verify the archival gaps and jurisdictional limits, and add federal referendum and programme evidence.
+
+## Bhutan authority history
+
+- [x] Review local and spiritual authority, unification, dual government, district jurisdictions, monarchy and constitutional change.
+- [x] Verify and import the 2023–2024 elections, contemporary office accessions and selected public policies.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Extend early valley, district and monastic authority and resolve disputed or missing tenure dates.
+- [ ] Recover the original 2024 detailed electoral returns, the 2023 upper-house named accessions and additional cabinet and municipal instruments, and follow policy implementation.

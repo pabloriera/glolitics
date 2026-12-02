@@ -319,6 +319,8 @@ The [Netherlands batch](netherlands-history.md) covers Habsburg and confederal a
 
 The [Switzerland batch](switzerland-history.md) covers confederal, subject and cantonal jurisdictions, Helvetic and federal authorities, both original 2023 chamber results, later accessions, and the Schaffhausen rerun.
 
+The [Bhutan batch](bhutan-history.md) covers valley and religious authorities, dual government and regional rivals, the hereditary and constitutional monarchy, the 2023–24 election stages and the 2026 municipal declarations and accessions.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
