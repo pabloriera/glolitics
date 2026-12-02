@@ -373,6 +373,8 @@ The [Qatar batch](qatar-history.md) covers coastal and overlapping authority, Ot
 
 The [Gambia batch](gambia-history.md) covers river kingdoms, overlapping fort and colonial authorities, independence and rival republican succession, original national and local returns, and the recorded stages of the scheduled December 2026 election.
 
+The [Brunei Darussalam batch](brunei-darussalam-history.md) covers the sultanate and linked coastal and upriver authorities, British protection, wartime occupations, independence, and separately dated contemporary appointments, oaths and cabinet policies.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

@@ -2199,7 +2199,7 @@ hist-my-federation-of-malaya,partial,Colonial high commissioners from 1948 and i
 hist-my-sulu-north-borneo,partial,"Selected sultan at the 1878 agreement, and geographical scope. Verify earlier east-coast governing institutions and succession alongside a Philippines-wide review."
 hist-my-iban-bukit-sadok,partial,"The local resistance leader and fortified base are documented. Establish the exact tenure and separate village, lineage and wartime authority."
 hist-my-mat-salleh-tambunan,partial,A documented local leader and followers at the former fort. Verify the dates of the agreement and the extent of authority around Tambunan.
-m49-096,research-started,Selected Brunei sultans and Sarawak and North Borneo links added for Malaysia. Brunei remains in the queue for its own full initial review.
+m49-096,partial,"Fixed 1526 onward initial review, retaining the earlier Malaysia-linked sultans, coastal and upriver authorities, British protection, wartime authority and independent institutions. Early inland reach, local succession and historical electorate records remain partial."
 m49-458,partial,"Initial review for 1526–2026. Johor–Riau and peninsular sultanates, Portuguese and Dutch Malacca, the Straits Settlements, British and Japanese administrations, Brunei, North Borneo and Sarawak, Indigenous authorities and the Malaysia federation through November 2026. Includes all 222 federal constituency returns in PRU15 and Sabah’s 2025 seat allocation. Verify early rulers, offices across districts, constitutional and government-formation changes, primary election certificates and earlier and state returns. See docs/malaysia-history.md."
 m49-578,partial,"Initial review from 1526 adds Denmark–Norway authorities, the 1814 transition, linked union government, independent consultations and governments, overlapping wartime authorities, Svalbard, Sámi institutions, and official 2025 electoral returns. Extend county and municipal officeholders, historical elections, earlier customary jurisdiction, cabinet membership and party policy evidence."
 hist-no-denmark-norway,partial,"Initial kingdom, regency and statholder records. Verify Danish–Norwegian central bodies, changing legal status after 1536–1537 and 1660, dependencies, and bailiffs and local authorities."
@@ -4681,3 +4681,15 @@ gm-local-mansakonko,partial,"Official 2023 mayoral or chair election and exact c
 gm-local-janjanbureh,partial,"Official 2023 mayoral or chair election and exact candidate tally. Individual accession, councillors and periodic changes remain open."
 gm-local-kuntaur,partial,"Official 2023 mayoral or chair election and exact candidate tally. Individual accession, councillors and periodic changes remain open."
 gm-local-basse,partial,"Official 2023 mayoral or chair election and exact candidate tally. Individual accession, councillors and periodic changes remain open."
+hist-bn-historical-sultanate,partial,Named ruling and rival offices. Early succession and effective geographic reach remain partial.
+hist-bn-coastal-upriver-communities,partial,"Cross-regional identity, local office and practical rule remain partly documented."
+hist-bn-spanish-capital-occupation,partial,Military occupation scope and dates. Earlier and later capital authorities are separate.
+hist-bn-british-protected-state,partial,British and sultanate authorities coexisted with changing legal and practical responsibilities.
+hist-bn-japanese-wartime-occupation,partial,Named civil and military authority and a Bruneian officer. Wartime practical reach is overlapping and partial.
+hist-bn-allied-military-administration,partial,Separate occupation transition and civil affairs roles.
+hist-bn-internal-self-government,partial,Internal and external roles and distinct stages before independence.
+hist-bn-brunei-revolt-north-borneo-claims,partial,"Short-lived armed and political claim, with place-specific practical authority still partial."
+bn-tutong-district,partial,"Named official district succession, with gaps and pre-roster arrangements remaining open."
+bn-district-brunei-and-muara,partial,Selected village and mukim offices attested in the official Legislative Council roster.
+bn-district-belait,partial,Selected village and mukim offices attested in the official Legislative Council roster.
+bn-district-temburong,partial,Selected village and mukim offices attested in the official Legislative Council roster.

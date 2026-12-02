@@ -1503,3 +1503,11 @@
 - [x] Build and query SQLite, verify the generated README, and publish the verified data branch.
 - [ ] Verify named precolonial local successions, original boundary and colonial instruments, and the exact administrative reach of competing authorities.
 - [ ] Locate original individual Assembly, council and ministerial accessions and later election returns, and verify the legal stages and outcomes of the cited policies.
+
+## Brunei Darussalam authority history
+
+- [x] Review the sultanate, coastal and upriver jurisdictions, British protection and residency, wartime overlap, and independence.
+- [x] Verify recent cabinet and Legislative Council compositions, accessions, and selected policies.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+- [ ] Verify named early inland and coastal authorities and the dates and jurisdiction of early rulers, regencies and competing administrations.
+- [ ] Locate original 1962 and 1965 election declarations, fuller district and local succession, individual council and cabinet oaths or replacements, and policy implementation evidence.
