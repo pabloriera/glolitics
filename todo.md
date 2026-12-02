@@ -1551,3 +1551,12 @@
 
 - [x] Add the coverage register's initial review totals to the generated README.
 - [x] Verify country and other-area totals against the shared SQLite database and publish.
+
+## Comoros authority history
+
+- [x] Review Comoros (surface-area rank 168) from 1526 onward, including island, colonial and national jurisdictions, dissenting administrations and Mayotte’s effective and claimed status.
+- [x] Verify 2024 presidential and island elections, the 2025 legislative stages, national and island accessions, and selected economic and diplomatic policy.
+- [x] Build and query SQLite, verify the generated README, and publish the verified data branch.
+
+- [ ] Corroborate early island and wartime succession, additional local offices and original treaty boundaries.
+- [ ] Obtain original court decisions, confirm any 2025 legislative second round and full 2024 governor returns, and verify later individual legislative and municipal accessions and policy implementation.
