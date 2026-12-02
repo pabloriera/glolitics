@@ -13,26 +13,26 @@ Every published fact must lead back to its evidence. The database will preserve 
 ## Published coverage
 
 <!-- coverage-summary:start -->
-**82 of 195 countries** and **4 of 53 other modern areas** have direct governing records in the current window. **0 countries** have been reviewed through their documented source limits.
+**83 of 195 countries** and **4 of 53 other modern areas** have direct governing records in the current window. **0 countries** have been reviewed through their documented source limits.
 
 | Metric | From 1526 onward | All published history |
 | --- | ---: | ---: |
 | Dated record bounds | 1526 CE to 2026 CE | 1479 BCE to 2026 CE |
-| Authority tenures and claims | 25,145 | 25,548 |
-| Scopes with governing tenures | 2,216 | 2,263 |
-| Distinct authority holders | 19,666 | 20,045 |
+| Authority tenures and claims | 25,369 | 25,772 |
+| Scopes with governing tenures | 2,238 | 2,285 |
+| Distinct authority holders | 19,816 | 20,195 |
 | Distinct collective governing bodies | 628 | 645 |
-| Ongoing governing tenures | 521 | 521 |
-| Claims to authority | 482 | 485 |
-| Cited source versions | 2,604 | 2,669 |
-| Average governing tenure | 4.1 years (13,123 tenures) | 4.1 years (13,174 tenures) |
+| Ongoing governing tenures | 526 | 526 |
+| Claims to authority | 486 | 489 |
+| Cited source versions | 2,624 | 2,689 |
+| Average governing tenure | 4.1 years (13,217 tenures) | 4.1 years (13,268 tenures) |
 | Average collective governing tenure | 5.4 years (399 tenures) | 5.4 years (399 tenures) |
 
 | Region | Countries with direct governing records | Countries in the inventory | Dated records in the current window |
 | --- | ---: | ---: | ---: |
 | Africa | 32 | 54 | 1526 CE to 2026 CE |
 | Americas | 12 | 35 | 1526 CE to 2026 CE |
-| Asia | 23 | 48 | 1526 CE to 2026 CE |
+| Asia | 24 | 48 | 1526 CE to 2026 CE |
 | Europe | 11 | 44 | 1526 CE to 2026 CE |
 | Oceania | 4 | 14 | 1788 CE to 2025 CE |
 

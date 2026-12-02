@@ -803,3 +803,12 @@
 
 - [ ] Corroborate early kingdom reigns, minor chiefdoms, protectorate district and frontier offices, and post-restoration local institutions, including Bunyoro’s contested management.
 - [ ] Retrieve historical national elections, Kabale Municipality’s official 2026 constituency return and subsequent legislative challenges and reruns. Extend sourced party profiles, government programmes and policy outcomes.
+
+## Lao People’s Democratic Republic authority history
+
+- [x] Review kingdoms and territorial authorities from 1526, overlapping Siamese, Vietnamese and French administration, and wartime authorities.
+- [x] Trace the monarchy, competing revolutionary governments and the republic, and verify 2026 election and current offices and policies.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Corroborate early Lao regnal dates and frontier scope, local offices across periods, and wartime commands and civilian authority outside the main cities.
+- [ ] Add historic elections, complete 2026 candidate-name transcription and individual vote totals, the replacement resolution and a consolidated post-October cabinet roster. Extend independent policy outcome evidence.
