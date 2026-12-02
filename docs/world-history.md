@@ -169,6 +169,8 @@ The [Cameroon batch](cameroon-history.md) covers customary jurisdictions, succes
 
 The [Papua New Guinea batch](papua-new-guinea-history.md) covers customary government, treaty and trusteeship boundaries, wartime civil and military authority, the independent executive, constituency election returns, and Bougainville’s provincial, claimant and autonomous governments.
 
+The [Uzbekistan batch](uzbekistan-history.md) covers dynastic appanages, khanates and regencies, Russian imperial and concurrent revolutionary offices, Soviet and modern regional and national institutions, and sourced election and referendum returns.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

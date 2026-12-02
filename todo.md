@@ -594,3 +594,12 @@
 
 - [ ] Trace earlier village and clan authorities in Kiriwina, North Mekeo, Tolai communities, the Highlands and Bougainville. Extend district boundaries and officeholders across colonial, wartime and provincial administrations.
 - [ ] Verify the outcome of the scheduled Bougainville ratification vote, recover full earlier regional and Motu Koita results, and extend the pre-1972 national assembly returns and the incomplete 2007 and 2022 constituency counts.
+
+## Uzbekistan authority history
+
+- [x] Review governing authorities and changing borders from 1526 onward, including the khanates, Tashkent and Karakalpakstan.
+- [x] Trace Russian imperial, revolutionary, Soviet and independent offices, constitutional changes, and sourced election results.
+- [x] Verify the shared database, source evidence, coverage register and README summary for publication.
+
+- [ ] Follow up on sixteenth- and seventeenth-century successions, local offices and boundaries, and differences in imperial appointment calendars.
+- [ ] Extend the pre-2016 and subnational election returns and verify 2024 constituency vote totals and the Barak boundary survey.

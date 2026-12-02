@@ -2071,3 +2071,16 @@ hist-pg-bougainville-allied,Allied sectors on Bougainville including Torokina,hi
 hist-pg-tolai-villages,Tolai village authorities of the Gazelle Peninsula,historical-polity,Oceania,,,pg-tolai-community,Political organization and social control
 pg-central-province,Central Province,subnational-jurisdiction,Oceania,,,pg-pm-2022,Central provincial result and authority of the provincial governor
 pg-national-capital-district,National Capital District,subnational-jurisdiction,Oceania,,,pg-ncd-governor,Office of NCD governor and official district reporting
+hist-uz-samarkand-appanage,Shaybanid and Janid authorities at Samarkand,historical-polity,Asia,,,uz-iranica-abul,Abu’l-Khayrids; separate dynastic appanages in Transoxiana
+hist-uz-kokand,Khanate of Kokand / Qo‘qon xonligi,historical-polity,Asia,,,uz-iranica-kokand,Kokand Khanate; formation and expansion
+hist-uz-fergana-oblast,Fergana Oblast of Russian Turkestan,historical-polity,Asia,,,tm-ws-uzbek,Kokand; governors of Fergana Oblast
+hist-uz-syrdarya-oblast,Syr-Darya Oblast of Russian Turkestan,historical-polity,Asia,,,tm-ws-uzbek,Russian Turkestan; governors of Syrdarya oblast
+hist-uz-tashkent,Tashkent khans and independent hakimate,historical-polity,Asia,,,tm-ws-uzbek,Tashkent; khans and Walis
+hist-uz-kokand-autonomy,Turkestan Autonomy at Kokand / Turkiston Muxtoriyati,historical-polity,Asia,,,tm-ws-uzbek,Kokand; Turkestan Autonomy
+hist-uz-fergana-rival,Anti-Soviet provisional and local authorities in the Fergana Valley,historical-polity,Asia,,,tm-ws-uzbek,"Kokand; Fergana authority and armed opposition, 1918–1923"
+hist-uz-chimbay-provisional,Chimbay and Amu Darya provisional authority,historical-polity,Asia,,,tm-ws-uzbek,Karakalpakstan; Amudarya Provisional Government
+hist-uz-karakalpak-khanates,Karakalpak khans and local jurisdictions,historical-polity,Asia,,,tm-ws-uzbek,Karakalpakstan; Khans
+hist-uz-karakalpak-soviet,Kara-Kalpak Autonomous Oblast and Karakalpak ASSR,historical-polity,Asia,,,tm-ws-uzbek,"Karakalpakstan; oblast, autonomous republic and transfer"
+hist-uz-uzbek-ssr,Uzbek Soviet Socialist Republic / O‘zbekiston SSR,historical-polity,Asia,,,tm-ws-uzbek,Uzbek Soviet Socialist Republic; founding and government
+uz-karakalpakstan,Republic of Karakalpakstan / Qaraqalpaqstan Respublikası,subnational-jurisdiction,Asia,,,uz-karakalpak-law,Constitution of the Republic of Karakalpakstan; status and government institutions
+uz-barak,Barak former Kyrgyz exclave and border exchange,subnational-jurisdiction,Asia,,,uz-barak-rferl,Transfer of Barak and exchange for a parcel of Andijon Province
