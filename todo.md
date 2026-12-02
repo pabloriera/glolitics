@@ -1512,3 +1512,12 @@
 
 - [ ] Extend named Indigenous and Maroon offices, parish history, original colonial commissions and federal and local authority.
 - [ ] Extend historic election, court and local files, later legislative and executive accessions, and separately sourced enactment and implementation.
+
+## Lebanon authority history
+
+- [x] Review Ottoman, Mount Lebanon, communal and regional powers, the French Mandate, and independent national and overlapping wartime authority.
+- [x] Verify and import recent parliamentary, municipal and constitutional stages, executive accessions and selected policies.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Verify earlier district, mountain and communal succession, territory in wartime and older municipal authorities.
+- [ ] Obtain complete parliamentary list and preference returns, individual accessions and replacements, wider municipal results and policy implementation.

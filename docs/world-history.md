@@ -375,6 +375,8 @@ The [Gambia batch](gambia-history.md) covers river kingdoms, overlapping fort an
 
 The [Jamaica batch](jamaica-history.md) covers Taíno and colonial authority, separate Maroon and regional federal institutions, independence, local office, and the original 2025 election and separately documented accessions.
 
+The [Lebanon batch](lebanon-history.md) covers Ottoman and Mount Lebanon authority, the French Mandate and wartime overlaps, original 2022 mandates and 2025 Beirut results, and separately dated executive and parliamentary extension stages.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
