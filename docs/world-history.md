@@ -287,6 +287,8 @@ The [Panama batch](panama-history.md) covers customary, Spanish colonial, Colomb
 
 The [Sierra Leone batch](sierra-leone-history.md) covers customary, colonial and military authorities, the modern republic, and the separate 2023 presidential, elected parliamentary, chief MP and local returns.
 
+The [United Arab Emirates batch](uae-history.md) covers documented coastal authorities, Trucial treaties, seven emirates and the federation, and the certified 2023 election, forty-member formation decree and subsequent chamber opening.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
