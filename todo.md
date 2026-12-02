@@ -1469,3 +1469,12 @@
 
 - [ ] Extend chiefly, island and local district authorities and verify original colonial and local government instruments.
 - [ ] Extend earlier elections and individual legislative accessions, later appointments, enacted fiscal measures and the signed maritime instrument.
+
+## Montenegro authority history
+
+- [x] Review early local authorities, coastal and inland jurisdictions, the principality, kingdom and concurrent wartime and federal institutions.
+- [x] Verify and import election results, named accessions and selected contemporary policy evidence.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Verify older tribal and coastal succession, earlier Ottoman district offices and effective boundaries, and detailed wartime local authority.
+- [ ] Obtain original 2006 referendum returns, earlier and local election and oath records, parliamentary substitutions, individual cabinet accessions and policy implementation.

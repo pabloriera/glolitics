@@ -365,6 +365,8 @@ The [Timor-Leste batch](timor-leste-history.md) covers Liurai and colonial autho
 
 The [Bahamas batch](bahamas-history.md) covers Lucayan and early island evidence, proprietary, Crown and overlapping occupations, independence and local government, and the original 2026 constituency returns and separate governing and policy stages.
 
+The [Montenegro batch](montenegro-history.md) covers inland, coastal and rival authorities, federal and independent institutions, the 2006 referendum sources, original 2023 national and municipal results, and separately dated nominations, mandates and accessions.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
