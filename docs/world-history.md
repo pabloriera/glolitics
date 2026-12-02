@@ -399,6 +399,8 @@ The [Bahrain batch](bahrain-history.md) covers island and Gulf authority, Al Kha
 
 The [Dominica batch](dominica-history.md) covers Kalinago, colonial, island and national authorities, all 2022 official candidate and station returns, and separately dated 2026 by-election and general election stages.
 
+The [Tonga batch](tonga-history.md) extends the chiefly, island and constitutional chronology and verifies the 2025 People’s and nobles’ results, 2026 by-elections and separately dated executive and parliamentary accessions.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
