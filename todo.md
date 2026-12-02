@@ -1486,3 +1486,12 @@
 - [x] Build and query SQLite, verify the generated README, and publish the verified data branch.
 - [ ] Verify earlier named island and kastom authorities, original colonial instruments, local chiefs and councils, and practical boundaries of concurrent authorities.
 - [ ] Locate original majority 2025 member and ministerial oath records, individual replacement and portfolio accessions, later Port Vila and Torba certified returns, and amendments or proceedings beyond the current review.
+
+## Lebanon authority history
+
+- [x] Review Ottoman, Mount Lebanon, communal and regional powers, the French Mandate, and independent national and overlapping wartime authority.
+- [x] Verify and import recent parliamentary, municipal and constitutional stages, executive accessions and selected policies.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Verify earlier district, mountain and communal succession, territory in wartime and older municipal authorities.
+- [ ] Obtain complete parliamentary list and preference returns, individual accessions and replacements, wider municipal results and policy implementation.

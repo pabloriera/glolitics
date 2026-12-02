@@ -4716,3 +4716,15 @@ vu-province-penama,Penama Provincial Government Council,subnational-jurisdiction
 vu-province-malampa,Malampa Provincial Government Council,subnational-jurisdiction,Oceania,,,vu-worldstatesmen,"Provinces since 1994, Malampa"
 vu-province-shefa,Shefa Provincial Government Council,subnational-jurisdiction,Oceania,,,vu-worldstatesmen,"Provinces since 1994, Shefa"
 vu-province-tafea,Tafea Provincial Government Council,subnational-jurisdiction,Oceania,,,vu-worldstatesmen,"Provinces since 1994, Tafea"
+hist-lb-ottoman-coastal-provinces,Ottoman provincial jurisdictions in coastal Lebanon and the Bekaa,historical-polity,Asia,,,lb-brit-ottoman,"Ottoman period, Tripoli and Aleppo, Damascus, and the later Sidon jurisdiction"
+hist-lb-mount-lebanon-emirate,Mount Lebanon under the Maʿn and Shihāb emirs,historical-polity,Asia,,,lb-brit-ottoman,Maʿn and Shihāb dynasties and the 1842 termination
+hist-lb-mount-lebanon-communal-authority,"Druze, Maronite and local political institutions in Mount Lebanon",historical-polity,Asia,,,lb-brit-ottoman,"Communal notables, land tenure, Maronite patriarchate and later provincial representation"
+hist-lb-mount-lebanon-dual-districts,Dual Qaymaqamate and Mount Lebanon local councils,historical-polity,Asia,,,lb-brit-ottoman,"1842 to 1860 sequence, religious and political rivalries and subsequent Organic Regulation"
+hist-lb-mount-lebanon-mutasarrifate,Ottoman Mount Lebanon Mutasarrifate and Administrative Council,historical-polity,Asia,,,lb-brit-ottoman,"Organic Regulation, 1861 and 1864, and the Ottoman-appointed governor and communal council"
+hist-lb-greater-lebanon-mandated,Greater Lebanon and local Lebanese Republic under French administration,historical-polity,Asia,,,lb-history-arch-exact,"Governors of Greater Lebanon and presidents of local republic, 1920–1943"
+hist-lb-greater-lebanon-wartime-overlap,Wartime and 1943 rival local authorities in Lebanon,historical-polity,Asia,,,lb-history-arch-exact,Presidential and government changes during the wartime mandate and 1943 crisis
+hist-lb-hoss-government-1988,Salim Hoss government and acting state authority during the presidential vacancy,historical-polity,Asia,,,lb-brit-civil-war,1988–1990 parallel governments and regional division
+hist-lb-aoun-rival-government-1988,Michel Aoun’s military government and rival wartime jurisdiction,historical-polity,Asia,,,lb-brit-civil-war,1988–1990 rival governments and end of the military government
+hist-lb-southern-lebanon-security-zone,Israeli occupation and South Lebanon Army administration in southern Lebanon,historical-polity,Asia,,,lb-brit-second-republic,"Resistance to Israeli and Syrian presence, security zone and withdrawal"
+hist-lb-syrian-presence-lebanon,Syrian military and political authority in parts of Lebanon,historical-polity,Asia,,,lb-brit-second-republic,"Syrian presence, political influence, and 2005 withdrawal"
+lb-beirut-municipality,Municipality and Municipal Council of Beirut,subnational-jurisdiction,Asia,,,lb-2025-local-1.pdf,Beirut Municipal Council candidate results
