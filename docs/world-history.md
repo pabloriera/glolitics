@@ -231,6 +231,8 @@ The [Syrian Arab Republic batch](syria-history.md) covers Ottoman and French man
 
 [Cambodia’s initial review](cambodia-history.md) covers the post-Angkor courts, changing regional authority, French and wartime government, the shared Cambodian and United Nations transition, and modern offices and national election returns.
 
+[Bangladesh’s initial review](bangladesh-history.md) covers the Bengal sultans, Mughal and nawab rule, customary hill authority, colonial and provincial offices, competing 1971 administrations, the independent republic and the verified 2026 election and referendum stages.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
