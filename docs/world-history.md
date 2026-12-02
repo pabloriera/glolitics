@@ -279,6 +279,8 @@ The [Serbia batch](serbia-history.md) covers Ottoman and Habsburg authority, pri
 
 The [Azerbaijan batch](azerbaijan-history.md) covers regional and khanate authority, Russian imperial and Soviet administrations, republican government, Nakhchivan and overlapping Karabakh jurisdictions, and the 2024 presidential and parliamentary election protocols.
 
+The [Austria batch](austria-history.md) covers Holy Roman, Habsburg and regional authority, the republics, dictatorship and occupation, all 2024 federal vote units and original oaths, and current federal and Land offices.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

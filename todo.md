@@ -1089,3 +1089,12 @@
 
 - [ ] Verify and extend early provincial, village and minority institutions, regional appointments and capitals, and chronologies across the major territorial transitions.
 - [ ] Reconcile the official legislative precinct archive and ODIHR Annex I, collect earlier elections and later membership changes, and document party programmes and policy implementation.
+
+## Austria authority history
+
+- [x] Review Habsburg, imperial, provincial, republican, wartime and Allied occupation authorities from 1526 onward.
+- [x] Verify federal and state offices, 2024 National Council voting and accession stages, the 2022 presidential election, the 2025 Vienna council returns and sourced policy decisions.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Verify earlier Habsburg Crown Land, estate and municipal officeholders, and local successions during the 1848, 1918 and 1945 changes in authority.
+- [ ] Expand earlier election and subnational office rosters, verify later parliamentary replacements and cabinet appointments, and collect enacted policy and outcome evidence.
