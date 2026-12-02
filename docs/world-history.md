@@ -257,6 +257,8 @@ The [Benin batch](benin-history.md) covers regional courts and competing coastal
 
 The [Honduras batch](honduras-history.md) covers Lenca and Miskitu authorities, colonial and federal government, competing and military executives, Caribbean jurisdictions, and the 2025 and 2026 election and accession stages.
 
+The [Guatemala batch](guatemala-history.md) covers Maya and customary authority, the Captaincy General and regional federation, republican and competing executives, departmental offices, and official preliminary and reported certified returns for the 2023 election.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
