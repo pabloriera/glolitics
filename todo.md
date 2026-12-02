@@ -1143,3 +1143,12 @@
 
 - [ ] Verify settlement-level and competing Gaelic and Crown officeholders, parliamentary and wartime jurisdictions, and later municipal tenures.
 - [ ] Extend historical legislative results, full STV transfer sequences, Seanad and local returns, and independently measured implementation of governments’ programmes.
+
+## Togo authority history
+
+- [x] Review customary, regional and coastal authority, German and French colonial government and the transition to independence from 1526 onward.
+- [x] Verify principal national executives and Fifth Republic accessions, 2024 Assembly and 2025 Senate stages, and contemporary policy evidence.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Recover the original 2024 National Assembly and 2025 Senate Gazettes, district results, and remaining elected member names and accessions.
+- [ ] Verify early customary successions and territorial powers, regional and municipal elections, and later cabinet and governor changes and policy implementation.

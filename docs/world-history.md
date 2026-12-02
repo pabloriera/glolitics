@@ -291,6 +291,8 @@ The [United Arab Emirates batch](uae-history.md) covers documented coastal autho
 
 The [Ireland batch](ireland-history.md) covers regional lordships, Crown and Confederate authority, partition and the Free State, republican and local offices, and the official 2024 Dáil and 2025 presidential elections.
 
+The [Togo batch](togo-history.md) covers customary and coastal authorities, German and French Togoland, independence, military and republican offices, and the Assembly, Senate and executive accessions under the Fifth Republic.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
