@@ -251,6 +251,8 @@ The [Eritrea batch](eritrea-history.md) covers highland and Red Sea authorities,
 
 The [Democratic People’s Republic of Korea batch](north-korea-history.md) covers shared Joseon and Korean Empire authorities, Japanese colonial administration, Soviet occupation and wartime government, modern national and local offices, and the 2026 Assembly election and party congress.
 
+The [Liberia batch](liberia-history.md) covers Indigenous and settler authorities, the republic and counties, wartime and transitional jurisdictions, presidential and legislative results in 2023, and later accessions, by-elections and policy.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

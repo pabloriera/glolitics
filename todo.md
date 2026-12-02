@@ -963,3 +963,12 @@
 
 - [ ] Expand provincial and municipal officeholders, Joseon frontier officials, colonial provincial administration, and wartime civilian authority.
 - [ ] Add earlier electoral and local rosters, institutional source texts, and later Assembly, Cabinet and party decisions as documented.
+
+## Liberia authority history
+
+- [x] Review Indigenous authorities, settler and Commonwealth jurisdictions, the independent republic and county institutions from 1526 onward.
+- [x] Verify military, wartime and transitional authority, current national and county offices, the 2023 election and subsequent developments, and selected policy evidence.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Extend the early Indigenous and cross-border chronology, local offices, wartime territorial detail, transitional roster and party policy evidence.
+- [ ] Obtain original election returns, full House district and presidential county candidates and tallies, and the remaining historical and by-election records.
