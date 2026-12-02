@@ -900,3 +900,13 @@
 
 - [ ] Corroborate local and concurrent historical authority, early appointees, protectorate caids, wartime district command and geographic limits.
 - [ ] Add earlier elections, full Assembly and council results and rosters, complete cabinet succession and party evidence, and sourced policy outcomes.
+
+## Nicaragua authority history
+
+- [x] Review Indigenous, coastal, colonial, federal and competing republican authorities from 1526 onward.
+- [x] Trace the Somoza period, revolution, restored elections and current constitutional and electoral stages.
+- [x] Verify and push improvements to shared data, coverage, country documentation and the README summary.
+
+- [ ] Corroborate Indigenous community tenures, coastal and colonial administrative boundaries, local U.S. authority and historical regional and municipal officeholders.
+- [ ] Add further election cycles, the 2024 regional vote tables, cabinet and party history, and sourced policy outcomes.
+- [ ] Verify later stages of the 2026 constitutional proposals and the official CSE national election calendar.

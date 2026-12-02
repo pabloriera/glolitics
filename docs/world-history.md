@@ -237,6 +237,8 @@ The [Suriname batch](suriname-history.md) covers Indigenous and Maroon authority
 
 The [Tunisia batch](tunisia-history.md) covers late Hafsid and competing Mediterranean authorities, the Ottoman regency, the beys and protectorate, wartime overlaps, republican and current offices, and the 2024 presidential tally and aggregation-centre returns.
 
+The [Nicaragua batch](nicaragua-history.md) covers Pacific and Miskitu authorities, colonial and competing republican governments, national succession, the 2021 and 2024 electoral proclamations, and the transition to a co-presidency.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql
