@@ -369,6 +369,8 @@ The [Montenegro batch](montenegro-history.md) covers inland, coastal and rival a
 
 The [Vanuatu batch](vanuatu-history.md) covers island and kastom authorities, concurrent Condominium and secession claims, independent national and local government, and the original 2025 parliamentary and municipal electoral returns with later office stages.
 
+The [Qatar batch](qatar-history.md) covers coastal and overlapping authority, Ottoman and British relationships, independence and boundaries, and the 2021 Shura election, 2024 referendum, and separately dated contemporary appointments and oaths.
+
 For example, query both pharaohs during the joint rule of Hatshepsut and Thutmose III.
 
 ```sql

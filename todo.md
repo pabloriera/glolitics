@@ -1486,3 +1486,12 @@
 - [x] Build and query SQLite, verify the generated README, and publish the verified data branch.
 - [ ] Verify earlier named island and kastom authorities, original colonial instruments, local chiefs and councils, and practical boundaries of concurrent authorities.
 - [ ] Locate original majority 2025 member and ministerial oath records, individual replacement and portfolio accessions, later Port Vila and Torba certified returns, and amendments or proceedings beyond the current review.
+
+## Qatar authority history
+
+- [x] Review early Gulf and peninsula authorities, Zubarah and regional claims, Al Thani rule, Ottoman and British relationships, independence and boundaries.
+- [x] Verify and import the 2021 election, 2024 referendum and constitutional act, 2025 Shura and current executive accessions, and dated policy evidence.
+- [x] Verify and push the shared data, coverage register, country documentation and README summary.
+
+- [ ] Verify older local and imperial succession, original treaty texts and historical geographic reach, and territorial and maritime implementation.
+- [ ] Obtain original referendum counts and Gazette issue, fuller historical and municipal returns, individual parliamentary and cabinet changes and oaths, and policy implementation.
