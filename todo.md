@@ -1697,4 +1697,4 @@
 - [x] Export dated geometry, authority evidence, and sourced governance layers for a reproducible map build.
 - [x] Build the site with an interactive year control, layer selection, territory details, and visible gaps.
 - [x] Verify desktop and mobile interactions with Playwright against the production build.
-- [ ] Publish and test the public URL.
+- [x] Publish the built atlas on the deployment branch and verify the public release with all six desktop and mobile Playwright cases. Select **Open the page** if the host displays an external-content notice. [Public atlas](https://rawcdn.githack.com/pabloriera/glolitics/530f4916e99c965242e181d92cfcb6ebb535a5b1/index.html)

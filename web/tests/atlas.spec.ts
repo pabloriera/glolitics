@@ -1,9 +1,17 @@
-import { expect, test } from '@playwright/test';
+import { expect, test, type Page } from '@playwright/test';
+
+async function openAtlas(page: Page, query: string) {
+  await page.goto(query);
+  if (new URL(page.url()).hostname === 'rawcdn.githack.com') {
+    const open = page.getByRole('button', { name: 'Open the page' });
+    if (await open.isVisible()) await open.click();
+  }
+}
 
 test('changes a governance layer and follows ruler evidence', async ({ page }) => {
   const pageErrors: Error[] = [];
   page.on('pageerror', (error) => pageErrors.push(error));
-  await page.goto('./?year=2025&area=m49-250');
+  await openAtlas(page, '?year=2025&area=m49-250');
   await expect(page.getByRole('heading', { name: 'How the world was governed' })).toBeVisible();
   await expect(page.locator('[data-map-ready="true"]')).toBeVisible();
   await expect(page.getByText('mapped areas with a score')).toBeVisible();
@@ -18,7 +26,7 @@ test('changes a governance layer and follows ruler evidence', async ({ page }) =
 });
 
 test('scrubs to the early years and keeps evidence gaps visible', async ({ page }) => {
-  await page.goto('./?year=2025');
+  await openAtlas(page, '?year=2025');
   await page.getByRole('slider', { name: 'Map year' }).focus();
   await page.keyboard.press('Home');
   await expect(page.getByLabel('Enter year')).toHaveValue('1526');
@@ -36,7 +44,7 @@ test('scrubs to the early years and keeps evidence gaps visible', async ({ page 
 });
 
 test('handles concurrent authorities, attribution and a narrow viewport', async ({ page }) => {
-  await page.goto('./?year=1974&layer=territories&area=m49-196');
+  await openAtlas(page, '?year=1974&layer=territories&area=m49-196');
   await expect(page.locator('[data-map-ready="true"]')).toBeVisible();
   await expect(page.getByText('Boundaries on 1 January')).toBeVisible();
   await page.getByRole('button', { name: /Show all .* records/ }).click();

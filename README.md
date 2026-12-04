@@ -12,7 +12,7 @@ Every published fact must lead back to its evidence. The database will preserve 
 
 ## Historical Governance Atlas
 
-The React and MapLibre prototype offers a year slider from 1526 onward, sourced authority records, and three V-Dem governance layers. Dated boundary polygons cover 1886–2019 where CShapes has records. Earlier years use place references, and years from 2020 use present-day Natural Earth reference outlines. The map shows where scores or dated polygons are unavailable. [Build and test the atlas](web/README.md) · [Data sources and licenses](web/reference/SOURCES.md)
+The React and MapLibre prototype offers a year slider from 1526 onward, sourced authority records, and three V-Dem governance layers. Dated boundary polygons cover 1886–2019 where CShapes has records. Earlier years use place references, and years from 2020 use present-day Natural Earth reference outlines. The map shows where scores or dated polygons are unavailable. [Open the public atlas](https://rawcdn.githack.com/pabloriera/glolitics/530f4916e99c965242e181d92cfcb6ebb535a5b1/index.html) · [Build and test the atlas](web/README.md) · [Data sources and licenses](web/reference/SOURCES.md)
 
 ## Published coverage
 
