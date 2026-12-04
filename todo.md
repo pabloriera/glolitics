@@ -1691,3 +1691,10 @@
 - [ ] Test the visual encoding after the pilot scores exist. Start with one numerical measure and fixed legend breaks across time. Use labels and patterns or line styles for unknown, disputed, and approximate records independently of the score colors. Provide a table or text view with the same evidence. Evaluate bivariate colors and the display projection once users can interpret the single-variable view. Verify keyboard interaction, contrast, screen-reader date controls and mobile behavior. [WCAG 2.2](https://www.w3.org/TR/WCAG22/)
 - [ ] Validate imports and released views with known-date fixtures, link integrity, territory and time bounds, expected map labels, antimeridian and small-territory cases, and missing evidence handling. Rebuild the pilot from pinned inputs and check that all exposed features resolve to source locators, that overlapping polygons do not inflate coverage, and that date changes never leave a stale score or geometry visible. Document the pilot's achieved coverage and known limits.
 - [ ] Complete the pilot when the year control works across the window, the fixtures and reviewer checks pass, and the data, scores and gaps can be traced from the map to their sources. Publish the release manifest, score rubric, coverage results and attribution, then update the README with scope, counts and timespans plus boundary, authority and feature coverage. Use the coverage report to stage wider expansion and review after the pilot.
+
+### Public prototype checkpoint
+
+- [x] Export dated geometry, authority evidence, and sourced governance layers for a reproducible map build.
+- [x] Build the site with an interactive year control, layer selection, territory details, and visible gaps.
+- [x] Verify desktop and mobile interactions with Playwright against the production build.
+- [ ] Publish and test the public URL.
