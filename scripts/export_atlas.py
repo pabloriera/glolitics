@@ -1,0 +1,167 @@
+"""Build the atlas's static data from the verified shared database and pinned extracts."""
+import gzip
+import json
+import sqlite3
+import tempfile
+from collections import defaultdict
+from contextlib import closing
+from pathlib import Path
+
+from build_world_history import build
+from prepare_atlas_sources import HISTORICAL_CODES, REFERENCE
+
+ROOT = Path(__file__).resolve().parents[1]
+OUT = ROOT / "web/public/data"
+WINDOW = 1526
+
+
+def extract(name):
+    with gzip.open(REFERENCE / (name + ".json.gz"), "rt", encoding="utf-8") as source:
+        return json.load(source)
+
+
+def write(name, data):
+    path = OUT / (name + ".json")
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":"), allow_nan=False), encoding="utf-8")
+
+
+def territory_rows(db):
+    return [dict(row) for row in db.execute("""
+        SELECT id, name, coalesce(iso_alpha3, '') AS iso, coalesce(region, '') AS region
+        FROM territory WHERE kind = 'modern-country-or-area'
+        ORDER BY name
+    """)]
+
+
+def citations_for(db):
+    citations = defaultdict(dict)
+    for row in db.execute("""
+        SELECT e.tenure_id, s.title, s.url, e.locator
+        FROM authority_evidence e JOIN source s ON s.id = e.source_id
+        WHERE e.field IN ('role-and-scope', 'start', 'end')
+        UNION
+        SELECT e.tenure_id, s.title, s.url, e.locator
+        FROM authority_attestation e JOIN source s ON s.id = e.source_id
+        ORDER BY tenure_id, title, locator
+    """):
+        citations[row["tenure_id"]][(row["url"], row["locator"])] = {
+            "title": row["title"], "url": row["url"], "locator": row["locator"],
+        }
+    return citations
+
+
+def export_authorities(db, territories):
+    groups = {item["id"]: [] for item in territories}
+    linked = defaultdict(set)
+    relations = db.execute("""
+        SELECT territory_id, related_id FROM territory_relation
+        WHERE relation_type = 'modern-geographic-reference'
+    """)
+    for scope, territory in relations:
+        if territory in groups:
+            linked[scope].add(territory)
+
+    citations = citations_for(db)
+    attestations = defaultdict(set)
+    for tenure, year in db.execute("SELECT tenure_id, attested_year FROM authority_attestation"):
+        attestations[tenure].add(year)
+
+    latest = WINDOW
+    for row in db.execute("""
+        SELECT a.*, p.name AS actor_name, t.name AS scope_name
+        FROM authority_tenure_current_window a
+        JOIN political_actor p ON p.id = a.actor_id
+        JOIN territory t ON t.id = a.territory_id
+        ORDER BY a.id
+    """):
+        scope, tenure = row["territory_id"], row["id"]
+        years = sorted(attestations[tenure])
+        latest = max(latest, row["start_max_year"] or WINDOW, row["end_max_year"] or WINDOW, *years)
+        destinations = linked[scope] | ({scope} if scope in groups else set())
+        if not destinations:
+            continue
+        entry = {
+            "id": tenure, "actor": row["actor_name"], "scope": row["scope_name"],
+            "role": row["role_label"], "roleType": row["role_type"], "basis": row["authority_basis"],
+            "capacity": row["capacity"], "endStatus": row["end_status"],
+            "start": [row["start_min_year"], row["start_max_year"], row["start_display"] or ""],
+            "end": [row["end_min_year"], row["end_max_year"], row["end_display"] or ""],
+            "attestations": years,
+            "citations": list(citations[tenure].values()),
+        }
+        for destination in destinations:
+            groups[destination].append(dict(entry, direct=scope == destination))
+
+    for territory, records in groups.items():
+        write(f"territories/{territory}", records)
+    return latest
+
+
+def geodata(territories):
+    by_iso = {item["iso"]: item["id"] for item in territories if item["iso"]}
+    by_name = {item["name"].casefold(): item["id"] for item in territories}
+    by_name.update({
+        "united states of america": by_iso["USA"],
+        "united kingdom": by_iso["GBR"],
+        "united states": by_iso["USA"],
+        "brunei": by_iso["BRN"],
+    })
+
+    shapes = extract("cshapes")["features"]
+    for feature in shapes:
+        props = feature["properties"]
+        code = props["gwcode"]
+        iso = HISTORICAL_CODES.get(code, ("", 0))[0]
+        label = props["cntry_name"]
+        feature["properties"] = {
+            "id": by_iso.get(iso, by_name.get(label.casefold(), "")),
+            "code": str(code), "label": label,
+            "from": int(props["gwsdate"].replace("-", "")),
+            "to": int(props["gwedate"].replace("-", "")),
+        }
+
+    for feature in extract("reference")["features"]:
+        props = feature["properties"]
+        iso = props["ISO_A3_EH"]
+        label = props["NAME_LONG"]
+        if iso == "ATA":
+            continue
+        feature["properties"] = {
+            "id": by_iso.get(iso, ""), "code": iso if iso != "-99" else "",
+            "label": label, "from": 20200101, "to": 99991231,
+        }
+        shapes.append(feature)
+
+    lines = []
+    for longitude in range(-180, 181, 30):
+        lines.append([[longitude, -74], [longitude, 80]])
+    for latitude in range(-60, 81, 20):
+        lines.append([[longitude, latitude] for longitude in range(-180, 181, 10)])
+    return {
+        "land": extract("land"),
+        "boundaries": {"type": "FeatureCollection", "features": shapes},
+        "grid": {"type": "FeatureCollection", "features": [
+            {"type": "Feature", "properties": {}, "geometry": {"type": "MultiLineString", "coordinates": lines}},
+        ]},
+    }
+
+
+def main():
+    with tempfile.TemporaryDirectory() as working:
+        database = Path(working) / "world-history.sqlite3"
+        build(database)
+        with closing(sqlite3.connect(database)) as db:
+            db.row_factory = sqlite3.Row
+            territories = territory_rows(db)
+            latest = export_authorities(db, territories)
+
+    scores = extract("scores")
+    last_score_year = max(map(int, scores))
+    write("index", {"lastYear": max(latest, last_score_year), "lastScoreYear": last_score_year, "territories": territories})
+    write("world", geodata(territories))
+    write("scores", scores)
+
+
+if __name__ == "__main__":
+    main()

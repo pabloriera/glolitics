@@ -1,2 +1,7 @@
 /build/
 __pycache__/
+/web/node_modules/
+/web/dist/
+/web/public/data/
+/web/playwright-report/
+/web/test-results/
