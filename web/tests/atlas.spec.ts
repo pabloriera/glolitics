@@ -1,6 +1,6 @@
 import { expect, test, type Page } from '@playwright/test';
 
-async function openAtlas(page: Page, query: string) {
+async function openAtlas(page: Page, query = '?') {
   await page.goto(query);
   if (new URL(page.url()).hostname === 'rawcdn.githack.com') {
     const open = page.getByRole('button', { name: 'Open the page' });
@@ -8,54 +8,95 @@ async function openAtlas(page: Page, query: string) {
   }
 }
 
-test('changes a governance layer and follows ruler evidence', async ({ page }) => {
+async function changeLayer(page: Page, label: string, value: string) {
+  const menu = page.getByLabel('Map layer', { exact: true });
+  if (await menu.isVisible()) await menu.selectOption(value);
+  else await page.getByRole('button', { name: label, exact: true }).click();
+}
+
+const yearField = (page: Page) => page.getByLabel('Enter year');
+const evidence = (page: Page) => page.getByRole('complementary', { name: 'Territory evidence' });
+
+test('fills the viewport and shows sourced blue, white and red alignment', async ({ page }) => {
   const pageErrors: Error[] = [];
   page.on('pageerror', (error) => pageErrors.push(error));
-  await openAtlas(page, '?year=2025&area=m49-250');
-  await expect(page.getByRole('heading', { name: 'How the world was governed' })).toBeVisible();
-  await expect(page.locator('[data-map-ready="true"]')).toBeVisible();
-  await expect(page.getByText('mapped areas with a score')).toBeVisible();
-  await expect(page.getByRole('heading', { name: 'France', exact: true })).toBeVisible();
-  await expect(page.locator('.indicator')).toHaveText(/Electoral democracy0\.\d{2}/);
-  await page.getByLabel('Map layer').selectOption('liberties');
-  await expect(page.locator('.indicator')).toHaveText(/Civil liberties0\.\d{2}/);
-  await expect(page).toHaveURL(/layer=liberties/);
-  await page.getByText('Emmanuel Macron', { exact: true }).click();
-  await expect(page.locator('details[open] .authority-evidence a').first()).toHaveAttribute('href', /^https:\/\//);
+  await openAtlas(page);
+  const map = page.locator('[data-map-ready="true"]');
+  await expect(map).toBeVisible();
+  expect(await map.evaluate((element) => element.clientHeight / window.innerHeight)).toBeGreaterThanOrEqual(0.99);
+  await expect(page.getByRole('heading', { level: 1 })).toHaveCount(0);
+  await expect(page.locator('.place-pin')).toHaveCount(0);
+  await expect(page.locator('.legend')).toHaveText(/LeftCenterRightUnknown.*classified areas/);
+  await expect(yearField(page)).toHaveValue('2023');
+  const territory = page.getByLabel('Explore a territory');
+  for (const [id, category, party] of [
+    ['m49-036', 'Left', 'Australian Labor Party'],
+    ['m49-250', 'Center', 'Renaissance'],
+    ['m49-826', 'Right', 'Conservatives'],
+  ]) {
+    await territory.selectOption(id);
+    await expect(evidence(page).locator('.indicator')).toContainText(category);
+    await expect(evidence(page).locator('.indicator')).toContainText(party);
+  }
+  await yearField(page).fill('2026');
+  await yearField(page).press('Enter');
+  await expect(evidence(page).locator('.indicator')).toContainText('Unknown');
+  await page.getByRole('button', { name: 'Latest coverage' }).click();
+  await expect(yearField(page)).toHaveValue('2023');
+  await page.getByRole('button', { name: 'Close territory evidence' }).click();
+  await expect(evidence(page)).toHaveCount(0);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
   expect(pageErrors).toEqual([]);
 });
 
-test('scrubs to the early years and keeps evidence gaps visible', async ({ page }) => {
-  await openAtlas(page, '?year=2025');
-  await page.getByRole('slider', { name: 'Map year' }).focus();
-  await page.keyboard.press('Home');
-  await expect(page.getByLabel('Enter year')).toHaveValue('1526');
-  await expect(page.getByText('Dated polygons unavailable')).toBeVisible();
-  await expect(page.getByRole('button', { name: 'Previous year' })).toBeDisabled();
-  await page.getByLabel('Enter year').fill('1530');
-  await page.getByLabel('Enter year').press('Enter');
-  await expect(page.getByText('François Ier', { exact: true })).toBeVisible();
-  await expect(page.locator('.indicator')).toContainText('No data');
-  await page.getByRole('button', { name: 'Next year' }).click();
-  await expect(page.getByRole('slider')).toHaveValue('1531');
-  await page.getByLabel('Explore a territory').selectOption('m49-484');
-  await expect(page.getByRole('heading', { name: 'Mexico', exact: true })).toBeVisible();
-  await expect(page).toHaveURL(/area=m49-484/);
+test('shows Napoleon at peak extent and the restoration after his fall', async ({ page }) => {
+  await openAtlas(page);
+  await expect(page.locator('[data-map-ready="true"]')).toBeVisible();
+  await changeLayer(page, 'Territories & rulers', 'territories');
+  await page.getByRole('button', { name: 'Napoleonic France', exact: true }).click();
+  await expect(yearField(page)).toHaveValue('1804');
+  await page.getByRole('button', { name: '1812', exact: true }).click();
+  await expect(page.locator('.legend')).toContainText('Historical snapshot · 1812');
+  await expect(evidence(page).locator('.snapshot-evidence')).toContainText('Napoleon I');
+  await expect(evidence(page).getByRole('link', { name: 'Corroborating source' })).toHaveAttribute('href', /commons\.wikimedia\.org/);
+  await page.getByRole('button', { name: '1815', exact: true }).click();
+  await expect(evidence(page).locator('.snapshot-evidence')).toContainText('Louis XVIII');
+  await expect(page).toHaveURL(/episode=napoleonic-france/);
 });
 
-test('handles concurrent authorities, attribution and a narrow viewport', async ({ page }) => {
-  await openAtlas(page, '?year=1974&layer=territories&area=m49-196');
+test('separates direct territory from Nazi occupation and shows the end of the episode', async ({ page }) => {
+  await openAtlas(page, '?year=1942&layer=territories&area=m49-276&episode=nazi-germany');
   await expect(page.locator('[data-map-ready="true"]')).toBeVisible();
-  await expect(page.getByText('Boundaries on 1 January')).toBeVisible();
-  await page.getByRole('button', { name: /Show all .* records/ }).click();
-  await expect(page.getByText('Nikos Sampson', { exact: true })).toBeVisible();
-  await expect(page.getByText('Rauf Raif Denktaş', { exact: true }).first()).toBeVisible();
-  await page.getByRole('button', { name: 'Inspect Brunei on the map' }).click();
-  await expect(page.getByRole('heading', { name: 'Brunei Darussalam', exact: true })).toBeVisible();
+  await expect(page.locator('.legend')).toContainText('Military occupation');
+  await expect(evidence(page).locator('.snapshot-evidence')).toContainText('Adolf Hitler');
+  await expect(evidence(page).locator('.snapshot-evidence article')).toHaveCount(2);
+  await page.getByRole('button', { name: '1944', exact: true }).click();
+  await expect(page.locator('.legend')).toContainText('Historical snapshot · 1944');
+  await page.getByRole('button', { name: '1945', exact: true }).click();
+  await expect(page.locator('.legend')).toContainText('German surrender · 1945');
+  await expect(evidence(page).locator('.snapshot-evidence')).toHaveCount(0);
+  await expect(evidence(page).getByRole('link', { name: 'USHMM chronology' })).toBeVisible();
+});
+
+test('keeps existing indicators, early ruler evidence, and sources accessible', async ({ page }) => {
+  await openAtlas(page, '?year=2025&layer=democracy&area=m49-250');
+  await expect(page.locator('[data-map-ready="true"]')).toBeVisible();
+  await expect(evidence(page).locator('.indicator')).toHaveText(/Electoral democracy0\.\d{2}/);
+  await changeLayer(page, 'Civil liberties', 'liberties');
+  await expect(evidence(page).locator('.indicator')).toHaveText(/Civil liberties0\.\d{2}/);
+  const slider = page.getByRole('slider', { name: 'Map year' });
+  await slider.focus();
+  await page.keyboard.press('Home');
+  await expect(yearField(page)).toHaveValue('1526');
+  await expect(page.locator('.legend')).toContainText('Dated polygons unavailable');
+  await expect(page.getByRole('button', { name: 'Previous year' })).toBeDisabled();
+  await yearField(page).fill('1530');
+  await yearField(page).press('Enter');
+  await evidence(page).getByText('François Ier', { exact: true }).click();
+  await expect(evidence(page).locator('details[open] .authority-evidence a').first()).toHaveAttribute('href', /^https:\/\//);
   await page.getByRole('button', { name: 'Sources & methodology' }).click();
   await expect(page.getByRole('dialog')).toBeVisible();
   await expect(page.getByRole('link', { name: 'CShapes 2.0' })).toBeVisible();
   await page.getByRole('button', { name: 'Close', exact: true }).click();
   await expect(page.getByRole('dialog')).not.toBeVisible();
-  expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
 });

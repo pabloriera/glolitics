@@ -96,6 +96,7 @@ Each indented entry is narrower than its immediate parent. Entries use stable ID
 - `claim-to-authority`
 - `joint-rule`
 - `territorial-extent`
+  - `territorial-extent-snapshot`
 - `territorial-accession`
 - `coverage-review`
 - `effective-control`
@@ -120,6 +121,7 @@ Each indented entry is narrower than its immediate parent. Entries use stable ID
   - `policy-implementation`
   - `treaty-signing`
 - `policy-coding`
+- `government-alignment`
 - `source`
 - `source-version`
 - `field-evidence`
