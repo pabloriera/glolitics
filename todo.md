@@ -1704,4 +1704,4 @@
 - [x] Give the map the viewport, remove the page title and pinned cards, and move controls, evidence, and timeline into overlays.
 - [x] Add sourced left, center, and right government alignment with visible unknown coverage.
 - [x] Plot dated historical territory and ruler snapshots for Napoleonic France and Nazi Germany.
-- [ ] Run desktop and mobile Playwright checks, push the branch, and verify the updated public release.
+- [x] Run all eight desktop and mobile Playwright checks against the updated public release. [Full-screen atlas](https://rawcdn.githack.com/pabloriera/glolitics/dbd25262fb143fead3e956fe3b24231a6863bad1/index.html)

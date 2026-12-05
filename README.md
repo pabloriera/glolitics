@@ -14,7 +14,7 @@ Every published fact must lead back to its evidence. The database will preserve 
 
 The full-screen React and MapLibre atlas covers 1526–2026. Government alignment uses blue for Left, white for Center, and red for Right, based on the head of government’s party. ParlGov provides 2,566 classified country-years across 36 countries from 1901 to 2023. Three V-Dem indicators remain available.
 
-The Territories & rulers layer includes sourced snapshots for Napoleonic France (1804–1815) and Nazi Germany (1933–1944), with an end-of-rule milestone in 1945. The German snapshots distinguish direct administration from selected military occupations. CShapes provides background polygons from 1886 to 2019. From 2020, Natural Earth provides present-day reference outlines. [Build and test the atlas](web/README.md) · [Data sources and licenses](web/reference/SOURCES.md)
+The Territories & rulers layer includes sourced snapshots for Napoleonic France (1804–1815) and Nazi Germany (1933–1944), with an end-of-rule milestone in 1945. The German snapshots distinguish direct administration from selected military occupations. CShapes provides background polygons from 1886 to 2019. From 2020, Natural Earth provides present-day reference outlines. [Open the public atlas](https://rawcdn.githack.com/pabloriera/glolitics/dbd25262fb143fead3e956fe3b24231a6863bad1/index.html) · [Build and test the atlas](web/README.md) · [Data sources and licenses](web/reference/SOURCES.md)
 
 ## Published coverage
 
