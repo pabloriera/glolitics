@@ -63,6 +63,7 @@ This register defines the approved terms for the Glolitics project. The register
 | `policy-implementation` | Policy implementation | | A policy observation tied to a documented action that puts a measure or programme into practice. Record the activity, place, date, responsible authority and source. |
 | `treaty-signing` | Treaty signing | | A policy observation tied to a dated act of signing a treaty or accepting signatures in an official capacity. Record the actor, version, and occasion, and distinguish the act from ratification and entry into force. |
 | `policy-coding` | Policy coding | | An interpretation of a policy observation using stated categories and a versioned method. |
+| `government-alignment` | Government alignment | Governing-party alignment | A dated classification of the head of government’s documented party on a sourced left–right scale, with a stated codebook and category thresholds. Coalition composition, enacted policy, and public opinion have separate evidence. |
 | `source` | Source | | An identifiable publication or dataset from which evidence is collected. |
 | `source-version` | Source version | Source edition | A specific captured edition of a source. |
 | `field-evidence` | Field evidence | | A link from an asserted value to a source version and a locator precise enough to verify that value. |
@@ -125,6 +126,7 @@ This register defines the approved terms for the Glolitics project. The register
 | `claim-to-authority` | Claim to authority | | A documented assertion of entitlement or power over a stated jurisdiction, office, area, or institution. |
 | `joint-rule` | Joint rule | Co-rule | A governing arrangement in which multiple authorities share a stated role or scope during an overlapping interval. |
 | `territorial-extent` | Territorial extent | | A geographic description of the territory where an authority held, exercised, or claimed power during a stated period. |
+| `territorial-extent-snapshot` | Territorial extent snapshot | | A geographic depiction of a territorial extent for one sourced date or year. Record the type of extent, precision, and source. |
 | `territorial-accession` | Territorial accession | | A documented change in which a political territory joins the legal or administrative scope of another polity. |
 | `coverage-review` | Coverage review | | A recorded assessment of sources searched, intervals evidenced, unresolved gaps, and the research limit reached for a territory or collection scope. |
 

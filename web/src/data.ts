@@ -9,9 +9,51 @@ export const layers = [
   { id: 'liberties', label: 'Civil liberties', variable: 'v2x_civlib', description: 'Protection from political violence and freedom in public and private life.' },
   { id: 'constraints', label: 'Judicial constraints', variable: 'v2x_jucon', description: 'Judicial checks on the executive and respect for court decisions.' },
   { id: 'territories', label: 'Territories & rulers', variable: '', description: 'Dated boundaries and the people or institutions who governed.' },
+  { id: 'alignment', label: 'Government alignment', variable: '', description: 'Left, center, or right based on the head of government’s party.' },
 ] as const;
 
+export const alignmentColors = { left: '#397ddc', center: '#fffdf5', right: '#d95856' } as const;
+export const alignmentLabels = { left: 'Left', center: 'Center', right: 'Right' } as const;
+
 export type Layer = typeof layers[number]['id'];
+export type Alignment = {
+  category: keyof typeof alignmentColors;
+  party: string;
+  leader?: string;
+  start?: string;
+  end?: string;
+  score?: number;
+  sourceUrl?: string;
+  cabinet?: string;
+  cabinetId?: number;
+};
+export type Alignments = {
+  source: { title: string; url: string; license: string; licenseUrl: string };
+  years: Record<string, Record<string, Alignment>>;
+  historicalCodes: Record<string, string>;
+};
+
+export const episodes = [
+  { id: 'napoleonic-france', label: 'Napoleonic France', territory: 'm49-250', bounds: [[-14, 33], [27, 57]] },
+  { id: 'nazi-germany', label: 'Nazi Germany', territory: 'm49-276', bounds: [[-14, 36], [38, 63]] },
+] as const;
+
+export type HistoricalExtent = {
+  id: string;
+  episode: typeof episodes[number]['id'];
+  label: string;
+  ruler: string;
+  year: number;
+  date: string;
+  kind: string;
+  source: string;
+  sourceLabel: string;
+  reviewSource?: string;
+  licenseUrl?: string;
+  note: string;
+};
+export type HistoricalData = FeatureCollection<Geometry, HistoricalExtent>;
+export type MapSelection = { id: string; label: string; code?: string; extent?: HistoricalExtent };
 export type Territory = { id: string; name: string; iso: string; region: string };
 export type Catalog = {
   lastYear: number;

@@ -1698,3 +1698,10 @@
 - [x] Build the site with an interactive year control, layer selection, territory details, and visible gaps.
 - [x] Verify desktop and mobile interactions with Playwright against the production build.
 - [x] Publish the built atlas on the deployment branch and verify the public release with all six desktop and mobile Playwright cases. Select **Open the page** if the host displays an external-content notice. [Public atlas](https://rawcdn.githack.com/pabloriera/glolitics/530f4916e99c965242e181d92cfcb6ebb535a5b1/index.html)
+
+### Full-screen atlas and historical layers
+
+- [x] Give the map the viewport, remove the page title and pinned cards, and move controls, evidence, and timeline into overlays.
+- [x] Add sourced left, center, and right government alignment with visible unknown coverage.
+- [x] Plot dated historical territory and ruler snapshots for Napoleonic France and Nazi Germany.
+- [ ] Run desktop and mobile Playwright checks, push the branch, and verify the updated public release.

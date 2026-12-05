@@ -161,6 +161,9 @@ def main():
     write("index", {"lastYear": max(latest, last_score_year), "lastScoreYear": last_score_year, "territories": territories})
     write("world", geodata(territories))
     write("scores", scores)
+    write("alignment", extract("alignment"))
+    historical = json.loads((REFERENCE / "historical-extents.json").read_bytes())
+    write("historical-extents", historical)
 
 
 if __name__ == "__main__":
