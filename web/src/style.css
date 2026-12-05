@@ -210,7 +210,7 @@ select option { background: #192f40; color: var(--text); }
   .rail-title, .rail-options { display: none; }
   .compact-layer { display: block; width: 100%; min-height: 32px; border: 0; background: transparent; font-size: 12px; }
   .episodes { margin: 1px 0 3px; padding: 5px 2px 1px; }
-  .details { top: auto; bottom: calc(var(--timeline-bottom) + 123px); max-height: 35vh; }
+  .details { top: auto; bottom: calc(var(--timeline-bottom) + 148px); max-height: min(33vh, calc(100% - 330px)); }
   .legend { bottom: calc(var(--timeline-bottom) + 101px); right: var(--gutter); padding: 5px 8px; }
   .legend-swatches, .legend-swatches span { font-size: 10px; gap: 4px; }
   .legend-swatches { gap: 7px; }

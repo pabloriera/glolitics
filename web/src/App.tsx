@@ -125,8 +125,8 @@ function Authority({ record }: { record: RecordEntry }) {
   );
 }
 
-function Legend({ layer, year, count, historical, focused, reichEnded, onLatest }: {
-  layer: Layer; year: number; count: number; historical: boolean; focused: boolean; reichEnded: boolean; onLatest: () => void;
+function Legend({ layer, year, count, historical, occupied, focused, reichEnded, onLatest }: {
+  layer: Layer; year: number; count: number; historical: boolean; occupied: boolean; focused: boolean; reichEnded: boolean; onLatest: () => void;
 }) {
   return (
     <section className="legend surface" aria-label="Map legend">
@@ -140,7 +140,7 @@ function Legend({ layer, year, count, historical, focused, reichEnded, onLatest 
         </>
       ) : layer === 'territories' ? (
         historical ? <>
-          <div className="legend-swatches"><span><i className="direct" />Direct territory</span><span><i className="occupied" />Military occupation</span></div>
+          <div className="legend-swatches"><span><i className="direct" />Direct territory</span>{occupied && <span><i className="occupied" />Military occupation</span>}</div>
           <div className="legend-note">Historical snapshot · {year}</div>
         </> : <div className="legend-note">{reichEnded ? 'German surrender · 1945' : focused ? `No episode snapshot for ${year}` : year < 1886 ? 'Dated polygons unavailable' : year <= lastHistoricalYear ? 'Boundaries on 1 January' : 'Present-day reference outlines'}</div>
       ) : (
@@ -433,7 +433,8 @@ export function App() {
             </div>
           </aside>
         )}
-        <Legend layer={layer} year={year} count={classified} historical={snapshots.length > 0} focused={Boolean(focus)} reichEnded={reichEnded} onLatest={() => changeYear(latestAlignment)} />
+        <Legend layer={layer} year={year} count={classified} historical={snapshots.length > 0}
+          occupied={snapshots.some(({ properties }) => properties.kind === 'occupied')} focused={Boolean(focus)} reichEnded={reichEnded} onLatest={() => changeYear(latestAlignment)} />
         <Timeline year={year} lastYear={atlas.catalog.lastYear} playing={playing} onPlay={togglePlay} onChange={changeYear} />
       </>}
       {shareStatus && <button className="toast surface" role="status" onClick={() => setShareStatus('')}>{shareStatus}</button>}
