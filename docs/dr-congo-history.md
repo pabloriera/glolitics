@@ -2,6 +2,8 @@
 
 The Democratic Republic of the Congo is eleventh in the surface-area queue. This initial review begins at 1526 and includes earlier accession dates for rulers already in office then. The shared coverage register describes the national record and each linked jurisdiction reviewed. [Research queue](world-history.md#research-order) · [Coverage register](../data/world-history/coverage_review.csv)
 
+The feature review traces the political compass and institutional sources from 1800 through 6 December 2026, following the governing jurisdictions recorded here. [Political compass and institutional review](dr-congo-compass-review.md)
+
 ## Periods and sources
 
 - **Kingdoms and local authorities.** Selected rulers span Kongo, Lunda, Luba, Kuba, Mangbetu and Garanganze. Kongo and Lunda extended into present-day Angola. Kongo’s divided succession includes rival seats, and the end of Garcia II’s reign has alternative years. Afonso I’s accession has two approximate dates, both before the research window. The French translation of his letter of 18 October 1526 attests a royal order requiring checks on captives’ status before export. The letter supplies the observation date. [Kongo history](https://www.britannica.com/place/Kongo-historical-kingdom-Africa) · [South African History Online](https://www.sahistory.org.za/article/kingdom-kongo-1390-1914) · [Kongo royal chronology](https://www.worldstatesmen.org/Angola_native.html) · [Afonso I’s letter in French](https://www.nofi.media/2017/08/manikongo-funsu-nzinga-mbemba/41973) · [Traditional states and royal chronologies](https://www.worldstatesmen.org/Congo-Kinshasa_native.html)

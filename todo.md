@@ -1837,3 +1837,11 @@
 - [x] Verify the build, README coverage, source horizons and annual coordinate agreement in both atlas exports.
 - [ ] Integrate the scoped feature decisions and retain the original 1830 LIED sovereignty evidence alongside the withheld map value.
 - [ ] Check 2024–25 economic policies, comparable 2026 institutional readings and locally scoped earlier fiscal, labor and civil-liberties evidence.
+
+### Democratic Republic of the Congo political compass review
+
+- [x] Audit the distinct precolonial, colonial, independent and competing scopes through 6 December 2026. [DRC compass review](docs/dr-congo-compass-review.md)
+- [x] Verify primary economic and institutional evidence for the 2020–21 source transition and the current coverage limits.
+- [x] Verify the shared database and both atlas views using the proposed dated decisions.
+- [ ] Integrate the verified DRC decisions into the shared feature review and publish the atlas.
+- [ ] Resolve the earliest electoral series scope, code evidence for distinct precolonial and competing authorities, and verify post-2021 economic programme and 2026 institutional readings.
