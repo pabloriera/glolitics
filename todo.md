@@ -1907,3 +1907,10 @@
 - [x] Verify the shared build, README coverage and both atlas exports for the supported economic and institutional readings.
 - [x] Integrate the reviewed Mongolia source intervals in both atlas views.
 - [ ] Research banner and frontier institutions, earlier national economic instruments, 2017–19 and 2022–25 gaps, and comparable 2026 institutional readings.
+
+### Mali political compass review from 1800
+
+- [x] Verify the geographic and institutional scope of the published Mali readings and earlier concurrent authorities. [Mali compass and feature review](docs/mali-compass-review.md)
+- [x] Compare the 2020 and 2021 transitions and verify independently documented market, ownership and welfare policies through 6 December 2026.
+- [x] Verify all selected annual source values, the SQLite build, README coverage, and both atlas views including the scoped colonial network joins.
+- [ ] Research comparable pre-independence economic policies, the 2020 year-end programme and separate institutional measurements for competing authorities and the 2026 national government.
