@@ -1940,3 +1940,10 @@
 - [x] Validate the annual features, evidence and unresolved periods in both atlas views.
 - [ ] Integrate the verified Angola decisions into the shared feature review and publish the atlas.
 - [ ] Extend earlier regional and colonial economic evidence and verify 2026 institutional measures and delivery outcomes.
+
+### Mali political compass review from 1800
+
+- [x] Verify the geographic and institutional scope of the published Mali readings and earlier concurrent authorities. [Mali compass and feature review](docs/mali-compass-review.md)
+- [x] Compare the 2020 and 2021 transitions and verify independently documented market, ownership and welfare policies through 6 December 2026.
+- [x] Verify all selected annual source values, the SQLite build, README coverage, and both atlas views including the scoped colonial network joins.
+- [ ] Research comparable pre-independence economic policies, the 2020 year-end programme and separate institutional measurements for competing authorities and the 2026 national government.
