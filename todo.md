@@ -1966,3 +1966,10 @@
 - [x] Validate 3,632 scope and selection decisions and confirm four programme coordinates in both atlas views. Build the shared database and check README coverage.
 - [ ] Integrate the verified Colombia interval selections and regional-reference decisions into the published atlas.
 - [ ] Source comparable pre-1945 and 2023–2025 economic programmes, Indigenous and local historical features, and 2026 national institutional readings.
+
+### Ethiopia political compass review from 1800
+
+- [x] Verify the geographic and institutional scope of annual country data and distinct regional authorities.
+- [x] Compare the 2020–2021 economic source change with dated national policies and verify current evidence through 6 December 2026.
+- [x] Validate the reviewed source intervals, shared database, coverage totals and both atlas views.
+- [ ] Develop multi-domain economic profiles before 1945 and for separately governed historical regions. Verify a comparable 2026 institutional series when sources publish it.
