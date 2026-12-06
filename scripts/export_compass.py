@@ -270,7 +270,7 @@ def export_compass(db, territories, checked_through, extract, write, economic, i
             write(f"parties/{area}", rows)
 
     gaps = coverage(db, territories, frames, last_year, programmes)
-    reviewed_points, review_evidence = reviewed_estimates(frames, decisions, network_features)
+    reviewed_points, review_evidence, reference_only = reviewed_estimates(frames, decisions, network_features)
     withheld_institutional_inputs = {
         (year, decision["unit"]) for decision in decisions.values()
         if decision["method"] == WITHHOLD and decision["feature"] in ("electoral-index", "political-liberties", "sovereignty")
@@ -278,7 +278,7 @@ def export_compass(db, territories, checked_through, extract, write, economic, i
     }
     evidence, audited_model, world = fill_estimates(
         db, territories, frames, last_year, economic, institutional, documented_on, supplemental,
-        sources["crosswalk"], reviewed_points, review_evidence, peer_economic, withheld_institutional_inputs,
+        sources["crosswalk"], reviewed_points, review_evidence, peer_economic, withheld_institutional_inputs, reference_only,
     )
     gaps["model"] = audited_model
     write("compass-coverage", gaps)

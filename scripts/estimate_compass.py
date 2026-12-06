@@ -196,7 +196,7 @@ def estimate_point(unit, axis, year, scope, series, proxies, tenures, metadata):
 
 
 def fill_estimates(db, territories, frames, last_year, economic, institutional, documented_on, supplemental, crosswalk,
-                   reviewed_points, review_evidence, peer_economic, withheld_institutional_inputs):
+                   reviewed_points, review_evidence, peer_economic, withheld_institutional_inputs, reference_only):
     years = range(FIRST_ESTIMATE_YEAR, last_year + 1)
     inventory = {unit_key(item): item for item in territories}
     reference = {**supplemental, **inventory}
@@ -259,7 +259,9 @@ def fill_estimates(db, territories, frames, last_year, economic, institutional, 
                 method = "observed"
                 if axis not in readings:
                     point = reviewed_points.get(year, {}).get((key, axis))
-                    local_evidence_eligible = axis != "y" or (year, key) not in withheld_institutional_inputs
+                    local_evidence_eligible = (year, key, axis) not in reference_only and (
+                        axis != "y" or (year, key) not in withheld_institutional_inputs
+                    )
                     if point is None and local_evidence_eligible:
                         point = estimate_point(key, axis, year, scope, series, proxies, tenures, evidence)
                     if point is None:

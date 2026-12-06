@@ -1769,8 +1769,10 @@
 - [x] Verify the fourth batch on the public atlas and confirm the source merge on `main`. Pass desktop and mobile checks of the Algeria and China source conflicts. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
 - [x] Verify that estimates for earlier years exclude programme measures enacted in later years. Pass the 2024 and 2025 Indonesia regression check on desktop and mobile.
 - [x] Verify all 59,360 annual feature decisions across both atlas exports, including the Mexico, Indonesia, and Sudan reviews.
-- [ ] Verify the fifth batch on the public atlas and confirm the source merge on `main`.
-- [ ] Continue with Libya, Iran, and Mongolia, then the remaining countries and other areas in the surface-area queue.
+- [x] Verify the fifth batch on the public atlas and confirm the source merge on `main`. Pass desktop and mobile checks of Mexico, Indonesia, Sudan and the Indonesia programme dates. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
+- [ ] Review and verify Libya, Iran, and Mongolia in both atlas views, then publish the sixth batch.
+- [ ] Use a cited reference prior when newly documented authorities make extrapolation from the previous government inappropriate. Verify the 2026 Iranian succession.
+- [ ] Continue with the remaining countries and other areas in the surface-area queue.
 
 ### Russia political compass review from 1800
 

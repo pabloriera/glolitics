@@ -324,7 +324,7 @@ CREATE TABLE feature_review (
     from_year INTEGER NOT NULL CHECK (from_year >= 1800),
     through_year INTEGER NOT NULL CHECK (through_year >= from_year),
     method TEXT NOT NULL CHECK (method IN (
-        'policy', 'gli', 'parlgov', 'vdem', 'lied', 'reviewed-carry', 'insufficient-evidence', 'withhold'
+        'policy', 'gli', 'parlgov', 'vdem', 'lied', 'reviewed-carry', 'reference-only', 'insufficient-evidence', 'withhold'
     )),
     anchor_year INTEGER,
     source_id TEXT NOT NULL REFERENCES source(id),

@@ -11,6 +11,7 @@ SOURCE_METHODS = {
 }
 GAP = "insufficient-evidence"
 CARRY = "reviewed-carry"
+REFERENCE_ONLY = "reference-only"
 WITHHOLD = "withhold"
 
 
@@ -33,7 +34,7 @@ def load_reviews(db, through_year, supplemental):
         if supplemental_scope != (row["unit"] in supplemental):
             raise ValueError(f"Review must use the matching inventory or supplemental scope: {row['id']}")
         if feature in ("economic", "authority"):
-            allowed = allowed | {CARRY}
+            allowed = allowed | {CARRY, REFERENCE_ONLY}
         if feature != "authority":
             allowed = allowed | {WITHHOLD}
         if method not in allowed | {GAP}:
@@ -56,6 +57,7 @@ def load_reviews(db, through_year, supplemental):
 def reviewed_estimates(frames, decisions, network_features):
     estimates = defaultdict(dict)
     evidence = {}
+    reference_only = set()
     axes = {"economic": "x", "authority": "y"}
 
     def coordinate(year, unit, axis):
@@ -71,6 +73,11 @@ def reviewed_estimates(frames, decisions, network_features):
                 unit_data = frames.get(str(year), {}).get("units", {}).get(unit, {})
                 if "x" in unit_data or not unit_data.get("economicAlternatives"):
                     raise ValueError(f"Withholding must apply to an incompatible existing source: {identifier}, {year}")
+                continue
+            if method == REFERENCE_ONLY:
+                if coordinate(year, unit, axis) is not None:
+                    raise ValueError(f"Reference-only review needs a target gap: {identifier}, {year}")
+                reference_only.add((year, unit, axis))
                 continue
             if method == CARRY:
                 anchor_year = decision["anchorYear"]
@@ -95,13 +102,13 @@ def reviewed_estimates(frames, decisions, network_features):
                 valid = row is not None and row[-1][columns.index(feature)] is not None
             if not valid:
                 raise ValueError(f"Reviewed source coordinate is missing for {identifier}, {year}")
-    return estimates, evidence
+    return estimates, evidence, reference_only
 
 
 def review_counts(totals):
     return {
-        "selectedFeatureYears": sum(totals[method] for method in totals if method not in (GAP, CARRY, WITHHOLD)),
-        "reviewedEstimateFeatureYears": totals[CARRY], "unresolvedFeatureYears": totals[GAP] + totals[WITHHOLD],
+        "selectedFeatureYears": sum(totals[method] for method in totals if method not in (GAP, CARRY, WITHHOLD, REFERENCE_ONLY)),
+        "reviewedEstimateFeatureYears": totals[CARRY], "unresolvedFeatureYears": totals[GAP] + totals[WITHHOLD] + totals[REFERENCE_ONLY],
     }
 
 
