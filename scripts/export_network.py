@@ -131,6 +131,17 @@ def historical_label(code, year, label):
     return label
 
 
+def attach_reviews(record, selections, decisions):
+    if not selections:
+        return
+    record["reviews"] = selections
+    for column, (feature, *_, source) in enumerate(FEATURES[2:], start=2):
+        identifier = selections.get(feature)
+        if identifier and decisions[identifier]["method"] == "withhold":
+            record.setdefault("withheldFeatures", {})[feature] = [record["vector"][column], source]
+            record["vector"][column] = None
+
+
 def export_network(territories, last_year, compass, priors, geography, features, timeline, aliases, decisions, reviews, write):
     seats = seat_timeline(timeline)
     reviewed = reviewed_series(aliases, features)
@@ -184,11 +195,9 @@ def export_network(territories, last_year, compass, priors, geography, features,
         }
         by_unit = reviews.get(year, {})
         for item in nodes:
-            if choice := by_unit.get(item["unit"]):
-                item["reviews"] = choice
+            attach_reviews(item, by_unit.get(item["unit"]), decisions)
         for unit, item in covered_references.items():
-            if choice := by_unit.get(unit):
-                item["reviews"] = choice
+            attach_reviews(item, by_unit.get(unit), decisions)
         frame = {"version": 1, "year": year, "nodes": nodes, "links": links,
                  "coveredReferences": covered_references}
         write(f"network/{year}", frame)

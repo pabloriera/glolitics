@@ -25,6 +25,8 @@ The reference priors use the nearest eligible observation from each source unit 
 
 The economic reference pool uses the published GLI and ParlGov series plus documented proxies. It uses GLI when both published series cover the same area and year. A territory’s reviewed source preference or programme can change its local reading and nearby local estimates. The reference pool used for other territories stays independent of those choices. Withheld sources are excluded when a review establishes that their date or scope is incompatible.
 
+The institutional proxy draws on LIED electoral, liberty, and sovereignty fields. When a review withholds one of those inputs, the atlas skips that locality’s proxy for the affected year. It retains any independently observed V-Dem coordinate and preserves the original LIED value in the evidence panel.
+
 ## Research sources and coverage audit
 
 The economic extract uses scoped policy evidence, including historical trade measures and dated social-protection laws. A tariff change or a welfare law is specific evidence for one policy domain. The methodology assigns such records a weaker weight than a reviewed multi-domain government programme. The institutional extract uses LIED v6.9 observations of political liberties, electoral institutions, and related scope to calibrate a proxy to V-Dem. Its held-out mean absolute error is 0.250 on the −1 to +1 scale. Its 90th-percentile absolute error is 0.506. Reported ranges describe proxy uncertainty. [Economic evidence](compass-economic-proxy-evidence.md) · [Institutional evidence and validation](../web/reference/INSTITUTIONAL_PROXIES.md)

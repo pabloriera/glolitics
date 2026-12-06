@@ -17,6 +17,7 @@ export type FeatureRecord = {
   vector: (number | null)[]; evidence: Record<string, Evidence>; seriesNote?: [scope: string, url: string];
   reviews?: Record<string, string>;
   economicAlternatives?: EconomicCoordinate[];
+  withheldFeatures?: Record<string, [value: number, source: string]>;
   compass: ({ source: string; strength: number; asOf?: string } & Evidence | null)[];
 };
 export type NetworkNode = FeatureRecord & {

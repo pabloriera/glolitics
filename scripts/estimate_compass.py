@@ -19,7 +19,7 @@ def unit_key(territory):
     return territory["iso"] or territory["id"]
 
 
-def local_proxies(economic, institutional, last_year, crosswalk):
+def local_proxies(economic, institutional, last_year, crosswalk, withheld_institutional_inputs):
     proxy_rows = defaultdict(dict)
     cow_candidates = {}
     for year, rows in crosswalk.items():
@@ -55,7 +55,7 @@ def local_proxies(economic, institutional, last_year, crosswalk):
         if not FIRST_ESTIMATE_YEAR <= year <= last_year:
             continue
         for key, row in units.items():
-            if row["method"] == "vdem-recovered":
+            if row["method"] == "vdem-recovered" or (year, key) in withheld_institutional_inputs:
                 continue
             description = {
                 "method": "documented-proxy",
@@ -193,11 +193,11 @@ def estimate_point(unit, axis, year, scope, series, proxies, tenures, metadata):
 
 
 def fill_estimates(db, territories, frames, last_year, economic, institutional, documented_on, supplemental, crosswalk,
-                   reviewed_points, review_evidence, peer_economic):
+                   reviewed_points, review_evidence, peer_economic, withheld_institutional_inputs):
     years = range(FIRST_ESTIMATE_YEAR, last_year + 1)
     inventory = {unit_key(item): item for item in territories}
     reference = {**supplemental, **inventory}
-    proxies = local_proxies(economic, institutional, last_year, crosswalk)
+    proxies = local_proxies(economic, institutional, last_year, crosswalk, withheld_institutional_inputs)
     series = defaultdict(dict)
     peers = defaultdict(dict)
     proxy_units = defaultdict(set)
