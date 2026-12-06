@@ -1820,3 +1820,10 @@
 - [x] Verify existing programme readings and add the enacted Fernández-era welfare and rental market evidence for 2020–21. Preserve the April 2024 pension measure alongside the reviewed Milei instruments.
 - [x] Build the shared database, verify both atlas exports and the withheld 2001 leader reading with its original attribution, and update the Argentina coverage note.
 - [ ] Research the earlier and recent national programme gaps, the distinct political institutions of provinces and Indigenous jurisdictions, and comparable local evidence for the islands.
+
+### Kazakhstan political compass review from 1800
+
+- [x] Verify the khanate, imperial, Soviet republican and independent national scopes for the published features.
+- [x] Check the Kazakhstan GLI coverage boundary and link independent national policy evidence for the two Tokayev terms. [Kazakhstan compass and feature review](docs/kazakhstan-compass-review.md)
+- [x] Verify the database, annual source choices and local programme readings in both atlas exports.
+- [ ] Integrate the reviewed source choices and research a comparable assessment of the institutional changes in 2026.
