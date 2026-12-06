@@ -1776,7 +1776,7 @@
 - [x] Verify all 81,152 annual feature decisions in both atlas exports, including Peru, Chad, and Niger.
 - [x] Verify the seventh batch on the public atlas and confirm the source merge on `main`. Match the live register to the verified build and pass the desktop and mobile Peru, Chad, and Niger checks. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
 - [x] Verify all 92,048 feature-years in both atlas exports, including Angola, Mali, and South Africa. Check the distinct French Sudan, Sudanese Republic and federation geography.
-- [ ] Verify the eighth batch on the public atlas and confirm the source merge on `main`.
+- [x] Verify the eighth batch on the public atlas and confirm the source merge on `main`. Match the live register to the verified build and pass the desktop and mobile Angola, Mali, and South Africa checks. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
 - [ ] Continue with Colombia, Ethiopia, and Bolivia, then the remaining countries and other areas in the surface-area queue.
 - [x] Verify that Peru’s review register matches the documented 2022 and 2025 programme selections.
 
