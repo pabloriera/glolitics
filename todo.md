@@ -1872,3 +1872,10 @@
 - [x] Compare economic evidence from the civilian transition with the subsequent interruption in programmes and contemporary wartime territorial evidence.
 - [x] Verify the SQLite build, README coverage check, and shared results in both atlas exports.
 - [ ] Research a comparable local economic coordinate for the 1964 transition, 2019, and the post-takeover period. Complete historical authority-specific studies and 2026 wartime coverage where evidence permits.
+
+### Mexico political compass review
+
+- [x] Audit the dated New Spain, independent, local and Indigenous scopes and all 16 features from 1800 to 6 December 2026. [Mexico compass review](docs/mexico-compass-review.md)
+- [x] Compare the 2020–21 economic frames with dated Mexican laws and documented implementation. Verify annual programmes through 6 December 2026 under López Obrador and Sheinbaum.
+- [x] Build the shared database, verify both atlas exports and source horizons, and update the Mexico coverage note.
+- [ ] Integrate the selected source intervals and collect comparable 2026 institutional readings, pre-1945 policies and source material for earlier local and Indigenous government.
