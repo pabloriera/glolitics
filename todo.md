@@ -1797,3 +1797,10 @@
 - [x] Record direct multi-domain evidence for Bolsonaro’s 2020–2022 programme and verify the continuation of Lula’s 2024–2026 programme through the cutoff.
 - [x] Verify the SQLite build, README coverage check, and shared compass and network values for the six reviewed Brazil frames.
 - [ ] Research a second effective economic policy domain for Lula’s 2023 year-end and earlier programmes, independent Indigenous and regional authority scopes, and direct 2026 institutional readings.
+
+### Australia political compass review from 1800
+
+- [x] Compare the colonial, First Nations, and Commonwealth records with the source scope of the existing features.
+- [x] Verify Morrison and Albanese economic policy observations and review the 2020–2021 change in sources and the 2022 transfer of government. [Australia compass and feature review](docs/australia-compass-review.md)
+- [x] Validate the source choices by year and feature and confirm that both atlas exports use the same local policy values.
+- [ ] Integrate the reviewed source choices and alternate observations in both atlas views.
