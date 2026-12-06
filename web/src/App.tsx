@@ -1,12 +1,12 @@
 import { useEffect, useMemo, useRef, useState, type FormEvent } from 'react';
-import { ArrowDownRight, ArrowUpRight, ChevronLeft, ChevronRight, CircleHelp, Compass, Flag, Landmark, Layers, Link2, Map, Network, Pause, Play, Scale, Search, Shield, X } from 'lucide-react';
+import { ArrowUpRight, ChevronLeft, ChevronRight, CircleHelp, Compass, Link2, Network, Pause, Play, Search, X } from 'lucide-react';
 import { AtlasMap } from './AtlasMap';
 import { CompassEvidence } from './CompassEvidence';
-import { NetworkControls, NetworkEvidence } from './NetworkEvidence';
-import { networkGeometry, useNetwork } from './network';
+import { FeatureEvidence, NetworkEvidence } from './NetworkEvidence';
+import { featurePalette, featureStyle, networkGeometry, useNetwork, type FeatureStyle, type NetworkFeature, type NetworkFrame, type NetworkIndex } from './network';
 import {
-  alignmentColors, alignmentLabels, axisReading, colors, compassColors, compassMethod, compassStart, countryScores, dataUrl, episodes, firstYear, isCompassLayer, lastHistoricalYear, layers,
-  readData, recordedDates, recordsInYear, type Alignment, type Alignments, type Catalog, type Compass as CompassDataset, type CompassReference, type EstimateEvidence, type HistoricalData,
+  alignmentColors, alignmentLabels, colors, compassMethod, compassStart, countryScores, dataUrl, episodes, firstYear, isCompassLayer, lastHistoricalYear, layers,
+  readData, recordedDates, recordsInYear, type Alignment, type Alignments, type Catalog, type Compass as CompassDataset, type CompassReference, type CompassUnit, type EstimateEvidence, type HistoricalData,
   type HistoricalExtent, type Layer, type MapData, type MapSelection, type Measure, type Measures, type PartyYears, type RecordEntry,
 } from './data';
 
@@ -17,9 +17,7 @@ const reichEndSource = 'https://encyclopedia.ushmm.org/content/en/article/world-
 const repo = 'https://github.com/pabloriera/glolitics';
 const emptyScores: Record<string, Measure> = {};
 const emptyAlignment: Record<string, Alignment> = {};
-const layerIcons = { economic: Compass, authority: Scale, alignment: Flag, territories: Map, democracy: Landmark, liberties: Shield, constraints: Scale };
-const layerOrder: Layer[] = ['economic', 'authority', 'alignment', 'territories', 'democracy', 'liberties', 'constraints'];
-const layerOptions = layerOrder.map((id) => layers.find((item) => item.id === id)!);
+const optionalLayers = ['alignment', 'territories', 'democracy', 'liberties', 'constraints'].map((id) => layers.find((item) => item.id === id)!);
 type Episode = typeof episodes[number];
 type AtlasData = { catalog: Catalog; geodata: MapData; measures: Measures; alignments: Alignments; historical: HistoricalData; compass: CompassDataset; reference: CompassReference };
 
@@ -33,13 +31,13 @@ function getInitialView() {
     area: params.get('area'),
     network: params.get('view') === 'network',
     node: params.get('node') || '',
-    feature: params.get('feature') || 'economic',
+    feature: params.get('feature') || (inputLayer === 'authority' ? 'authority' : 'economic'),
     episode: episodes.find((item) => item.id === params.get('episode')),
   };
 }
 
-function Timeline({ year, startYear, lastYear, playing, onPlay, onChange }: {
-  year: number; startYear: number; lastYear: number; playing: boolean; onPlay: () => void; onChange: (year: number) => void;
+function Timeline({ year, cursor, startYear, lastYear, playing, onPlay, onChange }: {
+  year: number; cursor: number; startYear: number; lastYear: number; playing: boolean; onPlay: () => void; onChange: (year: number) => void;
 }) {
   const [field, setField] = useState(String(year));
   useEffect(() => setField(String(year)), [year]);
@@ -58,18 +56,18 @@ function Timeline({ year, startYear, lastYear, playing, onPlay, onChange }: {
           {playing ? <Pause size={17} fill="currentColor" /> : <Play size={17} fill="currentColor" />}
         </button>
         <div className="year-controls">
-          <button type="button" aria-label="Previous year" disabled={year <= startYear} onClick={() => onChange(year - 1)}><ChevronLeft size={17} /></button>
+          <button type="button" aria-label="Previous year" disabled={cursor <= startYear} onClick={() => onChange(cursor - 1)}><ChevronLeft size={17} /></button>
           <form onSubmit={submitYear}>
             <input aria-label="Enter year" type="number" inputMode="numeric" min={startYear} max={lastYear}
               required value={field} onChange={(event) => setField(event.target.value)} />
-            <button type="submit" className="apply-year" aria-label="Go to year"><ArrowDownRight size={14} /></button>
+            <button type="submit" className="apply-year" aria-label="Go to year" title="Apply the entered year (Enter)" disabled={field === String(year)}>Go</button>
           </form>
-          <button type="button" aria-label="Next year" disabled={year >= lastYear} onClick={() => onChange(year + 1)}><ChevronRight size={17} /></button>
+          <button type="button" aria-label="Next year" disabled={cursor >= lastYear} onClick={() => onChange(cursor + 1)}><ChevronRight size={17} /></button>
         </div>
       </div>
       <div className="timeline-track">
-        <input className="year-range" aria-label="Map year" type="range" min={startYear} max={lastYear} value={year}
-          style={{ '--year-percent': `${100 * (year - startYear) / (lastYear - startYear)}%` } as React.CSSProperties}
+        <input className="year-range" aria-label="Map year" type="range" min={startYear} max={lastYear} value={cursor} aria-valuetext={cursor === year ? String(year) : `${cursor}, loading`}
+          style={{ '--year-percent': `${100 * (cursor - startYear) / (lastYear - startYear)}%` } as React.CSSProperties}
           onChange={(event) => onChange(event.target.valueAsNumber)} />
         <div className="year-ticks">
           {(startYear === compassStart ? [startYear, 1850, 1900, 1950, 2000, lastYear] : [startYear, 1650, 1750, 1886, 1950, lastYear]).map((tick) => (
@@ -135,21 +133,28 @@ function Authority({ record }: { record: RecordEntry }) {
   );
 }
 
-function Legend({ layer, year, count, estimateCount, datedCount, historical, occupied, focused, reichEnded, onLatest }: {
+function Legend({ layer, year, count, estimateCount, datedCount, historical, occupied, focused, reichEnded, onLatest, feature, network }: {
   layer: Layer; year: number; count: number; estimateCount: number; datedCount: number; historical: boolean; occupied: boolean; focused: boolean; reichEnded: boolean; onLatest: () => void;
+  feature?: NetworkFeature; network?: NetworkFrame;
 }) {
   return (
     <section className="legend surface" aria-label="Map legend">
-      {isCompassLayer(layer) ? (
+      {feature ? (
         <>
-          <div className="compass-legend" aria-label="Compass scale from minus one to plus one">
-            <span>{layer === 'economic' ? 'Left' : 'Liberty'} −1</span>
-            <i style={{ background: `linear-gradient(90deg, ${compassColors[layer].join(', ')})` }} />
-            <span>{layer === 'economic' ? 'Right' : 'Authority'} +1</span>
+          <div className="compass-legend">
+            <span>{feature[4]} {feature[2] === -1 ? '−1' : feature[2]}</span>
+            <i style={{ background: `linear-gradient(90deg, ${featurePalette(feature).join(', ')})` }} />
+            <span>{feature[5]} {feature[2] === -1 ? '+1' : feature[3]}</span>
           </div>
-          <div className="legend-note confidence-key"><i className="confidence-solid" /> Source coordinate <i className="confidence-weak" /> Weak estimate</div>
-          <div className="legend-note">{count} reference areas · {estimateCount} estimated</div>
-          <div className="legend-note">{datedCount ? 'Dated polygons and present-day reference outlines' : 'Present-day reference boundaries'}</div>
+          {feature[2] === -1 ? <div className="legend-note confidence-key"><i className="confidence-solid" /> Source coordinate <i className="confidence-weak" /> Weak estimate</div>
+            : <div className="legend-note"><i className="missing" /> Unavailable</div>}
+          {network ? <>
+            <div className="legend-note">{count} of {network.nodes.length} nodes with values · {network.links.length} land links</div>
+            <div className="legend-note">● Seat · ○ Area locator · ┄ Reference border</div>
+          </> : <>
+            <div className="legend-note">{count} reference areas{feature[2] === -1 ? ` · ${estimateCount} estimated` : ' with values'}</div>
+            <div className="legend-note">{datedCount ? 'Dated polygons and present-day reference outlines' : 'Present-day reference boundaries'}</div>
+          </>}
         </>
       ) : layer === 'alignment' ? (
         <>
@@ -177,36 +182,31 @@ function Legend({ layer, year, count, estimateCount, datedCount, historical, occ
   );
 }
 
-function LayerControls({ layer, onLayer, onEpisode, focus, dates, year, onYear }: {
-  layer: Layer; onLayer: (layer: Layer) => void; onEpisode: (episode: Episode) => void;
+function LayerControls({ layer, network, frame, feature, manifest, onFeature, onLayer, onEpisode, focus, dates, year, onYear }: {
+  layer: Layer; network: boolean; frame: NetworkFrame | null; feature?: NetworkFeature; manifest: NetworkIndex | null;
+  onFeature: (id: string) => void; onLayer: (layer: Layer) => void; onEpisode: (episode: Episode) => void;
   focus?: Episode; dates: number[]; year: number; onYear: (year: number) => void;
 }) {
-  function layerButton({ id, label }: typeof layerOptions[number]) {
-    const Icon = layerIcons[id];
-    return <button key={id} type="button" aria-pressed={id === layer} onClick={() => onLayer(id)}><Icon size={16} />{label}</button>;
-  }
-
+  const features = manifest?.features.map(([id, label]) => ({ id, label }))
+    ?? layers.filter(({ id }) => isCompassLayer(id));
   return (
-    <aside className="layer-switcher surface" aria-label="Map layers">
-      <div className="rail-title"><Layers size={15} /> Political compass</div>
-      <div className="rail-options">
-        {layerOptions.filter(({ id }) => isCompassLayer(id)).map(layerButton)}
-      </div>
-      <details className="optional-layers" open={!isCompassLayer(layer) || undefined}>
-        <summary>Optional layers</summary>
-        <div className="rail-options">
-          {layerOptions.filter(({ id }) => !isCompassLayer(id)).map(layerButton)}
-        </div>
-      </details>
-      <select className="compact-layer" aria-label="Map layer" value={layer} onChange={(event) => onLayer(event.target.value as Layer)}>
-        <optgroup label="Political compass">
-          {layerOptions.filter(({ id }) => isCompassLayer(id)).map(({ id, label }) => <option value={id} key={id}>{label}</option>)}
+    <aside className="network-controls surface" aria-label={network ? 'Government network controls' : 'Map layers'}>
+      <label htmlFor="atlas-feature">Color by</label>
+      <select id="atlas-feature" value={network || isCompassLayer(layer) ? feature?.[0] ?? layer : layer} onChange={(event) => {
+        const choice = event.target.value;
+        if (features.some(({ id }) => id === choice)) onFeature(choice);
+        else onLayer(choice as Layer);
+      }}>
+        <optgroup label="Shared features">
+          {features.map(({ id, label }) => <option value={id} key={id}>{label}</option>)}
         </optgroup>
-        <optgroup label="Optional layers">
-          {layerOptions.filter(({ id }) => !isCompassLayer(id)).map(({ id, label }) => <option value={id} key={id}>{label}</option>)}
-        </optgroup>
+        {!network && <optgroup label="Optional layers">
+          {optionalLayers.map(({ id, label }) => <option value={id} key={id}>{label}{id === 'territories' ? '' : ' (archived)'}</option>)}
+        </optgroup>}
       </select>
-      {layer === 'territories' && (
+      {network && frame && <a className="network-download" href={dataUrl(`network/${frame.year}.json`)} download={`glolitics-network-${frame.year}.json`}>Graph JSON</a>}
+      {network && manifest && <a className="network-download" href={manifest.method}>Graph schema & sources</a>}
+      {!network && layer === 'territories' && (
         <div className="episodes">
           <p>Historical snapshots</p>
           <div className="episode-options">
@@ -244,19 +244,16 @@ function SnapshotEvidence({ snapshots }: { snapshots: HistoricalExtent[] }) {
 
 export function App() {
   const initial = useMemo(getInitialView, []);
-  const [year, setYear] = useState(initial.year ?? 2020);
+  const [requestedYear, setYear] = useState(initial.year ?? 2020);
   const [layer, setLayer] = useState<Layer>(initial.layer);
   const [networkMode, setNetworkMode] = useState(initial.network);
-  const [selectedNode, setSelectedNode] = useState(initial.node);
-  const [networkFeature, setNetworkFeature] = useState(initial.feature);
-  const graph = useNetwork(networkMode, year);
-  const column = Math.max(0, graph.index?.features.findIndex(([id]) => id === networkFeature) ?? 0);
-  const graphFeature = graph.index?.features[column];
-  const graphNode = graph.frame?.nodes.find((candidate) => candidate.id === selectedNode);
-  const graphMap = useMemo(() => networkMode ? networkGeometry(graph.frame, graphFeature, column, selectedNode) : null,
-    [networkMode, graph.frame, graphFeature, column, selectedNode]);
-  const graphOptions = useMemo(() => [...(graph.frame?.nodes ?? [])].sort((a, b) => a.label.localeCompare(b.label)), [graph.frame]);
-  const [selection, setSelection] = useState<MapSelection | null>(initial.area ? { id: initial.area, label: '' } : null);
+  const [featureId, setFeatureId] = useState(initial.feature);
+  const [selection, setSelection] = useState<MapSelection | null>(() => {
+    if (/^(gw|ref):.+/.test(initial.node)) return {
+      id: initial.area ?? '', label: '', code: initial.node.slice(initial.node.indexOf(':') + 1), reference: initial.node.startsWith('ref:'),
+    };
+    return initial.area ? { id: initial.area, label: '' } : null;
+  });
   const [focus, setFocus] = useState(initial.episode);
   const [atlas, setAtlas] = useState<AtlasData | null>(null);
   const [issue, setIssue] = useState('');
@@ -269,6 +266,28 @@ export function App() {
   const [playing, setPlaying] = useState(false);
   const [shareStatus, setShareStatus] = useState('');
   const dialog = useRef<HTMLDialogElement>(null);
+  const shared = networkMode || isCompassLayer(layer);
+  const nextFrame = atlas && requestedYear < atlas.catalog.lastYear ? requestedYear + 1 : undefined;
+  const graph = useNetwork(Boolean(atlas && shared), requestedYear, nextFrame);
+  const frame = shared ? graph.frame : null;
+  const year = frame?.year ?? requestedYear;
+  const column = Math.max(0, graph.index?.features.findIndex(([id]) => id === featureId) ?? 0);
+  const feature = shared ? graph.index?.features[column] : undefined;
+  const nodes = useMemo(() => new Map((frame?.nodes ?? []).map((node) => [node.id, node])), [frame]);
+  const exactId = selection?.code ? `${selection.reference ? 'ref' : 'gw'}:${selection.code}` : '';
+  const exactNode = nodes.get(exactId);
+  const selectedId = selection?.id || exactNode?.area || '';
+  useEffect(() => {
+    if (!exactNode?.area || selection?.id) return;
+    setSelection((current) => current && current === selection ? { ...current, id: exactNode.area } : current);
+  }, [exactNode?.area, selection]);
+  const territory = atlas?.catalog.territories.find((entry) => entry.id === selectedId);
+  const areaNodes = selectedId ? frame?.nodes.filter((node) => node.area === selectedId) : undefined;
+  const graphNode = exactNode ?? (areaNodes?.length === 1 ? areaNodes[0] : undefined);
+  const graphMap = useMemo(() => networkMode && frame && feature ? networkGeometry(frame, feature, column, graphNode?.id ?? '') : null,
+    [networkMode, frame, feature, column, graphNode?.id]);
+  const graphOptions = useMemo(() => networkMode ? [...(frame?.nodes ?? [])].sort((a, b) => a.label.localeCompare(b.label)) : [], [networkMode, frame]);
+
 
   useEffect(() => {
     const controller = new AbortController();
@@ -285,13 +304,11 @@ export function App() {
       setAtlas({ catalog, geodata, measures, alignments, historical, compass, reference });
       const latest = Math.max(...Object.keys(alignments.years).map(Number));
       setYear(Math.min(catalog.lastYear, Math.max((initial.network || isCompassLayer(initial.layer)) ? compass.modelStart : firstYear, initial.year ?? (isCompassLayer(initial.layer) ? compass.defaultYear : latest))));
-      setSelection((value) => value && catalog.territories.some((entry) => entry.id === value.id) ? value : null);
+      setSelection((value) => value && (value.code || catalog.territories.some((entry) => entry.id === value.id)) ? value : null);
     }).catch((error: unknown) => { if (!signal.aborted) setIssue(String(error)); });
     return () => controller.abort();
   }, [initial]);
 
-  const selectedId = selection?.id ?? '';
-  const territory = atlas?.catalog.territories.find((entry) => entry.id === selectedId);
   useEffect(() => {
     if (!territory) return;
     const controller = new AbortController();
@@ -320,20 +337,16 @@ export function App() {
     url.searchParams.set('layer', layer);
     if (selectedId) url.searchParams.set('area', selectedId);
     else url.searchParams.delete('area');
-    if (networkMode) {
-      url.searchParams.set('view', 'network');
-      url.searchParams.set('feature', graphFeature?.[0] ?? networkFeature);
-      if (selectedNode) url.searchParams.set('node', selectedNode);
-      else url.searchParams.delete('node');
-    } else {
-      url.searchParams.delete('view');
-      url.searchParams.delete('feature');
-      url.searchParams.delete('node');
-    }
+    if (networkMode) url.searchParams.set('view', 'network');
+    else url.searchParams.delete('view');
+    if (shared) url.searchParams.set('feature', feature?.[0] ?? featureId);
+    else url.searchParams.delete('feature');
+    if (shared && (exactId || (networkMode && graphNode?.id))) url.searchParams.set('node', exactId || graphNode!.id);
+    else url.searchParams.delete('node');
     if (focus && !networkMode && layer === 'territories') url.searchParams.set('episode', focus.id);
     else url.searchParams.delete('episode');
     history.replaceState(null, '', url.href);
-  }, [atlas, year, layer, selectedId, focus, networkMode, graphFeature, networkFeature, selectedNode]);
+  }, [atlas, year, layer, selectedId, focus, networkMode, shared, feature, featureId, exactId, graphNode?.id]);
 
   const episodeDates = useMemo(() => {
     const dates = new Set(atlas?.historical.features.filter((feature) => feature.properties.episode === focus?.id)
@@ -344,6 +357,11 @@ export function App() {
 
   useEffect(() => {
     if (!playing || !atlas) return;
+    if (shared && graph.error) {
+      setPlaying(false);
+      return;
+    }
+    if (shared && frame?.year !== requestedYear) return;
     const timer = window.setTimeout(() => {
       const next = layer === 'territories' && focus
         ? episodeDates.find((date) => date > year)
@@ -355,7 +373,7 @@ export function App() {
       }
     }, layer === 'territories' && focus ? 1350 : 240);
     return () => clearTimeout(timer);
-  }, [playing, year, atlas, focus, episodeDates, layer]);
+  }, [playing, year, atlas, focus, episodeDates, layer, shared, graph.error, frame, requestedYear]);
 
   function select(candidate: MapSelection | null) {
     setShowAll(false);
@@ -369,20 +387,28 @@ export function App() {
     setShowAll(false);
   }
 
+  function selectNode(id: string) {
+    const node = nodes.get(id);
+    select(node ? { id: node.area, label: node.label, code: id.slice(id.indexOf(':') + 1), reference: node.geography === 'reference' } : null);
+  }
+
   function toggleNetwork() {
-    if (!networkMode) {
-      setFocus(undefined);
-      setNetworkFeature(layer === 'authority' ? 'authority' : 'economic');
-      if (year < compassStart) setYear(compassStart);
-    }
+    setFocus(undefined);
+    if (!isCompassLayer(layer)) chooseFeature(featureId);
     setNetworkMode(!networkMode);
+  }
+
+  function chooseFeature(id: string) {
+    setFeatureId(id);
+    setLayer(id === 'authority' ? 'authority' : 'economic');
+    setFocus(undefined);
+    if (requestedYear < compassStart) setYear(compassStart);
   }
 
   function chooseLayer(value: Layer) {
     setPlaying(false);
     setLayer(value);
     if (value !== 'territories') setFocus(undefined);
-    if (isCompassLayer(value) && year < compassStart) setYear(compassStart);
   }
 
   function chooseEpisode(episode: Episode) {
@@ -399,7 +425,7 @@ export function App() {
       return;
     }
     if (layer === 'territories' && focus && year >= (episodeDates.at(-1) ?? 0)) setYear(episodeDates[0] ?? year);
-    else if (year >= (atlas?.catalog.lastYear ?? year)) setYear(networkMode || isCompassLayer(layer) ? compassStart : firstYear);
+    else if (requestedYear >= (atlas?.catalog.lastYear ?? requestedYear)) setYear(networkMode || isCompassLayer(layer) ? compassStart : firstYear);
     setPlaying(true);
   }
 
@@ -422,32 +448,38 @@ export function App() {
   const latestAlignment = atlas ? Math.max(...Object.keys(atlas.alignments.years).map(Number)) : year;
   const measure = layers.find((item) => item.id === layer) ?? layers[0];
   const compassFrame = atlas?.compass.frames[year];
-  const coordinates = useMemo(() => {
-    const lookup: Record<string, [number, number]> = {};
-    const referenceLookup: Record<string, [number, number]> = {};
-    if (compassFrame && isCompassLayer(layer)) {
-      const axis = layer === 'economic' ? 'x' : 'y';
-      for (const [code, unit] of Object.entries(compassFrame.units)) {
-        const point = axisReading(unit, axis);
-        if (point) referenceLookup[code] = point;
+  const styles = useMemo(() => {
+    const dated: Record<string, FeatureStyle | undefined> = {};
+    const references: Record<string, FeatureStyle | undefined> = {};
+    if (frame && feature && !networkMode) {
+      for (const [code, record] of Object.entries(frame.coveredReferences ?? {})) {
+        references[code] = featureStyle(record, feature, column);
       }
-      for (const [shape, unit] of Object.entries(compassFrame.gw)) {
-        if (referenceLookup[unit]) lookup[shape] = referenceLookup[unit];
+      for (const node of frame.nodes) {
+        const [prefix, code] = node.id.split(':');
+        (prefix === 'gw' ? dated : references)[code] = featureStyle(node, feature, column);
       }
     }
-    return { dated: lookup, reference: referenceLookup };
-  }, [compassFrame, layer]);
-  const date = year * 10000 + (isCompassLayer(layer) ? 1231 : 101);
-  const visibleShapes = atlas?.geodata.boundaries.features.filter(({ properties }) => properties.from <= date && properties.to >= date && (isCompassLayer(layer) || properties.from >= 18860101)) ?? [];
+    return { dated, references };
+  }, [frame, feature, column, networkMode]);
+  const date = year * 10000 + (shared ? 1231 : 101);
+  const visibleShapes = atlas?.geodata.boundaries.features.filter(({ properties }) => properties.from <= date && properties.to >= date && (shared || properties.from >= 18860101)) ?? [];
   const matchingShapes = visibleShapes.filter(({ properties }) => selection?.code && !selection.reference
     ? properties.code === selection.code : Boolean(selectedId && properties.id === selectedId));
   const selectedShape = matchingShapes.length === 1 ? matchingShapes[0].properties : undefined;
-  const datedUnit = selectedShape && !selection?.reference ? compassFrame?.gw[selectedShape.code] : undefined;
-  const unitId = datedUnit || (selection?.reference && selection.code) || territory?.iso || territory?.id;
-  const unit = unitId ? compassFrame?.units[unitId] : undefined;
+  const datedNode = !selection?.reference && selectedShape ? nodes.get(`gw:${selectedShape.code}`) : undefined;
+  const referenceCode = (selection?.reference && selection.code) || territory?.iso || territory?.id || '';
+  const featureRecord = datedNode ?? nodes.get(`ref:${referenceCode}`) ?? frame?.coveredReferences?.[referenceCode];
+  const datedUnit = datedNode?.unit;
+  const unitId = datedUnit || (!datedNode ? referenceCode : '');
+  const sourceUnit = unitId ? compassFrame?.units[unitId] : undefined;
+  const unit: CompassUnit | undefined = featureRecord ? {
+    ...sourceUnit,
+    m: { ...sourceUnit?.m, ...Object.fromEntries(featureRecord.compass.flatMap((proof, i) =>
+      proof?.source === 'estimate' ? [[i === 0 ? 'x' : 'y', [featureRecord.vector[i], proof.strength, proof.record]]] : [])) },
+  } : sourceUnit;
 
-  const usesModel = networkMode ? graphNode?.compass.some((proof) => proof?.source === 'estimate')
-    : isCompassLayer(layer) && Boolean(unit?.m);
+  const usesModel = shared && (networkMode ? graphNode : featureRecord)?.compass.some((proof) => proof?.source === 'estimate');
   useEffect(() => {
     if (!usesModel || modelEvidence || modelEvidenceFailed) return;
     const controller = new AbortController();
@@ -461,14 +493,14 @@ export function App() {
   const index = layers.findIndex((entry) => entry.id === layer);
   const reading = selectedShape ? scores[selectedShape.code]?.[index] : territory && year > lastHistoricalYear ? scores[territory.iso]?.[index] : undefined;
   const party = selectedShape ? alignment[selectedShape.code] : territory && year > lastHistoricalYear ? alignmentYear[territory.iso] : undefined;
-  const mappedReference = isCompassLayer(layer)
-    ? (atlas?.catalog.territories ?? []).flatMap((entry) => {
-        const point = coordinates.reference[entry.iso || entry.id];
-        return point ? [point] : [];
-      }) : [];
-  const classified = isCompassLayer(layer) ? mappedReference.length : visibleShapes.filter(({ properties }) =>
-    layer === 'alignment' ? alignment[properties.code] : scores[properties.code]?.[index] != null).length;
-  const datedCount = visibleShapes.filter(({ properties }) => Boolean(coordinates.dated[properties.code])).length;
+  const mappedReference = (atlas?.catalog.territories ?? []).flatMap((entry) => {
+    const style = styles.references[entry.iso || entry.id];
+    return style ? [style] : [];
+  });
+  const classified = networkMode ? frame?.nodes.filter((node) => node.vector[column] != null).length ?? 0
+    : shared ? mappedReference.length : visibleShapes.filter(({ properties }) =>
+      layer === 'alignment' ? alignment[properties.code] : scores[properties.code]?.[index] != null).length;
+  const datedCount = visibleShapes.filter(({ properties }) => Object.hasOwn(styles.dated, properties.code)).length;
   const snapshots = layer === 'territories'
     ? atlas?.historical.features.filter(({ properties }) => properties.year === year && (!focus || properties.episode === focus.id)) ?? []
     : [];
@@ -477,20 +509,21 @@ export function App() {
     : snapshots.filter(({ properties }) => episodes.find((item) => item.id === properties.episode)?.territory === selectedId);
   const reichEnded = layer === 'territories' && focus?.id === 'nazi-germany' && year === reichEndYear;
   const selectedLabel = focus?.territory === selectedId && layer === 'territories'
-    ? focus.label : selection?.code && selectedShape && !selection.reference
-      ? selectedShape.label : territory?.name || selection?.label || '';
+    ? focus.label : datedNode?.label || (selection?.code && selectedShape && !selection.reference ? selectedShape.label : '')
+      || territory?.name || exactNode?.label || selection?.label || '';
   const allRecords = records?.area === selectedId ? records.entries : undefined;
   const active = useMemo(() => recordsInYear(allRecords ?? [], year), [allRecords, year]);
 
   return (
     <main className="atlas-shell" aria-label="Glolitics historical atlas">
       {atlas && <AtlasMap data={atlas.geodata} history={atlas.historical} reference={atlas.reference} year={year} layer={layer} scores={scores}
-        alignment={alignment} coordinates={coordinates.dated} referenceCoordinates={coordinates.reference} selected={selectedId} focus={networkMode ? undefined : focus} onSelect={select} network={graphMap} onNetworkSelect={setSelectedNode} />}
+        alignment={alignment} datedStyles={styles.dated} referenceStyles={styles.references} selected={selectedId} selectedCode={selection?.reference ? '' : selection?.code ?? ''}
+        focus={networkMode ? undefined : focus} onSelect={select} network={graphMap} networkMode={networkMode} onNetworkSelect={selectNode} />}
       <header className="toolbar">
         <a className="wordmark surface" href={location.pathname} aria-label="Glolitics atlas home"><Compass size={22} /> Glolitics</a>
         {atlas && networkMode && <div className="place-picker surface">
           <Search size={16} />
-          <select aria-label="Explore a government node" value={graphNode?.id ?? ''} onChange={(event) => setSelectedNode(event.target.value)}>
+          <select aria-label="Explore a government node" value={graphNode?.id ?? ''} onChange={(event) => selectNode(event.target.value)}>
             <option value="">Explore a government node</option>
             {graphOptions.map((node) => <option key={node.id} value={node.id}>{node.label}</option>)}
           </select>
@@ -515,15 +548,13 @@ export function App() {
       {issue && <p role="alert" className="load-note surface">The atlas data could not load. <button onClick={() => location.reload()}>Reload the page</button></p>}
       {!atlas && !issue && <p className="load-note surface" role="status">Loading the atlas…</p>}
 
-      {atlas && networkMode && <>
-        {graph.error && <p className="load-note surface" role="alert">{graph.error}</p>}
-        {!graph.frame && !graph.error && <p className="load-note surface" role="status">Loading the {year} network…</p>}
-        {graph.index && graphFeature && <NetworkControls frame={graph.frame} index={graph.index} active={graphFeature} onChange={setNetworkFeature} />}
-        {graph.index && graph.frame && graphNode && <NetworkEvidence frame={graph.frame} index={graph.index} node={graphNode} estimates={modelEvidence}
-          onSelect={setSelectedNode} onClose={() => setSelectedNode('')} />}
-      </>}
+      {atlas && <LayerControls layer={layer} network={networkMode} frame={frame} feature={feature} manifest={graph.index}
+        onFeature={chooseFeature} onLayer={chooseLayer} onEpisode={chooseEpisode} focus={focus} dates={episodeDates} year={year} onYear={changeYear} />}
+      {atlas && shared && graph.error && <p className="load-note surface" role="alert">{graph.error} <button type="button" onClick={graph.retry}>Retry</button></p>}
+      {atlas && shared && (!frame || !feature) && !graph.error && <p className="load-note surface" role="status">Loading features…</p>}
+      {atlas && networkMode && graph.index && frame && graphNode && <NetworkEvidence frame={frame} index={graph.index} node={graphNode} estimates={modelEvidence}
+        onSelect={selectNode} onClose={() => select(null)} />}
       {atlas && !networkMode && <>
-        <LayerControls layer={layer} onLayer={chooseLayer} onEpisode={chooseEpisode} focus={focus} dates={episodeDates} year={year} onYear={changeYear} />
         {selection && (
           <aside className="details surface" aria-label="Territory evidence">
             <div className="place-summary">
@@ -545,10 +576,11 @@ export function App() {
                 <a href={party?.sourceUrl || atlas.alignments.source.url} target="_blank" rel="noreferrer">ParlGov · 1 January <ArrowUpRight size={13} /></a>
               </div>
             )}
-            {isCompassLayer(layer) && <CompassEvidence key={`${selectedId}-${year}`} compass={atlas.compass}
+            {shared && feature?.[2] === -1 && <CompassEvidence key={`${selectedId}-${year}`} compass={atlas.compass}
               unit={unit} year={year} parties={electionParties} parlGovUrl={atlas.alignments.source.url}
-              modelEvidence={modelEvidence} reference={!datedUnit} evidenceFailed={modelEvidenceFailed} />}
-            {!isCompassLayer(layer) && layer !== 'territories' && layer !== 'alignment' && (
+              modelEvidence={modelEvidence} reference={!datedNode} evidenceFailed={modelEvidenceFailed} />}
+            {shared && feature?.[2] === 0 && graph.index && featureRecord && <FeatureEvidence index={graph.index} record={featureRecord} estimates={modelEvidence} />}
+            {!shared && layer !== 'territories' && layer !== 'alignment' && (
               <div className="indicator">
                 <div><h3>{measure.label}</h3><span>{reading == null ? 'No data' : reading.toFixed(2)}</span></div>
                 <p>{reading == null ? 'No linked score for this area and year.' : measure.description}</p>
@@ -569,10 +601,12 @@ export function App() {
             </div>
           </aside>
         )}
-        <Legend layer={layer} year={year} count={classified} estimateCount={mappedReference.filter((point) => point[1] < 1).length} datedCount={datedCount} historical={snapshots.length > 0}
-          occupied={snapshots.some(({ properties }) => properties.kind === 'occupied')} focused={Boolean(focus)} reichEnded={reichEnded} onLatest={() => changeYear(latestAlignment)} />
       </>}
-      {atlas && <Timeline year={year} startYear={networkMode || isCompassLayer(layer) ? atlas.compass.modelStart : firstYear}
+      {atlas && (!shared || (feature && frame)) && <Legend layer={layer} year={year} count={classified}
+        estimateCount={mappedReference.filter((point) => point.strength < 1).length} datedCount={datedCount} historical={snapshots.length > 0}
+        occupied={snapshots.some(({ properties }) => properties.kind === 'occupied')} focused={Boolean(focus)} reichEnded={reichEnded}
+        onLatest={() => changeYear(latestAlignment)} feature={feature} network={networkMode ? frame ?? undefined : undefined} />}
+      {atlas && <Timeline year={year} cursor={requestedYear} startYear={shared ? atlas.compass.modelStart : firstYear}
         lastYear={atlas.catalog.lastYear} playing={playing} onPlay={togglePlay} onChange={changeYear} />}
       {shareStatus && <button className="toast surface" role="status" onClick={() => setShareStatus('')}>{shareStatus}</button>}
       <Sources dialog={dialog} alignment={atlas?.alignments.source} />

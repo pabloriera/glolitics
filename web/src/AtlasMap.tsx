@@ -1,9 +1,9 @@
 import { useEffect, useRef, useState } from 'react';
 import { LocateFixed, Minus, Plus } from 'lucide-react';
 import { Map, setWorkerUrl, type ExpressionSpecification, type FilterSpecification, type GeoJSONSource } from 'maplibre-gl';
-import type { NetworkGeometry } from './network';
+import { unscored, type FeatureStyle, type NetworkGeometry } from './network';
 import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?url';
-import { alignmentColors, colors, compassColors, episodes, isCompassLayer, lastHistoricalYear, layers, type Alignment, type CompassReference, type HistoricalData, type HistoricalExtent, type Layer, type MapData, type MapSelection, type Measure, type Shape } from './data';
+import { alignmentColors, colors, episodes, isCompassLayer, lastHistoricalYear, layers, type Alignment, type CompassReference, type HistoricalData, type HistoricalExtent, type Layer, type MapData, type MapSelection, type Measure, type Shape } from './data';
 
 setWorkerUrl(workerUrl);
 const world = { center: [4, 17] as [number, number], bearing: 0, pitch: 0 };
@@ -15,7 +15,6 @@ const uncertaintyImage = 'weak-evidence';
 const networkNodes = 'network-nodes';
 const networkLayers = ['network-dated-links', 'network-reference-links', networkNodes];
 const emptyGeo: GeoJSON.FeatureCollection = { type: 'FeatureCollection', features: [] };
-const unscored = '#4c5d6d';
 
 type Props = {
   data: MapData;
@@ -25,9 +24,11 @@ type Props = {
   layer: Layer;
   scores: Record<string, Measure>;
   alignment: Record<string, Alignment>;
-  coordinates: Record<string, [number, number]>;
-  referenceCoordinates: Record<string, [number, number]>;
+  datedStyles: Record<string, FeatureStyle | undefined>;
+  referenceStyles: Record<string, FeatureStyle | undefined>;
+  networkMode: boolean;
   selected: string;
+  selectedCode: string;
   focus: typeof episodes[number] | undefined;
   onSelect: (candidate: MapSelection) => void;
   network: NetworkGeometry | null;
@@ -45,22 +46,6 @@ function propertyMatch<T extends string | number>(field: string, entries: [strin
 
 const landColor = '#354c59';
 
-function channels(color: string) {
-  return [1, 3, 5].map((start) => Number.parseInt(color.slice(start, start + 2), 16));
-}
-
-function colorFor([value, strength]: [number, number], palette: readonly string[]) {
-  const middle = channels(palette[1]);
-  const end = channels(palette[value < 0 ? 0 : 2]);
-  const background = channels(landColor);
-  const alpha = 0.30 + 0.70 * strength;
-  const rgb = middle.map((component, index) => {
-    const score = component + Math.abs(value) * (end[index] - component);
-    return Math.round(background[index] + alpha * (score - background[index]));
-  });
-  return `rgb(${rgb.join(',')})`;
-}
-
 function weakEvidenceTile() {
   const width = 8;
   const data = new Uint8Array(width * width * 4);
@@ -72,7 +57,7 @@ function weakEvidenceTile() {
   return { width, height: width, data };
 }
 
-export function AtlasMap({ data, history, reference, year, layer, scores, alignment, coordinates, referenceCoordinates, selected, focus, onSelect, network, onNetworkSelect }: Props) {
+export function AtlasMap({ data, history, reference, year, layer, scores, alignment, datedStyles, referenceStyles, selected, selectedCode, focus, onSelect, network, networkMode, onNetworkSelect }: Props) {
   const host = useRef<HTMLDivElement>(null);
   const mapRef = useRef<Map | null>(null);
   const selectRef = useRef(onSelect);
@@ -101,8 +86,7 @@ export function AtlasMap({ data, history, reference, year, layer, scores, alignm
             history: { type: 'geojson', data: history, tolerance: 0.4 },
             reference: { type: 'geojson', data: reference, tolerance: 0.8 },
             referencePoints: { type: 'geojson', data: reference.points },
-            'network-nodes': { type: 'geojson', data: emptyGeo },
-            'network-links': { type: 'geojson', data: emptyGeo },
+            network: { type: 'geojson', data: emptyGeo },
           },
           layers: [
             { id: 'sea', type: 'background', paint: { 'background-color': '#152a3a' } },
@@ -134,8 +118,8 @@ export function AtlasMap({ data, history, reference, year, layer, scores, alignm
               'circle-stroke-width': 0.8, 'circle-stroke-color': '#456175', 'circle-color': unscored,
             } },
             ...([false, true] as const).map((reference) => ({
-              id: reference ? 'network-reference-links' : 'network-dated-links', type: 'line' as const, source: 'network-links',
-              filter: ['==', ['get', 'reference'], reference] as ExpressionSpecification,
+              id: reference ? 'network-reference-links' : 'network-dated-links', type: 'line' as const, source: 'network',
+              filter: ['all', ['==', ['geometry-type'], 'LineString'], ['==', ['get', 'reference'], reference]] as ExpressionSpecification,
               layout: { visibility: 'none' as const, 'line-sort-key': ['case', ['get', 'selected'], 1, 0] as ExpressionSpecification },
               paint: {
                 'line-color': ['case', ['get', 'selected'], '#ffcf88', reference ? '#8cafc4' : '#9dd2c7'] as ExpressionSpecification,
@@ -144,13 +128,13 @@ export function AtlasMap({ data, history, reference, year, layer, scores, alignm
                 ...(reference ? { 'line-dasharray': [2, 2] } : {}),
               },
             })),
-            { id: networkNodes, type: 'circle', source: networkNodes, layout: { visibility: 'none',
+            { id: networkNodes, type: 'circle', source: 'network', filter: ['==', ['geometry-type'], 'Point'], layout: { visibility: 'none',
               'circle-sort-key': ['case', ['get', 'selected'], 2, ['get', 'located'], 1, 0] }, paint: {
               'circle-color': ['get', 'color'],
-              'circle-opacity': ['case', ['get', 'located'], ['get', 'opacity'], 0.22],
+              'circle-opacity': ['case', ['get', 'located'], 1, 0.25],
               'circle-radius': ['interpolate', ['linear'], ['zoom'], 0, ['case', ['get', 'selected'], 7.5, 4], 4, ['case', ['get', 'selected'], 9, 6]],
               'circle-stroke-width': ['case', ['get', 'selected'], 2.5, 1.25],
-              'circle-stroke-color': ['case', ['get', 'selected'], '#ffcf88', ['get', 'located'], '#152a3a', '#8ba3b4'],
+              'circle-stroke-color': ['case', ['get', 'selected'], '#ffcf88', ['get', 'located'], '#152a3a', ['get', 'color']],
             } },
           ],
         },
@@ -204,27 +188,25 @@ export function AtlasMap({ data, history, reference, year, layer, scores, alignm
   useEffect(() => {
     const map = mapRef.current;
     if (!ready || !map?.getLayer(fillId)) return;
-    const compass = !network && isCompassLayer(layer);
+    const compass = isCompassLayer(layer);
     for (const id of [fillId, 'jurisdiction-line', 'selection', historicalFill, 'historical-border', 'occupation-border']) {
-      map.setLayoutProperty(id, 'visibility', network ? 'none' : 'visible');
+      map.setLayoutProperty(id, 'visibility', networkMode ? 'none' : 'visible');
     }
-    for (const id of networkLayers) map.setLayoutProperty(id, 'visibility', network ? 'visible' : 'none');
-    if (network) {
+    for (const id of networkLayers) map.setLayoutProperty(id, 'visibility', networkMode ? 'visible' : 'none');
+    if (networkMode) {
       for (const id of [referenceFill, 'reference-line', 'reference-selection', referenceDots, 'reference-weak', 'jurisdiction-weak']) {
         map.setLayoutProperty(id, 'visibility', 'none');
       }
-      (map.getSource(networkNodes) as GeoJSONSource).setData(network.nodes);
-      (map.getSource('network-links') as GeoJSONSource).setData(network.links);
       return;
     }
     const date = year * 10000 + (compass ? 1231 : 101);
     const active: ExpressionSpecification = ['all', ['<=', ['get', 'from'], date], ['>=', ['get', 'to'], date]];
     const drawn: ExpressionSpecification = compass
-      ? ['all', active, ['in', ['get', 'code'], ['literal', Object.keys(coordinates)]]]
+      ? ['all', active, ['in', ['get', 'code'], ['literal', Object.keys(datedStyles)]]]
       : ['all', active, ['>=', ['get', 'from'], 18860101]];
     map.setFilter(fillId, drawn);
     map.setFilter('jurisdiction-line', drawn);
-    map.setFilter('selection', ['all', drawn, ['==', ['get', 'id'], selected || 'none']]);
+    map.setFilter('selection', ['all', drawn, selectedCode ? ['==', ['get', 'code'], selectedCode] : ['==', ['get', 'id'], selected || 'none']]);
     const snapshot: FilterSpecification = ['all', ['==', ['get', 'year'], layer === 'territories' ? year : 0]];
     if (focus) snapshot.push(['==', ['get', 'episode'], focus.id]);
     map.setFilter(historicalFill, snapshot);
@@ -237,15 +219,15 @@ export function AtlasMap({ data, history, reference, year, layer, scores, alignm
     const index = layers.findIndex((entry) => entry.id === layer);
     let fill: string | ExpressionSpecification = '#617f87';
     if (compass) {
-      const colorsFor = (points: Record<string, [number, number]>) => propertyMatch('code',
-        Object.entries(points).map(([code, point]) => [code, colorFor(point, compassColors[layer])]), unscored);
-      const weak = (points: Record<string, [number, number]>): ExpressionSpecification =>
-        ['in', ['get', 'code'], ['literal', Object.entries(points).filter(([, point]) => point[1] <= 0.2).map(([code]) => code)]];
-      fill = colorsFor(coordinates);
-      map.setPaintProperty(referenceFill, 'fill-color', colorsFor(referenceCoordinates));
-      map.setPaintProperty(referenceDots, 'circle-color', colorsFor(referenceCoordinates));
-      map.setFilter('reference-weak', weak(referenceCoordinates));
-      map.setFilter('jurisdiction-weak', ['all', drawn, weak(coordinates)]);
+      const colorsFor = (styles: Props['datedStyles']) => propertyMatch('code',
+        Object.entries(styles).map(([code, style]) => [code, style?.color ?? unscored]), unscored);
+      const weak = (styles: Props['datedStyles']): ExpressionSpecification =>
+        ['in', ['get', 'code'], ['literal', Object.entries(styles).filter(([, style]) => style && style.strength <= 0.2).map(([code]) => code)]];
+      fill = colorsFor(datedStyles);
+      map.setPaintProperty(referenceFill, 'fill-color', colorsFor(referenceStyles));
+      map.setPaintProperty(referenceDots, 'circle-color', colorsFor(referenceStyles));
+      map.setFilter('reference-weak', weak(referenceStyles));
+      map.setFilter('jurisdiction-weak', ['all', drawn, weak(datedStyles)]);
       map.setFilter('reference-selection', ['==', ['get', 'id'], selected || 'none']);
     } else if (layer === 'alignment') {
       fill = propertyMatch('code', Object.entries(alignment).map(([iso, value]) => [iso, alignmentColors[value.category]]), unscored);
@@ -258,7 +240,12 @@ export function AtlasMap({ data, history, reference, year, layer, scores, alignm
       fill = ['step', value, unscored, 0, colors[0], 0.2, colors[1], 0.4, colors[2], 0.6, colors[3], 0.8, colors[4]];
     }
     map.setPaintProperty(fillId, 'fill-color', fill);
-  }, [ready, year, layer, scores, alignment, coordinates, referenceCoordinates, selected, focus, network]);
+  }, [ready, year, layer, scores, alignment, datedStyles, referenceStyles, selected, selectedCode, focus, networkMode]);
+
+  useEffect(() => {
+    if (!ready || !network) return;
+    (mapRef.current?.getSource('network') as GeoJSONSource | undefined)?.setData(network);
+  }, [ready, network]);
 
   useEffect(() => {
     if (!ready || !focus) return;
@@ -280,7 +267,7 @@ export function AtlasMap({ data, history, reference, year, layer, scores, alignm
           if (host.current) mapRef.current?.jumpTo({ ...world, zoom: zoomFor(host.current) });
         }}><LocateFixed size={18} /></button>
       </div>
-      <span className="map-credit">Natural Earth{network ? ' · Government network' : year >= 1886 && year <= lastHistoricalYear ? ` · CShapes 2.0 · ${isCompassLayer(layer) ? '31 Dec' : '1 Jan'}` : isCompassLayer(layer) && year >= 1816 && year < 1886 ? ' · CShapes-Europe' : ' reference outlines'}</span>
+      <span className="map-credit">Natural Earth{networkMode ? ' · Government network' : year >= 1886 && year <= lastHistoricalYear ? ` · CShapes 2.0 · ${isCompassLayer(layer) ? '31 Dec' : '1 Jan'}` : isCompassLayer(layer) && year >= 1816 && year < 1886 ? ' · CShapes-Europe' : ' reference outlines'}</span>
     </>
   );
 }

@@ -9,15 +9,6 @@ async function openAtlas(page: Page, query = '?') {
   await page.locator('[data-map-ready="true"]').waitFor({ timeout: 25_000 });
 }
 
-async function changeLayer(page: Page, label: string, value: string) {
-  const menu = page.getByLabel('Map layer', { exact: true });
-  if (await menu.isVisible()) await menu.selectOption(value);
-  else {
-    const button = page.getByRole('button', { name: label, exact: true });
-    if (!await button.isVisible()) await page.locator('.optional-layers summary').click();
-    await button.click();
-  }
-}
 
 const yearField = (page: Page) => page.getByLabel('Enter year');
 const evidence = (page: Page) => page.getByRole('complementary', { name: 'Territory evidence' });
@@ -70,7 +61,7 @@ test('fills the viewport and shows sourced blue, white and red alignment', async
 
 test('shows Napoleon at peak extent and the restoration after his fall', async ({ page }) => {
   await openAtlas(page);
-  await changeLayer(page, 'Territories & rulers', 'territories');
+  await page.getByLabel('Color by').selectOption('territories');
   await page.getByRole('button', { name: 'Napoleonic France', exact: true }).click();
   await expect(yearField(page)).toHaveValue('1804');
   await page.getByRole('button', { name: '1812', exact: true }).click();
@@ -98,7 +89,7 @@ test('separates direct territory from Nazi occupation and shows the end of the e
 test('keeps existing indicators, early ruler evidence, and sources accessible', async ({ page }) => {
   await openAtlas(page, '?year=2025&layer=democracy&area=m49-250');
   await expect(evidence(page).locator('.indicator')).toHaveText(/Electoral democracy0\.\d{2}/);
-  await changeLayer(page, 'Civil liberties', 'liberties');
+  await page.getByLabel('Color by').selectOption('liberties');
   await expect(evidence(page).locator('.indicator')).toHaveText(/Civil liberties0\.\d{2}/);
   const slider = page.getByRole('slider', { name: 'Map year' });
   await slider.focus();
@@ -126,7 +117,7 @@ test('opens on economic left–right and plots a separately sourced authority ax
   await page.getByLabel('Explore a territory').selectOption('m49-032');
   await expect(evidence(page).getByRole('img', { name: /Compass point/ })).toBeVisible();
   await expect(evidence(page).getByRole('link', { name: /Global Leader Ideology/ })).toHaveAttribute('href', /RTLDXF/);
-  await changeLayer(page, 'Liberty–authority', 'authority');
+  await page.getByLabel('Color by').selectOption('authority');
   await expect(page.locator('.legend')).toContainText('Liberty −1');
   await expect(page.locator('.legend')).toContainText('Authority +1');
   await evidence(page).getByText('Liberty–authority evidence', { exact: true }).click();
@@ -198,7 +189,7 @@ test('renders clickable reference geography with evidence and confidence in 1841
   await expect(evidence(page).getByText('Present-day geographic reference')).toBeVisible();
   await expect(evidence(page).locator('.compass-numbers strong').first()).toHaveText(/^≈/);
   await expect(evidence(page).getByText(/confidence/i).first()).toBeVisible();
-  await changeLayer(page, 'Liberty–authority', 'authority');
+  await page.getByLabel('Color by').selectOption('authority');
   await expect(page.locator('.legend')).toContainText('248 reference areas');
   await expect(evidence(page).getByRole('img', { name: /Compass point/ })).toBeVisible();
 });
@@ -237,8 +228,10 @@ test('updates a government seat with the year and returns to the compass map', a
     await clickMapPoint(page, -43.1964, -22.9083);
     await expect(governmentEvidence(page).getByText('Rio de Janeiro', { exact: true })).toBeVisible({ timeout: 2500 });
   }).toPass({ timeout: 14000 });
+  const go = page.getByRole('button', { name: 'Go to year' });
+  await expect(go).toBeDisabled();
   await yearField(page).fill('1960');
-  await yearField(page).press('Enter');
+  await go.click();
   await expect(governmentEvidence(page).getByText(/Bras[ií]lia/)).toBeVisible();
   await page.getByRole('button', { name: 'Government network' }).click();
   await expect(governmentEvidence(page)).toHaveCount(0);
@@ -256,4 +249,51 @@ test('shows colonial institutional observations with their scope and proof', asy
   await panel.getByText('Feature sources', { exact: true }).click();
   await expect(panel.getByText(/land outside present-day India/)).toBeVisible();
   await expect(panel.getByRole('link', { name: /Lexical Index/ })).toHaveAttribute('href', /WPKNIT/);
+});
+
+test('keeps the previous graph visible while playback waits for the next year', async ({ page }) => {
+  let release!: () => void;
+  const delayed = new Promise<void>((resolve) => { release = resolve; });
+  await page.route('**/data/network/1960.json', async (route) => {
+    await delayed;
+    await route.continue();
+  });
+  await openAtlas(page, '?year=1959&view=network&node=gw:140');
+  await expect(governmentEvidence(page).getByText('Rio de Janeiro', { exact: true })).toBeVisible();
+  const initialLegend = await page.locator('.legend').innerText();
+  await page.getByRole('button', { name: 'Play timeline' }).click();
+  try {
+    // Hold the response across several 240 ms playback steps.
+    await page.waitForTimeout(800);
+    await expect(yearField(page)).toHaveValue('1959');
+    await expect(governmentEvidence(page).getByText('Rio de Janeiro', { exact: true })).toBeVisible();
+    await expect(page.locator('.legend')).toHaveText(initialLegend, { useInnerText: true });
+    await expect(page.getByRole('link', { name: 'Graph JSON' })).toHaveAttribute('href', /1959\.json$/);
+    await expect(page.getByRole('status')).toHaveCount(0);
+  } finally {
+    release();
+  }
+  await expect(page.getByRole('link', { name: 'Graph JSON' })).not.toHaveAttribute('href', /1959\.json$/);
+  await page.getByRole('button', { name: 'Pause timeline' }).click();
+});
+
+test('shares feature options, values and selected government across both representations', async ({ page }) => {
+  await openAtlas(page, '?year=1940&view=network&node=gw:750&feature=sovereignty');
+  const pick = page.getByLabel('Color by');
+  const sharedOptions = pick.locator('optgroup[label="Shared features"] option');
+  await expect(sharedOptions).toHaveCount(16);
+  await expect(governmentEvidence(page).locator('[data-feature="sovereignty"] dd')).toHaveText('0.00');
+  const gradient = await page.locator('.legend .compass-legend i').evaluate((element) => getComputedStyle(element).backgroundImage);
+  const toggle = page.getByRole('button', { name: 'Government network' });
+  await toggle.click();
+  await expect(pick).toHaveValue('sovereignty');
+  await expect(sharedOptions).toHaveCount(16);
+  await expect(page.locator('.legend .compass-legend i')).toHaveCSS('background-image', gradient);
+  await expect(evidence(page).getByRole('heading', { name: 'British India' })).toBeVisible();
+  await expect(evidence(page).locator('[data-feature="sovereignty"] dd')).toHaveText('0.00');
+  await expect(page).toHaveURL(/feature=sovereignty/);
+  await pick.selectOption('legislative-checks');
+  await toggle.click();
+  await expect(pick).toHaveValue('legislative-checks');
+  await expect(governmentEvidence(page).getByRole('heading', { name: 'British India' })).toBeVisible();
 });

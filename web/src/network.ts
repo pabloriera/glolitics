@@ -1,6 +1,6 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import type { FeatureCollection, LineString, MultiLineString, Point } from 'geojson';
-import { compassColors, readData } from './data';
+import { compassColors, compassStart, readData } from './data';
 
 export type NetworkFeature = [id: string, label: string, min: number, max: number, low: string, high: string, source: string];
 type Source = [title: string, url: string, license: string];
@@ -9,61 +9,105 @@ export type NetworkIndex = {
   version: number; scope: [number, number]; anchor: string; features: NetworkFeature[];
   sources: Record<string, Source>; method: string;
 };
-export type NetworkNode = {
-  id: string; area: string; unit: string | null; label: string; seat: string | null; point: [number, number];
-  geography: 'reference' | 'europe' | 'cshapes'; seatSource: { source?: string; title?: string; url?: string } | null;
+export type FeatureRecord = {
   vector: (number | null)[]; evidence: Record<string, Evidence>; seriesNote?: [scope: string, url: string];
   compass: ({ source: string; strength: number } & Evidence | null)[];
 };
+export type NetworkNode = FeatureRecord & {
+  id: string; area: string; unit: string | null; label: string; seat: string | null; point: [number, number];
+  geography: 'reference' | 'europe' | 'cshapes'; seatSource: { source?: string; title?: string; url?: string } | null;
+};
 export type NetworkFrame = {
   version: number; year: number; nodes: NetworkNode[]; links: [string, string, NetworkNode['geography']][];
+  coveredReferences?: Record<string, FeatureRecord>;
 };
 
-type NodeStyle = { id: string; color: string; opacity: number; located: boolean; selected: boolean };
+export type FeatureStyle = { color: string; strength: number };
+type NodeStyle = { id: string; color: string; located: boolean; selected: boolean };
 type LinkStyle = { reference: boolean; selected: boolean };
-export type NetworkGeometry = { nodes: FeatureCollection<Point, NodeStyle>; links: FeatureCollection<LineString | MultiLineString, LinkStyle> };
+export type NetworkGeometry = FeatureCollection<Point | LineString | MultiLineString, NodeStyle | LinkStyle>;
 
-export function useNetwork(enabled: boolean, year: number) {
+export function useNetwork(enabled: boolean, requested: number, prefetch: number | undefined) {
   const [index, setIndex] = useState<NetworkIndex | null>(null);
   const [frame, setFrame] = useState<NetworkFrame | null>(null);
-  const [error, setError] = useState('');
+  const [indexError, setIndexError] = useState('');
+  const [frameError, setFrameError] = useState('');
+  const [retry, setRetry] = useState(0);
+  const cache = useRef(new Map<number, Promise<NetworkFrame>>());
+
+  function load(year: number) {
+    const storage = cache.current;
+    const cached = storage.get(year);
+    if (cached) {
+      storage.delete(year);
+      storage.set(year, cached);
+      return cached;
+    }
+    const pending = readData<NetworkFrame>(`network/${year}.json`).then((incoming) => {
+      if (incoming.year !== year) throw new Error(`Unexpected feature year ${incoming.year}`);
+      return incoming;
+    }).catch((failure) => {
+      if (storage.get(year) === pending) storage.delete(year);
+      throw failure;
+    });
+    storage.set(year, pending);
+    if (storage.size > 12) storage.delete(storage.keys().next().value!);
+    return pending;
+  }
+
   useEffect(() => {
-    if (!enabled || index) return;
+    if (index) return;
     const request = new AbortController();
+    setIndexError('');
     readData<NetworkIndex>('network/index.json', request.signal).then(setIndex)
-      .catch(() => { if (!request.signal.aborted) setError('The network index could not load.'); });
+      .catch(() => { if (!request.signal.aborted) setIndexError('The feature list could not load.'); });
     return () => request.abort();
-  }, [enabled, index]);
+  }, [index, retry]);
+
   useEffect(() => {
-    if (!enabled || year < 1800) return;
-    const request = new AbortController();
-    setError('');
-    readData<NetworkFrame>(`network/${year}.json`, request.signal).then(setFrame)
-      .catch(() => { if (!request.signal.aborted) setError(`The ${year} network could not load.`); });
-    return () => request.abort();
-  }, [enabled, year]);
-  return { index, frame: frame?.year === year ? frame : null, error };
+    if (!enabled || requested < compassStart) return;
+    let current = true;
+    setFrameError('');
+    const timer = window.setTimeout(() => {
+      load(requested).then((next) => {
+        if (current) setFrame(next);
+      }).catch(() => { if (current) setFrameError(`The ${requested} data could not load.`); });
+    }, cache.current.has(requested) ? 0 : 70);
+    return () => { current = false; window.clearTimeout(timer); };
+  }, [enabled, requested, retry]);
+
+  useEffect(() => {
+    if (enabled && frame?.year === requested && prefetch !== undefined) void load(prefetch).catch(() => {});
+  }, [enabled, frame, requested, prefetch]);
+
+  return { index, frame, error: indexError || frameError, retry: () => setRetry((value) => value + 1) };
 }
 
 const sequential = ['#566784', '#628d9a', '#8ee2c1'];
-export function networkPalette(feature: NetworkFeature) {
+const land = [53, 76, 89];
+export const unscored = '#4c5d6d';
+
+export function featurePalette(feature: NetworkFeature) {
   return feature[0] === 'economic' || feature[0] === 'authority' ? compassColors[feature[0]] : sequential;
 }
 
-function color(value: number, feature: NetworkFeature) {
+export function featureStyle(record: FeatureRecord | undefined, feature: NetworkFeature, column: number): FeatureStyle | undefined {
+  const value = record?.vector[column];
+  if (value == null) return undefined;
   const [, , min, max] = feature;
   const position = (value - min) / (max - min);
-  const palette = networkPalette(feature);
+  const palette = featurePalette(feature);
   const left = position < 0.5 ? palette[0] : palette[1];
   const right = position < 0.5 ? palette[1] : palette[2];
-  const mix = (position % 0.5) * 2;
-  if (position === 1) return palette[2];
-  const channels = [1, 3, 5].map((i) => {
-    const a = Number.parseInt(left.slice(i, i + 2), 16);
-    const b = Number.parseInt(right.slice(i, i + 2), 16);
-    return Math.round(a + (b - a) * mix);
+  const mix = position < 0.5 ? 2 * position : 2 * position - 1;
+  const strength = record?.compass[column]?.strength ?? 1;
+  const alpha = 0.30 + 0.70 * strength;
+  const rgb = [1, 3, 5].map((offset, channel) => {
+    const a = Number.parseInt(left.slice(offset, offset + 2), 16);
+    const b = Number.parseInt(right.slice(offset, offset + 2), 16);
+    return Math.round(land[channel] + alpha * (a + (b - a) * mix - land[channel]));
   });
-  return `rgb(${channels.join(',')})`;
+  return { color: `rgb(${rgb.join(',')})`, strength };
 }
 
 function connection(start: [number, number], end: [number, number]): LineString | MultiLineString {
@@ -75,25 +119,19 @@ function connection(start: [number, number], end: [number, number]): LineString 
   return { type: 'MultiLineString', coordinates: [[start, [wrap, latitude]], [[-wrap, latitude], end]] };
 }
 
-export function networkGeometry(frame: NetworkFrame | null, feature: NetworkFeature | undefined, column: number, selected: string): NetworkGeometry {
-  const nodes = frame?.nodes ?? [];
-  const locations = new Map(nodes.map((node) => [node.id, node.point]));
-  return {
-    nodes: { type: 'FeatureCollection', features: nodes.map((node) => {
-      const value = node.vector[column];
-      const strength = node.compass[column]?.strength ?? 1;
-      return { type: 'Feature', geometry: { type: 'Point', coordinates: node.point }, properties: {
-        id: node.id, located: Boolean(node.seat), selected: node.id === selected,
-        color: value == null || !feature ? '#869ba9' : color(value, feature),
-        opacity: value == null ? 0.44 : 0.44 + 0.56 * strength,
-      } };
-    }) },
-    links: { type: 'FeatureCollection', features: (frame?.links ?? []).flatMap(([a, b, geography]) => {
-      const start = locations.get(a);
-      const end = locations.get(b);
-      return start && end ? [{ type: 'Feature' as const, geometry: connection(start, end), properties: {
-        reference: geography === 'reference', selected: a === selected || b === selected,
-      } }] : [];
-    }) },
-  };
+export function networkGeometry(frame: NetworkFrame, feature: NetworkFeature, column: number, selected: string): NetworkGeometry {
+  const locations = new Map(frame.nodes.map((node) => [node.id, node.point]));
+  const lines = frame.links.flatMap(([a, b, geography]) => {
+    const start = locations.get(a);
+    const end = locations.get(b);
+    return start && end ? [{ type: 'Feature' as const, geometry: connection(start, end), properties: {
+      reference: geography === 'reference', selected: a === selected || b === selected,
+    } }] : [];
+  });
+  return { type: 'FeatureCollection', features: [...lines, ...frame.nodes.map((node) => ({
+    type: 'Feature' as const, geometry: { type: 'Point' as const, coordinates: node.point }, properties: {
+      id: node.id, located: Boolean(node.seat), selected: node.id === selected,
+      color: featureStyle(node, feature, column)?.color ?? unscored,
+    },
+  }))] };
 }

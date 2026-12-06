@@ -64,23 +64,7 @@ select option { background: #192f40; color: var(--text); }
 .toolbar-actions button + button { border-left: 1px solid var(--border); }
 .toolbar-actions button:hover, .map-tools button:hover, .place-summary button:hover { background: #42637a52; }
 
-.layer-switcher {
-  position: absolute; z-index: 4; top: calc(var(--gutter) + 60px); right: var(--gutter);
-  width: 206px; padding: 10px 8px 8px;
-}
-.rail-title { display: flex; align-items: center; gap: 7px; color: var(--muted); font-size: 11px; margin: 1px 5px 8px; }
-.rail-options { display: grid; gap: 3px; }
-.rail-options button {
-  display: flex; align-items: center; gap: 9px; min-height: 38px; padding: 7px 8px;
-  border-radius: 7px; text-align: left; font-size: 12px; font-weight: 580;
-}
-.rail-options button svg { flex: 0 0 auto; color: var(--muted); }
-.rail-options button:hover, .episode-options button:hover, .snapshot-years button:hover { background: #41607665; }
-.rail-options button[aria-pressed='true'] {
-  background: #315372; box-shadow: inset 2px 0 var(--gold); color: #fff;
-}
-.rail-options button[aria-pressed='true'] svg { color: var(--gold); }
-.compact-layer { display: none; }
+.episode-options button:hover, .snapshot-years button:hover { background: #41607665; }
 .episodes { border-top: 1px solid var(--border); margin-top: 8px; padding: 7px 5px 1px; }
 .episodes p { font-size: 10px; color: var(--muted); margin: 0 0 5px; }
 .episode-options { display: flex; flex-wrap: wrap; gap: 4px; }
@@ -132,7 +116,8 @@ select option { background: #192f40; color: var(--text); }
 .year-controls { border: 1px solid var(--border); border-radius: 7px; }
 .year-controls button { display: grid; place-items: center; width: 31px; min-height: 34px; }
 .year-controls button:hover { color: var(--gold); }
-.year-controls .apply-year { width: 22px; color: var(--gold); }
+.year-controls .apply-year { width: 30px; color: var(--gold); font-size: 11px; font-weight: 650; }
+.year-controls .apply-year:disabled { color: var(--muted); }
 .year-controls input {
   width: 57px; padding: 0; border: 0; background: transparent; font-size: 20px; font-weight: 650;
   font-variant-numeric: tabular-nums; letter-spacing: -.055em; text-align: center; appearance: textfield;
@@ -206,9 +191,6 @@ select option { background: #192f40; color: var(--text); }
   .place-picker { flex: 1; width: auto; padding-left: 5px; gap: 2px; }
   .place-picker select { min-height: 38px; font-size: 11px; }
   .place-picker svg { width: 13px; }
-  .layer-switcher { top: calc(var(--gutter) + 50px); padding: 4px 6px; width: auto; max-width: 250px; }
-  .rail-title, .rail-options { display: none; }
-  .compact-layer { display: block; width: 100%; min-height: 32px; border: 0; background: transparent; font-size: 12px; }
   .episodes { margin: 1px 0 3px; padding: 5px 2px 1px; }
   .details { top: auto; bottom: calc(var(--timeline-bottom) + 148px); max-height: min(33vh, calc(100% - 330px)); }
   .legend { bottom: calc(var(--timeline-bottom) + 101px); right: var(--gutter); padding: 5px 8px; }
@@ -280,10 +262,9 @@ select option { background: #192f40; color: var(--text); }
 .network-controls { position: absolute; z-index: 4; top: calc(var(--gutter) + 60px); right: var(--gutter); width: 223px; padding: 11px 12px; }
 .network-controls label { display: block; color: var(--muted); font-size: 11px; margin-bottom: 5px; }
 .network-controls select { width: 100%; color: var(--text); background: #20394c; border: 1px solid var(--border); border-radius: 6px; padding: 6px; font: inherit; font-size: 12px; }
-.network-download, .network-legend a, .network-seat a, .network-source a { display: inline-flex; gap: 5px; align-items: center; color: #f9d59e; }
+.network-download, .network-seat a, .network-source a { display: inline-flex; gap: 5px; align-items: center; color: #f9d59e; }
 .network-download { font-size: 11px; margin-top: 9px; }
-.network-legend { display: grid; gap: 5px; margin-top: 10px; padding-top: 9px; border-top: 1px solid var(--border); font-size: 10px; color: var(--muted); }
-.network-legend .compass-legend { width: 100%; }
+.network-download + .network-download { margin-left: 9px; }
 .network-seat { margin: 0 11px 10px; font-size: 11px; }
 .network-seat p { display: flex; gap: 5px; align-items: center; margin: 2px 0 5px; font-size: 13px; }
 .network-vector { display: grid; margin: 5px 0; gap: 0; font-size: 11px; }
@@ -298,5 +279,4 @@ select option { background: #192f40; color: var(--text); }
   .toolbar-actions .network-toggle { width: 33px; padding: 0; justify-content: center; }
   .network-toggle span { display: none; }
   .network-controls { width: min(202px, calc(100vw - 2 * var(--gutter))); top: calc(var(--gutter) + 51px); padding: 7px 8px; }
-  .network-details { bottom: calc(var(--timeline-bottom) + 82px); max-height: 43vh; }
 }
