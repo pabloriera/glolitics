@@ -332,6 +332,7 @@ test('steps the focused year field by one or ten years without a submit button',
 test('opens full documentation with sources and the glossary and returns to the selected view', async ({ page }) => {
   await openAtlas(page, '?year=1940&view=network&node=gw:750&feature=sovereignty');
   await expect(governmentEvidence(page).getByRole('heading', { name: 'British India' })).toBeVisible();
+  const glossaryResponse = page.waitForResponse((response) => response.url().endsWith('/data/vocabulary.json') && response.ok());
   await page.getByRole('link', { name: 'Sources & methodology' }).click();
   await expect(page).toHaveURL(/documentation\.html\?.*year=1940/);
   await expect(page.getByRole('heading', { name: 'Atlas documentation' })).toBeVisible();
@@ -341,8 +342,7 @@ test('opens full documentation with sources and the glossary and returns to the 
   const index = page.getByRole('navigation', { name: 'Documentation contents' });
   await index.getByRole('link', { name: 'Controlled vocabulary' }).click();
   await expect(page).toHaveURL(/#vocabulary$/);
-  const response = await page.request.get(new URL('data/vocabulary.json', page.url()).href);
-  const terms = await response.json() as { id: string }[];
+  const terms = await (await glossaryResponse).json() as { id: string }[];
   await expect(page.locator('.glossary-entry')).toHaveCount(terms.length);
   const search = page.getByRole('searchbox', { name: 'Find a term' });
   await search.fill('authority attestation');

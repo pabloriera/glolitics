@@ -1744,6 +1744,6 @@
 
 ### View controls, timeline keys, and atlas documentation
 
-- [ ] Add explicit Territory and Network controls and keyboard shortcuts for stepping through years.
+- [x] Add explicit Territory and Network controls. Remove the Go button and verify one-year and ten-year arrow shortcuts, Enter submission, and preservation of a draft during a slow frame load.
 - [x] Build a full documentation page that explains the two data groups, observation scope, source provenance, and reuse. Generate and verify all 139 glossary definitions and their broader terms from the project registers.
-- [ ] Verify desktop and mobile atlas controls and documentation, then publish the updated atlas.
+- [x] Verify the site build, compare all 139 definitions with the vocabulary register, and pass the live desktop and mobile checks for the view switch, year controls, and documentation round trip. [Public documentation](https://rawcdn.githack.com/pabloriera/glolitics/996411dbea46417fcfe87a108cd0a0742aac796c/documentation.html)
