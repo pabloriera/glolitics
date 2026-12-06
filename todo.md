@@ -1973,3 +1973,11 @@
 - [x] Compare the 2020–2021 economic source change with dated national policies and verify current evidence through 6 December 2026.
 - [x] Validate the reviewed source intervals, shared database, coverage totals and both atlas views.
 - [ ] Develop multi-domain economic profiles before 1945 and for separately governed historical regions. Verify a comparable 2026 institutional series when sources publish it.
+
+### Bolivia political compass review from 1800
+
+- [x] Review Upper Peru, independence, the Confederation, and the republic across all 16 atlas features through 6 December 2026. [Bolivia feature review](docs/bolivia-compass-review.md)
+- [x] Compare enacted 2020–2021 economic policies and verify applicable programme evidence under the recent government.
+- [x] Verify the SQLite build, README coverage and both atlas exports.
+- [ ] Integrate the verified Bolivia source intervals in both atlas views.
+- [ ] Verify local and historical programme and institutional readings, an additional 2025 year-end policy domain, and comparable 2026 institutional observations.
