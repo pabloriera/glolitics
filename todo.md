@@ -1932,3 +1932,11 @@
 - [x] Verify the shared SQLite build, README coverage check and numerical agreement in the territory and network exports.
 - [x] Integrate the selected Niger source intervals in both atlas views.
 - [ ] Research precolonial economic institutions, the 2023 transition and comparable 2026 institutional values.
+
+### Bolivia political compass review from 1800
+
+- [x] Review Upper Peru, independence, the Confederation, and the republic across all 16 atlas features through 6 December 2026. [Bolivia feature review](docs/bolivia-compass-review.md)
+- [x] Compare enacted 2020–2021 economic policies and verify applicable programme evidence under the recent government.
+- [x] Verify the SQLite build, README coverage and both atlas exports.
+- [ ] Integrate the verified Bolivia source intervals in both atlas views.
+- [ ] Verify local and historical programme and institutional readings, an additional 2025 year-end policy domain, and comparable 2026 institutional observations.
