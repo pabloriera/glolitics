@@ -1765,7 +1765,9 @@
 - [x] Confirm the public register for China, Brazil, Australia, and Taiwan and verify the source merge on `main`. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
 - [x] Verify India, Argentina, and Kazakhstan, with a separate Falkland Islands (Malvinas) evidence-gap review. Validate 37,568 annual feature decisions and browser examples of the 2020–21 comparisons and the incompatible Argentina 2001 source.
 - [x] Confirm India, Argentina, Kazakhstan, and the Falkland Islands (Malvinas) gap review on the public atlas and verify the source merge on `main`. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
-- [ ] Continue with Algeria, the Democratic Republic of the Congo, and Saudi Arabia, then the remaining countries and other areas in the surface-area queue.
+- [x] Verify Algeria, the Democratic Republic of the Congo, and Saudi Arabia and validate all 48,464 published annual feature decisions. Check the original Algeria 1830 sovereignty reading and its exclusion from the liberty–authority estimate.
+- [ ] Verify the fourth batch on the public atlas and confirm the source merge on `main`.
+- [ ] Continue with Mexico, Indonesia, and Sudan, then the remaining countries and other areas in the surface-area queue.
 
 ### Russia political compass review from 1800
 
@@ -1828,14 +1830,15 @@
 - [x] Verify the khanate, imperial, Soviet republican and independent national scopes for the published features.
 - [x] Check the Kazakhstan GLI coverage boundary and link independent national policy evidence for the two Tokayev terms. [Kazakhstan compass and feature review](docs/kazakhstan-compass-review.md)
 - [x] Verify the database, annual source choices and local programme readings in both atlas exports.
-- [ ] Integrate the reviewed source choices and research a comparable assessment of the institutional changes in 2026.
+- [x] Integrate the reviewed source choices in both atlas views.
+- [ ] Research a comparable assessment of the institutional changes in Kazakhstan in 2026.
 
 ### Algeria political compass review
 
 - [x] Audit the dated Regency, colonial, local and independent scopes and all 16 features from 1800 to 6 December 2026. [Algeria feature review](docs/algeria-compass-review.md)
 - [x] Compare the 2020–21 economic frames with Algerian laws and the OECD investment review. Verify distinct policy domains for 2022–23 and through 6 December 2026.
 - [x] Verify the build, README coverage, source horizons and annual coordinate agreement in both atlas exports.
-- [ ] Integrate the scoped feature decisions and retain the original 1830 LIED sovereignty evidence alongside the withheld map value.
+- [x] Integrate the scoped feature decisions and retain the original 1830 LIED sovereignty evidence alongside the withheld map value.
 - [ ] Check 2024–25 economic policies, comparable 2026 institutional readings and locally scoped earlier fiscal, labor and civil-liberties evidence.
 
 ### Democratic Republic of the Congo political compass review
@@ -1843,7 +1846,7 @@
 - [x] Audit the distinct precolonial, colonial, independent and competing scopes through 6 December 2026. [DRC compass review](docs/dr-congo-compass-review.md)
 - [x] Verify primary economic and institutional evidence for the 2020–21 source transition and the current coverage limits.
 - [x] Verify the shared database and both atlas views using the proposed dated decisions.
-- [ ] Integrate the verified DRC decisions into the shared feature review and publish the atlas.
+- [x] Integrate the verified DRC decisions into the shared feature review.
 - [ ] Resolve the earliest electoral series scope, code evidence for distinct precolonial and competing authorities, and verify post-2021 economic programme and 2026 institutional readings.
 
 ### Saudi Arabia political compass review from 1800

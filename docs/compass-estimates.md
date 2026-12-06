@@ -25,7 +25,7 @@ The reference priors use the nearest eligible observation from each source unit 
 
 The economic reference pool uses the published GLI and ParlGov series plus documented proxies. It uses GLI when both published series cover the same area and year. A territory’s reviewed source preference or programme can change its local reading and nearby local estimates. The reference pool used for other territories stays independent of those choices. Withheld sources are excluded when a review establishes that their date or scope is incompatible.
 
-The institutional proxy draws on LIED electoral, liberty, and sovereignty fields. When a review withholds one of those inputs, the atlas skips that locality’s proxy for the affected year. It retains any independently observed V-Dem coordinate and preserves the original LIED value in the evidence panel.
+The institutional proxy draws on LIED electoral, liberty, and sovereignty fields. When a review withholds one of those inputs, the atlas skips the proxy and nearby-year interpolation for that locality and year. It retains any independently observed V-Dem coordinate and preserves the original LIED value in the evidence panel. A reference estimate remains available when the selected scope lacks a suitable reading.
 
 ## Research sources and coverage audit
 

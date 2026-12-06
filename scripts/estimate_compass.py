@@ -256,7 +256,8 @@ def fill_estimates(db, territories, frames, last_year, economic, institutional, 
                 method = "observed"
                 if axis not in readings:
                     point = reviewed_points.get(year, {}).get((key, axis))
-                    if point is None:
+                    local_evidence_eligible = axis != "y" or (year, key) not in withheld_institutional_inputs
+                    if point is None and local_evidence_eligible:
                         point = estimate_point(key, axis, year, scope, series, proxies, tenures, evidence)
                     if point is None:
                         point = priors.get((year, axis, region)) or priors.get((year, axis, "World"))
