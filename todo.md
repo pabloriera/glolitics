@@ -1898,3 +1898,10 @@
 - [x] Validate the reviewed decisions and underlying evidence in both atlas views.
 - [ ] Integrate the verified Iran decisions into the shared feature review and publish the atlas.
 - [ ] Extend direct economic evidence after 2020 and for historical domestic and regional programmes. Review 2026 institutional evidence after the leadership succession.
+
+### Mongolia political compass review from 1800
+
+- [x] Audit the dated Qing, autonomy, occupation, republican and national scopes and all 16 features through 6 December 2026. [Mongolia compass review](docs/mongolia-compass-review.md)
+- [x] Compare the 2020–21 economic estimates with dated Child Money and utility measures. Verify payment and price intervention evidence under the 2026 cabinet.
+- [x] Verify the shared build, README coverage and both atlas exports for the supported economic and institutional readings.
+- [ ] Integrate the reviewed intervals and research banner and frontier institutions, earlier national economic instruments, 2017–19 and 2022–25 gaps, and comparable 2026 institutional readings.
