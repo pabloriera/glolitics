@@ -1771,7 +1771,7 @@
 - [x] Verify all 59,360 annual feature decisions across both atlas exports, including the Mexico, Indonesia, and Sudan reviews.
 - [x] Verify the fifth batch on the public atlas and confirm the source merge on `main`. Pass desktop and mobile checks of Mexico, Indonesia, Sudan and the Indonesia programme dates. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
 - [x] Verify all 70,256 annual feature decisions across both atlas exports, including Libya, Iran, Mongolia and the bounded Italian Libya network series.
-- [ ] Verify the sixth batch on the public atlas and confirm the source merge on `main`.
+- [x] Verify the sixth batch on the public atlas and confirm the source merge on `main`. Confirm the live register and the Libya, Iran, and Mongolia desktop and mobile checks. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
 - [x] Use a cited reference prior when newly documented authorities make extrapolation from the previous government inappropriate. Pass desktop and mobile checks of the Iran 2026 succession and the selected Argentine programme with its GLI alternative.
 - [ ] Continue with Peru, Chad, and Niger, then the remaining countries and other areas in the surface-area queue.
 
