@@ -1864,3 +1864,10 @@
 - [x] Validate the reviewed dates, values, evidence, and unresolved years in both atlas views.
 - [ ] Integrate the verified Indonesia decisions into the shared feature review and publish the atlas.
 - [ ] Resolve the 1800 colonial source scope and historical regional and wartime economic programmes. Verify direct economic evidence for 2022–24 and institutional features for 2026.
+
+### Sudan political compass review from 1800
+
+- [x] Verify the geographic scope of the published series from the Anglo-Egyptian condominium through partition and wartime government. [Sudan compass and feature review](docs/sudan-compass-review.md)
+- [x] Compare economic evidence from the civilian transition with the subsequent interruption in programmes and contemporary wartime territorial evidence.
+- [x] Verify the SQLite build, README coverage check, and shared results in both atlas exports.
+- [ ] Research a comparable local economic coordinate for the 1964 transition, 2019, and the post-takeover period. Complete historical authority-specific studies and 2026 wartime coverage where evidence permits.
