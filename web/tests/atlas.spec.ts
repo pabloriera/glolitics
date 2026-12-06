@@ -185,7 +185,8 @@ test('renders clickable reference geography with evidence and confidence in 1841
   expect(box).toBeTruthy();
   const { width, height } = box!;
   const zoom = Math.max(-1.25, Math.min(1.7, Math.log2(Math.min(width / 475, height / 400))));
-  const world = 512 * 2 ** zoom;
+  // MapLibre constrains the world height to the viewport on tall screens.
+  const world = Math.max(height, 512 * 2 ** zoom);
   const mercator = (latitude: number) => Math.log(Math.tan(Math.PI / 4 + latitude * Math.PI / 360));
   await expect(async () => {
     await canvas.click({ position: { x: width / 2 + world * (-52 - 4) / 360,
