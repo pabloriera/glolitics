@@ -1813,3 +1813,10 @@
 - [x] Compare the 2020–21 economic frames with dated Indian coal and welfare measures. Add the separate 2022 Air India ownership evidence.
 - [x] Verify the SQLite build, README coverage, both atlas views’ source values, and all proposed India intervals.
 - [ ] Research additional effective economic policies for 2023–2026, programmes for earlier governments, separate princely and regional institutions, and new direct 2026 institutional readings.
+
+### Argentina political compass review
+
+- [x] Audit the Río de la Plata, provincial, confederal and national scopes through 6 December 2026. Document separate authority and unresolved feature coverage in the Falkland Islands (Malvinas). [Argentina review](docs/argentina-compass-review.md)
+- [x] Verify existing programme readings and add the enacted Fernández-era welfare and rental market evidence for 2020–21. Preserve the April 2024 pension measure alongside the reviewed Milei instruments.
+- [x] Build the shared database, verify both atlas exports and the withheld 2001 leader reading with its original attribution, and update the Argentina coverage note.
+- [ ] Research the earlier and recent national programme gaps, the distinct political institutions of provinces and Indigenous jurisdictions, and comparable local evidence for the islands.

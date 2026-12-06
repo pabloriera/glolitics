@@ -2,6 +2,8 @@
 
 This batch adds 127 sourced records across 14 governing scopes. The first dated tenure in the batch begins at the Spanish settlement of Buenos Aires in 1536. Later records include colonial, Indigenous, provincial, confederal, national, and disputed island authorities. The coverage register identifies intervals and governing institutions still to review. [Coverage register](../data/world-history/coverage_review.csv)
 
+The compass review compares original laws with the scoped economic and institutional series through 6 December 2026. It covers the Fernández and Milei records along with evidence gaps in Argentina and the Falkland Islands (Malvinas). [Argentina political compass review](argentina-compass-review.md)
+
 ## Colonial government and independence
 
 - Pedro de Mendoza’s expeditionary authority covers the first settlement at Buenos Aires. The later Buenos Aires governorate and the Virreinato del Río de la Plata have separate records. The viceroyalty was created in 1776 and included jurisdictions in present-day Argentina, Bolivia, Paraguay, and Uruguay. British commander William Carr Beresford’s authority in the city during the 1806 occupation has a separate scope. The reviewed chronology gives 12 and 13 August as alternative end dates for the occupation or command. [Mendoza](https://www.britannica.com/biography/Pedro-de-Mendoza) · [Viceroyalty](https://www.britannica.com/place/Viceroyalty-of-the-Rio-de-la-Plata) · [Colonial chronology](https://www.worldstatesmen.org/Argentina.html)
