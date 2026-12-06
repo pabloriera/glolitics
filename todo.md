@@ -1907,3 +1907,11 @@
 - [x] Verify the shared build, README coverage and both atlas exports for the supported economic and institutional readings.
 - [x] Integrate the reviewed Mongolia source intervals in both atlas views.
 - [ ] Research banner and frontier institutions, earlier national economic instruments, 2017–19 and 2022–25 gaps, and comparable 2026 institutional readings.
+
+### Chad political compass review
+
+- [x] Verify precolonial, colonial, independent and competing scopes against the historical and global sources. [Chad feature review](docs/chad-compass-review.md)
+- [x] Check the 2020–21 economic readings, current implementation evidence, and Aouzou’s separate administration.
+- [x] Validate the reviewed feature intervals, measures and remaining gaps in both atlas views.
+- [ ] Integrate the verified Chad decisions into the shared feature review and publish the atlas.
+- [ ] Extend direct evidence for precolonial and colonial economic policies, Aouzou’s local governance, 2022–25 economic programmes and 2026 institutional constraints.
