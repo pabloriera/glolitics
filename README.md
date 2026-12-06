@@ -12,9 +12,9 @@ Every published fact must lead back to its evidence. The database will preserve 
 
 ## Historical Governance Atlas
 
-The political compass covers 1800–2026. Its two primary layers plot economic left–right and liberty–authority across 248 inventory areas. All 56,296 area-years have a value for both dimensions, using a source coordinate or an explicitly labeled estimate. The audit counts 10,608 source economic coordinates and 24,283 source authority coordinates. Regional and world priors supply 44,133 economic and 25,920 authority coordinates. Fainter colors and hatching show weaker evidence. A dashed outline identifies present-day reference geography. The evidence panel links the method and sources for each point and includes July WhoGov cabinet observations for 171 areas from 2021 to 2025. [Open the public atlas in 1841](https://rawcdn.githack.com/pabloriera/glolitics/996411dbea46417fcfe87a108cd0a0742aac796c/index.html?year=1841&layer=economic) · [Political compass rubric](docs/political-compass.md) · [Estimation method and audit](docs/compass-estimates.md) · [Argentina worked case](docs/argentina-compass.md)
+The political compass covers 1800–2026. Its two primary layers plot economic left–right and liberty–authority across 248 inventory areas. All 56,296 area-years have a value for both dimensions, using a source coordinate or an explicitly labeled estimate. The audit counts 10,641 source economic coordinates and 24,283 source authority coordinates. Regional and world priors supply 44,104 economic and 25,920 authority coordinates. Fainter colors and hatching show weaker evidence. A dashed outline identifies present-day reference geography. The evidence panel links the method and sources for each point and includes July WhoGov cabinet observations for 171 areas from 2021 to 2025. [Open the public atlas in 1841](https://rawcdn.githack.com/pabloriera/glolitics/996411dbea46417fcfe87a108cd0a0742aac796c/index.html?year=1841&layer=economic) · [Political compass rubric](docs/political-compass.md) · [Estimation method and audit](docs/compass-estimates.md) · [Argentina worked case](docs/argentina-compass.md)
 
-The country map and government network share a year slider, 16 features, color scales, and evidence from 1800 onward. Playback holds the current frame while the next year loads. The network places each available dated polity or administration at its capital, connects shared land borders, and publishes 16 numerical or explicitly missing features per node. The annual graph download includes provenance for the compass, civil liberties, institutional checks, forced labor, sovereignty, and elections. The 1841 graph contains 235 nodes and 264 land links, including 22 dated European polities. The 2026 reference graph contains 253 nodes and 326 links. [Open the public government network](https://rawcdn.githack.com/pabloriera/glolitics/996411dbea46417fcfe87a108cd0a0742aac796c/index.html?view=network&year=1841&feature=authority) · [Government network method and research](docs/government-network.md)
+The country map and government network share a year slider, 16 features, color scales, and evidence from 1800 onward. Press Space to play or pause. Playback holds the current frame while the next year loads. The network places each available dated polity or administration at its capital, connects shared land borders, and publishes 16 numerical or explicitly missing features per node. The annual graph download includes provenance for the compass, civil liberties, institutional checks, forced labor, sovereignty, and elections. The 1841 graph contains 235 nodes and 264 land links, including 22 dated European polities. The 2026 reference graph contains 253 nodes and 326 links. [Open the public government network](https://rawcdn.githack.com/pabloriera/glolitics/996411dbea46417fcfe87a108cd0a0742aac796c/index.html?view=network&year=1841&feature=authority) · [Government network method and research](docs/government-network.md)
 
 The earlier alignment, institutional, and Territories & rulers layers are available under Optional layers and retain the atlas range from 1526. Historical territory snapshots include Napoleonic France and Nazi Germany. [Build and test the atlas](web/README.md) · [Data sources and licenses](web/reference/SOURCES.md)
 
@@ -22,29 +22,31 @@ The full documentation explains the imported datasets and territory research, li
 
 ## Published coverage
 
+The 2026 audit checks authority records through 6 December. All 195 sovereign countries have a direct authority record in 2026, and 165 have day-level December evidence. Of 53 other areas, 13 have direct records for 2026 and 6 have day-level December evidence. Both 2026 compass axes remain estimates. [Read the December coverage audit and territory gaps](docs/december-2026-coverage.md)
+
 <!-- coverage-summary:start -->
-**172 of 195 countries** and **11 of 53 other modern areas** have direct governing records in the current window. The coverage register records initial reviews for **173 countries** and **12 other modern areas**. **0 countries** have been reviewed through their documented source limits.
+**195 of 195 countries** and **13 of 53 other modern areas** have direct governing records in the current window. The coverage register records initial reviews for **195 countries** and **14 other modern areas**. **0 countries** have been reviewed through their documented source limits.
 
 | Metric | From 1526 onward | All published history |
 | --- | ---: | ---: |
 | Dated record bounds | 1526 CE to 2026 CE | 1479 BCE to 2026 CE |
-| Authority tenures and claims | 52,032 | 52,727 |
-| Scopes with governing tenures | 4,219 | 4,322 |
-| Distinct authority holders | 40,196 | 40,849 |
+| Authority tenures and claims | 52,082 | 52,777 |
+| Scopes with governing tenures | 4,244 | 4,347 |
+| Distinct authority holders | 40,234 | 40,887 |
 | Distinct collective governing bodies | 1,285 | 1,359 |
 | Ongoing governing tenures | 2,438 | 2,438 |
 | Claims to authority | 824 | 832 |
-| Cited source versions | 4,900 | 5,010 |
+| Cited source versions | 4,906 | 5,016 |
 | Average governing tenure | 3.7 years (25,878 tenures) | 3.8 years (25,929 tenures) |
 | Average collective governing tenure | 6.0 years (735 tenures) | 6.0 years (735 tenures) |
 
 | Region | Countries with direct governing records | Countries in the inventory | Dated records in the current window |
 | --- | ---: | ---: | ---: |
-| Africa | 53 | 54 | 1526 CE to 2026 CE |
-| Americas | 29 | 35 | 1526 CE to 2026 CE |
-| Asia | 44 | 48 | 1526 CE to 2026 CE |
-| Europe | 38 | 44 | 1526 CE to 2026 CE |
-| Oceania | 8 | 14 | 1535 CE to 2026 CE |
+| Africa | 54 | 54 | 1526 CE to 2026 CE |
+| Americas | 35 | 35 | 1526 CE to 2026 CE |
+| Asia | 48 | 48 | 1526 CE to 2026 CE |
+| Europe | 44 | 44 | 1526 CE to 2026 CE |
+| Oceania | 14 | 14 | 1535 CE to 2026 CE |
 
 Date bounds are the earliest and latest dated tenure boundaries and can span gaps. Ongoing tenures have open ends. Direct coverage counts records assigned to the modern jurisdiction. Regional date bounds include linked historical polities. A governing body can have several tenures. The averages use completed governing tenures with two unambiguous day-level dates and retain the full elapsed duration of a tenure that crosses the cutoff.
 <!-- coverage-summary:end -->
