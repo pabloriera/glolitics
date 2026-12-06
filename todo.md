@@ -1790,3 +1790,10 @@
 - [x] Research the 2020–21 economic source change. Add verified 2021–22 mainland policy programmes, an earlier investment law and a later private-sector law as distinct dated evidence.
 - [x] Build the shared database, verify both atlas exports and the chronology of the underlying sources, and update the China coverage note.
 - [ ] Research mainland economic programmes before 1945 and after 2022 and document the independent political and economic evidence for Hong Kong, Macao and the pre-relocation Taiwan periods.
+
+### Brazil political compass review
+
+- [x] Audit Brazil and its historical jurisdictions from 1800 to 6 December 2026, including the scope of the international institutional series. [Brazil review](docs/brazil-compass-review.md)
+- [x] Record direct multi-domain evidence for Bolsonaro’s 2020–2022 programme and verify the continuation of Lula’s 2024–2026 programme through the cutoff.
+- [x] Verify the SQLite build, README coverage check, and shared compass and network values for the six reviewed Brazil frames.
+- [ ] Research a second effective economic policy domain for Lula’s 2023 year-end and earlier programmes, independent Indigenous and regional authority scopes, and direct 2026 institutional readings.
