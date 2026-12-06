@@ -1881,3 +1881,10 @@
 - [x] Build the shared database, verify both atlas exports and source horizons, and update the Mexico coverage note.
 - [x] Integrate the selected Mexico source intervals in both atlas views.
 - [ ] Collect comparable 2026 institutional readings, pre-1945 policies and source material for earlier local and Indigenous government.
+
+### Niger political compass review from 1800
+
+- [x] Audit the dated precolonial, colonial, independent and transition scopes and all 16 features through 6 December 2026. [Niger compass review](docs/niger-compass-review.md)
+- [x] Compare the 2020–21 economic frames and verify independent programme evidence for 2021–22 and 2024–26.
+- [x] Verify the shared SQLite build, README coverage check and numerical agreement in the territory and network exports.
+- [ ] Integrate the selected intervals and research precolonial economic institutions, the 2023 transition and comparable 2026 institutional values.

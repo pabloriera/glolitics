@@ -28,7 +28,7 @@ The Brazil review traces the institutional series through the colonial, imperial
 
 ## Published coverage
 
-The 2026 audit checks authority records through 6 December. All 195 sovereign countries have a direct authority record in 2026, and 165 have day-level December evidence. Of 53 other areas, 13 have direct records for 2026 and 6 have day-level December evidence. The 2026 compass frame distinguishes source-supported readings from estimates. Algeria, Australia, Brazil, Canada, Indonesia, Kazakhstan, Mexico, Russia, and Saudi Arabia have reviewed economic programme coordinates in the 2026 frame. The liberty–authority readings remain estimates. [Open the 2026 atlas](https://pabloriera.github.io/glolitics/?year=2026) · [Read the December coverage audit and territory gaps](docs/december-2026-coverage.md) · [Download the per-area audit](https://pabloriera.github.io/glolitics/data/coverage-2026.json)
+The 2026 audit checks authority records through 6 December. All 195 sovereign countries have a direct authority record in 2026, and 165 have day-level December evidence. Of 53 other areas, 13 have direct records for 2026 and 6 have day-level December evidence. The 2026 compass frame distinguishes source-supported readings from estimates. Algeria, Australia, Brazil, Canada, Indonesia, Kazakhstan, Mexico, Niger, Russia, and Saudi Arabia have reviewed economic programme coordinates in the 2026 frame. The liberty–authority readings remain estimates. [Open the 2026 atlas](https://pabloriera.github.io/glolitics/?year=2026) · [Read the December coverage audit and territory gaps](docs/december-2026-coverage.md) · [Download the per-area audit](https://pabloriera.github.io/glolitics/data/coverage-2026.json)
 
 <!-- coverage-summary:start -->
 **195 of 195 countries** and **13 of 53 other modern areas** have direct governing records in the current window. The coverage register records initial reviews for **195 countries** and **14 other modern areas**. **0 countries** have been reviewed through their documented source limits.
@@ -62,6 +62,7 @@ The [shared data folder](data/world-history/) holds the UTF-8 CSV tables, citati
 The published election series contains U.S. presidential election results from 1789 through 2024. The United States authority records include all 47 presidencies, founding events from 1774, early elector-selection returns, and linked sources for party platforms.
 
 - [Worldwide coverage goal, collection procedure, and database](docs/world-history.md)
+- [Niger governing history](docs/niger-history.md) and [political compass review](docs/niger-compass-review.md)
 - [Largest-first country research queue](docs/world-history.md#research-order) and [ranked area data](data/world-history/territory_priority.csv)
 - [United States election and presidency queries](docs/us-history.md) and [political compass review](docs/us-compass-review.md)
 - [Argentina authority history](docs/argentina-history.md) and [political compass review](docs/argentina-compass-review.md)
