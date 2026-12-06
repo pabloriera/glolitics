@@ -67,10 +67,10 @@ def extract(database):
 
     cabinets = defaultdict(list)
     with closing(sqlite3.connect(f"{database.resolve().as_uri()}?mode=ro", uri=True)) as db:
-        for country, cabinet, cabinet_id, start, party, party_id, score in db.execute("""
+        for country, cabinet, cabinet_id, start, party, party_id, score, state_market in db.execute("""
             SELECT co.name_short, ca.name, ca.id, ca.start_date,
                    coalesce(nullif(trim(p.name_english), ''), trim(p.name)),
-                   p.id, pp.left_right
+                   p.id, pp.left_right, pp.state_market
             FROM cabinet AS ca
             JOIN country AS co ON co.id = ca.country_id
             LEFT JOIN cabinet_party AS cp ON cp.cabinet_id = ca.id AND cp.pm = 1
@@ -78,7 +78,7 @@ def extract(database):
             LEFT JOIN viewcalc_party_position AS pp ON pp.party_id = p.id
             ORDER BY co.name_short, ca.start_date, ca.id
         """):
-            cabinets[country].append((date.fromisoformat(start), cabinet, cabinet_id, party, party_id, score))
+            cabinets[country].append((date.fromisoformat(start), cabinet, cabinet_id, party, party_id, score, state_market))
 
     years = defaultdict(dict)
     for country, sequence in cabinets.items():
@@ -86,7 +86,7 @@ def extract(database):
         if len(set(starts)) != len(starts):
             raise ValueError(f"Ambiguous cabinet or head-of-government party in {country}")
 
-        for index, (start, cabinet, cabinet_id, party, party_id, score) in enumerate(sequence):
+        for index, (start, cabinet, cabinet_id, party, party_id, score, state_market) in enumerate(sequence):
             if score is None:
                 continue
             if not party or not 0 <= score <= 10:
@@ -104,6 +104,7 @@ def extract(database):
                 "start": start.isoformat(),
                 "end": end.isoformat(),
                 "score": score,
+                "stateMarket": state_market,
             }
 
             # Cabinet start and end are interpreted at the January 1 map date.

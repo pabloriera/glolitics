@@ -1705,3 +1705,14 @@
 - [x] Add sourced left, center, and right government alignment with visible unknown coverage.
 - [x] Plot dated historical territory and ruler snapshots for Napoleonic France and Nazi Germany.
 - [x] Run all eight desktop and mobile Playwright checks against the updated public release. [Full-screen atlas](https://rawcdn.githack.com/pabloriera/glolitics/dbd25262fb143fead3e956fe3b24231a6863bad1/index.html)
+
+### Political compass research and atlas
+
+- [x] Research the two-dimensional political compass and define comparable, sourced coordinates for governments, leaders and parties.
+- [x] Crosswalk published indicators and reviewable policy observations into the atlas. Audit coverage, date scopes and provenance across the worldwide inventory.
+- [x] Build and verify an Argentine worked historical case using documented government actions and distinct party positions.
+- [ ] Make compass dimensions the primary map layers, move earlier layers into optional views, and publish the verified atlas.
+
+- [ ] Review the remaining enactment and implementation candidates in the published coverage audit. Add two-domain codings after checking exact authority, scope, and application dates.
+- [ ] Extend the economic axis beyond the latest worldwide leader release and the partial 2021–2022 ParlGov estimates. Verify source editions, evidence windows, and actual government versus party scope before importing.
+- [ ] Research earlier institutional evidence and policy programmes, starting with the largest persistent gaps and completing Argentina’s unresolved periods. Validate historical comparability before publishing additional coordinates.

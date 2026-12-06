@@ -298,6 +298,17 @@ CREATE TABLE authority_policy_link (
     PRIMARY KEY (tenure_id, observation_id, relationship)
 ) STRICT;
 
+CREATE TABLE compass_policy_evidence (
+    tenure_id TEXT NOT NULL REFERENCES authority_tenure(id),
+    observation_id TEXT NOT NULL REFERENCES policy_observation(id),
+    domain TEXT NOT NULL CHECK (domain IN ('ownership', 'welfare-labor', 'market-regulation')),
+    direction INTEGER NOT NULL CHECK (direction IN (-1, 1)),
+    applies_from TEXT NOT NULL CHECK (date(applies_from) IS applies_from),
+    applies_through TEXT NOT NULL CHECK (date(applies_through) IS applies_through AND applies_through >= applies_from),
+    rationale TEXT NOT NULL,
+    PRIMARY KEY (tenure_id, observation_id, domain)
+) STRICT;
+
 CREATE TABLE coverage_review (
     territory_id TEXT PRIMARY KEY REFERENCES territory(id),
     status TEXT NOT NULL CHECK (status IN ('research-started', 'partial', 'reviewed-through-source-limit')),

@@ -11,7 +11,11 @@ async function openAtlas(page: Page, query = '?') {
 async function changeLayer(page: Page, label: string, value: string) {
   const menu = page.getByLabel('Map layer', { exact: true });
   if (await menu.isVisible()) await menu.selectOption(value);
-  else await page.getByRole('button', { name: label, exact: true }).click();
+  else {
+    const button = page.getByRole('button', { name: label, exact: true });
+    if (!await button.isVisible()) await page.locator('.optional-layers summary').click();
+    await button.click();
+  }
 }
 
 const yearField = (page: Page) => page.getByLabel('Enter year');
@@ -20,7 +24,7 @@ const evidence = (page: Page) => page.getByRole('complementary', { name: 'Territ
 test('fills the viewport and shows sourced blue, white and red alignment', async ({ page }) => {
   const pageErrors: Error[] = [];
   page.on('pageerror', (error) => pageErrors.push(error));
-  await openAtlas(page);
+  await openAtlas(page, '?layer=alignment');
   const map = page.locator('[data-map-ready="true"]');
   await expect(map).toBeVisible();
   expect(await map.evaluate((element) => element.clientHeight / window.innerHeight)).toBeGreaterThanOrEqual(0.99);
@@ -99,4 +103,43 @@ test('keeps existing indicators, early ruler evidence, and sources accessible', 
   await expect(page.getByRole('link', { name: 'CShapes 2.0' })).toBeVisible();
   await page.getByRole('button', { name: 'Close', exact: true }).click();
   await expect(page.getByRole('dialog')).not.toBeVisible();
+});
+
+
+test('opens on economic left–right and plots a separately sourced authority axis', async ({ page }) => {
+  await openAtlas(page);
+  await expect(page.locator('[data-map-ready="true"]')).toBeVisible();
+  await expect(page.locator('.legend')).toContainText('Left −1');
+  await expect(page.locator('.legend')).toContainText('Right +1');
+  await expect(yearField(page)).toHaveValue('2020');
+  await page.getByLabel('Explore a territory').selectOption('m49-032');
+  await expect(evidence(page).getByRole('img', { name: /Compass point/ })).toBeVisible();
+  await expect(evidence(page).getByRole('link', { name: /Global Leader Ideology/ })).toHaveAttribute('href', /RTLDXF/);
+  await changeLayer(page, 'Liberty–authority', 'authority');
+  await expect(page.locator('.legend')).toContainText('Liberty −1');
+  await expect(page.locator('.legend')).toContainText('Authority +1');
+  await evidence(page).getByText('Liberty–authority evidence', { exact: true }).click();
+  await expect(evidence(page).getByText(/Reported uncertainty/)).toBeVisible();
+  await page.getByRole('slider', { name: 'Map year' }).focus();
+  await page.keyboard.press('Home');
+  await expect(yearField(page)).toHaveValue('1526');
+  await expect(evidence(page).locator('.compass-numbers strong')).toHaveText(['Unknown', 'Unknown']);
+  await expect(evidence(page).getByRole('img', { name: /Compass point/ })).toHaveCount(0);
+});
+
+test('traces contrasting Argentine government programmes and election-time party positions', async ({ page }) => {
+  await openAtlas(page, '?year=2014&layer=economic&area=m49-032');
+  await expect(evidence(page).locator('.compass-numbers strong').first()).toHaveText('-0.75');
+  await expect(evidence(page).getByText('Cristina Fernández de Kirchner', { exact: true }).first()).toBeVisible();
+  await expect(evidence(page).getByRole('link', { name: /Ley 26\.741/ })).toHaveAttribute('href', /196894/);
+  for (const [year, value] of [['1949', '-0.75'], ['1994', '+0.75'], ['2025', '+0.75']]) {
+    await yearField(page).fill(year);
+    await yearField(page).press('Enter');
+    await expect(evidence(page).locator('.compass-numbers strong').first()).toHaveText(value);
+  }
+  await expect(evidence(page).getByRole('link', { name: /Ley 27\.742/ })).toHaveAttribute('href', /boletinoficial/);
+  await yearField(page).fill('2015');
+  await yearField(page).press('Enter');
+  await evidence(page).getByText(/Party positions at elections/).click();
+  await expect(evidence(page).getByRole('link', { name: 'V-Party v2 codebook' })).toBeVisible();
 });

@@ -22,6 +22,7 @@ TABLES = (
     "authority_attestation",
     "policy_observation",
     "authority_policy_link",
+    "compass_policy_evidence",
     "coverage_review",
     "election",
     "election_summary",

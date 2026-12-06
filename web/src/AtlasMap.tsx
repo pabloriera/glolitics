@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { LocateFixed, Minus, Plus } from 'lucide-react';
 import { Map, setWorkerUrl, type ExpressionSpecification, type FilterSpecification } from 'maplibre-gl';
 import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?url';
-import { alignmentColors, colors, episodes, lastHistoricalYear, layers, type Alignment, type HistoricalData, type HistoricalExtent, type Layer, type MapData, type MapSelection, type Measure, type Shape } from './data';
+import { alignmentColors, colors, compassColors, episodes, isCompassLayer, lastHistoricalYear, layers, type Alignment, type HistoricalData, type HistoricalExtent, type Layer, type MapData, type MapSelection, type Measure, type Shape } from './data';
 
 setWorkerUrl(workerUrl);
 const world = { center: [4, 17] as [number, number], bearing: 0, pitch: 0 };
@@ -17,6 +17,7 @@ type Props = {
   layer: Layer;
   scores: Record<string, Measure>;
   alignment: Record<string, Alignment>;
+  coordinates: Record<string, number>;
   selected: string;
   focus: typeof episodes[number] | undefined;
   onSelect: (candidate: MapSelection) => void;
@@ -31,7 +32,7 @@ function propertyMatch<T extends string | number>(field: string, entries: [strin
   return first ? ['match', ['get', field], ...first, ...rest.flat(), fallback] : fallback;
 }
 
-export function AtlasMap({ data, history, year, layer, scores, alignment, selected, focus, onSelect }: Props) {
+export function AtlasMap({ data, history, year, layer, scores, alignment, coordinates, selected, focus, onSelect }: Props) {
   const host = useRef<HTMLDivElement>(null);
   const mapRef = useRef<Map | null>(null);
   const selectRef = useRef(onSelect);
@@ -117,7 +118,7 @@ export function AtlasMap({ data, history, year, layer, scores, alignment, select
   useEffect(() => {
     const map = mapRef.current;
     if (!ready || !map?.getLayer(fillId)) return;
-    const date = year * 10000 + 101;
+    const date = year * 10000 + (isCompassLayer(layer) ? 1231 : 101);
     const active: FilterSpecification = ['all', ['<=', ['get', 'from'], date], ['>=', ['get', 'to'], date]];
     map.setFilter(fillId, active);
     map.setFilter('jurisdiction-line', active);
@@ -130,7 +131,11 @@ export function AtlasMap({ data, history, year, layer, scores, alignment, select
 
     const index = layers.findIndex((entry) => entry.id === layer);
     let fill: string | ExpressionSpecification = '#617f87';
-    if (layer === 'alignment') {
+    if (isCompassLayer(layer)) {
+      const [low, center, high] = compassColors[layer];
+      const value = propertyMatch('code', Object.entries(coordinates), -2);
+      fill = ['interpolate', ['linear'], value, -2, unscored, -1, low, 0, center, 1, high];
+    } else if (layer === 'alignment') {
       fill = propertyMatch('code', Object.entries(alignment).map(([iso, value]) => [iso, alignmentColors[value.category]]), unscored);
     } else if (layer !== 'territories') {
       const entries = Object.entries(scores).flatMap(([code, values]): [string, number][] => {
@@ -141,7 +146,7 @@ export function AtlasMap({ data, history, year, layer, scores, alignment, select
       fill = ['step', value, unscored, 0, colors[0], 0.2, colors[1], 0.4, colors[2], 0.6, colors[3], 0.8, colors[4]];
     }
     map.setPaintProperty(fillId, 'fill-color', fill);
-  }, [ready, year, layer, scores, alignment, selected, focus]);
+  }, [ready, year, layer, scores, alignment, coordinates, selected, focus]);
 
   useEffect(() => {
     if (!ready || !focus) return;
@@ -163,7 +168,7 @@ export function AtlasMap({ data, history, year, layer, scores, alignment, select
           if (host.current) mapRef.current?.jumpTo({ ...world, zoom: zoomFor(host.current) });
         }}><LocateFixed size={18} /></button>
       </div>
-      <span className="map-credit">Natural Earth{year < 1886 ? '' : year <= lastHistoricalYear ? ' · CShapes 2.0' : ' reference outlines'}</span>
+      <span className="map-credit">Natural Earth{year < 1886 ? '' : year <= lastHistoricalYear ? ` · CShapes 2.0 · ${isCompassLayer(layer) ? '31 Dec' : '1 Jan'}` : ' reference outlines'}</span>
     </>
   );
 }

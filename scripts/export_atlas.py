@@ -8,6 +8,7 @@ from contextlib import closing
 from pathlib import Path
 
 from build_world_history import build
+from export_compass import export_compass
 from prepare_atlas_sources import HISTORICAL_CODES, REFERENCE
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -148,17 +149,17 @@ def geodata(territories):
 
 
 def main():
+    scores = extract("scores")
+    last_score_year = max(map(int, scores))
     with tempfile.TemporaryDirectory() as working:
         database = Path(working) / "world-history.sqlite3"
         build(database)
         with closing(sqlite3.connect(database)) as db:
             db.row_factory = sqlite3.Row
             territories = territory_rows(db)
-            latest = export_authorities(db, territories)
-
-    scores = extract("scores")
-    last_score_year = max(map(int, scores))
-    write("index", {"lastYear": max(latest, last_score_year), "lastScoreYear": last_score_year, "territories": territories})
+            latest = max(export_authorities(db, territories), last_score_year)
+            export_compass(db, territories, latest, extract, write)
+    write("index", {"lastYear": latest, "lastScoreYear": last_score_year, "territories": territories})
     write("world", geodata(territories))
     write("scores", scores)
     write("alignment", extract("alignment"))
