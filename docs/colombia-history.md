@@ -1,6 +1,6 @@
 # Colombia governing history
 
-Colombia is twenty-fifth in the surface-area queue. This initial review covers 1526 through 2026. Some governing tenures began before the cutoff, and some historical jurisdictions crossed present-day borders. [Research queue](world-history.md#research-order) · [Coverage register](../data/world-history/coverage_review.csv)
+Colombia is twenty-fifth in the surface-area queue. This initial review covers 1526 through 2026. Some governing tenures began before the cutoff, and some historical jurisdictions crossed present-day borders. [Research queue](world-history.md#research-order) · [Coverage register](../data/world-history/coverage_review.csv) · [Political compass and institutional review](colombia-compass-review.md)
 
 ## Periods and evidence
 
