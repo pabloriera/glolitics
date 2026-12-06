@@ -1774,7 +1774,7 @@
 - [x] Verify the sixth batch on the public atlas and confirm the source merge on `main`. Confirm the live register and the Libya, Iran, and Mongolia checks. Pass the complete 52-test Playwright suite on desktop and mobile. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
 - [x] Use a cited reference prior when newly documented authorities make extrapolation from the previous government inappropriate. Pass desktop and mobile checks of the Iran 2026 succession and the selected Argentine programme with its GLI alternative.
 - [x] Verify all 81,152 annual feature decisions in both atlas exports, including Peru, Chad, and Niger.
-- [ ] Verify the seventh batch on the public atlas and confirm the source merge on `main`.
+- [x] Verify the seventh batch on the public atlas and confirm the source merge on `main`. Match the live register to the verified build and pass the desktop and mobile Peru, Chad, and Niger checks. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
 - [ ] Continue with Angola, Mali, and South Africa, then the remaining countries and other areas in the surface-area queue.
 
 ### Russia political compass review from 1800
