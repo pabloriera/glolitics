@@ -50,9 +50,13 @@ This register defines the approved terms for the Glolitics project. The register
 | `diplomatic-recognition` | Diplomatic recognition | | A policy topic covering an authority's formal recognition of another polity, government, or claim of sovereignty. Identify the recognizing authority, what it recognized, and the instrument and date when evidenced. |
 | `peace-agreement` | Peace agreement | Peace accord | A policy topic covering an agreement to end or resolve an armed conflict. Record each actor’s role and the dates of signature, entry into force, and implementation when evidenced. |
 | `economic-policy` | Economic policy | | Policy topics primarily concerning economic activity, work, public finance, and distribution of resources. |
+| `public-ownership` | Public ownership | State ownership | An economic policy topic concerning assets, equity, or enterprises owned or acquired by a public authority. Preserve the share and controlling powers where supported. |
+| `privatization` | Privatization | | An economic policy topic concerning transfer of public assets or rights to private actors. Record authorizations and actual transfers as distinct observations. |
+| `market-regulation` | Market regulation | | An economic policy topic concerning rules governing market transactions, competition, pricing, or contractual discretion. |
 | `labor-policy` | Labor policy | Employment policy | Economic policies covering employment, wages, and workplace conditions. |
 | `minimum-wage` | Minimum wage | | The legally or institutionally established wage floor in a stated jurisdiction and covered scope. |
 | `social-policy` | Social policy | | Policy topics primarily concerning social protection, public services, and social rights. |
+| `pension-policy` | Pension policy | | A social policy topic concerning retirement provision, the way it is financed, and the benefits or population it covers. |
 | `abolition-of-slavery` | Abolition of slavery | | A policy topic covering measures that end the legal institution of slavery within a defined jurisdiction. Record the legal action, scope, and implementation separately when evidence permits. |
 | `abolition-of-serfdom` | Abolition of serfdom | Serf emancipation | A policy topic covering the legal termination of serf dependence. Record personal status, land allotment, and redemption provisions where the sources distinguish them. |
 | `policy-observation` | Policy observation | | A dated claim, commitment, or action by an actor on a particular issue, tied to an identifiable source. |
@@ -64,6 +68,9 @@ This register defines the approved terms for the Glolitics project. The register
 | `treaty-signing` | Treaty signing | | A policy observation tied to a dated act of signing a treaty or accepting signatures in an official capacity. Record the actor, version, and occasion, and distinguish the act from ratification and entry into force. |
 | `policy-coding` | Policy coding | | An interpretation of a policy observation using stated categories and a versioned method. |
 | `government-alignment` | Government alignment | Governing-party alignment | A dated classification of the head of government’s documented party on a sourced left–right scale, with a stated codebook and category thresholds. Coalition composition, enacted policy, and public opinion have separate evidence. |
+| `political-compass-dimension` | Political compass dimension | | A defined axis for a dated position or institutional characteristic, with evidence, an anchor scale, and a stated unit and method. |
+| `economic-left-right` | Economic left–right | State–market dimension | A political compass dimension describing the direction of public economic provision and protection or reliance on private allocation where scope and evidence permit. |
+| `liberty-authority` | Liberty–authority | Institutional liberty dimension | A political compass dimension describing liberty, legal equality, and checks on executive authority for a documented jurisdiction and time. |
 | `source` | Source | | An identifiable publication or dataset from which evidence is collected. |
 | `source-version` | Source version | Source edition | A specific captured edition of a source. |
 | `field-evidence` | Field evidence | | A link from an asserted value to a source version and a locator precise enough to verify that value. |

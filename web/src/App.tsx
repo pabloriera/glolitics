@@ -1,10 +1,11 @@
 import { useEffect, useMemo, useRef, useState, type FormEvent } from 'react';
 import { ArrowDownRight, ArrowUpRight, ChevronLeft, ChevronRight, CircleHelp, Compass, Flag, Landmark, Layers, Link2, Map, Pause, Play, Scale, Search, Shield, X } from 'lucide-react';
 import { AtlasMap } from './AtlasMap';
+import { CompassEvidence } from './CompassEvidence';
 import {
-  alignmentColors, alignmentLabels, colors, countryScores, episodes, firstYear, lastHistoricalYear, layers,
-  readData, recordedDates, recordsInYear, type Alignment, type Alignments, type Catalog, type HistoricalData,
-  type HistoricalExtent, type Layer, type MapData, type MapSelection, type Measure, type Measures, type RecordEntry,
+  alignmentColors, alignmentLabels, colors, compassColors, compassMethod, countryScores, dataUrl, episodes, firstYear, isCompassLayer, lastHistoricalYear, layers,
+  readData, recordedDates, recordsInYear, type Alignment, type Alignments, type Catalog, type Compass as CompassDataset, type HistoricalData,
+  type HistoricalExtent, type Layer, type MapData, type MapSelection, type Measure, type Measures, type PartyYears, type RecordEntry,
 } from './data';
 
 const vdem = 'https://www.v-dem.net/data/the-v-dem-dataset/';
@@ -14,11 +15,11 @@ const reichEndSource = 'https://encyclopedia.ushmm.org/content/en/article/world-
 const repo = 'https://github.com/pabloriera/glolitics';
 const emptyScores: Record<string, Measure> = {};
 const emptyAlignment: Record<string, Alignment> = {};
-const layerIcons = { alignment: Flag, territories: Map, democracy: Landmark, liberties: Shield, constraints: Scale };
-const layerOrder: Layer[] = ['alignment', 'territories', 'democracy', 'liberties', 'constraints'];
+const layerIcons = { economic: Compass, authority: Scale, alignment: Flag, territories: Map, democracy: Landmark, liberties: Shield, constraints: Scale };
+const layerOrder: Layer[] = ['economic', 'authority', 'alignment', 'territories', 'democracy', 'liberties', 'constraints'];
 const layerOptions = layerOrder.map((id) => layers.find((item) => item.id === id)!);
 type Episode = typeof episodes[number];
-type AtlasData = { catalog: Catalog; geodata: MapData; measures: Measures; alignments: Alignments; historical: HistoricalData };
+type AtlasData = { catalog: Catalog; geodata: MapData; measures: Measures; alignments: Alignments; historical: HistoricalData; compass: CompassDataset };
 
 function getInitialView() {
   const params = new URLSearchParams(location.search);
@@ -26,7 +27,7 @@ function getInitialView() {
   const inputLayer = params.get('layer');
   return {
     year: inputYear && /^\d{4}$/.test(inputYear) ? Number(inputYear) : undefined,
-    layer: layers.find((item) => item.id === inputLayer)?.id ?? 'alignment',
+    layer: layers.find((item) => item.id === inputLayer)?.id ?? 'economic',
     area: params.get('area'),
     episode: episodes.find((item) => item.id === params.get('episode')),
   };
@@ -84,7 +85,11 @@ function Sources({ dialog, alignment }: { dialog: React.RefObject<HTMLDialogElem
         <form method="dialog"><button autoFocus>Close</button></form>
       </div>
       <dl>
-        <dt>Government alignment</dt>
+        <dt>Political compass</dt>
+        <dd>Economic left–right uses reviewed government actions where available, published leader categories, or a governing-party estimate. Liberty–authority uses V-Dem country-year institutions. The dimensions run from −1 to +1. Gray indicates missing evidence. The evidence panel identifies the method for each score.
+          <div className="source-links"><a href={compassMethod}>Research, rules, and citations</a><a href={dataUrl('compass-coverage.json')}>Country-year coverage audit</a></div>
+        </dd>
+        <dt>Government alignment (optional)</dt>
         <dd>Colors describe the head of government’s party in the annual ParlGov snapshot. Gray means unavailable. Scores below 4 are Left, 4–6 are Center, and above 6 are Right on ParlGov’s 0–10 scale. Coalition partners and policies enacted in office need separate evidence.
           {alignment && <div className="source-links"><a href={alignment.url}>{alignment.title}</a><a href={alignment.licenseUrl}>{alignment.license}</a><a href={`${repo}/blob/main/web/reference/ALIGNMENT.md`}>Coverage and coding</a></div>}
         </dd>
@@ -130,7 +135,16 @@ function Legend({ layer, year, count, historical, occupied, focused, reichEnded,
 }) {
   return (
     <section className="legend surface" aria-label="Map legend">
-      {layer === 'alignment' ? (
+      {isCompassLayer(layer) ? (
+        <>
+          <div className="compass-legend" aria-label="Compass scale from minus one to plus one">
+            <span>{layer === 'economic' ? 'Left' : 'Liberty'} −1</span>
+            <i style={{ background: `linear-gradient(90deg, ${compassColors[layer].join(', ')})` }} />
+            <span>{layer === 'economic' ? 'Right' : 'Authority'} +1</span>
+          </div>
+          <div className="legend-note"><i className="legend-unknown" /> Unknown · {year < 1886 ? 'Historical polygons unavailable' : `${count} mapped areas`}</div>
+        </>
+      ) : layer === 'alignment' ? (
         <>
           <div className="legend-swatches">
             {Object.entries(alignmentColors).map(([key, color]) => <span key={key}><i style={{ backgroundColor: color }} />{alignmentLabels[key as keyof typeof alignmentLabels]}</span>)}
@@ -160,17 +174,30 @@ function LayerControls({ layer, onLayer, onEpisode, focus, dates, year, onYear }
   layer: Layer; onLayer: (layer: Layer) => void; onEpisode: (episode: Episode) => void;
   focus?: Episode; dates: number[]; year: number; onYear: (year: number) => void;
 }) {
+  function layerButton({ id, label }: typeof layerOptions[number]) {
+    const Icon = layerIcons[id];
+    return <button key={id} type="button" aria-pressed={id === layer} onClick={() => onLayer(id)}><Icon size={16} />{label}</button>;
+  }
+
   return (
     <aside className="layer-switcher surface" aria-label="Map layers">
-      <div className="rail-title"><Layers size={15} /> Layers</div>
+      <div className="rail-title"><Layers size={15} /> Political compass</div>
       <div className="rail-options">
-        {layerOptions.map(({ id, label }) => {
-          const Icon = layerIcons[id];
-          return <button key={id} type="button" aria-pressed={id === layer} onClick={() => onLayer(id)}><Icon size={16} />{label}</button>;
-        })}
+        {layerOptions.filter(({ id }) => isCompassLayer(id)).map(layerButton)}
       </div>
+      <details className="optional-layers" open={!isCompassLayer(layer) || undefined}>
+        <summary>Optional layers</summary>
+        <div className="rail-options">
+          {layerOptions.filter(({ id }) => !isCompassLayer(id)).map(layerButton)}
+        </div>
+      </details>
       <select className="compact-layer" aria-label="Map layer" value={layer} onChange={(event) => onLayer(event.target.value as Layer)}>
-        {layerOptions.map(({ id, label }) => <option value={id} key={id}>{label}</option>)}
+        <optgroup label="Political compass">
+          {layerOptions.filter(({ id }) => isCompassLayer(id)).map(({ id, label }) => <option value={id} key={id}>{label}</option>)}
+        </optgroup>
+        <optgroup label="Optional layers">
+          {layerOptions.filter(({ id }) => !isCompassLayer(id)).map(({ id, label }) => <option value={id} key={id}>{label}</option>)}
+        </optgroup>
       </select>
       {layer === 'territories' && (
         <div className="episodes">
@@ -210,7 +237,7 @@ function SnapshotEvidence({ snapshots }: { snapshots: HistoricalExtent[] }) {
 
 export function App() {
   const initial = useMemo(getInitialView, []);
-  const [year, setYear] = useState(initial.year ?? 2023);
+  const [year, setYear] = useState(initial.year ?? 2020);
   const [layer, setLayer] = useState<Layer>(initial.layer);
   const [selection, setSelection] = useState<MapSelection | null>(initial.area ? { id: initial.area, label: '' } : null);
   const [focus, setFocus] = useState(initial.episode);
@@ -218,6 +245,7 @@ export function App() {
   const [issue, setIssue] = useState('');
   const [records, setRecords] = useState<{ area: string; entries: RecordEntry[] } | null>(null);
   const [recordIssue, setRecordIssue] = useState('');
+  const [parties, setParties] = useState<{ area: string; years: PartyYears } | null>(null);
   const [showAll, setShowAll] = useState(false);
   const [playing, setPlaying] = useState(false);
   const [shareStatus, setShareStatus] = useState('');
@@ -232,10 +260,11 @@ export function App() {
       readData<Measures>('scores.json', signal),
       readData<Alignments>('alignment.json', signal),
       readData<HistoricalData>('historical-extents.json', signal),
-    ]).then(([catalog, geodata, measures, alignments, historical]) => {
-      setAtlas({ catalog, geodata, measures, alignments, historical });
+      readData<CompassDataset>('compass.json', signal),
+     ]).then(([catalog, geodata, measures, alignments, historical, compass]) => {
+      setAtlas({ catalog, geodata, measures, alignments, historical, compass });
       const latest = Math.max(...Object.keys(alignments.years).map(Number));
-      setYear(Math.min(catalog.lastYear, Math.max(firstYear, initial.year ?? latest)));
+      setYear(Math.min(catalog.lastYear, Math.max(firstYear, initial.year ?? (isCompassLayer(initial.layer) ? compass.defaultYear : latest))));
       setSelection((value) => value && catalog.territories.some((entry) => entry.id === value.id) ? value : null);
     }).catch((error: unknown) => { if (!signal.aborted) setIssue(String(error)); });
     return () => controller.abort();
@@ -253,6 +282,16 @@ export function App() {
     });
     return () => controller.abort();
   }, [territory]);
+
+  const hasPartyPositions = atlas?.compass.partyAreas.includes(selectedId) ?? false;
+  useEffect(() => {
+    if (!hasPartyPositions) return;
+    const controller = new AbortController();
+    readData<PartyYears>(`parties/${selectedId}.json`, controller.signal).then((years) => {
+      setParties({ area: selectedId, years });
+    }).catch(() => { if (!controller.signal.aborted) setParties(null); });
+    return () => controller.abort();
+  }, [hasPartyPositions, selectedId]);
 
   useEffect(() => {
     if (!atlas) return;
@@ -342,16 +381,31 @@ export function App() {
   }, [atlas, year, alignmentYear]);
   const latestAlignment = atlas ? Math.max(...Object.keys(atlas.alignments.years).map(Number)) : year;
   const measure = layers.find((item) => item.id === layer) ?? layers[0];
-  const date = year * 10000 + 101;
+  const compassFrame = atlas?.compass.frames[year];
+  const coordinates = useMemo(() => {
+    if (!compassFrame || !isCompassLayer(layer)) return {};
+    const axis = layer === 'economic' ? 'x' : 'y';
+    const keys = year <= lastHistoricalYear ? Object.entries(compassFrame.gw)
+      : Object.keys(compassFrame.units).map((iso) => [iso, iso]);
+    return Object.fromEntries(keys.flatMap(([shape, unit]) => {
+      const reading = compassFrame.units[unit]?.[axis]?.[0];
+      return reading === undefined ? [] : [[shape, reading]];
+    }));
+  }, [compassFrame, year, layer]);
+  const date = year * 10000 + (isCompassLayer(layer) ? 1231 : 101);
   const visibleShapes = atlas?.geodata.boundaries.features.filter(({ properties }) => properties.from <= date && properties.to >= date) ?? [];
   const selectedShape = selectedId
     ? visibleShapes.find(({ properties }) => properties.id === selectedId)?.properties
     : visibleShapes.find(({ properties }) => properties.code === selection?.code)?.properties;
+  const unitId = selectedShape && year <= lastHistoricalYear ? compassFrame?.gw[selectedShape.code] : territory?.iso;
+  const unit = unitId ? compassFrame?.units[unitId] : undefined;
+  const electionParties = parties?.area === selectedId ? parties.years[year] ?? [] : [];
   const index = layers.findIndex((entry) => entry.id === layer);
   const reading = selectedShape ? scores[selectedShape.code]?.[index] : territory && year > lastHistoricalYear ? scores[territory.iso]?.[index] : undefined;
   const party = selectedShape ? alignment[selectedShape.code] : territory && year > lastHistoricalYear ? alignmentYear[territory.iso] : undefined;
-  const classified = visibleShapes.filter(({ properties }) => layer === 'alignment'
-    ? alignment[properties.code] : scores[properties.code]?.[index] != null).length;
+  const classified = visibleShapes.filter(({ properties }) => isCompassLayer(layer)
+    ? coordinates[properties.code] != null
+    : layer === 'alignment' ? alignment[properties.code] : scores[properties.code]?.[index] != null).length;
   const snapshots = layer === 'territories'
     ? atlas?.historical.features.filter(({ properties }) => properties.year === year && (!focus || properties.episode === focus.id)) ?? []
     : [];
@@ -367,7 +421,7 @@ export function App() {
   return (
     <main className="atlas-shell" aria-label="Glolitics historical atlas">
       {atlas && <AtlasMap data={atlas.geodata} history={atlas.historical} year={year} layer={layer} scores={scores}
-        alignment={alignment} selected={selectedId} focus={focus} onSelect={select} />}
+        alignment={alignment} coordinates={coordinates} selected={selectedId} focus={focus} onSelect={select} />}
       <header className="toolbar">
         <a className="wordmark surface" href={location.pathname} aria-label="Glolitics atlas home"><Compass size={22} /> Glolitics</a>
         {atlas && <div className="place-picker surface">
@@ -412,7 +466,9 @@ export function App() {
                 <a href={party?.sourceUrl || atlas.alignments.source.url} target="_blank" rel="noreferrer">ParlGov · 1 January <ArrowUpRight size={13} /></a>
               </div>
             )}
-            {layer !== 'territories' && layer !== 'alignment' && (
+            {isCompassLayer(layer) && <CompassEvidence key={`${selectedId}-${year}`} compass={atlas.compass}
+              unit={unit} year={year} parties={electionParties} parlGovUrl={atlas.alignments.source.url} />}
+            {!isCompassLayer(layer) && layer !== 'territories' && layer !== 'alignment' && (
               <div className="indicator">
                 <div><h3>{measure.label}</h3><span>{reading == null ? 'No data' : reading.toFixed(2)}</span></div>
                 <p>{reading == null ? 'No linked score for this area and year.' : measure.description}</p>

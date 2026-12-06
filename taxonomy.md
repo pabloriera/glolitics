@@ -108,9 +108,13 @@ Each indented entry is narrower than its immediate parent. Entries use stable ID
   - `diplomatic-recognition`
   - `peace-agreement`
   - `economic-policy`
+    - `public-ownership`
+    - `privatization`
+    - `market-regulation`
     - `labor-policy`
       - `minimum-wage`
   - `social-policy`
+    - `pension-policy`
     - `abolition-of-slavery`
     - `abolition-of-serfdom`
 - `policy-observation`
@@ -122,6 +126,9 @@ Each indented entry is narrower than its immediate parent. Entries use stable ID
   - `treaty-signing`
 - `policy-coding`
 - `government-alignment`
+- `political-compass-dimension`
+  - `economic-left-right`
+  - `liberty-authority`
 - `source`
 - `source-version`
 - `field-evidence`

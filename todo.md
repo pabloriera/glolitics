@@ -1705,3 +1705,14 @@
 - [x] Add sourced left, center, and right government alignment with visible unknown coverage.
 - [x] Plot dated historical territory and ruler snapshots for Napoleonic France and Nazi Germany.
 - [x] Run all eight desktop and mobile Playwright checks against the updated public release. [Full-screen atlas](https://rawcdn.githack.com/pabloriera/glolitics/dbd25262fb143fead3e956fe3b24231a6863bad1/index.html)
+
+### Political compass research and atlas
+
+- [x] Research the two-dimensional political compass and define comparable, sourced coordinates for governments, leaders and parties.
+- [x] Crosswalk published indicators and reviewable policy observations into the atlas. Audit coverage, date scopes and provenance across the worldwide inventory.
+- [x] Build and verify an Argentine worked historical case using documented government actions and distinct party positions.
+- [x] Make compass dimensions the primary map layers, move earlier layers into optional views, and verify the public release with all 12 Playwright checks. [Public atlas](https://rawcdn.githack.com/pabloriera/glolitics/a777a5d70e1b1853c22714fc6093e1eef243e26d/index.html)
+
+- [ ] Review the remaining enactment and implementation candidates in the published coverage audit. Add two-domain codings after checking exact authority, scope, and application dates.
+- [ ] Extend the economic axis beyond the latest worldwide leader release and the partial 2021–2022 ParlGov estimates. Check whether the latest WhoGov cabinet data can be matched to dated economic positions in CHES or the Global Party Survey. Verify coverage, office dates, identity joins and reuse first. Use recent BTI country reports to find reviewable policy instruments. [WhoGov v4](https://doi.org/10.18710/OLPOZK) · [CHES](https://www.chesdata.eu/) · [Global Party Survey](https://www.globalpartysurvey.org/download-data) · [BTI country reports](https://bti-project.org/en/downloads)
+- [ ] Research earlier institutional evidence and policy programmes, starting with the largest persistent gaps and completing Argentina’s unresolved periods. Validate historical comparability before publishing additional coordinates.

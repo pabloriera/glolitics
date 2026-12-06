@@ -1,0 +1,14 @@
+tenure_id,observation_id,domain,direction,applies_from,applies_through,rationale
+ar-pres-juan-domingo-peron-4-jun-1946,ar-compass-observation-rail,ownership,-1,1948-03-01,1952-06-03,State acquisition of rail infrastructure and operating enterprises widened public ownership.
+ar-national-juan-domingo-peron-4-jun-1952,ar-compass-observation-rail,ownership,-1,1952-06-04,1955-09-18,State acquisition of rail infrastructure and operating enterprises widened public ownership.
+ar-pres-juan-domingo-peron-4-jun-1946,ar-compass-observation-constitution,welfare-labor,-1,1949-03-16,1952-06-03,Explicit constitutional labor and social rights expanded government commitments to protection.
+ar-national-juan-domingo-peron-4-jun-1952,ar-compass-observation-constitution,welfare-labor,-1,1952-06-04,1955-09-18,Explicit constitutional labor and social rights expanded government commitments to protection.
+ar-national-carlos-menem-8-jul-1989,ar-compass-observation-state-reform,ownership,1,1989-08-18,1995-07-07,The law set a nationwide programme to move listed enterprises toward private control.
+ar-national-carlos-menem-8-jul-1995,ar-compass-observation-state-reform,ownership,1,1995-07-08,1999-12-09,The law set a nationwide programme to move listed enterprises toward private control.
+ar-national-carlos-menem-8-jul-1989,ar-compass-observation-private-pensions,welfare-labor,1,1993-10-13,1995-07-07,Individual funded accounts expanded private provision in income protection within a mixed system.
+ar-national-carlos-menem-8-jul-1995,ar-compass-observation-private-pensions,welfare-labor,1,1995-07-08,1999-12-09,Individual funded accounts expanded private provision in income protection within a mixed system.
+ar-national-cristina-fernandez-de-kirchner-10-dec-2007,ar-compass-observation-pensions-sipa,welfare-labor,-1,2008-12-09,2011-12-09,Public pay-as-you-go social insurance replaced private pension capitalization.
+ar-national-cristina-fernandez-de-kirchner-10-dec-2011,ar-compass-observation-pensions-sipa,welfare-labor,-1,2011-12-10,2015-12-08,Public pay-as-you-go social insurance replaced private pension capitalization.
+ar-national-cristina-fernandez-de-kirchner-10-dec-2011,ar-compass-observation-ypf,ownership,-1,2012-05-07,2015-12-08,The state acquired a controlling position in a major commercial enterprise.
+ar-national-javier-milei-10-dec-2023,ar-compass-observation-dnu70,market-regulation,1,2023-12-29,2025-12-31,The rental and contract provisions moved a regulated market toward contractual discretion.
+ar-national-javier-milei-10-dec-2023,ar-compass-observation-bases,ownership,1,2024-07-09,2025-12-31,The legal programme broadened opportunities for private ownership. This observation records authorization.

@@ -10,12 +10,45 @@ export const layers = [
   { id: 'constraints', label: 'Judicial constraints', variable: 'v2x_jucon', description: 'Judicial checks on the executive and respect for court decisions.' },
   { id: 'territories', label: 'Territories & rulers', variable: '', description: 'Dated boundaries and the people or institutions who governed.' },
   { id: 'alignment', label: 'Government alignment', variable: '', description: 'Left, center, or right based on the head of government’s party.' },
+  { id: 'economic', label: 'Economic left–right', variable: '', description: 'Public intervention and social protection through to greater market allocation.' },
+  { id: 'authority', label: 'Liberty–authority', variable: '', description: 'Civil liberties, equality before law, and constraints on executive power.' },
 ] as const;
 
 export const alignmentColors = { left: '#397ddc', center: '#fffdf5', right: '#d95856' } as const;
 export const alignmentLabels = { left: 'Left', center: 'Center', right: 'Right' } as const;
 
 export type Layer = typeof layers[number]['id'];
+export type CompassLayer = 'economic' | 'authority';
+export function isCompassLayer(layer: Layer): layer is CompassLayer {
+  return layer === 'economic' || layer === 'authority';
+}
+export const compassColors = {
+  economic: ['#387acd', '#fff8e9', '#d75758'],
+  authority: ['#39aaa9', '#f0e2c7', '#d27736'],
+} as const;
+
+export type EconomicCoordinate =
+  | [number, 'policy', string, string]
+  | [number, 'gli', string, string, string, string]
+  | [number, 'parlgov', string, string, number];
+export type AuthorityCoordinate = [number, number | null, number | null, string, string];
+export type CompassUnit = { x?: EconomicCoordinate; y?: AuthorityCoordinate; tenure?: string };
+export type CompassFrame = { units: Record<string, CompassUnit>; gw: Record<string, string> };
+export type PolicyEvidence = {
+  observation: string; domain: string; direction: number; from: string; through: string;
+  summary: string; rationale: string; source: string; title: string; url: string; locator: string; date: string;
+};
+export type Compass = {
+  version: string; defaultYear: number; frames: Record<string, CompassFrame>;
+  programmes: Record<string, { iso: string; holder: string; records: PolicyEvidence[] }>;
+  partyAreas: string[];
+};
+export type PartyPosition = [number, string, string, number | null, number | null, number | null, number | null];
+export type PartyYears = Record<string, PartyPosition[]>;
+export const compassMethod = 'https://github.com/pabloriera/glolitics/blob/main/docs/political-compass.md';
+export const gliSource = 'https://doi.org/10.7910/DVN/RTLDXF';
+export const institutionalSource = 'https://www.v-dem.net/documents/70/codebook_v16.pdf';
+export const partySource = 'https://www.v-dem.net/documents/6/vparty_codebook_v2.pdf';
 export type Alignment = {
   category: keyof typeof alignmentColors;
   party: string;

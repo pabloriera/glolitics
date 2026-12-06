@@ -228,3 +228,40 @@ select option { background: #192f40; color: var(--text); }
   .layer-switcher { max-height: calc(100% - 145px - 2 * var(--gutter)); overflow: auto; }
   .rail-options button { min-height: 29px; }
 }
+
+.optional-layers { border-top: 1px solid var(--border); margin-top: 9px; padding: 5px 0 0; }
+.optional-layers summary { padding: 7px; color: var(--muted); font-size: 11px; cursor: pointer; }
+.optional-layers[open] summary { color: var(--text); }
+.compass-legend { display: flex; align-items: center; gap: 7px; font-size: 11px; white-space: nowrap; margin-bottom: 5px; }
+.compass-legend i { width: clamp(42px, 8vw, 104px); height: 7px; border-radius: 2px; }
+.legend-unknown { display: inline-block; width: 10px; height: 9px; border: 1px solid #aeb9c4; border-radius: 2px; background: #4c5d6d; }
+.compass-evidence { margin: 11px 12px 0; }
+.compass-card { background: #20394c; border: 1px solid var(--border); border-radius: 8px; padding: 10px; }
+.compass-card h3 { font-size: 13px; }
+.compass-numbers { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 9px 0 3px; }
+.compass-numbers small, .policy-list small { color: var(--muted); font-size: 10px; display: block; }
+.compass-numbers strong { display: block; font-size: 18px; font-variant-numeric: tabular-nums; color: var(--gold); }
+.compass-plot {
+  position: relative; margin: 22px 24px; height: 88px;
+  background: linear-gradient(90deg, #173a53, #2d354b);
+  border: 1px solid #9db9ca5e;
+}
+.compass-plot::before, .compass-plot::after { content: ''; position: absolute; background: #a7c7dd70; }
+.compass-plot::before { left: 50%; width: 1px; inset-block: 0; }
+.compass-plot::after { top: 50%; height: 1px; inset-inline: 0; }
+.compass-plot span { position: absolute; font-size: 9px; color: var(--muted); white-space: nowrap; }
+.plot-north, .plot-south { left: 50%; transform: translateX(-50%); }
+.plot-north { top: -15px; }
+.plot-south { bottom: -16px; }
+.plot-west, .plot-east { top: 50%; transform: translateY(-50%); }
+.plot-west { left: -23px; }
+.plot-east { right: -24px; }
+.plot-point { position: absolute; width: 10px; height: 10px; border-radius: 50%; border: 1px solid #182a3a; background: var(--gold); transform: translate(-50%, -50%); z-index: 1; }
+.axis-reading { padding: 7px 3px; border-bottom: 1px solid var(--border); font-size: 11px; line-height: 1.4; }
+.axis-reading summary { cursor: pointer; font-weight: 650; }
+.axis-reading p { color: var(--muted); margin: 4px 0; }
+.axis-reading a { font-size: 11px; overflow-wrap: anywhere; }
+.policy-list { list-style: none; padding: 0; margin: 4px 0; }
+.policy-list li { padding: 5px 0 6px; border-top: 1px solid var(--border); }
+.policy-list li:first-child { border-top: none; }
+@media (max-width: 680px) { .optional-layers { display: none; } }
