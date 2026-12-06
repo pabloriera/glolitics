@@ -1881,3 +1881,10 @@
 - [x] Build the shared database, verify both atlas exports and source horizons, and update the Mexico coverage note.
 - [x] Integrate the selected Mexico source intervals in both atlas views.
 - [ ] Collect comparable 2026 institutional readings, pre-1945 policies and source material for earlier local and Indigenous government.
+
+### Peru political compass review from 1800
+
+- [x] Verify colonial, independence-era, republican and concurrent local source scopes, including Peruvian country-year coverage. [Peru compass and feature review](docs/peru-compass-review.md)
+- [x] Verify the 2020–2021 change in government and source the national economic programmes through the 6 December 2026 cutoff.
+- [x] Validate all selected annual candidates and both atlas views, and verify the shared database and published coverage summary.
+- [ ] Research pre-1945 local economic evidence, regional governance features and comparable 2026 national institutional measurements.
