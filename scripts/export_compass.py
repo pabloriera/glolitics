@@ -246,7 +246,7 @@ def export_compass(db, territories, last_year, extract, write, economic, institu
             write(f"parties/{area}", rows)
 
     gaps = coverage(db, territories, frames, last_year, programmes)
-    evidence, audited_model = fill_estimates(db, territories, frames, last_year, economic, institutional, documented_on, supplemental, sources["crosswalk"])
+    evidence, audited_model, world = fill_estimates(db, territories, frames, last_year, economic, institutional, documented_on, supplemental, sources["crosswalk"])
     gaps["model"] = audited_model
     write("compass-coverage", gaps)
     write("compass-model-evidence", evidence)
@@ -257,3 +257,4 @@ def export_compass(db, territories, last_year, extract, write, economic, institu
     summary["partyCountryAreas"] = len(with_parties)
     summary["defaultYear"] = int(best_year)
     print(f"Compass coverage: {summary}")
+    return frames, world

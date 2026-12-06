@@ -9,6 +9,7 @@ from pathlib import Path
 
 from build_world_history import build
 from export_compass import export_compass
+from export_network import export_network
 from prepare_atlas_sources import HISTORICAL_CODES, REFERENCE
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -166,7 +167,10 @@ def main():
             db.row_factory = sqlite3.Row
             territories = territory_rows(db)
             latest = max(export_authorities(db, territories), last_score_year)
-            export_compass(db, territories, latest, extract, write, economic, institutional, supplemental)
+            compass, priors = export_compass(db, territories, latest, extract, write, economic, institutional, supplemental)
+    seats = json.loads((REFERENCE / "network-seat-timeline.json").read_bytes())
+    joins = json.loads((REFERENCE / "network-series-joins.json").read_bytes())
+    export_network(territories, latest, compass, priors, extract("network-geography"), extract("network-features"), seats, joins, write)
     write("index", {"lastYear": latest, "lastScoreYear": last_score_year, "territories": territories})
     world = geodata(territories)
     world["boundaries"]["features"].extend(extract("compass-europe-geography")["features"])

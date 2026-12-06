@@ -1,0 +1,14 @@
+[
+  {"unit":"USA","from":1800,"through":1885,"label":"United States","seat":"Washington, D.C.","point":[-77.03667,38.895],"title":"U.S. Senate · Moving to Washington","url":"https://www.senate.gov/about/historic-buildings-spaces/capitol/moving-to-washington.htm"},
+  {"unit":"CHN","from":1800,"through":1911,"label":"Qing Empire","seat":"Beijing","point":[116.3883,39.92889],"title":"Britannica · Qing dynasty","url":"https://www.britannica.com/topic/Qing-dynasty"},
+  {"unit":"CHN","from":1928,"through":1936,"label":"Republic of China","seat":"Nanjing","point":[118.7969,32.0603],"title":"Archontology · Heads of State, Nanjing and Chongqing","url":"https://www.archontology.org/nations/china/china-roc/00_1927_48_s.php"},
+  {"unit":"CHN","from":1938,"through":1945,"label":"Republic of China · National Government","seat":"Chongqing","point":[106.5516,29.563],"title":"Archontology · Heads of State, Nanjing and Chongqing","url":"https://www.archontology.org/nations/china/china-roc/00_1927_48_s.php"},
+  {"unit":"CHN","from":1946,"through":1948,"label":"Republic of China","seat":"Nanjing","point":[118.7969,32.0603],"title":"Archontology · Heads of State, Nanjing and Chongqing","url":"https://www.archontology.org/nations/china/china-roc/00_1927_48_s.php"},
+  {"unit":"BRA","from":1822,"through":1885,"label":"Empire of Brazil","seat":"Rio de Janeiro","point":[-43.1964,-22.9083],"title":"Britannica · Rio de Janeiro's history","url":"https://www.britannica.com/place/Rio-de-Janeiro-Brazil/History"},
+  {"unit":"IRN","from":1800,"through":1885,"label":"Qajar Iran","seat":"Tehran","point":[51.4215,35.6944],"title":"Britannica · Tehran's history","url":"https://www.britannica.com/place/Tehran/History"},
+  {"unit":"JPN","from":1800,"through":1867,"label":"Tokugawa Shogunate","seat":"Edo","point":[139.753,35.6852],"title":"Britannica · Tokyo's history","url":"https://www.britannica.com/place/Tokyo/History"},
+  {"unit":"JPN","from":1869,"through":1885,"label":"Meiji Japan","seat":"Tokyo","point":[139.753,35.6852],"title":"Britannica · Tokyo's history","url":"https://www.britannica.com/place/Tokyo/History"},
+  {"unit":"IND","from":1858,"through":1885,"label":"British India","seat":"Calcutta","point":[88.32468,22.49497],"title":"Britannica · Kolkata's history","url":"https://www.britannica.com/place/Kolkata/History"},
+  {"unit":"ARG","from":1854,"through":1860,"label":"Argentine Confederation","seat":"Paraná","point":[-60.5238,-31.7337],"title":"Britannica · Paraná","url":"https://www.britannica.com/place/Parana-Argentina"},
+  {"unit":"ZAF","from":2020,"through":2026,"label":"South Africa","seat":"Pretoria","point":[28.2119,-25.7461],"title":"South African Government · Provincial and national capitals","url":"https://www.gov.za/about-sa/south-africas-provinces"}
+]

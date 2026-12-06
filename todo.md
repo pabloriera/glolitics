@@ -1728,3 +1728,10 @@
 - [x] Preserve direct coordinates and build complete, provenance-linked estimates for 1800 onward. The annual audit verifies all 56,296 inventory area-years on each axis.
 - [x] Render confidence with color strength and hatching. Verify the 1841 map with 22 dated European polygons and explicitly labeled present-day reference outlines.
 - [x] Verify the SQLite build, repeat the atlas export byte for byte, and pass all 20 desktop and mobile Playwright checks on the public release. [1841 atlas](https://rawcdn.githack.com/pabloriera/glolitics/3115f711a2c90b2d58e44bd28cc12614093302a9/index.html?year=1841&layer=economic)
+
+### Government network and historical feature vectors
+
+- [x] Research measurable institutions and economic organization for monarchies, empires, and colonial administrations. [Research and feature definitions](docs/government-network.md)
+- [x] Export dated government nodes, sourced seats, land-border links, and 16 numerical feature columns with evidence and missing values. Verified 53,403 node-years, 60,262 link-years, and 469 reviewed colonial or occupied node-years.
+- [x] Add the year-linked government network, geography and feature evidence, selectable colors, and downloadable graph data. Verify the capital marker and Brazil’s 1959–1960 seat change on both screen sizes.
+- [x] Reproduce both graph extracts, verify the SQLite and atlas builds, and pass all 26 desktop and mobile cases against the public release, including a focused rerun of the affected map checks. [Public government network](https://rawcdn.githack.com/pabloriera/glolitics/e4dd00811de855e83beb83208b1c1ec98434aca5/index.html?view=network&year=1841&feature=authority)

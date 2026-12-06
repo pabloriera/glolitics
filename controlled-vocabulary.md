@@ -74,6 +74,10 @@ This register defines the approved terms for the Glolitics project. The register
 | `political-compass-coordinate` | Political compass coordinate | Compass score | A signed value on a political compass dimension for a defined unit and observation date, with an explicit method and source scope. |
 | `political-compass-estimate` | Political compass estimate | Modeled compass coordinate | A political compass coordinate inferred using documented proxy measures, other dated observations, or a reference prior. Record the estimation method, input scope, and evidence strength. |
 | `compass-reference-prior` | Compass reference prior | | A political compass estimate using a documented reference population or an explicitly uninformed starting value. Its scope is the reference population and year. |
+| `government-network` | Government network | Political geography graph | A dated graph whose nodes represent mapped governments, separately recorded administrations, or explicitly marked geographic references and whose edges represent a stated relationship. |
+| `government-network-node` | Government network node | Government node | A dated vertex with a geographic scope, seat or labeled locator, and an optional feature vector. |
+| `government-feature-vector` | Government feature vector | Political feature vector | An ordered set of numerical or missing features for a defined government or observation unit, with scales, scope, dates, and provenance. |
+| `land-neighbor-link` | Land-neighbor link | Land adjacency | An undirected edge for two areas sharing a positive-length land boundary in a declared geographic source. |
 | `source` | Source | | An identifiable publication or dataset from which evidence is collected. |
 | `source-version` | Source version | Source edition | A specific captured edition of a source. |
 | `field-evidence` | Field evidence | | A link from an asserted value to a source version and a locator precise enough to verify that value. |

@@ -1,0 +1,175 @@
+"""Join graph geography and dated feature observations to one reusable frame per year."""
+from collections import Counter, defaultdict
+
+FIRST_YEAR = 1800
+METHOD = "https://github.com/pabloriera/glolitics/blob/main/docs/government-network.md"
+SOURCES = {
+    "cshapes": ["CShapes 2.0", "https://icr.ethz.ch/data/cshapes/", "CC BY-NC-SA 4.0"],
+    "europe": ["CShapes-Europe", "https://icr.ethz.ch/data/cshapes/", "CC BY-NC-SA 4.0"],
+    "reference": ["Natural Earth v5.1.2", "https://github.com/nvkelso/natural-earth-vector/tree/v5.1.2/geojson", "Public domain"],
+    "vdem": ["V-Dem Country-Year v16", "https://www.v-dem.net/documents/70/codebook_v16.pdf", "CC BY-SA 4.0"],
+    "lied": ["Lexical Index of Electoral Democracy v6.9", "https://doi.org/10.7910/DVN/WPKNIT", "CC0 1.0"],
+    "gli": ["Global Leader Ideology", "https://doi.org/10.7910/DVN/RTLDXF", "CC0 1.0"],
+    "parlgov": ["ParlGov state–market positions", "https://doi.org/10.7910/DVN/2VZ5ZC", "CC0 1.0"],
+    "policy": ["Glolitics government programme", "https://github.com/pabloriera/glolitics/blob/main/docs/political-compass.md", "Source-specific"],
+    "estimate": ["Glolitics compass estimation method", "https://github.com/pabloriera/glolitics/blob/main/docs/compass-estimates.md", "Source-specific"],
+}
+FEATURES = (
+    ("economic", "Economic left–right", -1, 1, "Left", "Right", "compass"),
+    ("authority", "Liberty–authority", -1, 1, "Liberty", "Authority", "compass"),
+    ("civil-liberties", "Civil liberties", 0, 1, "Weaker", "Stronger", "vdem"),
+    ("judicial-checks", "Judicial checks", 0, 1, "Weaker", "Stronger", "vdem"),
+    ("legislative-checks", "Legislative checks", 0, 1, "Weaker", "Stronger", "vdem"),
+    ("equal-protection", "Equal protection", 0, 1, "Weaker", "Stronger", "vdem"),
+    ("freedom-from-forced-labor-men", "Freedom from forced labor, men", 0, 1, "Weaker", "Stronger", "vdem"),
+    ("freedom-from-forced-labor-women", "Freedom from forced labor, women", 0, 1, "Weaker", "Stronger", "vdem"),
+    ("electoral-index", "Electoral democracy", 0, 1, "Lower", "Higher", "lied"),
+    ("political-liberties", "Political liberties", 0, 1, "Absent", "Present", "lied"),
+    ("sovereignty", "Sovereignty", 0, 1, "Non-sovereign", "Sovereign", "lied"),
+    ("elected-executive", "Electoral executive selection", 0, 1, "Absent", "Present", "lied"),
+    ("elected-legislature", "Elected legislature", 0, 1, "Absent", "Present", "lied"),
+    ("competitive-elections", "Competitive elections", 0, 1, "Absent", "Present", "lied"),
+    ("male-suffrage", "Broad male citizen suffrage", 0, 1, "Absent", "Present", "lied"),
+    ("female-suffrage", "Broad female citizen suffrage", 0, 1, "Absent", "Present", "lied"),
+)
+
+
+def seat_timeline(records):
+    index = defaultdict(dict)
+    for row in records:
+        for year in range(row["from"], row["through"] + 1):
+            if year in index[row["unit"]]:
+                raise ValueError(f"Conflicting government seats for {row['unit']}, {year}")
+            index[row["unit"]][year] = row
+    return index
+
+
+def compass_values(unit, fallback):
+    vectors, proofs = [], []
+    for axis in ("x", "y"):
+        measured = unit.get(axis)
+        estimate = unit.get("m", {}).get(axis, fallback[axis])
+        if measured:
+            source = measured[1] if axis == "x" else "vdem"
+            record = measured[2] if axis == "x" else measured[4]
+            vectors.append(measured[0])
+            proofs.append({"source": source, "scope": record, "strength": 1,
+                           "record": str(measured[3])})
+        else:
+            value, strength, evidence_key = estimate
+            vectors.append(value)
+            proofs.append({"source": "estimate", "strength": strength, "record": evidence_key})
+    return vectors, proofs
+
+
+def node(reading, features, fallback, year, unit, identifier, area, name, capital, point, geography, seat_info):
+    result = {"id": identifier, "area": area, "unit": unit, "label": name, "seat": capital,
+              "point": point, "geography": geography, "seatSource": seat_info}
+    vector, proof = compass_values(reading.get(unit, {}), fallback)
+    result["compass"] = proof
+    direct = {}
+    for source in ("vdem", "lied"):
+        row = features[source].get(str(year), {}).get(unit)
+        width = sum(feature[-1] == source for feature in FEATURES)
+        if row:
+            if len(row[-1]) != width:
+                raise ValueError(f"Unexpected {source} feature count for {unit}, {year}")
+            vector.extend(row[-1])
+            direct[source] = {"scope": row[0], "record": "/".join(str(item) for item in row[1:-1] if item is not None)}
+        else:
+            vector.extend([None] * width)
+    if len(vector) != len(FEATURES) or any(value is not None and not feature[2] <= value <= feature[3]
+                                          for value, feature in zip(vector, FEATURES)):
+        raise ValueError(f"Invalid feature vector for {unit}, {year}")
+    result.update(vector=vector, evidence=direct)
+    return result
+
+
+def reviewed_series(rows, features):
+    groups = defaultdict(dict)
+    for row in rows:
+        code, unit = row["code"], row["unit"]
+        for year in range(row["from"], row["through"] + 1):
+            vdem = features["vdem"].get(str(year), {}).get(unit)
+            lied = features["lied"].get(str(year), {}).get(unit)
+            if vdem and vdem[1] != row["vdem"]:
+                raise ValueError(f"V-Dem identity changed for {unit}, {year}")
+            if lied and lied[1:3] != [row["cow"], row["vdem"]]:
+                raise ValueError(f"LIED identity changed for {unit}, {year}")
+            if vdem or lied:
+                groups[year][code] = row
+    return groups
+
+
+def capital_override(seats, unit, year, label, seat, point, source):
+    if (row := seats.get(unit, {}).get(year)):
+        return row["label"], row["seat"], row["point"], {"title": row["title"], "url": row["url"]}
+    return label, seat, point, {"source": source} if seat else None
+
+
+def historical_label(code, year, label):
+    if code == "365":
+        if year <= 1916:
+            return "Russian Empire"
+        if 1922 <= year <= 1990:
+            return "Soviet Union"
+        return "Russia"
+    if code == "640":
+        return "Ottoman Empire" if year <= 1921 else "Türkiye"
+    if code == "750" and year < 1947:
+        return "British India"
+    return label
+
+
+def export_network(territories, last_year, compass, priors, geography, features, timeline, aliases, write):
+    seats = seat_timeline(timeline)
+    reviewed = reviewed_series(aliases, features)
+    iso_to_area = {area["iso"]: area["id"] for area in territories if area["iso"]}
+    manifest = {"version": 1, "scope": [FIRST_YEAR, last_year], "anchor": "31 December",
+                "features": FEATURES, "sources": SOURCES, "method": METHOD}
+    annual = {}
+    for year in range(FIRST_YEAR, last_year + 1):
+        reading = compass.get(str(year), {"units": {}, "gw": {}})
+        geometry = geography["years"].get(str(year), {"nodes": [], "links": [], "covered": []})
+        covered = set(geometry["covered"])
+        nodes, links, dated = [], [], {}
+        for index in geometry["nodes"]:
+            code, label, capital, point, _, _, source = geography["dated"][index]
+            local = reviewed.get(year, {}).get(code) if source == "cshapes" else None
+            unit = reading["gw"].get(code) or (local["unit"] if local else None)
+            if local and unit != local["unit"]:
+                raise ValueError(f"Conflicting historical series for {code}, {year}")
+            area = iso_to_area.get(unit, "")
+            if area:
+                covered.add(unit)
+            name = historical_label(code, year, label) if source == "cshapes" else label
+            if local and local.get("label"):
+                name = local["label"]
+            name, capital, point, seat_info = capital_override(seats, unit, year, name, capital, point, source)
+            identifier = dated[index] = f"gw:{code}"
+            result = node(reading["units"], features, priors[year], year, unit, identifier, area, name, capital, point, source, seat_info)
+            if local:
+                result["seriesNote"] = [local["scope"], METHOD.rsplit("/", 1)[0] + "/" + local["history"]]
+            nodes.append(result)
+        links.extend([dated[left], dated[right], geography["dated"][left][-1]] for left, right in geometry["links"])
+
+        references = set(geography["references"]) - covered
+        for key in sorted(references):
+            area, label, capital, point, locator = geography["references"][key]
+            if year < 2020:
+                capital, point = None, locator
+            label, capital, point, seat_info = capital_override(seats, key, year, label, capital, point, "reference")
+            nodes.append(node(reading["units"], features, priors[year], year, key, f"ref:{key}", area, label, capital, point,
+                              "reference", seat_info))
+        links.extend([f"ref:{left}", f"ref:{right}", "reference"] for left, right in geography["referenceLinks"]
+                     if left in references and right in references)
+        ids = {item["id"] for item in nodes}
+        if len(ids) != len(nodes) or any(left == right or left not in ids or right not in ids for left, right, _ in links):
+            raise ValueError(f"Invalid graph for {year}")
+        frame = {"version": 1, "year": year, "nodes": nodes, "links": links}
+        write(f"network/{year}", frame)
+        annual[year] = {"nodes": len(nodes), "seats": sum(bool(item["seat"]) for item in nodes),
+                        "datedNodes": len(dated), "links": len(links), "datedLinks": len(geometry["links"]),
+                        "featureCoverage": dict(Counter(feature[0] for item in nodes
+                                                       for feature, value in zip(FEATURES, item["vector"]) if value is not None))}
+    write("network/index", {**manifest, "coverage": annual})

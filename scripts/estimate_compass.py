@@ -219,6 +219,14 @@ def fill_estimates(db, territories, frames, last_year, economic, institutional, 
             "note": "No eligible era observations. Zero is the model's starting value and gives no evidence that the place or government was centrist.",
         } for axis in AXES
     }
+    world = {}
+    for year in years:
+        world[year] = {}
+        for axis in AXES:
+            point = priors.get((year, axis, "World"), (0, 0.10, f"neutral-prior|{axis}"))
+            world[year][axis] = point
+            if point[2] in prior_evidence:
+                evidence[point[2]] = prior_evidence[point[2]]
     results = {axis: Counter() for axis in AXES}
     annual = {}
     for year in years:
@@ -252,10 +260,11 @@ def fill_estimates(db, territories, frames, last_year, economic, institutional, 
     expected = len(years) * len(inventory)
     if any(sum(results[axis].values()) != expected for axis in AXES):
         raise ValueError("An inventory coordinate is missing")
-    return evidence, {
+    audit = {
         "scope": [FIRST_ESTIMATE_YEAR, last_year], "inventory": len(inventory),
         "areaYears": expected, "blankCoordinates": 0,
         "additionalReferenceAreas": sorted(supplemental),
         "byAxis": {axis: {kind: results[axis][kind] for kind in OUTCOMES} for axis in AXES},
         "annual": annual,
     }
+    return evidence, audit, world
