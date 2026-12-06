@@ -1750,7 +1750,8 @@
 
 ### Timeline keyboard control and December 2026 coverage
 
-- [ ] Add Space as a play/pause shortcut and verify native keyboard behavior in other controls.
+- [x] Add Space as a play/pause shortcut and verify native keyboard behavior in other controls on desktop and mobile.
 - [x] Audit the latest authority and indicator evidence through 6 December 2026 across all 248 areas. Add the dated sovereign roster and two official territory releases, export the per-area audit, and verify the counts and sources. [Coverage findings](docs/december-2026-coverage.md)
-- [ ] Use the latest supported data within the selected year and verify the updated atlas and audit on desktop and mobile.
+- [x] Use the latest supported authority and cabinet records within the selected year. Verify authority ordering, December citations in both views, and the archive cutoff on desktop and mobile.
+- [ ] Verify the December release on the public atlas and confirm the source merge on `main`.
 - [ ] Research December attestations for the remaining 30 sovereign countries and 47 other areas, including the 40 areas without direct 2026 records. Review direct policy and institutional evidence for both 2026 compass axes.

@@ -8,7 +8,7 @@ import tempfile
 import urllib.request
 from collections import defaultdict
 from contextlib import closing
-from datetime import date
+from datetime import date, timedelta
 from pathlib import Path
 
 OUTPUT = Path(__file__).resolve().parents[1] / "web/reference/alignment.json.gz"
@@ -107,13 +107,13 @@ def extract(database):
                 "stateMarket": state_market,
             }
 
-            # Cabinet start and end are interpreted at the January 1 map date.
+            # Use year-end, bounded by the last day covered by the pinned release.
             for year in range(first.year, end.year + 1):
-                snapshot = date(year, 1, 1)
-                if first <= snapshot < end:
+                snapshot = min(date(year, 12, 31), COVERAGE_END - timedelta(days=1))
+                if snapshot.year == year and first <= snapshot < end:
                     if country in years[year]:
                         raise ValueError(f"Overlapping annual alignments for {country}, {year}")
-                    years[year][country] = record
+                    years[year][country] = dict(record, asOf=snapshot.isoformat())
 
     return {"source": SOURCE, "historicalCodes": HISTORICAL_CODES, "years": years}
 

@@ -1,5 +1,5 @@
 import { ArrowUpRight } from 'lucide-react';
-import { axisReading, strengthLabel, compassMethod, gliSource, institutionalSource, partySource, type Compass, type CompassUnit, type Estimate, type EstimateEvidence, type PartyPosition } from './data';
+import { axisReading, displayDate, strengthLabel, compassMethod, gliSource, institutionalSource, partySource, type Compass, type CompassUnit, type Estimate, type EstimateEvidence, type PartyPosition } from './data';
 
 function signed(value: number) {
   return value > 0 ? `+${value.toFixed(2)}` : value.toFixed(2);
@@ -46,7 +46,6 @@ export function CompassEvidence({ compass, unit, year, parties, parlGovUrl, mode
   const estimatedX = unit?.m?.x;
   const estimatedY = unit?.m?.y;
   const coordinates = [['Economic left–right', economicPoint], ['Liberty–authority', authorityPoint]] as const;
-  const date = `${year}-12-31`;
   const programme = x?.[1] === 'policy' ? compass.programmes[x[3]] : undefined;
 
   return (
@@ -72,10 +71,10 @@ export function CompassEvidence({ compass, unit, year, parties, parlGovUrl, mode
         <summary>Economic evidence</summary>
         {x ? <>
           <p><strong>{x[2]}</strong>{x[1] === 'gli' && x[3] && !['none', 'not applicable'].includes(x[3]) ? ` · ${x[3]}` : ''}</p>
-          {programme ? <>
-            <p>Reviewed government programme · 31 December</p>
+          {x[1] === 'policy' && programme ? <>
+            <p>Reviewed government programme · {displayDate(x[4])}</p>
             <ul className="policy-list">
-              {programme.records.filter((row) => row.from <= date && date <= row.through).map((row) => (
+              {programme.records.filter((row) => row.from <= x[4] && x[4] <= row.through).map((row) => (
                 <li key={row.observation}>
                   <p>{row.summary}</p>
                   <small>{row.domain.replaceAll('-', ' ')} · {row.date} · {row.locator}</small>
@@ -88,8 +87,8 @@ export function CompassEvidence({ compass, unit, year, parties, parlGovUrl, mode
           </> : x[1] === 'gli' ? <>
             <p>Published {x[4] === 'hog' ? 'head-of-government' : 'effective leader'} category · 31 December</p>
             <a href={gliSource} target="_blank" rel="noreferrer">Global Leader Ideology · COW {x[5]} <ArrowUpRight size={12} /></a>
-          </> : <>
-            <p>Governing-party estimate · {x[3]} · ParlGov state–market {x[4]}</p>
+          </> : x[1] === 'parlgov' && <>
+            <p>Governing-party estimate · {x[3]} · ParlGov state–market {x[4]} · {displayDate(x[5])}</p>
             <a href={parlGovUrl} target="_blank" rel="noreferrer">ParlGov cabinet and party data <ArrowUpRight size={12} /></a>
           </>}
         </> : estimatedX ? <ModelEvidence estimate={estimatedX} evidence={modelEvidence?.[estimatedX[2]]} failed={evidenceFailed} />
