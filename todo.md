@@ -1806,3 +1806,10 @@
 - [x] Verify Morrison and Albanese economic policy observations and review the 2020–2021 change in sources and the 2022 transfer of government. [Australia compass and feature review](docs/australia-compass-review.md)
 - [x] Validate the source choices by year and feature and confirm that both atlas exports use the same local policy values.
 - [ ] Integrate the reviewed source choices and alternate observations in both atlas views.
+
+### Saudi Arabia political compass review from 1800
+
+- [x] Verify the Saudi state, Hejaz and Nejd, and other local scopes and the dates of the published feature series. [Saudi Arabia compass and feature review](docs/saudi-arabia-compass-review.md)
+- [x] Compare the 2014 end of Saudi GLI coverage with implemented economic measures from December 2019 and verify independent 2026 institutional and economic evidence.
+- [x] Verify the SQLite build, README coverage check and common economic values in the territory and network exports.
+- [ ] Research multi-domain policy evidence for Saudi Arabia before 1945 and in 2015–2018, comparable indicators for concurrent historical authorities and separately measured institutional features in 2026.
