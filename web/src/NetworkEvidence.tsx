@@ -86,6 +86,7 @@ export function FeatureReviewEvidence({ index, record, feature }: { index: Netwo
   const review = key ? index.reviews?.[key] : undefined;
   const label = index.features.find(([id]) => id === feature)?.[1];
   if (!review || !label) return null;
+  const withheld = record.withheldFeatures?.[feature];
 
   return <details className="axis-reading">
     <summary>Territory review</summary>
@@ -105,5 +106,9 @@ export function FeatureReviewEvidence({ index, record, feature }: { index: Netwo
         {sourceLink(index, source)}
       </div>
     ))}
+    {withheld && <div className="network-source">
+      <p><strong>Original source value</strong> · {withheld[0].toFixed(2)}</p>
+      {sourceLink(index, withheld[1])}
+    </div>}
   </details>;
 }

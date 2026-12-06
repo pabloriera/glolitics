@@ -217,6 +217,18 @@ test('uses a comparable Australian cabinet source across the change of governmen
   await expect(evidence(page).getByText(/Alternative economic reading.*Albanese/)).toBeVisible();
 });
 
+test('withholds the Algeria 1830 sovereignty reading and keeps the original value visible', async ({ page }) => {
+  await openAtlas(page, '?year=1830&view=network&node=ref:DZA&feature=sovereignty');
+  await expect(governmentEvidence(page).locator('[data-feature="sovereignty"] dd')).toHaveText('—');
+  await governmentEvidence(page).getByText('Territory review', { exact: true }).click();
+  await expect(governmentEvidence(page).getByText(/Incompatible source/)).toBeVisible();
+  await expect(governmentEvidence(page).getByText(/Original source value.*1\.00/)).toBeVisible();
+  await page.getByRole('button', { name: 'Territory', exact: true }).click();
+  await expect(evidence(page).locator('[data-feature="sovereignty"] dd')).toHaveText('—');
+  await evidence(page).getByText('Territory review', { exact: true }).click();
+  await expect(evidence(page).getByText(/Original source value.*1\.00/)).toBeVisible();
+});
+
 test('renders clickable reference geography with evidence and confidence in 1841', async ({ page }) => {
   await openAtlas(page, '?year=1841&layer=economic');
   await expect(page.locator('.legend')).toContainText('248 reference areas');

@@ -34,7 +34,7 @@ def load_reviews(db, through_year, supplemental):
             raise ValueError(f"Review must use the matching inventory or supplemental scope: {row['id']}")
         if feature in ("economic", "authority"):
             allowed = allowed | {CARRY}
-        if feature == "economic":
+        if feature != "authority":
             allowed = allowed | {WITHHOLD}
         if method not in allowed | {GAP}:
             raise ValueError(f"Source method not applicable to feature: {row['id']}")
@@ -67,7 +67,7 @@ def reviewed_estimates(frames, decisions, network_features):
             continue
         axis = axes.get(feature)
         for year in range(decision["from"], decision["through"] + 1):
-            if method == WITHHOLD:
+            if method == WITHHOLD and axis == "x":
                 unit_data = frames.get(str(year), {}).get("units", {}).get(unit, {})
                 if "x" in unit_data or not unit_data.get("economicAlternatives"):
                     raise ValueError(f"Withholding must apply to an incompatible existing source: {identifier}, {year}")
@@ -89,8 +89,9 @@ def reviewed_estimates(frames, decisions, network_features):
                 value = coordinate(year, unit, axis)
                 valid = value is not None and (method == "vdem" or value[1] == method)
             else:
-                row = network_features[method].get(str(year), {}).get(unit)
-                columns = [item[0] for item in FEATURES if item[-1] == method]
+                source = next(iter(SOURCE_METHODS[feature]))
+                row = network_features[source].get(str(year), {}).get(unit)
+                columns = [item[0] for item in FEATURES if item[-1] == source]
                 valid = row is not None and row[-1][columns.index(feature)] is not None
             if not valid:
                 raise ValueError(f"Reviewed source coordinate is missing for {identifier}, {year}")
