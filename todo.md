@@ -1766,8 +1766,9 @@
 - [x] Verify India, Argentina, and Kazakhstan, with a separate Falkland Islands (Malvinas) evidence-gap review. Validate 37,568 annual feature decisions and browser examples of the 2020–21 comparisons and the incompatible Argentina 2001 source.
 - [x] Confirm India, Argentina, Kazakhstan, and the Falkland Islands (Malvinas) gap review on the public atlas and verify the source merge on `main`. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
 - [x] Verify Algeria, the Democratic Republic of the Congo, and Saudi Arabia and validate all 48,464 published annual feature decisions. Check the original Algeria 1830 sovereignty reading and its exclusion from the liberty–authority estimate.
-- [ ] Verify the fourth batch on the public atlas and confirm the source merge on `main`.
-- [ ] Continue with Mexico, Indonesia, and Sudan, then the remaining countries and other areas in the surface-area queue.
+- [x] Verify the fourth batch on the public atlas and confirm the source merge on `main`. Pass desktop and mobile checks of the Algeria and China source conflicts. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
+- [ ] Review and verify Mexico, Indonesia, and Sudan in both atlas views, then publish the fifth batch.
+- [ ] Continue with Libya, Iran, and Mongolia, then the remaining countries and other areas in the surface-area queue.
 
 ### Russia political compass review from 1800
 
