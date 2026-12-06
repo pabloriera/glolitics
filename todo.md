@@ -1770,9 +1770,10 @@
 - [x] Verify that estimates for earlier years exclude programme measures enacted in later years. Pass the 2024 and 2025 Indonesia regression check on desktop and mobile.
 - [x] Verify all 59,360 annual feature decisions across both atlas exports, including the Mexico, Indonesia, and Sudan reviews.
 - [x] Verify the fifth batch on the public atlas and confirm the source merge on `main`. Pass desktop and mobile checks of Mexico, Indonesia, Sudan and the Indonesia programme dates. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
-- [ ] Review and verify Libya, Iran, and Mongolia in both atlas views, then publish the sixth batch.
-- [ ] Use a cited reference prior when newly documented authorities make extrapolation from the previous government inappropriate. Verify the 2026 Iranian succession.
-- [ ] Continue with the remaining countries and other areas in the surface-area queue.
+- [x] Verify all 70,256 annual feature decisions across both atlas exports, including Libya, Iran, Mongolia and the bounded Italian Libya network series.
+- [ ] Verify the sixth batch on the public atlas and confirm the source merge on `main`.
+- [x] Use a cited reference prior when newly documented authorities make extrapolation from the previous government inappropriate. Pass desktop and mobile checks of the Iran 2026 succession and the selected Argentine programme with its GLI alternative.
+- [ ] Continue with Peru, Chad, and Niger, then the remaining countries and other areas in the surface-area queue.
 
 ### Russia political compass review from 1800
 
@@ -1814,7 +1815,7 @@
 - [x] Compare the colonial, First Nations, and Commonwealth records with the source scope of the existing features.
 - [x] Verify Morrison and Albanese economic policy observations and review the 2020–2021 change in sources and the 2022 transfer of government. [Australia compass and feature review](docs/australia-compass-review.md)
 - [x] Validate the source choices by year and feature and confirm that both atlas exports use the same local policy values.
-- [ ] Integrate the reviewed source choices and alternate observations in both atlas views.
+- [x] Integrate the reviewed Australian source choices and alternate observations in both atlas views.
 
 ### India political compass review
 
@@ -1896,7 +1897,7 @@
 - [x] Verify the historical and independent national source scopes and distinguish the monarchy, presidency, leadership, and concurrent regional authorities. [Iran feature review](docs/iran-compass-review.md)
 - [x] Check the 2020–21 economic source changes against dated policy evidence and document later changes with their own measures and scopes.
 - [x] Validate the reviewed decisions and underlying evidence in both atlas views.
-- [ ] Integrate the verified Iran decisions into the shared feature review and publish the atlas.
+- [x] Integrate the verified Iran decisions into the shared feature review.
 - [ ] Extend direct economic evidence after 2020 and for historical domestic and regional programmes. Review 2026 institutional evidence after the leadership succession.
 
 ### Mongolia political compass review from 1800
@@ -1904,4 +1905,5 @@
 - [x] Audit the dated Qing, autonomy, occupation, republican and national scopes and all 16 features through 6 December 2026. [Mongolia compass review](docs/mongolia-compass-review.md)
 - [x] Compare the 2020–21 economic estimates with dated Child Money and utility measures. Verify payment and price intervention evidence under the 2026 cabinet.
 - [x] Verify the shared build, README coverage and both atlas exports for the supported economic and institutional readings.
-- [ ] Integrate the reviewed intervals and research banner and frontier institutions, earlier national economic instruments, 2017–19 and 2022–25 gaps, and comparable 2026 institutional readings.
+- [x] Integrate the reviewed Mongolia source intervals in both atlas views.
+- [ ] Research banner and frontier institutions, earlier national economic instruments, 2017–19 and 2022–25 gaps, and comparable 2026 institutional readings.
