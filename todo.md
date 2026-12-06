@@ -1771,9 +1771,11 @@
 - [x] Verify all 59,360 annual feature decisions across both atlas exports, including the Mexico, Indonesia, and Sudan reviews.
 - [x] Verify the fifth batch on the public atlas and confirm the source merge on `main`. Pass desktop and mobile checks of Mexico, Indonesia, Sudan and the Indonesia programme dates. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
 - [x] Verify all 70,256 annual feature decisions across both atlas exports, including Libya, Iran, Mongolia and the bounded Italian Libya network series.
-- [x] Verify the sixth batch on the public atlas and confirm the source merge on `main`. Confirm the live register and the Libya, Iran, and Mongolia desktop and mobile checks. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
+- [x] Verify the sixth batch on the public atlas and confirm the source merge on `main`. Confirm the live register and the Libya, Iran, and Mongolia checks. Pass the complete 52-test Playwright suite on desktop and mobile. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
 - [x] Use a cited reference prior when newly documented authorities make extrapolation from the previous government inappropriate. Pass desktop and mobile checks of the Iran 2026 succession and the selected Argentine programme with its GLI alternative.
-- [ ] Continue with Peru, Chad, and Niger, then the remaining countries and other areas in the surface-area queue.
+- [x] Verify all 81,152 annual feature decisions in both atlas exports, including Peru, Chad, and Niger.
+- [ ] Verify the seventh batch on the public atlas and confirm the source merge on `main`.
+- [ ] Continue with Angola, Mali, and South Africa, then the remaining countries and other areas in the surface-area queue.
 
 ### Russia political compass review from 1800
 
@@ -1907,3 +1909,26 @@
 - [x] Verify the shared build, README coverage and both atlas exports for the supported economic and institutional readings.
 - [x] Integrate the reviewed Mongolia source intervals in both atlas views.
 - [ ] Research banner and frontier institutions, earlier national economic instruments, 2017–19 and 2022–25 gaps, and comparable 2026 institutional readings.
+
+### Chad political compass review
+
+- [x] Verify precolonial, colonial, independent and competing scopes against the historical and global sources. [Chad feature review](docs/chad-compass-review.md)
+- [x] Check the 2020–21 economic readings, current implementation evidence, and Aouzou’s separate administration.
+- [x] Validate the reviewed feature intervals, measures and remaining gaps in both atlas views.
+- [x] Integrate the verified Chad decisions into the shared feature review.
+- [ ] Extend direct evidence for precolonial and colonial economic policies, Aouzou’s local governance, 2022–25 economic programmes and 2026 institutional constraints.
+
+### Peru political compass review from 1800
+
+- [x] Verify colonial, independence-era, republican and concurrent local source scopes, including Peruvian country-year coverage. [Peru compass and feature review](docs/peru-compass-review.md)
+- [x] Verify the 2020–2021 change in government and source the national economic programmes through the 6 December 2026 cutoff.
+- [x] Validate all selected annual candidates and both atlas views, and verify the shared database and published coverage summary.
+- [ ] Research pre-1945 local economic evidence, regional governance features and comparable 2026 national institutional measurements.
+
+### Niger political compass review from 1800
+
+- [x] Audit the dated precolonial, colonial, independent and transition scopes and all 16 features through 6 December 2026. [Niger compass review](docs/niger-compass-review.md)
+- [x] Compare the 2020–21 economic frames and verify independent programme evidence for 2021–22 and 2024–26.
+- [x] Verify the shared SQLite build, README coverage check and numerical agreement in the territory and network exports.
+- [x] Integrate the selected Niger source intervals in both atlas views.
+- [ ] Research precolonial economic institutions, the 2023 transition and comparable 2026 institutional values.
