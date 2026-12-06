@@ -1755,3 +1755,10 @@
 - [x] Use the latest supported authority and cabinet records within the selected year. Verify authority ordering, December citations in both views, and the archive cutoff on desktop and mobile.
 - [x] Verify the December release and its published audit, pass the public keyboard and December evidence checks on desktop and mobile, and confirm the source merge on `main`. [Public atlas](https://pabloriera.github.io/glolitics/?year=2026) · [Per-area audit](https://pabloriera.github.io/glolitics/data/coverage-2026.json)
 - [ ] Research December attestations for the remaining 30 sovereign countries and 47 other areas, including the 40 areas without direct 2026 records. Review direct policy and institutional evidence for both 2026 compass axes.
+
+### Russia political compass review from 1800
+
+- [x] Compare the existing authority and policy research with the scoped national, imperial, and Soviet feature series.
+- [x] Add independently sourced Russian economic-policy observations and review the 2020–2021 and 2025–2026 changes in evidence. [Russia compass and feature review](docs/russia-compass-review.md)
+- [x] Verify the Russia evidence and date ranges against the shared database and atlas export.
+- [ ] Integrate the reviewed 2026 authority estimate and feature decisions in both atlas views.
