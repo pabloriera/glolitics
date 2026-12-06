@@ -315,6 +315,26 @@ CREATE TABLE coverage_review (
     research_note TEXT NOT NULL
 ) STRICT;
 
+CREATE TABLE feature_review (
+    id TEXT PRIMARY KEY,
+    territory_id TEXT NOT NULL REFERENCES territory_priority(territory_id),
+    scope_id TEXT NOT NULL REFERENCES territory(id),
+    unit TEXT NOT NULL CHECK (length(trim(unit)) > 0),
+    feature TEXT NOT NULL,
+    from_year INTEGER NOT NULL CHECK (from_year >= 1800),
+    through_year INTEGER NOT NULL CHECK (through_year >= from_year),
+    method TEXT NOT NULL CHECK (method IN (
+        'policy', 'gli', 'parlgov', 'vdem', 'lied', 'reviewed-carry', 'insufficient-evidence', 'withhold'
+    )),
+    anchor_year INTEGER,
+    source_id TEXT NOT NULL REFERENCES source(id),
+    locator TEXT NOT NULL CHECK (length(trim(locator)) > 0),
+    rationale TEXT NOT NULL CHECK (length(trim(rationale)) > 0),
+    CHECK ((method = 'reviewed-carry' AND anchor_year IS NOT NULL AND anchor_year >= 1800
+        AND anchor_year < from_year AND through_year - anchor_year <= 4)
+        OR (method <> 'reviewed-carry' AND anchor_year IS NULL))
+) STRICT;
+
 CREATE TABLE us_electoral_accession (
     presidency_number INTEGER PRIMARY KEY REFERENCES officeholding(presidency_number),
     cycle_year INTEGER NOT NULL UNIQUE REFERENCES election(cycle_year)

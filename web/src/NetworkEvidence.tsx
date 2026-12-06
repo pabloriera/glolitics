@@ -10,9 +10,10 @@ function sourceLink(index: NetworkIndex, source: string) {
   return <a href={url} target="_blank" rel="noreferrer">{title} <ArrowUpRight size={12} /></a>;
 }
 
-export function NetworkEvidence({ frame, index, node, estimates, authorities, onSelect, onClose }: {
+export function NetworkEvidence({ frame, index, node, estimates, authorities, feature, onSelect, onClose }: {
   frame: NetworkFrame; index: NetworkIndex; node: NetworkNode; estimates: Record<string, EstimateEvidence> | null;
   authorities?: ReactNode;
+  feature: string;
   onSelect: (id: string) => void; onClose: () => void;
 }) {
   const names = new Map(frame.nodes.map(({ id, label }) => [id, label]));
@@ -28,7 +29,7 @@ export function NetworkEvidence({ frame, index, node, estimates, authorities, on
       {node.seatSource?.source && sourceLink(index, node.seatSource.source)}
       {node.seatSource?.url && <a href={node.seatSource.url} target="_blank" rel="noreferrer">{node.seatSource.title} <ArrowUpRight size={12} /></a>}
     </div>
-    <FeatureEvidence index={index} record={node} estimates={estimates} />
+    <FeatureEvidence index={index} record={node} estimates={estimates} feature={feature} />
     <details className="axis-reading" open>
       <summary>Land neighbors ({neighbors.length})</summary>
       {neighbors.length ? <ul className="network-neighbors">{neighbors.map(([id, kind]) => <li key={id}>
@@ -40,8 +41,9 @@ export function NetworkEvidence({ frame, index, node, estimates, authorities, on
   </aside>;
 }
 
-export function FeatureEvidence({ index, record, estimates }: {
+export function FeatureEvidence({ index, record, estimates, feature }: {
   index: NetworkIndex; record: FeatureRecord; estimates: Record<string, EstimateEvidence> | null;
+  feature: string;
 }) {
   return <>
     <details className="axis-reading" open>
@@ -75,5 +77,33 @@ export function FeatureEvidence({ index, record, estimates }: {
       </div>)}
       <p>A dash marks an unlinked or missing feature value.</p>
     </details>
+    <FeatureReviewEvidence index={index} record={record} feature={feature} />
   </>;
+}
+
+export function FeatureReviewEvidence({ index, record, feature }: { index: NetworkIndex; record: FeatureRecord; feature: string }) {
+  const key = record.reviews?.[feature];
+  const review = key ? index.reviews?.[key] : undefined;
+  const label = index.features.find(([id]) => id === feature)?.[1];
+  if (!review || !label) return null;
+
+  return <details className="axis-reading">
+    <summary>Territory review</summary>
+    <div className="network-source" key={review.id}>
+      <p><strong>{label}</strong> · {review.method === 'withhold' ? 'Incompatible source'
+        : review.method === 'insufficient-evidence' ? 'No confirmed selection'
+        : review.anchorYear ? `Reviewed estimate from ${review.anchorYear}`
+        : index.sources[review.method]?.[0] ?? 'Selected source'}</p>
+      <p>{review.scope} · {review.from === review.through ? review.from : `${review.from}–${review.through}`}</p>
+      <p>{review.rationale}</p>
+      <a href={review.url} target="_blank" rel="noreferrer">{review.title} <ArrowUpRight size={12} /></a>
+      <p>{review.locator}</p>
+    </div>
+    {feature === 'economic' && record.economicAlternatives?.map(([value, source, holder]) => (
+      <div className="network-source" key={source}>
+        <p><strong>Alternative economic reading</strong> · {value.toFixed(2)} · {holder}</p>
+        {sourceLink(index, source)}
+      </div>
+    ))}
+  </details>;
 }

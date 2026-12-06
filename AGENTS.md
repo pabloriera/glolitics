@@ -29,4 +29,6 @@ For the current pass, prioritize initial reviews across territories from 1526 on
 
 Use the [surface-area research queue](docs/world-history.md#research-order) to select the largest country still awaiting an initial review. Research linked historical authorities alongside the country batch that identifies them. Use the same size order for in-window follow-up work.
 
+For political compass and related feature reviews, use the same country queue for the separate 1800–present research window. Read the [territory feature review procedure](docs/territory-feature-review.md) and record applicable local and global sources, scope, dated selections, and gaps. Verify the selected values in both atlas views.
+
 Maintain [README.md](README.md) with the current research scope and the published coverage summary. For each data batch, build the database with `python3 scripts/build_world_history.py`, run `python3 scripts/update_readme_coverage.py`, and commit the resulting README with the data. Use `python3 scripts/update_readme_coverage.py --check` to verify the summary before publishing.

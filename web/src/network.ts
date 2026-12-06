@@ -1,16 +1,22 @@
 import { useEffect, useRef, useState } from 'react';
 import type { FeatureCollection, LineString, MultiLineString, Point } from 'geojson';
-import { compassColors, compassStart, readData } from './data';
+import { compassColors, compassStart, readData, type EconomicCoordinate } from './data';
 
 export type NetworkFeature = [id: string, label: string, min: number, max: number, low: string, high: string, source: string];
 type Source = [title: string, url: string, license: string];
 type Evidence = { scope?: string; record: string };
+type FeatureReview = {
+  id: string; scope: string; from: number; through: number; method: string; anchorYear: number | null;
+  title: string; url: string; locator: string; rationale: string;
+};
 export type NetworkIndex = {
   version: number; scope: [number, number]; anchor: string; features: NetworkFeature[];
-  sources: Record<string, Source>; method: string;
+  sources: Record<string, Source>; method: string; reviews: Record<string, FeatureReview>;
 };
 export type FeatureRecord = {
   vector: (number | null)[]; evidence: Record<string, Evidence>; seriesNote?: [scope: string, url: string];
+  reviews?: Record<string, string>;
+  economicAlternatives?: EconomicCoordinate[];
   compass: ({ source: string; strength: number; asOf?: string } & Evidence | null)[];
 };
 export type NetworkNode = FeatureRecord & {

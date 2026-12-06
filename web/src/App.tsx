@@ -2,7 +2,7 @@ import { useEffect, useEffectEvent, useMemo, useState, type FormEvent, type Keyb
 import { ArrowUpRight, ChevronLeft, ChevronRight, CircleHelp, Compass, Link2, Map as MapIcon, Network, Pause, Play, Search, X } from 'lucide-react';
 import { AtlasMap } from './AtlasMap';
 import { CompassEvidence } from './CompassEvidence';
-import { FeatureEvidence, NetworkEvidence } from './NetworkEvidence';
+import { FeatureEvidence, FeatureReviewEvidence, NetworkEvidence } from './NetworkEvidence';
 import { featurePalette, featureStyle, networkGeometry, useNetwork, type FeatureStyle, type NetworkFeature, type NetworkFrame, type NetworkIndex } from './network';
 import {
   alignmentColors, alignmentLabels, colors, compassStart, countryScores, dataUrl, episodes, firstYear, isCompassLayer, lastHistoricalYear, layers,
@@ -573,7 +573,7 @@ export function App() {
       {atlas && shared && graph.error && <p className="load-note surface" role="alert">{graph.error} <button type="button" onClick={graph.retry}>Retry</button></p>}
       {atlas && shared && (!frame || !feature) && !graph.error && <p className="load-note surface" role="status">Loading features…</p>}
       {atlas && networkMode && graph.index && frame && graphNode && <NetworkEvidence frame={frame} index={graph.index} node={graphNode} estimates={modelEvidence}
-        authorities={selectedId ? authorityEvidence : undefined} onSelect={selectNode} onClose={() => select(null)} />}
+        authorities={selectedId ? authorityEvidence : undefined} feature={feature?.[0] ?? featureId} onSelect={selectNode} onClose={() => select(null)} />}
       {atlas && !networkMode && <>
         {selection && (
           <aside className="details surface" aria-label="Territory evidence">
@@ -599,7 +599,8 @@ export function App() {
             {shared && feature?.[2] === -1 && <CompassEvidence key={`${selectedId}-${year}`} compass={atlas.compass}
               unit={unit} year={year} parties={electionParties} parlGovUrl={atlas.alignments.source.url}
               modelEvidence={modelEvidence} reference={!datedNode} evidenceFailed={modelEvidenceFailed} />}
-            {shared && feature?.[2] === 0 && graph.index && featureRecord && <FeatureEvidence index={graph.index} record={featureRecord} estimates={modelEvidence} />}
+            {shared && feature?.[2] === -1 && graph.index && featureRecord && <FeatureReviewEvidence index={graph.index} record={featureRecord} feature={feature[0]} />}
+            {shared && feature?.[2] === 0 && graph.index && featureRecord && <FeatureEvidence index={graph.index} record={featureRecord} estimates={modelEvidence} feature={feature[0]} />}
             {!shared && layer !== 'territories' && layer !== 'alignment' && (
               <div className="indicator">
                 <div><h3>{measure.label}</h3><span>{reading == null ? 'No data' : reading.toFixed(2)}</span></div>

@@ -1755,3 +1755,31 @@
 - [x] Use the latest supported authority and cabinet records within the selected year. Verify authority ordering, December citations in both views, and the archive cutoff on desktop and mobile.
 - [x] Verify the December release and its published audit, pass the public keyboard and December evidence checks on desktop and mobile, and confirm the source merge on `main`. [Public atlas](https://pabloriera.github.io/glolitics/?year=2026) · [Per-area audit](https://pabloriera.github.io/glolitics/data/coverage-2026.json)
 - [ ] Research December attestations for the remaining 30 sovereign countries and 47 other areas, including the 40 areas without direct 2026 records. Review direct policy and institutional evidence for both 2026 compass axes.
+
+### Territory-by-territory political feature review, 1800–present
+
+- [x] Establish the country-ordered review register, decision validation, and shared evidence panel for both atlas views. Verify the offline atlas build.
+- [x] Verify the first reviews for Russia, Canada, and the United States across all 16 features and 227 years. Pass the database checks and browser comparisons of the 2020–21 economic source transition and the 2026 Russian estimate on desktop and mobile.
+- [ ] Confirm the first batch and its review register on the public atlas and merge the source to `main`.
+- [ ] Continue with China, Brazil, and Australia, then work through the remaining countries and other areas in the surface-area queue.
+
+### Russia political compass review from 1800
+
+- [x] Compare the existing authority and policy research with the scoped national, imperial, and Soviet feature series.
+- [x] Add independently sourced Russian economic-policy observations and review the 2020–2021 and 2025–2026 changes in evidence. [Russia compass and feature review](docs/russia-compass-review.md)
+- [x] Verify the Russia evidence and date ranges against the shared database and atlas export.
+- [x] Integrate the reviewed 2026 authority estimate and feature decisions in both atlas views.
+
+### Canada political compass review
+
+- [x] Audit Canada and its linked historical scopes from 1800 through 6 December 2026, including the economic source change in 2021. [Country review](docs/canada-compass-review.md)
+- [x] Record independent evidence in two policy domains for Justin Trudeau’s 2020–2024 and Mark Carney’s 2025–2026 snapshots. Record the scope and limits of the original global source series.
+- [x] Verify the SQLite build, README coverage check, and shared compass and network values, author names, dates, source links and confidence for the seven Canadian frames.
+- [ ] Research earlier Canadian policy programmes, the separate colonial and Indigenous authorities, and direct 2026 institutional features.
+
+### United States political compass review
+
+- [x] Audit United States economic and institutional series from 1800 through 6 December 2026, with explicit federal, territorial, Indigenous, and contested scopes. [United States review](docs/us-compass-review.md)
+- [x] Verify enacted New Deal and Biden measures. Add four source-linked policy codings and record the evidence for leaving the 2025–26 economic estimates in place.
+- [x] Build the shared database, export the atlas, match new annual programme values and sources in both views, and update the U.S. coverage register.
+- [ ] Research multi-domain policy evidence for 1800–1934, 1939–1944 and 2025–26. Review related institutions separately for states, Indigenous nations, disputed jurisdictions and U.S. territories.

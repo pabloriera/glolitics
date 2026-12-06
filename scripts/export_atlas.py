@@ -10,6 +10,7 @@ from pathlib import Path
 
 from build_world_history import build
 from export_compass import export_compass, known_date
+from export_feature_reviews import export_review_progress, load_reviews
 from export_network import export_network
 from export_recent_coverage import CHECKED_THROUGH, audit
 from prepare_atlas_sources import HISTORICAL_CODES, REFERENCE
@@ -195,6 +196,7 @@ def main():
     }
     scores = extract("scores")
     alignment = extract("alignment")
+    network_features = extract("network-features")
     last_score_year = max(map(int, scores))
     latest = CHECKED_THROUGH.year
     with tempfile.TemporaryDirectory() as working:
@@ -204,13 +206,17 @@ def main():
             db.row_factory = sqlite3.Row
             territories = territory_rows(db)
             authorities = export_authorities(db, territories)
+            decisions, reviews = load_reviews(db, latest)
             compass, priors = export_compass(
                 db, territories, CHECKED_THROUGH, extract, write, economic, institutional, supplemental, alignment,
+                decisions, reviews, network_features,
             )
+            export_review_progress(db, decisions, latest, write)
             write(f"coverage-{latest}", audit(db, territories, authorities, compass, last_score_year, alignment))
     seats = json.loads((REFERENCE / "network-seat-timeline.json").read_bytes())
     joins = json.loads((REFERENCE / "network-series-joins.json").read_bytes())
-    export_network(territories, latest, compass, priors, extract("network-geography"), extract("network-features"), seats, joins, write)
+    export_network(territories, latest, compass, priors, extract("network-geography"), network_features,
+                   seats, joins, decisions, reviews, write)
     write("index", {"lastYear": latest, "checkedThrough": CHECKED_THROUGH.isoformat(), "lastScoreYear": last_score_year, "territories": territories})
     world = geodata(territories)
     world["boundaries"]["features"].extend(extract("compass-europe-geography")["features"])

@@ -73,7 +73,8 @@ def node(reading, features, fallback, year, unit, identifier, area, name, capita
 
 
 def feature_record(reading, features, fallback, year, unit):
-    vector, proof = compass_values(reading.get(unit, {}), fallback)
+    measurements = reading.get(unit, {})
+    vector, proof = compass_values(measurements, fallback)
     direct = {}
     for source in ("vdem", "lied"):
         row = features[source].get(str(year), {}).get(unit)
@@ -88,7 +89,10 @@ def feature_record(reading, features, fallback, year, unit):
     if len(vector) != len(FEATURES) or any(value is not None and not feature[2] <= value <= feature[3]
                                           for value, feature in zip(vector, FEATURES)):
         raise ValueError(f"Invalid feature vector for {unit}, {year}")
-    return {"vector": vector, "compass": proof, "evidence": direct}
+    result = {"vector": vector, "compass": proof, "evidence": direct}
+    if "economicAlternatives" in measurements:
+        result["economicAlternatives"] = measurements["economicAlternatives"]
+    return result
 
 
 def reviewed_series(rows, features):
@@ -127,12 +131,12 @@ def historical_label(code, year, label):
     return label
 
 
-def export_network(territories, last_year, compass, priors, geography, features, timeline, aliases, write):
+def export_network(territories, last_year, compass, priors, geography, features, timeline, aliases, decisions, reviews, write):
     seats = seat_timeline(timeline)
     reviewed = reviewed_series(aliases, features)
     iso_to_area = {area["iso"]: area["id"] for area in territories if area["iso"]}
     manifest = {"version": 1, "scope": [FIRST_YEAR, last_year], "anchor": "31 December",
-                "features": FEATURES, "sources": SOURCES, "method": METHOD}
+                "features": FEATURES, "sources": SOURCES, "method": METHOD, "reviews": decisions}
     annual = {}
     for year in range(FIRST_YEAR, last_year + 1):
         reading = compass.get(str(year), {"units": {}, "gw": {}})
@@ -178,6 +182,13 @@ def export_network(territories, last_year, compass, priors, geography, features,
             key: feature_record(reading["units"], features, priors[year], year, key)
             for key in sorted(covered & geography["references"].keys())
         }
+        by_unit = reviews.get(year, {})
+        for item in nodes:
+            if choice := by_unit.get(item["unit"]):
+                item["reviews"] = choice
+        for unit, item in covered_references.items():
+            if choice := by_unit.get(unit):
+                item["reviews"] = choice
         frame = {"version": 1, "year": year, "nodes": nodes, "links": links,
                  "coveredReferences": covered_references}
         write(f"network/{year}", frame)

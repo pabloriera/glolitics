@@ -167,10 +167,33 @@ test('traces reviewed recent programmes to independent legislation', async ({ pa
   await expect(evidence(page).getByRole('link', { name: 'The Canadian Dental Care Plan' })).toBeVisible();
   await yearField(page).fill('2025');
   await yearField(page).press('Enter');
-  await expect(evidence(page).locator('.compass-numbers strong').first()).toHaveText(/^≈/);
+  await expect(evidence(page).locator('.compass-numbers strong').first()).toHaveText('0.00');
   await expect(evidence(page).getByText('Mark Carney', { exact: true }).first()).toBeVisible();
 });
 
+test('keeps the reviewed Canadian programme across 2020 and 2021 and shows the alternative sources', async ({ page }) => {
+  await openAtlas(page, '?year=2020&feature=economic&area=m49-124');
+  await expect(evidence(page).locator('.compass-numbers strong').first()).toHaveText('-0.75');
+  await evidence(page).getByText('Territory review', { exact: true }).click();
+  await expect(evidence(page).getByRole('link', { name: 'Global Leader Ideology', exact: true })).toBeVisible();
+  await yearField(page).press('ArrowRight');
+  await expect(page).toHaveURL(/year=2021/);
+  await expect(evidence(page).locator('.compass-numbers strong').first()).toHaveText('-0.75');
+  await expect(evidence(page).getByText(/Alternative economic reading.*0\.07/)).toBeVisible();
+  await expect(evidence(page).getByRole('link', { name: 'ParlGov state–market positions', exact: true })).toBeVisible();
+  await page.getByRole('button', { name: 'Network', exact: true }).click();
+  await expect(governmentEvidence(page).locator('[data-feature="economic"] dd')).toHaveText('-0.75');
+  await governmentEvidence(page).getByText('Territory review', { exact: true }).click();
+  await expect(governmentEvidence(page).getByRole('link', { name: 'ParlGov state–market positions', exact: true })).toBeVisible();
+});
+
+test('shows Russia’s 2026 authority as a reviewed estimate from its 2025 observation', async ({ page }) => {
+  await openAtlas(page, '?year=2026&feature=authority&area=m49-643');
+  await expect(evidence(page).locator('.compass-numbers strong').nth(1)).toHaveText('≈+0.71');
+  await evidence(page).getByText('Territory review', { exact: true }).click();
+  await expect(evidence(page).getByText('Reviewed estimate from 2025', { exact: false })).toBeVisible();
+  await expect(evidence(page).getByRole('link', { name: /Russia must stop punishing critics/ })).toHaveAttribute('href', /ohchr\.org/);
+});
 
 test('renders clickable reference geography with evidence and confidence in 1841', async ({ page }) => {
   await openAtlas(page, '?year=1841&layer=economic');

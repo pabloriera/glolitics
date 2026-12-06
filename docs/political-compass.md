@@ -9,6 +9,8 @@ The atlas plots **economic left–right (x)** and **liberty–authority (y)** in
 
 From 1800 onward the map fills gaps in source scores with labeled estimates. The source coverage audit retains the original gaps. Distances are comparable within a consistent method and scope. [Estimate methods and confidence](compass-estimates.md) Records from different methods may share a directional reading with different units and precision. The plotted point retains the method of each coordinate.
 
+A published territory feature review can select the best-supported available source for specific years. Its evidence names the scope and reason for the choice and preserves available same-year alternatives. The default order below applies as research proceeds through the territory queue. [Territory review procedure](territory-feature-review.md)
+
 ## Government and leader coordinates
 
 1. **Reviewed government programme.** Link enacted measures or documented implementations to the authority tenure and their decision or implementation date. Review the cited instrument, scope, validity interval, beneficiary population, and whether a successor kept the measure. Encode supported directional evidence in ownership, welfare and labor, or market regulation. A directional vote of −1 records a move toward public ownership, social protection, or state coordination supporting those ends. A vote of +1 records a move toward private provision or reduced state coordination. Classify mandates, exemptions, coercion and transfers by their content and effects on the relevant domain. A government title, nationality, party name, wartime measure, or public revenue level alone is insufficient.

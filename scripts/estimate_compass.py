@@ -12,7 +12,7 @@ SOURCE_NAMES = {
     "x": "Published or reviewed economic coordinates",
     "y": "V-Dem liberal component and institutional proxies",
 }
-OUTCOMES = ("observed", "documented-proxy", "interpolation", "same-tenure", "regional-prior", "world-prior", "neutral-prior")
+OUTCOMES = ("observed", "documented-proxy", "reviewed-carry", "interpolation", "same-tenure", "regional-prior", "world-prior", "neutral-prior")
 
 
 def unit_key(territory):
@@ -161,7 +161,7 @@ def estimate_point(unit, axis, year, scope, series, proxies, tenures, metadata):
         metadata[key] = description
         return value, confidence, key
     before, after = nearby_points(series.get((unit, axis), ()), year)
-    if before and after and 0 < after[0] - before[0] <= 16:
+    if before and after and before[2] == after[2] and 0 < after[0] - before[0] <= 16:
         first, last = before[0], after[0]
         weight = (year - first) / (last - first)
         value = before[1] + weight * (after[1] - before[1])
@@ -180,7 +180,7 @@ def estimate_point(unit, axis, year, scope, series, proxies, tenures, metadata):
         key=lambda point: (abs(point[0] - year), point[0]), default=None,
     )
     if tenure and near and abs(near[0] - year) <= 4 and tenures[unit].get(near[0], (None, None))[1] == tenure:
-        known_year, value = near
+        known_year, value, _ = near
         key = f"same-tenure|{axis}|{unit}|{known_year}|{tenure}"
         metadata[key] = {
             "method": "same-tenure", "title": SOURCE_NAMES[axis], "url": METHOD_URL,
@@ -192,26 +192,39 @@ def estimate_point(unit, axis, year, scope, series, proxies, tenures, metadata):
     return None
 
 
-def fill_estimates(db, territories, frames, last_year, economic, institutional, documented_on, supplemental, crosswalk):
+def fill_estimates(db, territories, frames, last_year, economic, institutional, documented_on, supplemental, crosswalk,
+                   reviewed_points, review_evidence, peer_economic):
     years = range(FIRST_ESTIMATE_YEAR, last_year + 1)
     inventory = {unit_key(item): item for item in territories}
     reference = {**supplemental, **inventory}
     proxies = local_proxies(economic, institutional, last_year, crosswalk)
     series = defaultdict(dict)
+    peers = defaultdict(dict)
     proxy_units = defaultdict(set)
     for (unit, axis), rows in proxies.items():
         for year, (value, _, _, _) in rows.items():
-            series[(unit, axis)][year] = value
+            series[(unit, axis)][year] = (value, "documented-proxy")
+            peers[(unit, axis)][year] = value
             proxy_units[year].add(unit)
     for year, frame in frames.items():
         for unit, readings in frame["units"].items():
             for axis in AXES:
                 if axis in readings:
-                    series[(unit, axis)][int(year)] = readings[axis][0]
-    series = {key: sorted(points.items()) for key, points in series.items()}
+                    reading = readings[axis]
+                    method = ("vdem" if axis == "y" else
+                              f"policy:{reading[3]}" if reading[1] == "policy" else reading[1])
+                    series[(unit, axis)][int(year)] = (reading[0], method)
+                    if axis == "y":
+                        peers[(unit, axis)][int(year)] = reading[0]
+    for year, rows in peer_economic.items():
+        for unit, value in rows.items():
+            peers[(unit, "x")][year] = value
+    series = {key: sorted((year, *point) for year, point in points.items()) for key, points in series.items()}
     keys = {item["id"]: unit_key(item) for item in territories}
     tenures = eligible_tenures(db, documented_on, years, keys)
-    priors, prior_evidence = regional_priors(series, reference.values(), years)
+    priors, prior_evidence = regional_priors(
+        {key: sorted(points.items()) for key, points in peers.items()}, reference.values(), years,
+    )
     evidence = {
         f"neutral-prior|{axis}": {
             "method": "neutral-prior", "title": "Uninformed reference prior", "url": METHOD_URL,
@@ -219,6 +232,7 @@ def fill_estimates(db, territories, frames, last_year, economic, institutional, 
             "note": "No eligible era observations. Zero is the model's starting value and gives no evidence that the place or government was centrist.",
         } for axis in AXES
     }
+    evidence.update(review_evidence)
     world = {}
     for year in years:
         world[year] = {}
@@ -241,7 +255,9 @@ def fill_estimates(db, territories, frames, last_year, economic, institutional, 
             for axis in AXES:
                 method = "observed"
                 if axis not in readings:
-                    point = estimate_point(key, axis, year, scope, series, proxies, tenures, evidence)
+                    point = reviewed_points.get(year, {}).get((key, axis))
+                    if point is None:
+                        point = estimate_point(key, axis, year, scope, series, proxies, tenures, evidence)
                     if point is None:
                         point = priors.get((year, axis, region)) or priors.get((year, axis, "World"))
                         if point is None:
