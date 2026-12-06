@@ -1783,3 +1783,10 @@
 - [x] Verify enacted New Deal and Biden measures. Add four source-linked policy codings and record the evidence for leaving the 2025–26 economic estimates in place.
 - [x] Build the shared database, export the atlas, match new annual programme values and sources in both views, and update the U.S. coverage register.
 - [ ] Research multi-domain policy evidence for 1800–1934, 1939–1944 and 2025–26. Review related institutions separately for states, Indigenous nations, disputed jurisdictions and U.S. territories.
+
+### Argentina political compass review
+
+- [x] Audit the Río de la Plata, provincial, confederal and national scopes through 6 December 2026. Document separate authority and unresolved feature coverage in the Falkland Islands (Malvinas). [Argentina review](docs/argentina-compass-review.md)
+- [x] Verify existing programme readings and add the enacted Fernández-era welfare and rental market evidence for 2020–21. Preserve the April 2024 pension measure alongside the reviewed Milei instruments.
+- [x] Build the shared database, verify both atlas exports and the withheld 2001 leader reading with its original attribution, and update the Argentina coverage note.
+- [ ] Research the earlier and recent national programme gaps, the distinct political institutions of provinces and Indigenous jurisdictions, and comparable local evidence for the islands.
