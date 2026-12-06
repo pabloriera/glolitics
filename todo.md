@@ -1762,8 +1762,10 @@
 - [x] Verify the first reviews for Russia, Canada, and the United States across all 16 features and 227 years. Pass the database checks and browser comparisons of the 2020–21 economic source transition and the 2026 Russian estimate on desktop and mobile.
 - [x] Confirm the first batch, its review register, and desktop and mobile evidence panels on the public atlas. Verify the source merge on `main`. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
 - [x] Verify China, Brazil, and Australia and the separate Taiwan review from 1949. Check China’s withheld 1945 attribution and Australia’s comparable 2021–22 cabinet measure in desktop and mobile atlas views.
-- [ ] Confirm the second batch on the public atlas and merge its source and review register to `main`.
-- [ ] Continue with India, Argentina, and Kazakhstan, then the remaining countries and other areas in the surface-area queue.
+- [x] Confirm the public register for China, Brazil, Australia, and Taiwan and verify the source merge on `main`. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
+- [x] Verify India, Argentina, and Kazakhstan, with a separate Falkland Islands (Malvinas) evidence-gap review. Validate 37,568 annual feature decisions and browser examples of the 2020–21 comparisons and the incompatible Argentina 2001 source.
+- [ ] Confirm the third batch on the public atlas and merge its source and review register to `main`.
+- [ ] Continue with Algeria, the Democratic Republic of the Congo, and Saudi Arabia, then the remaining countries and other areas in the surface-area queue.
 
 ### Russia political compass review from 1800
 
@@ -1806,3 +1808,24 @@
 - [x] Verify Morrison and Albanese economic policy observations and review the 2020–2021 change in sources and the 2022 transfer of government. [Australia compass and feature review](docs/australia-compass-review.md)
 - [x] Validate the source choices by year and feature and confirm that both atlas exports use the same local policy values.
 - [ ] Integrate the reviewed source choices and alternate observations in both atlas views.
+
+### India political compass review
+
+- [x] Audit India’s regional, colonial and independent scopes and feature coverage from 1800 through 6 December 2026. [India feature review](docs/india-compass-review.md)
+- [x] Compare the 2020–21 economic frames with dated Indian coal and welfare measures. Add the separate 2022 Air India ownership evidence.
+- [x] Verify the SQLite build, README coverage, both atlas views’ source values, and all proposed India intervals.
+- [ ] Research additional effective economic policies for 2023–2026, programmes for earlier governments, separate princely and regional institutions, and new direct 2026 institutional readings.
+
+### Argentina political compass review
+
+- [x] Audit the Río de la Plata, provincial, confederal and national scopes through 6 December 2026. Document separate authority and unresolved feature coverage in the Falkland Islands (Malvinas). [Argentina review](docs/argentina-compass-review.md)
+- [x] Verify existing programme readings and add the enacted Fernández-era welfare and rental market evidence for 2020–21. Preserve the April 2024 pension measure alongside the reviewed Milei instruments.
+- [x] Build the shared database, verify both atlas exports and the withheld 2001 leader reading with its original attribution, and update the Argentina coverage note.
+- [ ] Research the earlier and recent national programme gaps, the distinct political institutions of provinces and Indigenous jurisdictions, and comparable local evidence for the islands.
+
+### Kazakhstan political compass review from 1800
+
+- [x] Verify the khanate, imperial, Soviet republican and independent national scopes for the published features.
+- [x] Check the Kazakhstan GLI coverage boundary and link independent national policy evidence for the two Tokayev terms. [Kazakhstan compass and feature review](docs/kazakhstan-compass-review.md)
+- [x] Verify the database, annual source choices and local programme readings in both atlas exports.
+- [ ] Integrate the reviewed source choices and research a comparable assessment of the institutional changes in 2026.
