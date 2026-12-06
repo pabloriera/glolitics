@@ -1855,3 +1855,11 @@
 - [x] Compare the 2014 end of Saudi GLI coverage with implemented economic measures from December 2019 and verify independent 2026 institutional and economic evidence.
 - [x] Verify the SQLite build, README coverage check and common economic values in the territory and network exports.
 - [ ] Research multi-domain policy evidence for Saudi Arabia before 1945 and in 2015–2018, comparable indicators for concurrent historical authorities and separately measured institutional features in 2026.
+
+### Iran political compass review
+
+- [x] Verify the historical and independent national source scopes and distinguish the monarchy, presidency, leadership, and concurrent regional authorities. [Iran feature review](docs/iran-compass-review.md)
+- [x] Check the 2020–21 economic source changes against dated policy evidence and document later changes with their own measures and scopes.
+- [x] Validate the reviewed decisions and underlying evidence in both atlas views.
+- [ ] Integrate the verified Iran decisions into the shared feature review and publish the atlas.
+- [ ] Extend direct economic evidence after 2020 and for historical domestic and regional programmes. Review 2026 institutional evidence after the leadership succession.

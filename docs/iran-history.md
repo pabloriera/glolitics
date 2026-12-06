@@ -2,6 +2,8 @@
 
 Iran is seventeenth in the surface-area research queue. This initial review covers present-day Iran from 1526 onward. Tenures that cross the cutoff retain their original dates. Earlier empires, foreign administrations and regional governments have their own geographic scopes. [Research queue](world-history.md#research-order) · [Coverage register](../data/world-history/coverage_review.csv)
 
+The feature review records political compass and institutional evidence from 1800 through 6 December 2026, following the governing jurisdictions described here. [Political compass and institutional review](iran-compass-review.md)
+
 ## Periods and evidence
 
 - **Safavid rule and competing dynasties.** Tahmasp I took the throne in 1524 and governed alongside regents during his minority. The Hotak government at Isfahan has a separate record from the rival Safavid restoration. Nader’s regency for Abbas III precedes his own rule as shah. After his death, Afsharid authority fragmented, with a later state based in Khorasan. In Zand Iran the nominal Safavid shah Ismail III and the effective ruler Karim Khan held distinct roles. [Tahmasp I and his regents](https://www.iranicaonline.org/articles/tahmasp-i/) · [Hotak authority](https://www.iranicaonline.org/articles/afghanistan-x-political-history/) · [Afsharid succession](https://www.iranicaonline.org/articles/afsharids-dynasty/) · [Karim Khan](https://www.iranicaonline.org/articles/karim-khan-zand/)
