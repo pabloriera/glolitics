@@ -1829,3 +1829,10 @@
 - [x] Check the Kazakhstan GLI coverage boundary and link independent national policy evidence for the two Tokayev terms. [Kazakhstan compass and feature review](docs/kazakhstan-compass-review.md)
 - [x] Verify the database, annual source choices and local programme readings in both atlas exports.
 - [ ] Integrate the reviewed source choices and research a comparable assessment of the institutional changes in 2026.
+
+### Mexico political compass review
+
+- [x] Audit the dated New Spain, independent, local and Indigenous scopes and all 16 features from 1800 to 6 December 2026. [Mexico compass review](docs/mexico-compass-review.md)
+- [x] Compare the 2020–21 economic frames with dated Mexican laws and documented implementation. Verify annual programmes through 6 December 2026 under López Obrador and Sheinbaum.
+- [x] Build the shared database, verify both atlas exports and source horizons, and update the Mexico coverage note.
+- [ ] Integrate the selected source intervals and collect comparable 2026 institutional readings, pre-1945 policies and source material for earlier local and Indigenous government.
