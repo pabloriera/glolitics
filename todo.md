@@ -1783,3 +1783,10 @@
 - [x] Verify enacted New Deal and Biden measures. Add four source-linked policy codings and record the evidence for leaving the 2025–26 economic estimates in place.
 - [x] Build the shared database, export the atlas, match new annual programme values and sources in both views, and update the U.S. coverage register.
 - [ ] Research multi-domain policy evidence for 1800–1934, 1939–1944 and 2025–26. Review related institutions separately for states, Indigenous nations, disputed jurisdictions and U.S. territories.
+
+### India political compass review
+
+- [x] Audit India’s regional, colonial and independent scopes and feature coverage from 1800 through 6 December 2026. [India feature review](docs/india-compass-review.md)
+- [x] Compare the 2020–21 economic frames with dated Indian coal and welfare measures. Add the separate 2022 Air India ownership evidence.
+- [x] Verify the SQLite build, README coverage, both atlas views’ source values, and all proposed India intervals.
+- [ ] Research additional effective economic policies for 2023–2026, programmes for earlier governments, separate princely and regional institutions, and new direct 2026 institutional readings.
