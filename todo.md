@@ -1767,6 +1767,7 @@
 - [x] Confirm India, Argentina, Kazakhstan, and the Falkland Islands (Malvinas) gap review on the public atlas and verify the source merge on `main`. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
 - [x] Verify Algeria, the Democratic Republic of the Congo, and Saudi Arabia and validate all 48,464 published annual feature decisions. Check the original Algeria 1830 sovereignty reading and its exclusion from the liberty–authority estimate.
 - [x] Verify the fourth batch on the public atlas and confirm the source merge on `main`. Pass desktop and mobile checks of the Algeria and China source conflicts. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
+- [ ] Verify that estimates for earlier years exclude programme measures enacted in later years. Use the 2024 and 2025 Indonesia transition as a regression check.
 - [ ] Review and verify Mexico, Indonesia, and Sudan in both atlas views, then publish the fifth batch.
 - [ ] Continue with Libya, Iran, and Mongolia, then the remaining countries and other areas in the surface-area queue.
 

@@ -161,6 +161,9 @@ def estimate_point(unit, axis, year, scope, series, proxies, tenures, metadata):
         metadata[key] = description
         return value, confidence, key
     before, after = nearby_points(series.get((unit, axis), ()), year)
+    if after and after[2].startswith("policy:"):
+        # Enacted measures only provide forward evidence for a government programme.
+        after = None
     if before and after and before[2] == after[2] and 0 < after[0] - before[0] <= 16:
         first, last = before[0], after[0]
         weight = (year - first) / (last - first)
