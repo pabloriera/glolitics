@@ -1735,3 +1735,9 @@
 - [x] Export dated government nodes, sourced seats, land-border links, and 16 numerical feature columns with evidence and missing values. Verified 53,403 node-years, 60,262 link-years, and 469 reviewed colonial or occupied node-years.
 - [x] Add the year-linked government network, geography and feature evidence, selectable colors, and downloadable graph data. Verify the capital marker and Brazil’s 1959–1960 seat change on both screen sizes.
 - [x] Reproduce both graph extracts, verify the SQLite and atlas builds, and pass all 26 desktop and mobile cases against the public release, including a focused rerun of the affected map checks. [Public government network](https://rawcdn.githack.com/pabloriera/glolitics/e4dd00811de855e83beb83208b1c1ec98434aca5/index.html?view=network&year=1841&feature=authority)
+
+### Shared map features and steady playback
+
+- [x] Keep the displayed frame in place while the timeline loads the next year. Prefetch the next frame and replace the network geometry in one update.
+- [x] Share feature values, scales, selection, and links between the country map and network. Check all 227 frames against the previous graph and preserve every reference area on the polygon map.
+- [ ] Clarify direct year entry and verify desktop and mobile playback on the published atlas.

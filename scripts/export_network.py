@@ -63,10 +63,13 @@ def compass_values(unit, fallback):
 
 
 def node(reading, features, fallback, year, unit, identifier, area, name, capital, point, geography, seat_info):
-    result = {"id": identifier, "area": area, "unit": unit, "label": name, "seat": capital,
-              "point": point, "geography": geography, "seatSource": seat_info}
+    return {"id": identifier, "area": area, "unit": unit, "label": name, "seat": capital,
+            "point": point, "geography": geography, "seatSource": seat_info,
+            **feature_record(reading, features, fallback, year, unit)}
+
+
+def feature_record(reading, features, fallback, year, unit):
     vector, proof = compass_values(reading.get(unit, {}), fallback)
-    result["compass"] = proof
     direct = {}
     for source in ("vdem", "lied"):
         row = features[source].get(str(year), {}).get(unit)
@@ -81,8 +84,7 @@ def node(reading, features, fallback, year, unit, identifier, area, name, capita
     if len(vector) != len(FEATURES) or any(value is not None and not feature[2] <= value <= feature[3]
                                           for value, feature in zip(vector, FEATURES)):
         raise ValueError(f"Invalid feature vector for {unit}, {year}")
-    result.update(vector=vector, evidence=direct)
-    return result
+    return {"vector": vector, "compass": proof, "evidence": direct}
 
 
 def reviewed_series(rows, features):
@@ -166,7 +168,14 @@ def export_network(territories, last_year, compass, priors, geography, features,
         ids = {item["id"] for item in nodes}
         if len(ids) != len(nodes) or any(left == right or left not in ids or right not in ids for left, right, _ in links):
             raise ValueError(f"Invalid graph for {year}")
-        frame = {"version": 1, "year": year, "nodes": nodes, "links": links}
+        # The polygon map can expose a modern reference outline underneath a
+        # historical extent even when that reference is suppressed in the graph.
+        covered_references = {
+            key: feature_record(reading["units"], features, priors[year], year, key)
+            for key in sorted(covered & geography["references"].keys())
+        }
+        frame = {"version": 1, "year": year, "nodes": nodes, "links": links,
+                 "coveredReferences": covered_references}
         write(f"network/{year}", frame)
         annual[year] = {"nodes": len(nodes), "seats": sum(bool(item["seat"]) for item in nodes),
                         "datedNodes": len(dated), "links": len(links), "datedLinks": len(geometry["links"]),

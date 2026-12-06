@@ -2,9 +2,11 @@
 
 The network follows the atlas year slider from 1800 through the current published year. Every exported graph describes the 31 December snapshot. A dated node represents a mapped polity or separately recorded administration at its published seat. The annual anchor can show successive governments occupying the same seat in different years. The map uses a hollow geographic locator for a reference area with no documented seat in that year. [Political compass rubric](political-compass.md) · [Estimation method](compass-estimates.md)
 
+Use **Color by** to select the same feature and scale in either view. Switching between polygons and the network keeps the year, feature, and selected scope when it is available in both views. The slider advances to the requested position while the displayed year and evidence stay together. During playback, each frame stays visible until its successor is ready. Type a year and press **Enter** or **Go** to jump to it.
+
 ## Graph data
 
-Each published year has a `data/network/{year}.json` file with `nodes` and `links`. Use `data/network/index.json` for field definitions, vector order, sources, licenses, and annual coverage counts. The website's **Graph JSON** link downloads the current frame.
+Each published year has a `data/network/{year}.json` file with `nodes` and `links`. Use `data/network/index.json` for field definitions, vector order, sources, licenses, and annual coverage counts. The website's **Graph JSON** link downloads the current frame. The optional `coveredReferences` object supplies feature readings for reference outlines suppressed in the network, keyed by their Natural Earth area code.
 
 - A node ID begins with `gw:` for a dated Gleditsch–Ward polity or administration and `ref:` for a Natural Earth reference area. `area` links to the existing inventory when available. `unit` identifies the dated observation series. `seatSource` records the capital citation, and `point` is longitude and latitude.
 - An edge `[a, b, source]` is an undirected, unweighted land-neighbor relationship. The extractor requires positive-length common polygon boundary. Point contacts, sea crossings, and geometric proximity are excluded. The drawn line connects the two seats or locators. It has no implication about trade, alliance, or diplomatic relations.
