@@ -11,7 +11,7 @@ export type NetworkIndex = {
 };
 export type FeatureRecord = {
   vector: (number | null)[]; evidence: Record<string, Evidence>; seriesNote?: [scope: string, url: string];
-  compass: ({ source: string; strength: number } & Evidence | null)[];
+  compass: ({ source: string; strength: number; asOf?: string } & Evidence | null)[];
 };
 export type NetworkNode = FeatureRecord & {
   id: string; area: string; unit: string | null; label: string; seat: string | null; point: [number, number];

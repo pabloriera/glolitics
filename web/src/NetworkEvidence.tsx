@@ -1,5 +1,6 @@
 import { ArrowUpRight, MapPin, X } from 'lucide-react';
-import { strengthLabel, type EstimateEvidence } from './data';
+import type { ReactNode } from 'react';
+import { displayDate, strengthLabel, type EstimateEvidence } from './data';
 import type { FeatureRecord, NetworkFrame, NetworkIndex, NetworkNode } from './network';
 
 const unitLabel = { cshapes: 'Dated CShapes polity or dependency', europe: 'Dated European polity', reference: 'Present-day reference boundaries' };
@@ -9,8 +10,9 @@ function sourceLink(index: NetworkIndex, source: string) {
   return <a href={url} target="_blank" rel="noreferrer">{title} <ArrowUpRight size={12} /></a>;
 }
 
-export function NetworkEvidence({ frame, index, node, estimates, onSelect, onClose }: {
+export function NetworkEvidence({ frame, index, node, estimates, authorities, onSelect, onClose }: {
   frame: NetworkFrame; index: NetworkIndex; node: NetworkNode; estimates: Record<string, EstimateEvidence> | null;
+  authorities?: ReactNode;
   onSelect: (id: string) => void; onClose: () => void;
 }) {
   const names = new Map(frame.nodes.map(({ id, label }) => [id, label]));
@@ -34,6 +36,7 @@ export function NetworkEvidence({ frame, index, node, estimates, onSelect, onClo
         <small>{kind === 'reference' ? 'Reference' : 'Dated'}</small>
       </li>)}</ul> : <p>No land link in this year's graph.</p>}
     </details>
+    {authorities}
   </aside>;
 }
 
@@ -62,6 +65,7 @@ export function FeatureEvidence({ index, record, estimates }: {
         return <div className="network-source" key={index.features[column][0]}>
           <p><strong>{index.features[column][1]}</strong> · {strengthLabel(proof.strength)}</p>
           {(estimate?.scope ?? proof.scope) && <p>{estimate?.scope ?? proof.scope}</p>}
+          {proof.asOf && <p>{displayDate(proof.asOf)}</p>}
           {estimate ? <><p>{estimate.note}</p><a href={estimate.url} target="_blank" rel="noreferrer">{estimate.title} <ArrowUpRight size={12} /></a></>
             : sourceLink(index, proof.source)}
         </div>;

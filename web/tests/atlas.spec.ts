@@ -47,6 +47,7 @@ test('fills the viewport and shows sourced blue, white and red alignment', async
     await territory.selectOption(id);
     await expect(evidence(page).locator('.indicator')).toContainText(category);
     await expect(evidence(page).locator('.indicator')).toContainText(party);
+    await expect(evidence(page).getByRole('link', { name: /ParlGov · 30 June 2023/ })).toBeVisible();
   }
   await yearField(page).fill('2026');
   await yearField(page).press('Enter');
@@ -327,6 +328,41 @@ test('steps the focused year field by one or ten years without a submit button',
   await field.press('ArrowUp');
   await expect(field).toHaveValue('2026');
   await expect(field).toBeFocused();
+});
+
+test('uses Space to play and pause from the map and slider while preserving field and button behavior', async ({ page }) => {
+  await openAtlas(page, '?year=1995&feature=economic');
+  const play = page.getByRole('button', { name: 'Play timeline' });
+  const pause = page.getByRole('button', { name: 'Pause timeline' });
+  await expect(play).toHaveAttribute('aria-keyshortcuts', 'Space');
+  await page.keyboard.press('Space');
+  await expect(pause).toBeVisible();
+  await page.getByLabel('Map year').press('Space');
+  await expect(play).toBeVisible();
+  await yearField(page).press('Space');
+  await expect(play).toBeVisible();
+  await play.press('Space');
+  await expect(pause).toBeVisible();
+  await pause.press('Space');
+  await expect(play).toBeVisible();
+});
+
+test('puts the latest authority first and shows December evidence in both views', async ({ page }) => {
+  await openAtlas(page, '?year=2025&feature=economic&area=m49-840');
+  await expect(evidence(page).locator('.authority-name').first()).toHaveText(/Donald.*Trump/);
+  const territory = page.getByLabel('Explore a territory');
+  await territory.selectOption('m49-702');
+  await yearField(page).fill('2026');
+  await yearField(page).press('Enter');
+  const mappedAuthority = evidence(page).locator('.authority').filter({ hasText: 'Lawrence Wong' });
+  await mappedAuthority.locator('summary').click();
+  await expect(mappedAuthority.getByText('Attested on 4 December 2026')).toBeVisible();
+  await expect(mappedAuthority.getByRole('link', { name: /current heads of state and government/ })).toHaveAttribute('href', /oldid=1389581434/);
+  await page.getByRole('button', { name: 'Network', exact: true }).click();
+  await expect(governmentEvidence(page).getByRole('heading', { name: 'Singapore' })).toBeVisible();
+  const networkAuthority = governmentEvidence(page).locator('.authority').filter({ hasText: 'Lawrence Wong' });
+  await networkAuthority.locator('summary').click();
+  await expect(networkAuthority.getByText('Attested on 4 December 2026')).toBeVisible();
 });
 
 test('opens full documentation with sources and the glossary and returns to the selected view', async ({ page }) => {

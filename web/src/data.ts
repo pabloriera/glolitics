@@ -28,9 +28,9 @@ export const compassColors = {
 } as const;
 
 export type EconomicCoordinate =
-  | [number, 'policy', string, string]
+  | [number, 'policy', string, string, string]
   | [number, 'gli', string, string, string, string]
-  | [number, 'parlgov', string, string, number];
+  | [number, 'parlgov', string, string, number, string];
 export type AuthorityCoordinate = [number, number | null, number | null, string, string];
 export type CabinetObservation = [string, string, string, string | null, number | null];
 export const compassStart = 1800;
@@ -75,6 +75,7 @@ export const partySource = 'https://www.v-dem.net/documents/6/vparty_codebook_v2
 export type Alignment = {
   category: keyof typeof alignmentColors;
   party: string;
+  asOf: string;
   leader?: string;
   start?: string;
   end?: string;
@@ -113,6 +114,7 @@ export type MapSelection = { id: string; label: string; code?: string; extent?: 
 export type Territory = { id: string; name: string; iso: string; region: string };
 export type Catalog = {
   lastYear: number;
+  checkedThrough: string;
   lastScoreYear: number;
   territories: Territory[];
 };
@@ -130,8 +132,11 @@ export type RecordEntry = {
   capacity: string;
   start: [number | null, number | null, string];
   end: [number | null, number | null, string];
+  startDate?: string;
+  endDate?: string;
   endStatus: string;
   attestations: number[];
+  attestedDates: string[];
   direct: boolean;
   citations: Citation[];
 };
@@ -168,20 +173,46 @@ export function countryScores(measures: Measures, year: number) {
   return measures[year]?.[year <= lastHistoricalYear ? 'historical' : 'modern'] ?? {};
 }
 
-export function recordsInYear(records: RecordEntry[], year: number) {
-  return records.filter(({ start, end, endStatus, attestations }) => {
-    if (attestations.includes(year)) return true;
-    return start[0] !== null && start[0] <= year &&
-      ((end[1] !== null && end[1] >= year) || endStatus === 'ongoing' ||
+export function recordsInYear(records: RecordEntry[], year: number, through: string) {
+  const first = `${year}-01-01`;
+  const latest = new Map<RecordEntry, string>();
+  for (const record of records) {
+    const { start, end, startDate, endDate, endStatus, attestations, attestedDates } = record;
+    const attested = attestedDates.filter((day) => first <= day && day <= through).at(-1);
+    const yearOnly = attestations.includes(year) && !attestedDates.some((day) => day.startsWith(`${year}-`));
+    const overlaps = start[0] !== null && start[0] <= year && (!startDate || startDate <= through) &&
+      ((end[1] !== null && end[1] >= year && (!endDate || endDate > first)) || endStatus === 'ongoing' ||
         (endStatus === 'unknown' && start[1] === year && start[0] === year));
-  }).sort((left, right) => {
+    if (!overlaps && !attested && !yearOnly) continue;
+
+    let day = first;
+    if (overlaps) {
+      if (endStatus === 'ongoing' || (end[0] !== null && end[0] > year) || (endDate && endDate > through)) {
+        day = through;
+      } else if (endDate && endDate > first) {
+        const preceding = new Date(`${endDate}T00:00:00Z`);
+        preceding.setUTCDate(preceding.getUTCDate() - 1);
+        day = preceding.toISOString().slice(0, 10);
+      } else if (startDate && startDate > first) {
+        day = startDate;
+      }
+    }
+    latest.set(record, attested && attested > day ? attested : day);
+  }
+  return [...latest.keys()].sort((left, right) => {
     const priority = (record: RecordEntry) =>
       (record.basis === 'claim-to-authority' ? 8 : 0) +
       (record.direct ? 0 : 2) +
       (['head-of-state', 'head-of-government', 'monarch', 'king', 'sultan', 'collective-executive', 'president', 'elected-president'].includes(record.roleType) ? 0 : 4);
-    return priority(left) - priority(right) ||
+    const scope = (record: RecordEntry) => record.basis === 'claim-to-authority' ? 2 : record.direct ? 0 : 1;
+    return scope(left) - scope(right) || latest.get(right)!.localeCompare(latest.get(left)!) ||
+      priority(left) - priority(right) || (right.startDate ?? '').localeCompare(left.startDate ?? '') ||
       (right.start[0] ?? 0) - (left.start[0] ?? 0) || left.actor.localeCompare(right.actor);
   });
+}
+
+export function displayDate(day: string) {
+  return new Intl.DateTimeFormat('en-GB', { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(`${day}T00:00:00Z`));
 }
 
 export function recordedDates(record: RecordEntry) {

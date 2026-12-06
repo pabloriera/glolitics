@@ -9,13 +9,13 @@ from contextlib import closing
 from pathlib import Path
 
 from build_world_history import build
-from export_compass import export_compass
+from export_compass import export_compass, known_date
 from export_network import export_network
+from export_recent_coverage import CHECKED_THROUGH, audit
 from prepare_atlas_sources import HISTORICAL_CODES, REFERENCE
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "web/public/data"
-WINDOW = 1526
 
 
 def extract(name):
@@ -91,10 +91,15 @@ def export_authorities(db, territories):
 
     citations = citations_for(db)
     attestations = defaultdict(set)
-    for tenure, year in db.execute("SELECT tenure_id, attested_year FROM authority_attestation"):
+    exact_attestations = defaultdict(set)
+    for tenure, year, date_display in db.execute("SELECT tenure_id, attested_year, date_display FROM authority_attestation"):
+        day = known_date(date_display)
+        if day and day.year == year:
+            exact_attestations[tenure].add(day.isoformat())
+            if day > CHECKED_THROUGH:
+                continue
         attestations[tenure].add(year)
 
-    latest = WINDOW
     for row in db.execute("""
         SELECT a.*, p.name AS actor_name, t.name AS scope_name
         FROM authority_tenure_current_window a
@@ -104,7 +109,6 @@ def export_authorities(db, territories):
     """):
         scope, tenure = row["territory_id"], row["id"]
         years = sorted(attestations[tenure])
-        latest = max(latest, row["start_max_year"] or WINDOW, row["end_max_year"] or WINDOW, *years)
         destinations = linked[scope] | ({scope} if scope in groups else set())
         if not destinations:
             continue
@@ -115,14 +119,19 @@ def export_authorities(db, territories):
             "start": [row["start_min_year"], row["start_max_year"], row["start_display"] or ""],
             "end": [row["end_min_year"], row["end_max_year"], row["end_display"] or ""],
             "attestations": years,
+            "attestedDates": sorted(exact_attestations[tenure]),
             "citations": list(citations[tenure].values()),
         }
+        for field in ("start", "end"):
+            day = known_date(row[f"{field}_display"])
+            if day:
+                entry[f"{field}Date"] = day.isoformat()
         for destination in destinations:
             groups[destination].append(dict(entry, direct=scope == destination))
 
     for territory, records in groups.items():
         write(f"territories/{territory}", records)
-    return latest
+    return groups
 
 
 def geodata(territories):
@@ -185,25 +194,30 @@ def main():
         for props in (item["properties"] for item in reference["features"]) if not props["id"]
     }
     scores = extract("scores")
+    alignment = extract("alignment")
     last_score_year = max(map(int, scores))
+    latest = CHECKED_THROUGH.year
     with tempfile.TemporaryDirectory() as working:
         database = Path(working) / "world-history.sqlite3"
         build(database)
         with closing(sqlite3.connect(database)) as db:
             db.row_factory = sqlite3.Row
             territories = territory_rows(db)
-            latest = max(export_authorities(db, territories), last_score_year)
-            compass, priors = export_compass(db, territories, latest, extract, write, economic, institutional, supplemental)
+            authorities = export_authorities(db, territories)
+            compass, priors = export_compass(
+                db, territories, CHECKED_THROUGH, extract, write, economic, institutional, supplemental, alignment,
+            )
+            write(f"coverage-{latest}", audit(db, territories, authorities, compass, last_score_year, alignment))
     seats = json.loads((REFERENCE / "network-seat-timeline.json").read_bytes())
     joins = json.loads((REFERENCE / "network-series-joins.json").read_bytes())
     export_network(territories, latest, compass, priors, extract("network-geography"), extract("network-features"), seats, joins, write)
-    write("index", {"lastYear": latest, "lastScoreYear": last_score_year, "territories": territories})
+    write("index", {"lastYear": latest, "checkedThrough": CHECKED_THROUGH.isoformat(), "lastScoreYear": last_score_year, "territories": territories})
     world = geodata(territories)
     world["boundaries"]["features"].extend(extract("compass-europe-geography")["features"])
     write("world", world)
     write("compass-reference", reference)
     write("scores", scores)
-    write("alignment", extract("alignment"))
+    write("alignment", alignment)
     historical = json.loads((REFERENCE / "historical-extents.json").read_bytes())
     write("historical-extents", historical)
 

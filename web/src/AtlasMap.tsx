@@ -21,6 +21,7 @@ type Props = {
   history: HistoricalData;
   reference: CompassReference;
   year: number;
+  date: number;
   layer: Layer;
   scores: Record<string, Measure>;
   alignment: Record<string, Alignment>;
@@ -57,7 +58,7 @@ function weakEvidenceTile() {
   return { width, height: width, data };
 }
 
-export function AtlasMap({ data, history, reference, year, layer, scores, alignment, datedStyles, referenceStyles, selected, selectedCode, focus, onSelect, network, networkMode, onNetworkSelect }: Props) {
+export function AtlasMap({ data, history, reference, year, date, layer, scores, alignment, datedStyles, referenceStyles, selected, selectedCode, focus, onSelect, network, networkMode, onNetworkSelect }: Props) {
   const host = useRef<HTMLDivElement>(null);
   const mapRef = useRef<Map | null>(null);
   const selectRef = useRef(onSelect);
@@ -199,7 +200,6 @@ export function AtlasMap({ data, history, reference, year, layer, scores, alignm
       }
       return;
     }
-    const date = year * 10000 + (compass ? 1231 : 101);
     const active: ExpressionSpecification = ['all', ['<=', ['get', 'from'], date], ['>=', ['get', 'to'], date]];
     const drawn: ExpressionSpecification = compass
       ? ['all', active, ['in', ['get', 'code'], ['literal', Object.keys(datedStyles)]]]
@@ -240,7 +240,7 @@ export function AtlasMap({ data, history, reference, year, layer, scores, alignm
       fill = ['step', value, unscored, 0, colors[0], 0.2, colors[1], 0.4, colors[2], 0.6, colors[3], 0.8, colors[4]];
     }
     map.setPaintProperty(fillId, 'fill-color', fill);
-  }, [ready, year, layer, scores, alignment, datedStyles, referenceStyles, selected, selectedCode, focus, networkMode]);
+  }, [ready, year, date, layer, scores, alignment, datedStyles, referenceStyles, selected, selectedCode, focus, networkMode]);
 
   useEffect(() => {
     if (!ready || !network) return;

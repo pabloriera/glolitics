@@ -1747,3 +1747,11 @@
 - [x] Add explicit Territory and Network controls. Remove the Go button and verify one-year and ten-year arrow shortcuts, Enter submission, and preservation of a draft during a slow frame load.
 - [x] Build a full documentation page that explains the two data groups, observation scope, source provenance, and reuse. Generate and verify all 139 glossary definitions and their broader terms from the project registers.
 - [x] Verify the site build, compare all 139 definitions with the vocabulary register, and pass the live desktop and mobile checks for the view switch, year controls, and documentation round trip. [Public documentation](https://rawcdn.githack.com/pabloriera/glolitics/996411dbea46417fcfe87a108cd0a0742aac796c/documentation.html)
+
+### Timeline keyboard control and December 2026 coverage
+
+- [x] Add Space as a play/pause shortcut and verify native keyboard behavior in other controls on desktop and mobile.
+- [x] Audit the latest authority and indicator evidence through 6 December 2026 across all 248 areas. Add the dated sovereign roster and two official territory releases, export the per-area audit, and verify the counts and sources. [Coverage findings](docs/december-2026-coverage.md)
+- [x] Use the latest supported authority and cabinet records within the selected year. Verify authority ordering, December citations in both views, and the archive cutoff on desktop and mobile.
+- [ ] Verify the December release on the public atlas and confirm the source merge on `main`.
+- [ ] Research December attestations for the remaining 30 sovereign countries and 47 other areas, including the 40 areas without direct 2026 records. Review direct policy and institutional evidence for both 2026 compass axes.

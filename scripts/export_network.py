@@ -53,8 +53,12 @@ def compass_values(unit, fallback):
             source = measured[1] if axis == "x" else "vdem"
             record = measured[2] if axis == "x" else measured[4]
             vectors.append(measured[0])
-            proofs.append({"source": source, "scope": record, "strength": 1,
-                           "record": str(measured[3])})
+            proof = {"source": source, "scope": record, "strength": 1, "record": str(measured[3])}
+            if source == "policy":
+                proof["asOf"] = measured[4]
+            elif source == "parlgov":
+                proof["asOf"] = measured[5]
+            proofs.append(proof)
         else:
             value, strength, evidence_key = estimate
             vectors.append(value)

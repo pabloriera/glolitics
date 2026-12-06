@@ -1238,6 +1238,7 @@ def verify(db):
         JOIN authority_attestation a ON a.tenure_id = e.id
         WHERE p.id = 'tr-republic-prime-minister-binali-yildirim-24-may-2016'
           AND e.id = 'tr-erdogan-executive-presidency'
+          AND a.source_id = 'tr-incumbent'
     """).fetchall() == [("9 Jul 2018", "9 Jul 2018", "ongoing", "28 Nov 2026", "tr-incumbent")],
           "Türkiye's executive transition requires coinciding boundaries and a sourced incumbent")
 

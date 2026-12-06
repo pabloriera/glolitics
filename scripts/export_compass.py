@@ -56,8 +56,7 @@ def reviewed_programmes(db):
     return programmes
 
 
-def reviewed_scores(programmes, year):
-    day = f"{year}-12-31"
+def reviewed_scores(programmes, day):
     candidates = defaultdict(list)
     for tenure, profile in programmes.items():
         domains = defaultdict(list)
@@ -68,11 +67,11 @@ def reviewed_scores(programmes, year):
                 sources.add(row["source"])
         if len(domains) >= 2 and len(sources) >= 2:
             mean = sum(sum(values) / len(values) for values in domains.values()) / len(domains)
-            candidates[profile["iso"]].append([round(0.75 * mean, 3), "policy", profile["holder"], tenure])
+            candidates[profile["iso"]].append([round(0.75 * mean, 3), "policy", profile["holder"], tenure, day])
     return {key: values[0] for key, values in candidates.items() if len(values) == 1}
 
 
-def coordinates(year, sources, programmes, baseline):
+def coordinates(year, sources, programmes, baseline, checked_through):
     panel = sources["crosswalk"].get(str(year), ())
     cow = unambiguous_index(panel, 1)
     gwn = unambiguous_index(panel, 2)
@@ -84,16 +83,14 @@ def coordinates(year, sources, programmes, baseline):
         if key:
             units[key]["x"] = [estimate, "gli", holder, party, role, code]
 
-    # A cabinet reported on the following 1 January can establish the same
-    # cabinet on 31 December only when its explicit dates include that day.
-    day = f"{year}-12-31"
-    for iso, row in baseline["years"].get(str(year + 1), {}).items():
+    day = min(date(year, 12, 31), checked_through).isoformat()
+    for iso, row in baseline["years"].get(str(year), {}).items():
         position = row.get("stateMarket")
-        if position is not None and row["start"] <= day < row["end"] and "x" not in units.get(iso, {}):
+        if position is not None and row["asOf"] <= day and "x" not in units.get(iso, {}):
             if not 0 <= position <= 10:
                 raise ValueError(f"Unexpected ParlGov state–market position for {iso}, {year}")
             units[iso]["x"] = [
-                round((position - 5) / 5, 3), "parlgov", row["cabinet"], row["party"], position,
+                round((position - 5) / 5, 3), "parlgov", row["cabinet"], row["party"], position, row["asOf"],
             ]
 
     for numeric_id, text_id, name, value, low, high in sources["institutions"].get(str(year), ()):
@@ -104,7 +101,7 @@ def coordinates(year, sources, programmes, baseline):
     for iso, leaders in sources["cabinets"].get(str(year), {}).items():
         units[iso]["cabinet"] = leaders
 
-    for key, value in reviewed_scores(programmes, year).items():
+    for key, value in reviewed_scores(programmes, day).items():
         units[key]["x"] = value
 
     return {
@@ -192,12 +189,12 @@ def normalize(value):
 def known_date(value):
     if not value:
         return None
-    if re.fullmatch(r"\d{4}-\d{2}-\d{2}", value):
-        return date.fromisoformat(value)
-    try:
-        return datetime.strptime(value, "%d %b %Y").date()
-    except ValueError:
-        return None
+    for pattern in ("%Y-%m-%d", "%d %b %Y", "%d %B %Y"):
+        try:
+            return datetime.strptime(value, pattern).date()
+        except ValueError:
+            continue
+    return None
 
 
 def documented_on(row, year):
@@ -213,13 +210,13 @@ def documented_on(row, year):
     return True
 
 
-def export_compass(db, territories, last_year, extract, write, economic, institutional, supplemental):
+def export_compass(db, territories, checked_through, extract, write, economic, institutional, supplemental, alignment):
     sources = {name: extract("compass-" + name) for name in ("crosswalk", "leaders", "institutions", "parties", "cabinets")}
-    base = extract("alignment")
     programmes = reviewed_programmes(db)
     frames = {}
+    last_year = checked_through.year
     for year in range(1789, last_year + 1):
-        frame = coordinates(year, sources, programmes, base)
+        frame = coordinates(year, sources, programmes, alignment, checked_through)
         if frame["units"] or frame["gw"]:
             frames[str(year)] = frame
 

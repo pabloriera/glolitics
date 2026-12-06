@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState, type FormEvent, type KeyboardEvent } from 'react';
+import { useEffect, useEffectEvent, useMemo, useState, type FormEvent, type KeyboardEvent } from 'react';
 import { ArrowUpRight, ChevronLeft, ChevronRight, CircleHelp, Compass, Link2, Map as MapIcon, Network, Pause, Play, Search, X } from 'lucide-react';
 import { AtlasMap } from './AtlasMap';
 import { CompassEvidence } from './CompassEvidence';
@@ -6,7 +6,7 @@ import { FeatureEvidence, NetworkEvidence } from './NetworkEvidence';
 import { featurePalette, featureStyle, networkGeometry, useNetwork, type FeatureStyle, type NetworkFeature, type NetworkFrame, type NetworkIndex } from './network';
 import {
   alignmentColors, alignmentLabels, colors, compassStart, countryScores, dataUrl, episodes, firstYear, isCompassLayer, lastHistoricalYear, layers,
-  readData, recordedDates, recordsInYear, type Alignment, type Alignments, type Catalog, type Compass as CompassDataset, type CompassReference, type CompassUnit, type EstimateEvidence, type HistoricalData,
+  displayDate, readData, recordedDates, recordsInYear, type Alignment, type Alignments, type Catalog, type Compass as CompassDataset, type CompassReference, type CompassUnit, type EstimateEvidence, type HistoricalData,
   type HistoricalExtent, type Layer, type MapData, type MapSelection, type Measure, type Measures, type PartyYears, type RecordEntry,
 } from './data';
 
@@ -62,7 +62,8 @@ function Timeline({ year, cursor, startYear, lastYear, playing, onPlay, onChange
   return (
     <section className="timeline surface" aria-label="Timeline">
       <div className="timeline-actions">
-        <button type="button" className="play-year" aria-label={playing ? 'Pause timeline' : 'Play timeline'} onClick={onPlay}>
+        <button type="button" className="play-year" aria-label={playing ? 'Pause timeline' : 'Play timeline'}
+          title={playing ? 'Pause timeline (Space)' : 'Play timeline (Space)'} aria-keyshortcuts="Space" onClick={onPlay}>
           {playing ? <Pause size={17} fill="currentColor" /> : <Play size={17} fill="currentColor" />}
         </button>
         <div className="year-controls">
@@ -91,7 +92,8 @@ function Timeline({ year, cursor, startYear, lastYear, playing, onPlay, onChange
   );
 }
 
-function Authority({ record }: { record: RecordEntry }) {
+function Authority({ record, year, through }: { record: RecordEntry; year: number; through: string }) {
+  const attested = record.attestedDates.filter((day) => day.startsWith(`${year}-`) && day <= through).at(-1);
   return (
     <details className="authority">
       <summary>
@@ -100,6 +102,7 @@ function Authority({ record }: { record: RecordEntry }) {
       </summary>
       <div className="authority-evidence">
         <p>{recordedDates(record)}<br />{record.scope}</p>
+        {attested && <p>Attested on {displayDate(attested)}</p>}
         <p>{record.basis.replaceAll('-', ' ')}{record.capacity === 'substantive' ? '' : ` · ${record.capacity}`}</p>
         {record.citations.length ? record.citations.map((source) => (
           <a href={source.url} key={`${source.url}|${source.locator}`} target="_blank" rel="noreferrer">
@@ -140,7 +143,7 @@ function Legend({ layer, year, count, estimateCount, datedCount, historical, occ
             {Object.entries(alignmentColors).map(([key, color]) => <span key={key}><i style={{ backgroundColor: color }} />{alignmentLabels[key as keyof typeof alignmentLabels]}</span>)}
             <span><i className="missing" />Unknown</span>
           </div>
-          <div className="legend-note">{count > 0 ? `${count} classified areas · 1 January` : <>No linked alignment for {year} <button type="button" onClick={onLatest}>Latest coverage</button></>}</div>
+          <div className="legend-note">{count > 0 ? `${count} classified areas · latest documented cabinet` : <>No linked alignment for {year} <button type="button" onClick={onLatest}>Latest coverage</button></>}</div>
         </>
       ) : layer === 'territories' ? (
         historical ? <>
@@ -411,6 +414,21 @@ export function App() {
     setPlaying(true);
   }
 
+  const playShortcut = useEffectEvent((event: globalThis.KeyboardEvent) => {
+    if (!atlas || event.defaultPrevented || event.repeat || event.isComposing || event.key !== ' ' ||
+      event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+    if (event.target instanceof HTMLElement &&
+      (event.target.isContentEditable || event.target.closest('input:not([type="range"]), select, textarea, button, summary, a, [role="button"]'))) return;
+    event.preventDefault();
+    togglePlay();
+  });
+
+  useEffect(() => {
+    const handleKey = (event: globalThis.KeyboardEvent) => playShortcut(event);
+    window.addEventListener('keydown', handleKey);
+    return () => window.removeEventListener('keydown', handleKey);
+  }, []);
+
   async function share() {
     try {
       await navigator.clipboard.writeText(location.href);
@@ -444,7 +462,8 @@ export function App() {
     }
     return { dated, references };
   }, [frame, feature, column, networkMode]);
-  const date = year * 10000 + (shared ? 1231 : 101);
+  const through = year === atlas?.catalog.lastYear ? atlas.catalog.checkedThrough : `${year}-12-31`;
+  const date = shared || layer === 'alignment' ? Number(through.replaceAll('-', '')) : year * 10000 + 101;
   const visibleShapes = atlas?.geodata.boundaries.features.filter(({ properties }) => properties.from <= date && properties.to >= date && (shared || properties.from >= 18860101)) ?? [];
   const matchingShapes = visibleShapes.filter(({ properties }) => selection?.code && !selection.reference
     ? properties.code === selection.code : Boolean(selectedId && properties.id === selectedId));
@@ -494,11 +513,27 @@ export function App() {
     ? focus.label : datedNode?.label || (selection?.code && selectedShape && !selection.reference ? selectedShape.label : '')
       || territory?.name || exactNode?.label || selection?.label || '';
   const allRecords = records?.area === selectedId ? records.entries : undefined;
-  const active = useMemo(() => recordsInYear(allRecords ?? [], year), [allRecords, year]);
+  const active = useMemo(() => recordsInYear(allRecords ?? [], year, through), [allRecords, year, through]);
+  const authorityEvidence = (
+    <div className="rulers">
+      <h3>{detailSnapshots.length ? 'Additional authority records' : 'Authority records'}</h3>
+      <p className="record-caption">Latest records in {year} appear first. Select a name to see its dates and sources.</p>
+      {!selectedId ? <p className="record-caption">Choose a territory to look up authority records.</p>
+        : recordIssue === selectedId ? <p className="record-caption" role="status">Authority records could not load.</p>
+        : !allRecords ? <p className="record-caption" role="status">Loading authority records…</p>
+        : !active.length ? <p className="record-caption">{detailSnapshots.length ? 'No additional records for this area and year.' : 'No dated authority records for this year in the selected area.'}</p>
+        : <>
+          <div className="authority-list">{(showAll ? active : active.slice(0, 4)).map((entry) => (
+            <Authority key={entry.id} record={entry} year={year} through={through} />
+          ))}</div>
+          {active.length > 4 && <button className="more" onClick={() => setShowAll(!showAll)}>{showAll ? 'Show fewer records' : `Show all ${active.length} records`}</button>}
+        </>}
+    </div>
+  );
 
   return (
     <main className="atlas-shell" aria-label="Glolitics historical atlas">
-      {atlas && <AtlasMap data={atlas.geodata} history={atlas.historical} reference={atlas.reference} year={year} layer={layer} scores={scores}
+      {atlas && <AtlasMap data={atlas.geodata} history={atlas.historical} reference={atlas.reference} year={year} date={date} layer={layer} scores={scores}
         alignment={alignment} datedStyles={styles.dated} referenceStyles={styles.references} selected={selectedId} selectedCode={selection?.reference ? '' : selection?.code ?? ''}
         focus={networkMode ? undefined : focus} onSelect={select} network={graphMap} networkMode={networkMode} onNetworkSelect={selectNode} />}
       <header className="toolbar">
@@ -538,7 +573,7 @@ export function App() {
       {atlas && shared && graph.error && <p className="load-note surface" role="alert">{graph.error} <button type="button" onClick={graph.retry}>Retry</button></p>}
       {atlas && shared && (!frame || !feature) && !graph.error && <p className="load-note surface" role="status">Loading features…</p>}
       {atlas && networkMode && graph.index && frame && graphNode && <NetworkEvidence frame={frame} index={graph.index} node={graphNode} estimates={modelEvidence}
-        onSelect={selectNode} onClose={() => select(null)} />}
+        authorities={selectedId ? authorityEvidence : undefined} onSelect={selectNode} onClose={() => select(null)} />}
       {atlas && !networkMode && <>
         {selection && (
           <aside className="details surface" aria-label="Territory evidence">
@@ -558,7 +593,7 @@ export function App() {
                   {party ? alignmentLabels[party.category] : 'Unknown'}
                 </span></div>
                 <p>{party ? [party.party, party.leader || party.cabinet].filter(Boolean).join(' · ') : 'No linked governing party alignment for this area and year.'}</p>
-                <a href={party?.sourceUrl || atlas.alignments.source.url} target="_blank" rel="noreferrer">ParlGov · 1 January <ArrowUpRight size={13} /></a>
+                <a href={party?.sourceUrl || atlas.alignments.source.url} target="_blank" rel="noreferrer">ParlGov{party ? ` · ${displayDate(party.asOf)}` : ''} <ArrowUpRight size={13} /></a>
               </div>
             )}
             {shared && feature?.[2] === -1 && <CompassEvidence key={`${selectedId}-${year}`} compass={atlas.compass}
@@ -572,18 +607,7 @@ export function App() {
                 <a href={vdem} target="_blank" rel="noreferrer">V-Dem v16 {reading == null ? '' : '· scale 0–1'} <ArrowUpRight size={13} /></a>
               </div>
             )}
-            <div className="rulers">
-              <h3>{detailSnapshots.length ? 'Additional authority records' : 'Authority records'}</h3>
-              <p className="record-caption">Documented for part or all of {year}. Select a name to see its evidence.</p>
-              {!selectedId ? <p className="record-caption">Choose a territory to look up authority records.</p>
-                : recordIssue === selectedId ? <p className="record-caption" role="status">Authority records could not load.</p>
-                : !allRecords ? <p className="record-caption" role="status">Loading authority records…</p>
-                : !active.length ? <p className="record-caption">{detailSnapshots.length ? 'No additional records for this area and year.' : 'No dated authority records for this year in the selected area.'}</p>
-                : <>
-                  <div className="authority-list">{(showAll ? active : active.slice(0, 4)).map((entry) => <Authority key={entry.id} record={entry} />)}</div>
-                  {active.length > 4 && <button className="more" onClick={() => setShowAll(!showAll)}>{showAll ? 'Show fewer records' : `Show all ${active.length} records`}</button>}
-                </>}
-            </div>
+            {authorityEvidence}
           </aside>
         )}
       </>}
