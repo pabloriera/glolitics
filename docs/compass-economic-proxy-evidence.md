@@ -1,0 +1,17 @@
+# Historical economic policy evidence
+
+This input contributes individual policy observations to the economic axis of the political compass. The December 2026 extraction contains 912 dated anchors, including 355 starting by 1944. The anchors use the existing economic-axis direction. Greater public provision or regulation receives a negative value, while removal of a documented trade restriction receives a positive value. A single measure receives a small absolute value and low assigned confidence because it covers one policy domain. These judgments apply to each cited measure and its stated scope. See the [compass rubric](political-compass.md).
+
+## Sources
+
+- The welfare-state study supplies 590 anchor years from reported introductions of health protection, long-term care, pensions, maternity leave, unemployment protection and early childhood education and care. Programmes introduced in the same source-country series and year form one anchor for that welfare domain. The study also includes education and work injury. This extraction uses a separate work-injury source and a specific education law from the atlas. Harvard Dataverse replication table 11113150 is released as CC0 1.0. [Study and replication materials](https://doi.org/10.7910/DVN/ICP1IS)
+- The Global Work-Injury Policy Database supplies 305 anchors for first observed work-injury laws and first observed social-insurance measures with cited evidence. Same-year records of a law and its insurance scheme contribute the more specific evidence once. Harvard Dataverse table 11966130 is released as CC0 1.0. [Database version 3.1 and codebook](https://doi.org/10.7910/DVN/IVKYIE)
+- Seventeen reviewed records cover specific policies or policy intervals. These include tariff changes in the nineteenth century, Canton and Dejima trade restrictions, the British Factory Act, public primary instruction in Chile, the eight-hour law in Uruguay, and the 2024 UK rail ownership law. Each record gives the observed policy, applicable territory, years, and source locator. [Reviewed policy records](../web/reference/compass-economic-proxy-intervals.json)
+
+## Scope and reproducibility
+
+Each row in the [generated anchors](../web/reference/compass-economic-proxies.json) has inclusive `from` and `through` years, `value`, `confidence`, `dimension`, `unit`, `scope`, and the evidence `title`, `url`, `locator`, and `rationale`. An event-year anchor documents a change for that year. Reviewed intervals represent the policy conditions and time span described in the cited evidence. They may span several governments. The confidence column records a heuristic judgment about using the source on the compass axis.
+
+A `hist-...` unit is an atlas historical territory ID. A `cow-...` unit identifies the source's COW country series, whose match to a map area must respect the year and jurisdiction. When available, `iso` is a series lookup hint. Historical coverage can be narrower than a current country's borders. The work-injury source aggregate can include provision first enacted in a constituent jurisdiction, so its underlying citation and geographic scope matter when attaching an anchor. The absence of a reported programme leaves that policy evidence unknown.
+
+Regenerate the file with `python3 scripts/prepare_compass_economic_proxies.py`. The script retrieves the two pinned source tables and verifies their SHA-256 checksums. For offline reproduction with the same checked files, pass `--cache DIR` containing `welfare.tab` and `work-injury-wide.tab`.
