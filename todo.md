@@ -1932,3 +1932,10 @@
 - [x] Verify the shared SQLite build, README coverage check and numerical agreement in the territory and network exports.
 - [x] Integrate the selected Niger source intervals in both atlas views.
 - [ ] Research precolonial economic institutions, the 2023 transition and comparable 2026 institutional values.
+
+### Ethiopia political compass review from 1800
+
+- [x] Verify the geographic and institutional scope of annual country data and distinct regional authorities.
+- [x] Compare the 2020–2021 economic source change with dated national policies and verify current evidence through 6 December 2026.
+- [x] Validate the reviewed source intervals, shared database, coverage totals and both atlas views.
+- [ ] Develop multi-domain economic profiles before 1945 and for separately governed historical regions. Verify a comparable 2026 institutional series when sources publish it.
