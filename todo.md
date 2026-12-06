@@ -1907,3 +1907,11 @@
 - [x] Verify the shared build, README coverage and both atlas exports for the supported economic and institutional readings.
 - [x] Integrate the reviewed Mongolia source intervals in both atlas views.
 - [ ] Research banner and frontier institutions, earlier national economic instruments, 2017–19 and 2022–25 gaps, and comparable 2026 institutional readings.
+
+### Angola political compass review
+
+- [x] Verify the colonial, regional, competing and national scopes against the numerical sources from 1800. [Angola feature review](docs/angola-compass-review.md)
+- [x] Compare 2020–21 and recent economic readings with dated implementation and legal evidence.
+- [x] Validate the annual features, evidence and unresolved periods in both atlas views.
+- [ ] Integrate the verified Angola decisions into the shared feature review and publish the atlas.
+- [ ] Extend earlier regional and colonial economic evidence and verify 2026 institutional measures and delivery outcomes.
