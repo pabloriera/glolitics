@@ -20,6 +20,8 @@ The earlier alignment, institutional, and Territories & rulers layers are availa
 
 The full documentation explains the imported datasets and territory research, lists the controlled vocabulary, and describes the evidence, controls, and downloads. [Open atlas documentation](https://pabloriera.github.io/glolitics/documentation.html)
 
+The Brazil review traces the institutional series through the colonial, imperial and republican periods. The 2020–2022 Bolsonaro and 2024–2026 Lula economic coordinates use scoped federal programme evidence. [Brazil compass and institutional review](docs/brazil-compass-review.md)
+
 ## Published coverage
 
 The 2026 audit checks authority records through 6 December. All 195 sovereign countries have a direct authority record in 2026, and 165 have day-level December evidence. Of 53 other areas, 13 have direct records for 2026 and 6 have day-level December evidence. Both 2026 compass axes remain estimates. [Open the 2026 atlas](https://pabloriera.github.io/glolitics/?year=2026) · [Read the December coverage audit and territory gaps](docs/december-2026-coverage.md) · [Download the per-area audit](https://pabloriera.github.io/glolitics/data/coverage-2026.json)

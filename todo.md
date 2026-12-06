@@ -1755,3 +1755,10 @@
 - [x] Use the latest supported authority and cabinet records within the selected year. Verify authority ordering, December citations in both views, and the archive cutoff on desktop and mobile.
 - [x] Verify the December release and its published audit, pass the public keyboard and December evidence checks on desktop and mobile, and confirm the source merge on `main`. [Public atlas](https://pabloriera.github.io/glolitics/?year=2026) · [Per-area audit](https://pabloriera.github.io/glolitics/data/coverage-2026.json)
 - [ ] Research December attestations for the remaining 30 sovereign countries and 47 other areas, including the 40 areas without direct 2026 records. Review direct policy and institutional evidence for both 2026 compass axes.
+
+### Brazil political compass review
+
+- [x] Audit Brazil and its historical jurisdictions from 1800 to 6 December 2026, including the scope of the international institutional series. [Brazil review](docs/brazil-compass-review.md)
+- [x] Record direct multi-domain evidence for Bolsonaro’s 2020–2022 programme and verify the continuation of Lula’s 2024–2026 programme through the cutoff.
+- [x] Verify the SQLite build, README coverage check, and shared compass and network values for the six reviewed Brazil frames.
+- [ ] Research a second effective economic policy domain for Lula’s 2023 year-end and earlier programmes, independent Indigenous and regional authority scopes, and direct 2026 institutional readings.
