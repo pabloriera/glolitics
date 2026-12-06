@@ -1768,3 +1768,10 @@
 - [x] Add independently sourced Russian economic-policy observations and review the 2020–2021 and 2025–2026 changes in evidence. [Russia compass and feature review](docs/russia-compass-review.md)
 - [x] Verify the Russia evidence and date ranges against the shared database and atlas export.
 - [ ] Integrate the reviewed 2026 authority estimate and feature decisions in both atlas views.
+
+### Canada political compass review
+
+- [x] Audit Canada and its linked historical scopes from 1800 through 6 December 2026, including the economic source change in 2021. [Country review](docs/canada-compass-review.md)
+- [x] Record independent evidence in two policy domains for Justin Trudeau’s 2020–2024 and Mark Carney’s 2025–2026 snapshots. Record the scope and limits of the original global source series.
+- [x] Verify the SQLite build, README coverage check, and shared compass and network values, author names, dates, source links and confidence for the seven Canadian frames.
+- [ ] Research earlier Canadian policy programmes, the separate colonial and Indigenous authorities, and direct 2026 institutional features.
