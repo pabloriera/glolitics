@@ -1806,3 +1806,11 @@
 - [x] Verify Morrison and Albanese economic policy observations and review the 2020–2021 change in sources and the 2022 transfer of government. [Australia compass and feature review](docs/australia-compass-review.md)
 - [x] Validate the source choices by year and feature and confirm that both atlas exports use the same local policy values.
 - [ ] Integrate the reviewed source choices and alternate observations in both atlas views.
+
+### Democratic Republic of the Congo political compass review
+
+- [x] Audit the distinct precolonial, colonial, independent and competing scopes through 6 December 2026. [DRC compass review](docs/dr-congo-compass-review.md)
+- [x] Verify primary economic and institutional evidence for the 2020–21 source transition and the current coverage limits.
+- [x] Verify the shared database and both atlas views using the proposed dated decisions.
+- [ ] Integrate the verified DRC decisions into the shared feature review and publish the atlas.
+- [ ] Resolve the earliest electoral series scope, code evidence for distinct precolonial and competing authorities, and verify post-2021 economic programme and 2026 institutional readings.
