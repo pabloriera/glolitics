@@ -5,6 +5,12 @@ import type { FeatureRecord, NetworkFrame, NetworkIndex, NetworkNode } from './n
 
 const unitLabel = { cshapes: 'Dated CShapes polity or dependency', europe: 'Dated European polity', reference: 'Present-day reference boundaries' };
 
+const reviewLabels: Record<string, string> = {
+  'withhold': 'Incompatible source',
+  'insufficient-evidence': 'No confirmed selection',
+  'reference-only': 'Reference estimate only',
+};
+
 function sourceLink(index: NetworkIndex, source: string) {
   const [title, url] = index.sources[source];
   return <a href={url} target="_blank" rel="noreferrer">{title} <ArrowUpRight size={12} /></a>;
@@ -91,10 +97,8 @@ export function FeatureReviewEvidence({ index, record, feature }: { index: Netwo
   return <details className="axis-reading">
     <summary>Territory review</summary>
     <div className="network-source" key={review.id}>
-      <p><strong>{label}</strong> · {review.method === 'withhold' ? 'Incompatible source'
-        : review.method === 'insufficient-evidence' ? 'No confirmed selection'
-        : review.anchorYear ? `Reviewed estimate from ${review.anchorYear}`
-        : index.sources[review.method]?.[0] ?? 'Selected source'}</p>
+      <p><strong>{label}</strong> · {review.anchorYear ? `Reviewed estimate from ${review.anchorYear}`
+        : reviewLabels[review.method] ?? index.sources[review.method]?.[0] ?? 'Selected source'}</p>
       <p>{review.scope} · {review.from === review.through ? review.from : `${review.from}–${review.through}`}</p>
       <p>{review.rationale}</p>
       <a href={review.url} target="_blank" rel="noreferrer">{review.title} <ArrowUpRight size={12} /></a>

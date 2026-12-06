@@ -113,7 +113,9 @@ test('opens on economic left–right and plots a separately sourced authority ax
   await expect(yearField(page)).toHaveValue('2020');
   await page.getByLabel('Explore a territory').selectOption('m49-032');
   await expect(evidence(page).getByRole('img', { name: /Compass point/ })).toBeVisible();
-  await expect(evidence(page).getByRole('link', { name: /Global Leader Ideology/ })).toHaveAttribute('href', /RTLDXF/);
+  await expect(evidence(page).getByText(/Reviewed government programme/)).toBeVisible();
+  await evidence(page).getByText('Territory review', { exact: true }).click();
+  await expect(evidence(page).getByRole('link', { name: 'Global Leader Ideology', exact: true })).toHaveAttribute('href', /RTLDXF/);
   await page.getByLabel('Color by').selectOption('authority');
   await expect(page.locator('.legend')).toContainText('Liberty −1');
   await expect(page.locator('.legend')).toContainText('Authority +1');
@@ -193,6 +195,27 @@ test('shows Russia’s 2026 authority as a reviewed estimate from its 2025 obser
   await evidence(page).getByText('Territory review', { exact: true }).click();
   await expect(evidence(page).getByText('Reviewed estimate from 2025', { exact: false })).toBeVisible();
   await expect(evidence(page).getByRole('link', { name: /Russia must stop punishing critics/ })).toHaveAttribute('href', /ohchr\.org/);
+});
+
+test('uses a reference estimate after Iran’s 2026 leadership succession', async ({ page }) => {
+  await openAtlas(page, '?year=2026&feature=authority&area=m49-364');
+  const territory = evidence(page);
+  await expect(territory.locator('.compass-numbers strong').nth(1)).toHaveText(/^≈/);
+  const authorityEvidence = territory.locator('details').filter({
+    has: page.getByText('Liberty–authority evidence', { exact: true }),
+  });
+  await authorityEvidence.locator('summary').click();
+  await expect(authorityEvidence.getByText('Regional reference estimate', { exact: true })).toBeVisible();
+  await territory.getByText('Territory review', { exact: true }).click();
+  await expect(territory.getByText(/Reference estimate only/)).toBeVisible();
+  await expect(territory.getByText(/Article 111 council/)).toBeVisible();
+
+  await page.getByRole('button', { name: 'Network', exact: true }).click();
+  const network = governmentEvidence(page);
+  await expect(network.locator('[data-feature="authority"] dd')).toHaveText(/^≈/);
+  await network.getByText('Territory review', { exact: true }).click();
+  await expect(network.getByText(/Reference estimate only/)).toBeVisible();
+  await expect(network.getByText(/Article 111 council/)).toBeVisible();
 });
 
 test('withholds the incompatible China 1945 reading and retains its source in both views', async ({ page }) => {
