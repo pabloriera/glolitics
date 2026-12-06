@@ -2,7 +2,7 @@
 
 The network follows the atlas year slider from 1800 through the current published year. Every exported graph describes the 31 December snapshot. A dated node represents a mapped polity or separately recorded administration at its published seat. The annual anchor can show successive governments occupying the same seat in different years. The map uses a hollow geographic locator for a reference area with no documented seat in that year. [Political compass rubric](political-compass.md) · [Estimation method](compass-estimates.md)
 
-Use **Color by** to select the same feature and scale in either view. Switching between polygons and the network keeps the year, feature, and selected scope when it is available in both views. The slider advances to the requested position while the displayed year and evidence stay together. During playback, each frame stays visible until its successor is ready. Type a year and press **Enter** or **Go** to jump to it.
+Use **Color by** to select the same feature and scale in either view. Switching between polygons and the network keeps the year, feature, and selected scope when it is available in both views. The slider advances to the requested position while the displayed year and evidence stay together. During playback, each frame stays visible until its successor is ready. Type a year and press **Enter** to jump to it. While the year field is focused, Left and Right step by one year and Down and Up step by ten years.
 
 ## Graph data
 

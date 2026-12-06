@@ -1,22 +1,21 @@
-import { useEffect, useMemo, useRef, useState, type FormEvent } from 'react';
-import { ArrowUpRight, ChevronLeft, ChevronRight, CircleHelp, Compass, Link2, Network, Pause, Play, Search, X } from 'lucide-react';
+import { useEffect, useMemo, useState, type FormEvent, type KeyboardEvent } from 'react';
+import { ArrowUpRight, ChevronLeft, ChevronRight, CircleHelp, Compass, Link2, Map as MapIcon, Network, Pause, Play, Search, X } from 'lucide-react';
 import { AtlasMap } from './AtlasMap';
 import { CompassEvidence } from './CompassEvidence';
 import { FeatureEvidence, NetworkEvidence } from './NetworkEvidence';
 import { featurePalette, featureStyle, networkGeometry, useNetwork, type FeatureStyle, type NetworkFeature, type NetworkFrame, type NetworkIndex } from './network';
 import {
-  alignmentColors, alignmentLabels, colors, compassMethod, compassStart, countryScores, dataUrl, episodes, firstYear, isCompassLayer, lastHistoricalYear, layers,
+  alignmentColors, alignmentLabels, colors, compassStart, countryScores, dataUrl, episodes, firstYear, isCompassLayer, lastHistoricalYear, layers,
   readData, recordedDates, recordsInYear, type Alignment, type Alignments, type Catalog, type Compass as CompassDataset, type CompassReference, type CompassUnit, type EstimateEvidence, type HistoricalData,
   type HistoricalExtent, type Layer, type MapData, type MapSelection, type Measure, type Measures, type PartyYears, type RecordEntry,
 } from './data';
 
 const vdem = 'https://www.v-dem.net/data/the-v-dem-dataset/';
-const boundarySource = 'https://icr.ethz.ch/data/cshapes/';
 const reichEndYear = 1945;
 const reichEndSource = 'https://encyclopedia.ushmm.org/content/en/article/world-war-ii-in-europe';
-const repo = 'https://github.com/pabloriera/glolitics';
 const emptyScores: Record<string, Measure> = {};
 const emptyAlignment: Record<string, Alignment> = {};
+const yearSteps = new Map([['ArrowLeft', -1], ['ArrowRight', 1], ['ArrowDown', -10], ['ArrowUp', 10]]);
 const optionalLayers = ['alignment', 'territories', 'democracy', 'liberties', 'constraints'].map((id) => layers.find((item) => item.id === id)!);
 type Episode = typeof episodes[number];
 type AtlasData = { catalog: Catalog; geodata: MapData; measures: Measures; alignments: Alignments; historical: HistoricalData; compass: CompassDataset; reference: CompassReference };
@@ -39,14 +38,26 @@ function getInitialView() {
 function Timeline({ year, cursor, startYear, lastYear, playing, onPlay, onChange }: {
   year: number; cursor: number; startYear: number; lastYear: number; playing: boolean; onPlay: () => void; onChange: (year: number) => void;
 }) {
-  const [field, setField] = useState(String(year));
-  useEffect(() => setField(String(year)), [year]);
+  const [draft, setDraft] = useState<string | null>(null);
+  const field = draft ?? String(year);
+  useEffect(() => setDraft(null), [year]);
 
   function submitYear(event: FormEvent) {
     event.preventDefault();
     const next = Number(field);
     if (Number.isInteger(next) && next >= startYear && next <= lastYear) onChange(next);
-    else setField(String(year));
+    setDraft(null);
+  }
+
+  function stepYear(event: KeyboardEvent<HTMLInputElement>) {
+    if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey || event.nativeEvent.isComposing) return;
+    const step = yearSteps.get(event.key);
+    if (step === undefined) return;
+    event.preventDefault();
+    const typed = draft == null ? NaN : Number(draft);
+    const base = Number.isInteger(typed) && typed >= startYear && typed <= lastYear ? typed : cursor;
+    setDraft(null);
+    onChange(Math.min(lastYear, Math.max(startYear, base + step)));
   }
 
   return (
@@ -59,8 +70,9 @@ function Timeline({ year, cursor, startYear, lastYear, playing, onPlay, onChange
           <button type="button" aria-label="Previous year" disabled={cursor <= startYear} onClick={() => onChange(cursor - 1)}><ChevronLeft size={17} /></button>
           <form onSubmit={submitYear}>
             <input aria-label="Enter year" type="number" inputMode="numeric" min={startYear} max={lastYear}
-              required value={field} onChange={(event) => setField(event.target.value)} />
-            <button type="submit" className="apply-year" aria-label="Go to year" title="Apply the entered year (Enter)" disabled={field === String(year)}>Go</button>
+              aria-keyshortcuts="ArrowLeft ArrowRight ArrowDown ArrowUp Enter"
+              title="Left or right one year. Up or down ten years. Enter applies the typed year."
+              required value={field} onChange={(event) => setDraft(event.target.value)} onKeyDown={stepYear} />
           </form>
           <button type="button" aria-label="Next year" disabled={cursor >= lastYear} onClick={() => onChange(cursor + 1)}><ChevronRight size={17} /></button>
         </div>
@@ -77,39 +89,6 @@ function Timeline({ year, cursor, startYear, lastYear, playing, onPlay, onChange
         </div>
       </div>
     </section>
-  );
-}
-
-function Sources({ dialog, alignment }: { dialog: React.RefObject<HTMLDialogElement | null>; alignment?: Alignments['source'] }) {
-  return (
-    <dialog ref={dialog} className="sources-dialog" aria-labelledby="sources-title">
-      <div className="dialog-heading">
-        <h2 id="sources-title">Sources & methodology</h2>
-        <form method="dialog"><button autoFocus>Close</button></form>
-      </div>
-      <dl>
-        <dt>Political compass</dt>
-        <dd>Economic left–right uses reviewed government actions where available, published leader categories, or a governing-party estimate. Liberty–authority uses V-Dem country-year institutions. The dimensions run from −1 to +1. From 1800, missing source coordinates are estimated using documented proxies, nearby observations, or explicitly labeled reference priors. Fainter color indicates weaker evidence. A dashed boundary indicates present-day reference geography. The evidence panel identifies the method for each score.
-          <div className="source-links"><a href={compassMethod}>Research, rules, and citations</a><a href={dataUrl('compass-coverage.json')}>Country-year coverage audit</a><a href="https://github.com/pabloriera/glolitics/blob/main/docs/compass-estimates.md">Estimate methods and confidence</a></div>
-        </dd>
-        <dt>Government alignment (optional)</dt>
-        <dd>Colors describe the head of government’s party in the annual ParlGov snapshot. Gray means unavailable. Scores below 4 are Left, 4–6 are Center, and above 6 are Right on ParlGov’s 0–10 scale. Coalition partners and policies enacted in office need separate evidence.
-          {alignment && <div className="source-links"><a href={alignment.url}>{alignment.title}</a><a href={alignment.licenseUrl}>{alignment.license}</a><a href={`${repo}/blob/main/web/reference/ALIGNMENT.md`}>Coverage and coding</a></div>}
-        </dd>
-        <dt>Territories & rulers</dt>
-        <dd>The highlighted historical episodes use sourced snapshots, with direct territory and occupation shown separately. Select a snapshot or click its geometry to inspect the date and source. CShapes-Europe adds regional dated polygons from 1816 to 1885 on the compass. From 1886 to 2019, CShapes 2.0 supplies dated polygons for December 31 on the compass and January 1 elsewhere. Natural Earth supplies the present-day reference geography.
-          <div className="source-links"><a href={boundarySource}>CShapes 2.0</a><a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a><a href="https://www.naturalearthdata.com/about/terms-of-use/">Natural Earth (public domain)</a><a href={`${repo}/blob/main/web/reference/HISTORICAL_EXTENTS.md`}>Historical snapshot sources</a></div>
-        </dd>
-        <dt>Governance indicators</dt>
-        <dd>V-Dem v16 scores run from 0 to 1. Country-year values describe the indicated country series. Gray means that the selected map area and year have no linked score.
-          <div className="source-links"><a href={vdem}>V-Dem v16 and codebook</a><a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></div>
-        </dd>
-        <dt>Authority records</dt>
-        <dd>The evidence panel shows sourced officeholding, control in practice, and claims. Related scopes are linked by the database's geographic references. A year can contain multiple authorities and transitions.
-          <div className="source-links"><a href={`${repo}/tree/main/data/world-history`}>Glolitics source data</a><a href={`${repo}/blob/main/web/reference/SOURCES.md`}>Pinned inputs and transformations</a></div>
-        </dd>
-      </dl>
-    </dialog>
   );
 }
 
@@ -265,7 +244,6 @@ export function App() {
   const [showAll, setShowAll] = useState(false);
   const [playing, setPlaying] = useState(false);
   const [shareStatus, setShareStatus] = useState('');
-  const dialog = useRef<HTMLDialogElement>(null);
   const shared = networkMode || isCompassLayer(layer);
   const nextFrame = atlas && requestedYear < atlas.catalog.lastYear ? requestedYear + 1 : undefined;
   const graph = useNetwork(Boolean(atlas && shared), requestedYear, nextFrame);
@@ -330,23 +308,27 @@ export function App() {
     return () => controller.abort();
   }, [hasPartyPositions, selectedId]);
 
-  useEffect(() => {
-    if (!atlas) return;
-    const url = new URL(location.href);
-    url.searchParams.set('year', String(year));
-    url.searchParams.set('layer', layer);
-    if (selectedId) url.searchParams.set('area', selectedId);
-    else url.searchParams.delete('area');
-    if (networkMode) url.searchParams.set('view', 'network');
-    else url.searchParams.delete('view');
-    if (shared) url.searchParams.set('feature', feature?.[0] ?? featureId);
-    else url.searchParams.delete('feature');
-    if (shared && (exactId || (networkMode && graphNode?.id))) url.searchParams.set('node', exactId || graphNode!.id);
-    else url.searchParams.delete('node');
-    if (focus && !networkMode && layer === 'territories') url.searchParams.set('episode', focus.id);
-    else url.searchParams.delete('episode');
-    history.replaceState(null, '', url.href);
+  const viewSearch = useMemo(() => {
+    if (!atlas) return location.search;
+    const params = new URLSearchParams(location.search);
+    params.set('year', String(year));
+    params.set('layer', layer);
+    if (selectedId) params.set('area', selectedId);
+    else params.delete('area');
+    if (networkMode) params.set('view', 'network');
+    else params.delete('view');
+    if (shared) params.set('feature', feature?.[0] ?? featureId);
+    else params.delete('feature');
+    if (shared && (exactId || (networkMode && graphNode?.id))) params.set('node', exactId || graphNode!.id);
+    else params.delete('node');
+    if (focus && !networkMode && layer === 'territories') params.set('episode', focus.id);
+    else params.delete('episode');
+    return `?${params}`;
   }, [atlas, year, layer, selectedId, focus, networkMode, shared, feature, featureId, exactId, graphNode?.id]);
+
+  useEffect(() => {
+    if (atlas) history.replaceState(null, '', `${location.pathname}${viewSearch}${location.hash}`);
+  }, [atlas, viewSearch]);
 
   const episodeDates = useMemo(() => {
     const dates = new Set(atlas?.historical.features.filter((feature) => feature.properties.episode === focus?.id)
@@ -392,10 +374,11 @@ export function App() {
     select(node ? { id: node.area, label: node.label, code: id.slice(id.indexOf(':') + 1), reference: node.geography === 'reference' } : null);
   }
 
-  function toggleNetwork() {
+  function chooseView(network: boolean) {
+    if (network === networkMode) return;
     setFocus(undefined);
-    if (!isCompassLayer(layer)) chooseFeature(featureId);
-    setNetworkMode(!networkMode);
+    if (network && !isCompassLayer(layer)) chooseFeature(featureId);
+    setNetworkMode(network);
   }
 
   function chooseFeature(id: string) {
@@ -538,9 +521,12 @@ export function App() {
             {atlas.catalog.territories.map((entry) => <option key={entry.id} value={entry.id}>{entry.name}</option>)}
           </select>
         </div>}
+        <div className="view-switch surface" role="group" aria-label="Atlas view">
+          <button type="button" aria-pressed={!networkMode} onClick={() => chooseView(false)}><MapIcon size={16} aria-hidden="true" /> Territory</button>
+          <button type="button" aria-pressed={networkMode} onClick={() => chooseView(true)}><Network size={16} aria-hidden="true" /> Network</button>
+        </div>
         <div className="toolbar-actions surface">
-          <button type="button" className="network-toggle" title="Government network" aria-label="Government network" aria-pressed={networkMode} onClick={toggleNetwork}><Network size={20} /> <span>Network</span></button>
-          <button type="button" title="Sources & methodology" aria-label="Sources & methodology" onClick={() => dialog.current?.showModal()}><CircleHelp size={20} /></button>
+          <a className="documentation-link" href={`${import.meta.env.BASE_URL}documentation.html${viewSearch}`} title="Documentation" aria-label="Sources & methodology"><CircleHelp size={20} aria-hidden="true" /></a>
           <button type="button" title="Copy view link" aria-label="Copy view link" onClick={share}><Link2 size={20} /></button>
         </div>
       </header>
@@ -609,7 +595,6 @@ export function App() {
       {atlas && <Timeline year={year} cursor={requestedYear} startYear={shared ? atlas.compass.modelStart : firstYear}
         lastYear={atlas.catalog.lastYear} playing={playing} onPlay={togglePlay} onChange={changeYear} />}
       {shareStatus && <button className="toast surface" role="status" onClick={() => setShareStatus('')}>{shareStatus}</button>}
-      <Sources dialog={dialog} alignment={atlas?.alignments.source} />
     </main>
   );
 }

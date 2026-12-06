@@ -1741,3 +1741,9 @@
 - [x] Keep the displayed frame in place while the timeline loads the next year. Prefetch the next frame and replace the network geometry in one update.
 - [x] Share feature values, scales, selection, and links between the country map and network. Check all 227 frames against the previous graph and preserve every reference area on the polygon map.
 - [x] Replace the year-entry arrow with **Go**. Pass all eight desktop and mobile release checks, including a delayed year response, equivalent feature values and palettes, and selecting a capital on the map. [Updated public atlas](https://rawcdn.githack.com/pabloriera/glolitics/53b820cadc4e3f82430cea72df8c1d3ccf0715ab/index.html?view=network&year=1959&node=gw%3A140)
+
+### View controls, timeline keys, and atlas documentation
+
+- [ ] Add explicit Territory and Network controls and keyboard shortcuts for stepping through years.
+- [x] Build a full documentation page that explains the two data groups, observation scope, source provenance, and reuse. Generate and verify all 139 glossary definitions and their broader terms from the project registers.
+- [ ] Verify desktop and mobile atlas controls and documentation, then publish the updated atlas.

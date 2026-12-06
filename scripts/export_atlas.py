@@ -1,6 +1,7 @@
 """Build the atlas's static data from the verified shared database and pinned extracts."""
 import gzip
 import json
+import re
 import sqlite3
 import tempfile
 from collections import defaultdict
@@ -26,6 +27,30 @@ def write(name, data):
     path = OUT / (name + ".json")
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":"), allow_nan=False), encoding="utf-8")
+
+
+def export_vocabulary():
+    terms = {}
+    for line in (ROOT / "controlled-vocabulary.md").read_text(encoding="utf-8").splitlines():
+        if line.startswith("| `"):
+            identifier, label, alternatives, definition = (cell.strip() for cell in line.strip("|").split("|"))
+            identifier = identifier.strip("`")
+            if identifier in terms:
+                raise ValueError(f"Duplicate controlled vocabulary term: {identifier}")
+            terms[identifier] = {"id": identifier, "label": label, "alternatives": alternatives, "definition": definition}
+    ancestors = []
+    placed = set()
+    for spaces, identifier in re.findall(r"^( *)- `([a-z0-9-]+)`$", (ROOT / "taxonomy.md").read_text(encoding="utf-8"), re.M):
+        depth = len(spaces) // 2
+        if len(spaces) % 2 or depth > len(ancestors) or identifier in placed or identifier not in terms:
+            raise ValueError(f"Invalid taxonomy entry: {identifier}")
+        if depth:
+            terms[identifier]["broader"] = ancestors[depth - 1]
+        ancestors[depth:] = [identifier]
+        placed.add(identifier)
+    if placed != terms.keys():
+        raise ValueError(f"Controlled vocabulary terms outside the taxonomy: {sorted(terms.keys() - placed)}")
+    write("vocabulary", list(terms.values()))
 
 
 def territory_rows(db):
@@ -150,6 +175,7 @@ def geodata(territories):
 
 
 def main():
+    export_vocabulary()
     economic_path = REFERENCE / "compass-economic-proxies.json"
     economic = json.loads(economic_path.read_bytes())
     institutional = extract("compass-institutional-proxies")
