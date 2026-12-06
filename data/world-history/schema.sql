@@ -317,7 +317,7 @@ CREATE TABLE coverage_review (
 
 CREATE TABLE feature_review (
     id TEXT PRIMARY KEY,
-    territory_id TEXT NOT NULL REFERENCES territory_priority(territory_id),
+    territory_id TEXT NOT NULL REFERENCES territory(id),
     scope_id TEXT NOT NULL REFERENCES territory(id),
     unit TEXT NOT NULL CHECK (length(trim(unit)) > 0),
     feature TEXT NOT NULL,

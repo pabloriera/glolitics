@@ -1760,8 +1760,10 @@
 
 - [x] Establish the country-ordered review register, decision validation, and shared evidence panel for both atlas views. Verify the offline atlas build.
 - [x] Verify the first reviews for Russia, Canada, and the United States across all 16 features and 227 years. Pass the database checks and browser comparisons of the 2020–21 economic source transition and the 2026 Russian estimate on desktop and mobile.
-- [ ] Confirm the first batch and its review register on the public atlas and merge the source to `main`.
-- [ ] Continue with China, Brazil, and Australia, then work through the remaining countries and other areas in the surface-area queue.
+- [x] Confirm the first batch, its review register, and desktop and mobile evidence panels on the public atlas. Verify the source merge on `main`. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
+- [x] Verify China, Brazil, and Australia and the separate Taiwan review from 1949. Check China’s withheld 1945 attribution and Australia’s comparable 2021–22 cabinet measure in desktop and mobile atlas views.
+- [ ] Confirm the second batch on the public atlas and merge its source and review register to `main`.
+- [ ] Continue with India, Argentina, and Kazakhstan, then the remaining countries and other areas in the surface-area queue.
 
 ### Russia political compass review from 1800
 
@@ -1783,3 +1785,24 @@
 - [x] Verify enacted New Deal and Biden measures. Add four source-linked policy codings and record the evidence for leaving the 2025–26 economic estimates in place.
 - [x] Build the shared database, export the atlas, match new annual programme values and sources in both views, and update the U.S. coverage register.
 - [ ] Research multi-domain policy evidence for 1800–1934, 1939–1944 and 2025–26. Review related institutions separately for states, Indigenous nations, disputed jurisdictions and U.S. territories.
+
+### China political compass review
+
+- [x] Audit the Qing, Republican and PRC source scopes through 6 December 2026. Record 25 missing mainland legislative-checks years, the 1945 mainland and 1949 Taiwan leader-attribution conflicts, and the separate local series. [China review](docs/china-compass-review.md)
+- [x] Research the 2020–21 economic source change. Add verified 2021–22 mainland policy programmes, an earlier investment law and a later private-sector law as distinct dated evidence.
+- [x] Build the shared database, verify both atlas exports and the chronology of the underlying sources, and update the China coverage note.
+- [ ] Research mainland economic programmes before 1945 and after 2022 and document the independent political and economic evidence for Hong Kong, Macao and the pre-relocation Taiwan periods.
+
+### Brazil political compass review
+
+- [x] Audit Brazil and its historical jurisdictions from 1800 to 6 December 2026, including the scope of the international institutional series. [Brazil review](docs/brazil-compass-review.md)
+- [x] Record direct multi-domain evidence for Bolsonaro’s 2020–2022 programme and verify the continuation of Lula’s 2024–2026 programme through the cutoff.
+- [x] Verify the SQLite build, README coverage check, and shared compass and network values for the six reviewed Brazil frames.
+- [ ] Research a second effective economic policy domain for Lula’s 2023 year-end and earlier programmes, independent Indigenous and regional authority scopes, and direct 2026 institutional readings.
+
+### Australia political compass review from 1800
+
+- [x] Compare the colonial, First Nations, and Commonwealth records with the source scope of the existing features.
+- [x] Verify Morrison and Albanese economic policy observations and review the 2020–2021 change in sources and the 2022 transfer of government. [Australia compass and feature review](docs/australia-compass-review.md)
+- [x] Validate the source choices by year and feature and confirm that both atlas exports use the same local policy values.
+- [ ] Integrate the reviewed source choices and alternate observations in both atlas views.

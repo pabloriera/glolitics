@@ -2,6 +2,8 @@
 
 The first China batch adds 243 authority records across 30 scopes. The last 500 years include Ming and Qing imperial governments, concurrent Republican authorities, the People’s Republic of China, and the handovers of Hong Kong and Macao. Earlier research completed for this batch is supplemental. [Coverage register](../data/world-history/coverage_review.csv)
 
+The compass review covers the changing scopes and source series from 1800 through 6 December 2026. It includes a comparison of the mainland 2020–21 economic estimates, the 1945 source attribution, and the separate Taiwan, Hong Kong and Macao series. [China political compass review](china-compass-review.md)
+
 ## From 1526 onward
 
 - The late Ming and Qing court chronologies overlap during the seventeenth-century transition. Qing records distinguish Cixi and Ci’an’s joint regencies from the emperors’ formal roles. Puyi’s 1912 abdication and his short-lived restoration claim in 1917 have distinct records. The abdication is a dated policy observation linked to his first tenure. [Ming chronology](https://www.archontology.org/nations/china/ming/00_1368_1644_s.php) · [Qing chronology](https://www.archontology.org/nations/china/qing/00_1636_1912_s.php) · [Cixi](https://www.britannica.com/biography/Cixi) · [Puyi](https://www.britannica.com/biography/Puyi)

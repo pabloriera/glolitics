@@ -195,6 +195,28 @@ test('shows Russia’s 2026 authority as a reviewed estimate from its 2025 obser
   await expect(evidence(page).getByRole('link', { name: /Russia must stop punishing critics/ })).toHaveAttribute('href', /ohchr\.org/);
 });
 
+test('withholds the incompatible China 1945 reading and retains its source in both views', async ({ page }) => {
+  await openAtlas(page, '?year=1945&view=network&node=gw:710&feature=economic');
+  await expect(governmentEvidence(page).locator('[data-feature="economic"] dd')).toHaveText(/^≈/);
+  await governmentEvidence(page).getByText('Territory review', { exact: true }).click();
+  await expect(governmentEvidence(page).getByText(/Incompatible source/)).toBeVisible();
+  await expect(governmentEvidence(page).getByText(/Alternative economic reading.*Chen Gongbo/)).toBeVisible();
+  await page.getByRole('button', { name: 'Territory', exact: true }).click();
+  await expect(evidence(page).locator('.compass-numbers strong').first()).toHaveText(/^≈/);
+  await evidence(page).getByText('Territory review', { exact: true }).click();
+  await expect(evidence(page).getByText(/Alternative economic reading.*Chen Gongbo/)).toBeVisible();
+});
+
+test('uses a comparable Australian cabinet source across the change of government', async ({ page }) => {
+  await openAtlas(page, '?year=2021&feature=economic&area=m49-036');
+  await expect(evidence(page).locator('.compass-numbers strong').first()).toHaveText('+0.68');
+  await yearField(page).press('ArrowRight');
+  await expect(page).toHaveURL(/year=2022/);
+  await expect(evidence(page).locator('.compass-numbers strong').first()).toHaveText('-0.19');
+  await evidence(page).getByText('Territory review', { exact: true }).click();
+  await expect(evidence(page).getByText(/Alternative economic reading.*Albanese/)).toBeVisible();
+});
+
 test('renders clickable reference geography with evidence and confidence in 1841', async ({ page }) => {
   await openAtlas(page, '?year=1841&layer=economic');
   await expect(page.locator('.legend')).toContainText('248 reference areas');
