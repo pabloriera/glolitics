@@ -11,6 +11,7 @@ SOURCE_METHODS = {
 }
 GAP = "insufficient-evidence"
 CARRY = "reviewed-carry"
+WITHHOLD = "withhold"
 
 
 def load_reviews(db, through_year):
@@ -29,6 +30,8 @@ def load_reviews(db, through_year):
             raise ValueError(f"Unknown feature or invalid review year: {row['id']}")
         if feature in ("economic", "authority"):
             allowed = allowed | {CARRY}
+        if feature == "economic":
+            allowed = allowed | {WITHHOLD}
         if method not in allowed | {GAP}:
             raise ValueError(f"Source method not applicable to feature: {row['id']}")
         decision = {
@@ -60,6 +63,11 @@ def reviewed_estimates(frames, decisions, network_features):
             continue
         axis = axes.get(feature)
         for year in range(decision["from"], decision["through"] + 1):
+            if method == WITHHOLD:
+                unit_data = frames.get(str(year), {}).get("units", {}).get(unit, {})
+                if "x" in unit_data or not unit_data.get("economicAlternatives"):
+                    raise ValueError(f"Withholding must apply to an incompatible existing source: {identifier}, {year}")
+                continue
             if method == CARRY:
                 anchor_year = decision["anchorYear"]
                 anchor = coordinate(anchor_year, unit, axis)
@@ -97,7 +105,7 @@ def export_review_progress(db, decisions, last_year, write):
         totals = counts[area]
         queue.append({
             "priority": rank, "area": area, "name": name, "group": group, "surfaceAreaKm2": km2,
-            "selectedFeatureYears": sum(totals[method] for method in totals if method not in (GAP, CARRY)),
-            "reviewedEstimateFeatureYears": totals[CARRY], "unresolvedFeatureYears": totals[GAP],
+            "selectedFeatureYears": sum(totals[method] for method in totals if method not in (GAP, CARRY, WITHHOLD)),
+            "reviewedEstimateFeatureYears": totals[CARRY], "unresolvedFeatureYears": totals[GAP] + totals[WITHHOLD],
         })
     write("feature-reviews", {"scope": [1800, last_year], "inventory": len(queue), "queue": queue, "decisions": decisions})

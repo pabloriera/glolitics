@@ -23,7 +23,7 @@ A tenure identifies timing and scope. The model uses a separate economic or inst
 
 The reference priors use the nearest eligible observation from each source unit for the selected year. The audit preserves the observation or proxy identifiers, sample counts, dates, and geographic scope. They can draw on later records within their stated window. The selection rule estimates history retrospectively. In the ongoing calendar year it can also estimate dates beyond the available source horizon. The evidence detail shows the input dates and distinguishes the method from an observed value.
 
-The economic reference pool uses the published GLI and ParlGov series plus documented proxies. It uses GLI when both published series cover the same area and year. A territory’s reviewed choice or programme can change its local reading and nearby local estimates. The reference pool used for other territories stays independent of that choice.
+The economic reference pool uses the published GLI and ParlGov series plus documented proxies. It uses GLI when both published series cover the same area and year. A territory’s reviewed source preference or programme can change its local reading and nearby local estimates. The reference pool used for other territories stays independent of those choices. Withheld sources are excluded when a review establishes that their date or scope is incompatible.
 
 ## Research sources and coverage audit
 

@@ -5,7 +5,7 @@ import re
 import unicodedata
 
 from estimate_compass import FIRST_ESTIMATE_YEAR, fill_estimates
-from export_feature_reviews import reviewed_estimates
+from export_feature_reviews import WITHHOLD, reviewed_estimates
 
 FIRST_YEAR = 1526
 
@@ -107,9 +107,14 @@ def coordinates(year, sources, programmes, baseline, checked_through, decisions,
         economic[key]["policy"] = value
 
     priority = ("policy", "gli", "parlgov")
+    withheld = set()
     for key, candidates in economic.items():
         review_id = reviews.get(key, {}).get("economic")
         method = decisions[review_id]["method"] if review_id else ""
+        if method == WITHHOLD:
+            withheld.add(key)
+            units[key]["economicAlternatives"] = [candidates[item] for item in priority if item in candidates]
+            continue
         if method not in priority:
             method = next(item for item in priority if item in candidates)
         if method in candidates:
@@ -123,7 +128,8 @@ def coordinates(year, sources, programmes, baseline, checked_through, decisions,
         "gw": {code: key for code, key in gwn.items() if key in units or year >= FIRST_ESTIMATE_YEAR} if year <= 2019 else {},
     }
     external_economic = {key: (candidates.get("gli") or candidates["parlgov"])[0]
-                         for key, candidates in economic.items() if "gli" in candidates or "parlgov" in candidates}
+                         for key, candidates in economic.items()
+                         if key not in withheld and ("gli" in candidates or "parlgov" in candidates)}
     return frame, external_economic
 
 
