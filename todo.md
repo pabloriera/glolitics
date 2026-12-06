@@ -1829,3 +1829,11 @@
 - [x] Check the Kazakhstan GLI coverage boundary and link independent national policy evidence for the two Tokayev terms. [Kazakhstan compass and feature review](docs/kazakhstan-compass-review.md)
 - [x] Verify the database, annual source choices and local programme readings in both atlas exports.
 - [ ] Integrate the reviewed source choices and research a comparable assessment of the institutional changes in 2026.
+
+### Indonesia political compass review
+
+- [x] Verify the company, colonial, occupation, independent, and regional scopes against the numerical source units from 1800. [Indonesia feature review](docs/indonesia-compass-review.md)
+- [x] Compare Joko Widodo’s 2020–21 economic readings with implemented policies and review published evidence from Prabowo’s administration.
+- [x] Validate the reviewed dates, values, evidence, and unresolved years in both atlas views.
+- [ ] Integrate the verified Indonesia decisions into the shared feature review and publish the atlas.
+- [ ] Resolve the 1800 colonial source scope and historical regional and wartime economic programmes. Verify direct economic evidence for 2022–24 and institutional features for 2026.

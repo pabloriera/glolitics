@@ -2,6 +2,8 @@
 
 Indonesia is fourteenth in the surface-area research queue. The review begins at 1526 and preserves the original dates of tenures that cross that year. The modern boundary gives the review its geographic scope. Earlier governments and administrations have their own territories and documented relationships. [Research queue](world-history.md#research-order) · [Coverage register](../data/world-history/coverage_review.csv)
 
+The feature review records political compass and institutional evidence from 1800 through 6 December 2026. It follows the governing jurisdictions described here. [Political compass and institutional review](indonesia-compass-review.md)
+
 ## Periods and evidence
 
 - **Sultanates and regional authorities.** Early records include Aceh’s consolidation under Ali Mughayat Syah and Demak under Trenggana. Later rosters include queens regnant in Aceh, Bone, Bima and Klungkung, as well as councils, regents and concurrent rulers. The Giyanti agreement documents the 1755 division of Mataram and the resulting Surakarta and Yogyakarta successions. The register also covers Banten, Ternate, Tidore, Gowa, Siak, Palembang, Riau-Lingga, Pontianak, Kutai, Banjar and Larantuka. [Aceh study](https://ejurnal.seminar-id.com/index.php/jurkam/article/download/192/168) · [Demak study](https://journal.uny.ac.id/index.php/jss/article/download/11637/8386) · [Giyanti agreement](https://www.britannica.com/event/Gianti-Agreement) · [Regional rosters, A–L](https://www.worldstatesmen.org/Indonesia_princely_states1.html) · [Regional rosters, M–Z](https://www.worldstatesmen.org/Indonesia_princely_states2.html)
