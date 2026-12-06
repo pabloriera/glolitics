@@ -1720,4 +1720,4 @@
 ### Political compass recent-coverage review
 
 - [x] Verify newer cabinet and economic-position sources. Keep WhoGov July leadership evidence separate from December coordinates and retain dated party identifiers. Verify the CHES measure, its release documentation, and the GPS download coverage.
-- [ ] Publish the recent programme evidence for the United States, Canada and Brazil, the additional Argentine programme evidence, and the refreshed worldwide audit. Verify the release.
+- [x] Publish the recent programme evidence for the United States, Canada and Brazil, the additional Argentine programme evidence, and the refreshed worldwide audit. Reproduce the audit and verify the release with all 16 desktop and mobile Playwright cases. [Public atlas](https://rawcdn.githack.com/pabloriera/glolitics/2259ffe682a76fd1998506086601725d520be2dc/index.html)
