@@ -1829,3 +1829,10 @@
 - [x] Check the Kazakhstan GLI coverage boundary and link independent national policy evidence for the two Tokayev terms. [Kazakhstan compass and feature review](docs/kazakhstan-compass-review.md)
 - [x] Verify the database, annual source choices and local programme readings in both atlas exports.
 - [ ] Integrate the reviewed source choices and research a comparable assessment of the institutional changes in 2026.
+
+### Sudan political compass review from 1800
+
+- [x] Verify the geographic scope of the published series from the Anglo-Egyptian condominium through partition and wartime government. [Sudan compass and feature review](docs/sudan-compass-review.md)
+- [x] Compare economic evidence from the civilian transition with the subsequent interruption in programmes and contemporary wartime territorial evidence.
+- [x] Verify the SQLite build, README coverage check, and shared results in both atlas exports.
+- [ ] Research a comparable local economic coordinate for the 1964 transition, 2019, and the post-takeover period. Complete historical authority-specific studies and 2026 wartime coverage where evidence permits.
