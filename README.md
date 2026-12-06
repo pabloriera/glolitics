@@ -59,7 +59,7 @@ The published election series contains U.S. presidential election results from 1
 
 - [Worldwide coverage goal, collection procedure, and database](docs/world-history.md)
 - [Largest-first country research queue](docs/world-history.md#research-order) and [ranked area data](data/world-history/territory_priority.csv)
-- [United States election and presidency queries](docs/us-history.md)
+- [United States election and presidency queries](docs/us-history.md) and [political compass review](docs/us-compass-review.md)
 - [Relational data model](docs/data-model.md)
 - [U.S. pilot and worldwide collection plan](docs/collection-plan.md)
 - [Controlled vocabulary](controlled-vocabulary.md) and [taxonomy](taxonomy.md)
