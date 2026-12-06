@@ -1755,3 +1755,10 @@
 - [x] Use the latest supported authority and cabinet records within the selected year. Verify authority ordering, December citations in both views, and the archive cutoff on desktop and mobile.
 - [x] Verify the December release and its published audit, pass the public keyboard and December evidence checks on desktop and mobile, and confirm the source merge on `main`. [Public atlas](https://pabloriera.github.io/glolitics/?year=2026) · [Per-area audit](https://pabloriera.github.io/glolitics/data/coverage-2026.json)
 - [ ] Research December attestations for the remaining 30 sovereign countries and 47 other areas, including the 40 areas without direct 2026 records. Review direct policy and institutional evidence for both 2026 compass axes.
+
+### China political compass review
+
+- [x] Audit the Qing, Republican and PRC source scopes through 6 December 2026. Record 25 missing mainland legislative-checks years, the 1945 mainland and 1949 Taiwan leader-attribution conflicts, and the separate local series. [China review](docs/china-compass-review.md)
+- [x] Research the 2020–21 economic source change. Add verified 2021–22 mainland policy programmes, an earlier investment law and a later private-sector law as distinct dated evidence.
+- [x] Build the shared database, verify both atlas exports and the chronology of the underlying sources, and update the China coverage note.
+- [ ] Research mainland economic programmes before 1945 and after 2022 and document the independent political and economic evidence for Hong Kong, Macao and the pre-relocation Taiwan periods.
