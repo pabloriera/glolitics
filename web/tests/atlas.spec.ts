@@ -6,6 +6,7 @@ async function openAtlas(page: Page, query = '?') {
     const open = page.getByRole('button', { name: 'Open the page' });
     if (await open.isVisible()) await open.click();
   }
+  await page.locator('[data-map-ready="true"]').waitFor({ timeout: 25_000 });
 }
 
 async function changeLayer(page: Page, label: string, value: string) {
@@ -27,11 +28,13 @@ async function clickMapPoint(page: Page, longitude: number, latitude: number) {
   expect(box).toBeTruthy();
   const { width, height } = box!;
   const zoom = Math.max(-1.25, Math.min(1.7, Math.log2(Math.min(width / 475, height / 400))));
-  // MapLibre constrains the world height to the viewport on tall screens.
-  const world = Math.max(height, 512 * 2 ** zoom);
+  // Without world copies, MapLibre fits the viewport inside the Mercator world.
+  const world = Math.max(width, height, 512 * 2 ** zoom);
   const mercator = (latitude: number) => Math.log(Math.tan(Math.PI / 4 + latitude * Math.PI / 360));
-  await canvas.click({ position: { x: width / 2 + world * (longitude - 4) / 360,
-    y: height / 2 + world * (mercator(17) - mercator(latitude)) / (2 * Math.PI) } });
+  const centerLongitude = Math.min(4, 180 * (1 - width / world));
+  const centerMercator = Math.min(mercator(17), Math.PI * (1 - height / world));
+  await canvas.click({ position: { x: width / 2 + world * (longitude - centerLongitude) / 360,
+    y: height / 2 + world * (centerMercator - mercator(latitude)) / (2 * Math.PI) } });
 }
 
 test('fills the viewport and shows sourced blue, white and red alignment', async ({ page }) => {
@@ -39,7 +42,6 @@ test('fills the viewport and shows sourced blue, white and red alignment', async
   page.on('pageerror', (error) => pageErrors.push(error));
   await openAtlas(page, '?layer=alignment');
   const map = page.locator('[data-map-ready="true"]');
-  await expect(map).toBeVisible();
   expect(await map.evaluate((element) => element.clientHeight / window.innerHeight)).toBeGreaterThanOrEqual(0.99);
   await expect(page.getByRole('heading', { level: 1 })).toHaveCount(0);
   await expect(page.locator('.place-pin')).toHaveCount(0);
@@ -68,7 +70,6 @@ test('fills the viewport and shows sourced blue, white and red alignment', async
 
 test('shows Napoleon at peak extent and the restoration after his fall', async ({ page }) => {
   await openAtlas(page);
-  await expect(page.locator('[data-map-ready="true"]')).toBeVisible();
   await changeLayer(page, 'Territories & rulers', 'territories');
   await page.getByRole('button', { name: 'Napoleonic France', exact: true }).click();
   await expect(yearField(page)).toHaveValue('1804');
@@ -83,7 +84,6 @@ test('shows Napoleon at peak extent and the restoration after his fall', async (
 
 test('separates direct territory from Nazi occupation and shows the end of the episode', async ({ page }) => {
   await openAtlas(page, '?year=1942&layer=territories&area=m49-276&episode=nazi-germany');
-  await expect(page.locator('[data-map-ready="true"]')).toBeVisible();
   await expect(page.locator('.legend')).toContainText('Military occupation');
   await expect(evidence(page).locator('.snapshot-evidence')).toContainText('Adolf Hitler');
   await expect(evidence(page).locator('.snapshot-evidence article')).toHaveCount(2);
@@ -97,7 +97,6 @@ test('separates direct territory from Nazi occupation and shows the end of the e
 
 test('keeps existing indicators, early ruler evidence, and sources accessible', async ({ page }) => {
   await openAtlas(page, '?year=2025&layer=democracy&area=m49-250');
-  await expect(page.locator('[data-map-ready="true"]')).toBeVisible();
   await expect(evidence(page).locator('.indicator')).toHaveText(/Electoral democracy0\.\d{2}/);
   await changeLayer(page, 'Civil liberties', 'liberties');
   await expect(evidence(page).locator('.indicator')).toHaveText(/Civil liberties0\.\d{2}/);
@@ -121,7 +120,6 @@ test('keeps existing indicators, early ruler evidence, and sources accessible', 
 
 test('opens on economic left–right and plots a separately sourced authority axis', async ({ page }) => {
   await openAtlas(page);
-  await expect(page.locator('[data-map-ready="true"]')).toBeVisible();
   await expect(page.locator('.legend')).toContainText('Left −1');
   await expect(page.locator('.legend')).toContainText('Right +1');
   await expect(yearField(page)).toHaveValue('2020');
@@ -187,7 +185,6 @@ test('traces reviewed recent programmes to independent legislation', async ({ pa
 
 test('renders clickable reference geography with evidence and confidence in 1841', async ({ page }) => {
   await openAtlas(page, '?year=1841&layer=economic');
-  await expect(page.locator('[data-map-ready="true"]')).toBeVisible();
   await expect(page.locator('.legend')).toContainText('248 reference areas');
   await expect(page.locator('.legend')).toContainText('Weak estimate');
   await expect(page.locator('.legend')).toContainText('Dated polygons and present-day reference outlines');
@@ -236,7 +233,6 @@ test('opens a historical government graph with sourced seats, feature vectors an
 
 test('updates a government seat with the year and returns to the compass map', async ({ page }) => {
   await openAtlas(page, '?year=1959&view=network');
-  await expect(page.locator('[data-map-ready="true"]')).toBeVisible();
   await expect(async () => {
     await clickMapPoint(page, -43.1964, -22.9083);
     await expect(governmentEvidence(page).getByText('Rio de Janeiro', { exact: true })).toBeVisible({ timeout: 2500 });

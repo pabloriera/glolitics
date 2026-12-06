@@ -1733,5 +1733,5 @@
 
 - [x] Research measurable institutions and economic organization for monarchies, empires, and colonial administrations. [Research and feature definitions](docs/government-network.md)
 - [x] Export dated government nodes, sourced seats, land-border links, and 16 numerical feature columns with evidence and missing values. Verified 53,403 node-years, 60,262 link-years, and 469 reviewed colonial or occupied node-years.
-- [ ] Add and verify a year-linked government network view, evidence panel, and reusable graph data.
-- [ ] Verify and publish the atlas, documentation, and source extracts.
+- [x] Add the year-linked government network, geography and feature evidence, selectable colors, and downloadable graph data. Verify the capital marker and Brazil’s 1959–1960 seat change on both screen sizes.
+- [x] Reproduce both graph extracts, verify the SQLite and atlas builds, and pass all 26 desktop and mobile cases against the public release, including a focused rerun of the affected map checks. [Public government network](https://rawcdn.githack.com/pabloriera/glolitics/e4dd00811de855e83beb83208b1c1ec98434aca5/index.html?view=network&year=1841&feature=authority)
