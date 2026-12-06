@@ -1855,3 +1855,10 @@
 - [x] Compare the 2014 end of Saudi GLI coverage with implemented economic measures from December 2019 and verify independent 2026 institutional and economic evidence.
 - [x] Verify the SQLite build, README coverage check and common economic values in the territory and network exports.
 - [ ] Research multi-domain policy evidence for Saudi Arabia before 1945 and in 2015–2018, comparable indicators for concurrent historical authorities and separately measured institutional features in 2026.
+
+### Mongolia political compass review from 1800
+
+- [x] Audit the dated Qing, autonomy, occupation, republican and national scopes and all 16 features through 6 December 2026. [Mongolia compass review](docs/mongolia-compass-review.md)
+- [x] Compare the 2020–21 economic estimates with dated Child Money and utility measures. Verify payment and price intervention evidence under the 2026 cabinet.
+- [x] Verify the shared build, README coverage and both atlas exports for the supported economic and institutional readings.
+- [ ] Integrate the reviewed intervals and research banner and frontier institutions, earlier national economic instruments, 2017–19 and 2022–25 gaps, and comparable 2026 institutional readings.
