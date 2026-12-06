@@ -1948,3 +1948,11 @@
 - [x] Compare the 2020 and 2021 transitions and verify independently documented market, ownership and welfare policies through 6 December 2026.
 - [x] Verify all selected annual source values, the SQLite build, README coverage, and both atlas views including the scoped colonial network joins.
 - [ ] Research comparable pre-independence economic policies, the 2020 year-end programme and separate institutional measurements for competing authorities and the 2026 national government.
+
+### South Africa political compass review from 1800
+
+- [x] Check British, Boer, Indigenous, Union, apartheid and post-1994 political scopes across all 16 features through 6 December 2026. [South Africa compass and feature review](docs/south-africa-compass-review.md)
+- [x] Compare enacted 2020–2021 economic policies and verify applicable programme evidence under the current coalition.
+- [x] Verify the SQLite build, README coverage and both atlas exports for the reviewed readings and evidence gaps.
+- [ ] Integrate the verified South Africa source intervals in both atlas views.
+- [ ] Research early local and national economic programmes, apartheid territorial institutions and comparable 2026 institutional readings.
