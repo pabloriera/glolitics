@@ -1922,3 +1922,10 @@
 - [x] Verify the 2020–2021 change in government and source the national economic programmes through the 6 December 2026 cutoff.
 - [x] Validate all selected annual candidates and both atlas views, and verify the shared database and published coverage summary.
 - [ ] Research pre-1945 local economic evidence, regional governance features and comparable 2026 national institutional measurements.
+
+### Niger political compass review from 1800
+
+- [x] Audit the dated precolonial, colonial, independent and transition scopes and all 16 features through 6 December 2026. [Niger compass review](docs/niger-compass-review.md)
+- [x] Compare the 2020–21 economic frames and verify independent programme evidence for 2021–22 and 2024–26.
+- [x] Verify the shared SQLite build, README coverage check and numerical agreement in the territory and network exports.
+- [ ] Integrate the selected intervals and research precolonial economic institutions, the 2023 transition and comparable 2026 institutional values.
