@@ -1806,3 +1806,11 @@
 - [x] Verify Morrison and Albanese economic policy observations and review the 2020–2021 change in sources and the 2022 transfer of government. [Australia compass and feature review](docs/australia-compass-review.md)
 - [x] Validate the source choices by year and feature and confirm that both atlas exports use the same local policy values.
 - [ ] Integrate the reviewed source choices and alternate observations in both atlas views.
+
+### Algeria political compass review
+
+- [x] Audit the dated Regency, colonial, local and independent scopes and all 16 features from 1800 to 6 December 2026. [Algeria feature review](docs/algeria-compass-review.md)
+- [x] Compare the 2020–21 economic frames with Algerian laws and the OECD investment review. Verify distinct policy domains for 2022–23 and through 6 December 2026.
+- [x] Verify the build, README coverage, source horizons and annual coordinate agreement in both atlas exports.
+- [ ] Integrate the scoped feature decisions and retain the original 1830 LIED sovereignty evidence alongside the withheld map value.
+- [ ] Check 2024–25 economic policies, comparable 2026 institutional readings and locally scoped earlier fiscal, labor and civil-liberties evidence.
