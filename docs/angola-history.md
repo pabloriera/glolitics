@@ -2,6 +2,8 @@
 
 Angola is twenty-second in the surface-area queue. This initial review covers the period from 1526 through November 2026. Historical jurisdictions have their own records, with geographic links where they intersect Angola and neighboring countries. [Research queue](world-history.md#research-order) · [Coverage register](../data/world-history/coverage_review.csv)
 
+The feature review follows the jurisdictions described here from 1800 through 6 December 2026, using dated political compass, institutional and policy evidence. [Political compass and institutional review](angola-compass-review.md)
+
 ## Periods and evidence
 
 - **Kongo, Ndongo and Matamba.** Kongo’s capital at Mbanza Kongo lay within present-day Angola. Its shared records now include more seventeenth- and nineteenth-century rulers, Portuguese residents, and later customary regencies. Ndongo and Matamba have separate records for Njinga Mbande. The 1626 date in the Ndongo roster describes a Portuguese-backed succession, and her challenge to it continued. The regional chronologies leave unresolved successions and overlaps, including Ndongo’s 1592–1595 interval. [Mbanza Kongo](https://whc.unesco.org/en/list/1511/) · [Regional rosters](https://www.worldstatesmen.org/Angola_native.html) · [Njinga](https://www.britannica.com/biography/Nzinga) · [Ndongo and Kongo](https://countrystudies.us/angola/7.htm)
