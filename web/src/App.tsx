@@ -40,7 +40,6 @@ function Timeline({ year, cursor, startYear, lastYear, playing, onPlay, onChange
 }) {
   const [draft, setDraft] = useState<string | null>(null);
   const field = draft ?? String(year);
-  useEffect(() => setDraft(null), [year]);
 
   function submitYear(event: FormEvent) {
     event.preventDefault();
@@ -72,7 +71,7 @@ function Timeline({ year, cursor, startYear, lastYear, playing, onPlay, onChange
             <input aria-label="Enter year" type="number" inputMode="numeric" min={startYear} max={lastYear}
               aria-keyshortcuts="ArrowLeft ArrowRight ArrowDown ArrowUp Enter"
               title="Left or right one year. Up or down ten years. Enter applies the typed year."
-              required value={field} onChange={(event) => setDraft(event.target.value)} onKeyDown={stepYear} />
+              required value={field} onChange={(event) => setDraft(event.target.value)} onKeyDown={stepYear} onBlur={() => setDraft(null)} />
           </form>
           <button type="button" aria-label="Next year" disabled={cursor >= lastYear} onClick={() => onChange(cursor + 1)}><ChevronRight size={17} /></button>
         </div>

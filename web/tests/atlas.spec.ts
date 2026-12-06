@@ -133,6 +133,7 @@ test('traces contrasting Argentine government programmes and election-time party
   for (const [year, value] of [['1949', '-0.75'], ['1994', '+0.75'], ['2025', '+0.75']]) {
     await yearField(page).fill(year);
     await yearField(page).press('Enter');
+    await expect(yearField(page)).toHaveValue(year);
     await expect(evidence(page).locator('.compass-numbers strong').first()).toHaveText(value);
   }
   await expect(evidence(page).getByRole('link', { name: /Ley 27\.742/ })).toHaveAttribute('href', /boletinoficial/);
@@ -304,8 +305,24 @@ test('steps the focused year field by one or ten years without a submit button',
     await expect(field).toHaveValue(year);
     await expect(page).toHaveURL(new RegExp(`year=${year}`));
   }
-  await field.fill('2025');
+  let release!: () => void;
+  const delayed = new Promise<void>((resolve) => { release = resolve; });
+  await page.route('**/data/network/1994.json', async (route) => {
+    await delayed;
+    await route.continue();
+  });
+  try {
+    const request = page.waitForRequest(/\/data\/network\/1994\.json$/);
+    await field.press('ArrowLeft');
+    await request;
+    await field.fill('2025');
+  } finally {
+    release();
+  }
+  await expect(page).toHaveURL(/year=1994/);
+  await expect(field).toHaveValue('2025');
   await field.press('Enter');
+  await expect(page).toHaveURL(/year=2025/);
   await expect(field).toHaveValue('2025');
   await field.press('ArrowUp');
   await expect(field).toHaveValue('2026');
