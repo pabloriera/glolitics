@@ -1755,3 +1755,10 @@
 - [x] Use the latest supported authority and cabinet records within the selected year. Verify authority ordering, December citations in both views, and the archive cutoff on desktop and mobile.
 - [x] Verify the December release and its published audit, pass the public keyboard and December evidence checks on desktop and mobile, and confirm the source merge on `main`. [Public atlas](https://pabloriera.github.io/glolitics/?year=2026) · [Per-area audit](https://pabloriera.github.io/glolitics/data/coverage-2026.json)
 - [ ] Research December attestations for the remaining 30 sovereign countries and 47 other areas, including the 40 areas without direct 2026 records. Review direct policy and institutional evidence for both 2026 compass axes.
+
+### Canada political compass review
+
+- [x] Audit Canada and its linked historical scopes from 1800 through 6 December 2026, including the economic source change in 2021. [Country review](docs/canada-compass-review.md)
+- [x] Record independent evidence in two policy domains for Justin Trudeau’s 2020–2024 and Mark Carney’s 2025–2026 snapshots. Record the scope and limits of the original global source series.
+- [x] Verify the SQLite build, README coverage check, and shared compass and network values, author names, dates, source links and confidence for the seven Canadian frames.
+- [ ] Research earlier Canadian policy programmes, the separate colonial and Indigenous authorities, and direct 2026 institutional features.
