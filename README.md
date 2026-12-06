@@ -12,7 +12,7 @@ Every published fact must lead back to its evidence. The database will preserve 
 
 ## Historical Governance Atlas
 
-The political compass covers 1800–2026. Its two primary layers plot economic left–right and liberty–authority across 248 inventory areas. All 56,296 area-years have a value for both dimensions, using a source coordinate or an explicitly labeled estimate. The audit counts 10,683 source economic coordinates and 24,283 source authority coordinates. Regional and world priors supply 44,281 economic and 25,930 authority coordinates. Fainter colors and hatching show weaker evidence. A dashed outline identifies present-day reference geography. The evidence panel links the method and sources for each point and includes July WhoGov cabinet observations for 171 areas from 2021 to 2025. [Open the public atlas in 1841](https://pabloriera.github.io/glolitics/index.html?year=1841&layer=economic) · [Political compass rubric](docs/political-compass.md) · [Estimation method and audit](docs/compass-estimates.md) · [Argentina worked case](docs/argentina-compass.md)
+The political compass covers 1800–2026. Its two primary layers plot economic left–right and liberty–authority across 248 inventory areas. All 56,296 area-years have a value for both dimensions, using a source coordinate or an explicitly labeled estimate. The audit counts 10,684 source economic coordinates and 24,283 source authority coordinates. Regional and world priors supply 44,276 economic and 25,930 authority coordinates. Fainter colors and hatching show weaker evidence. A dashed outline identifies present-day reference geography. The evidence panel links the method and sources for each point and includes July WhoGov cabinet observations for 171 areas from 2021 to 2025. [Open the public atlas in 1841](https://pabloriera.github.io/glolitics/index.html?year=1841&layer=economic) · [Political compass rubric](docs/political-compass.md) · [Estimation method and audit](docs/compass-estimates.md) · [Argentina worked case](docs/argentina-compass.md)
 
 The largest-first compass review starts with Russia. It documents when the atlas uses a global series, a local policy programme, or an estimate and identifies gaps in comparable evidence. [Russia compass and feature review](docs/russia-compass-review.md)
 
@@ -25,6 +25,8 @@ The earlier alignment, institutional, and Territories & rulers layers are availa
 The full documentation explains the imported datasets and territory research, lists the controlled vocabulary, and describes the evidence, controls, and downloads. [Open atlas documentation](https://pabloriera.github.io/glolitics/documentation.html)
 
 The Brazil review traces the institutional series through the colonial, imperial and republican periods. The 2020–2022 Bolsonaro and 2024–2026 Lula economic coordinates use scoped federal programme evidence. [Brazil compass and institutional review](docs/brazil-compass-review.md)
+
+The Libya review traces the Tripolitania-only source period, later colonial and national observations, and the competing contemporary authorities. It documents a scoped 2021 economic programme under the Government of National Unity. [Libya compass and feature review](docs/libya-compass-review.md)
 
 ## Published coverage
 
