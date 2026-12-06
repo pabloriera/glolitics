@@ -1761,3 +1761,10 @@
 - [x] Establish the country-ordered review register, decision validation, and shared evidence panel for both atlas views. Verify the offline atlas build.
 - [ ] Verify and publish the first reviews for Russia, Canada, and the United States, including the 2020–21 economic source transition.
 - [ ] Continue with China, Brazil, and Australia, then work through the remaining countries and other areas in the surface-area queue.
+
+### Russia political compass review from 1800
+
+- [x] Compare the existing authority and policy research with the scoped national, imperial, and Soviet feature series.
+- [x] Add independently sourced Russian economic-policy observations and review the 2020–2021 and 2025–2026 changes in evidence. [Russia compass and feature review](docs/russia-compass-review.md)
+- [x] Verify the Russia evidence and date ranges against the shared database and atlas export.
+- [ ] Integrate the reviewed 2026 authority estimate and feature decisions in both atlas views.
