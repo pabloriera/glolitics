@@ -28,6 +28,10 @@ SOURCES = {
         "9546912ab023a6445cbe7b5620f5103446d84e52/dictionary/codelist_panel_without_cldr.csv",
         "f96f7e83599e91936e754eb7cf1ba3fbdd9ec477bdc5f3ab186f2238d9bfae78",
     ),
+    "whogov-within.csv": (
+        "https://dataverse.no/api/access/datafile/290051?format=original",
+        "a8c82b8f0f96775c7944684c5dcf42ddedf0bd706dad43bcd150b67e2edff0c8",
+    ),
     "vdem.RData": ATLAS_SOURCES["vdem.RData"],
     "vparty.RData": (
         VDEM + "/data/vparty.RData",
@@ -128,10 +132,24 @@ def parties(frame):
     return dict(result)
 
 
+def cabinet_snapshots(path):
+    result = defaultdict(lambda: defaultdict(list))
+    with path.open(encoding="utf-8-sig", newline="") as file:
+        for row in csv.DictReader(file):
+            year = int(row["year"])
+            if year < 2021 or row["leader"] != "1":
+                continue
+            party = row["party_english"] if row["party_english"] not in ("NA", "") else None
+            party_id = int(row["partyfacts_id"]) if row["partyfacts_id"].isdigit() else None
+            result[year][row["country_isocode"]].append([row["id"], row["name"], row["position"], party, party_id])
+    return {year: dict(areas) for year, areas in result.items()}
+
+
 def prepare(cache):
     import pyreadr
 
     get_sources(cache)
+    save("compass-cabinets", cabinet_snapshots(cache / "whogov-within.csv"))
     save("compass-crosswalk", crosswalk(cache / "iso-panel.csv"))
     save("compass-leaders", leaders(cache / "gli.tab"))
     save("compass-institutions", institutions(pyreadr.read_r(str(cache / "vdem.RData"))["vdem"]))

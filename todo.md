@@ -1716,3 +1716,8 @@
 - [ ] Review the remaining enactment and implementation candidates in the published coverage audit. Add two-domain codings after checking exact authority, scope, and application dates.
 - [ ] Extend the economic axis beyond the latest worldwide leader release and the partial 2021–2022 ParlGov estimates. Check whether the latest WhoGov cabinet data can be matched to dated economic positions in CHES or the Global Party Survey. Verify coverage, office dates, identity joins and reuse first. Use recent BTI country reports to find reviewable policy instruments. [WhoGov v4](https://doi.org/10.18710/OLPOZK) · [CHES](https://www.chesdata.eu/) · [Global Party Survey](https://www.globalpartysurvey.org/download-data) · [BTI country reports](https://bti-project.org/en/downloads)
 - [ ] Research earlier institutional evidence and policy programmes, starting with the largest persistent gaps and completing Argentina’s unresolved periods. Validate historical comparability before publishing additional coordinates.
+
+### Political compass recent-coverage review
+
+- [x] Verify newer cabinet and economic-position sources. Keep WhoGov July leadership evidence separate from December coordinates and retain dated party identifiers. Verify the CHES measure, its release documentation, and the GPS download coverage.
+- [ ] Publish the recent programme evidence for the United States, Canada and Brazil, the additional Argentine programme evidence, and the refreshed worldwide audit. Verify the release.

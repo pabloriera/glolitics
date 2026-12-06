@@ -13,6 +13,7 @@ The public site combines separate geographic, authority, and scoring layers. Geo
 | `compass-institutions.json.gz` | [V-Dem Country-Year v16](https://www.v-dem.net/data/the-v-dem-dataset/) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Liberal component, transformed with source uncertainty. |
 | `compass-parties.json.gz` | [V-Party v2 in the vdemdata distribution](https://github.com/vdeminstitute/vdemdata/tree/f4dd26922e658442524dfd954bf14f7ebe622d5d) | [GPL-3 package terms](https://www.gnu.org/licenses/gpl-3.0.en.html). Selected election-time positions. |
 | `compass-crosswalk.json.gz` | [Countrycode dated identifier panel](https://cran.r-project.org/package=countrycode) | [GPL-3](https://www.gnu.org/licenses/gpl-3.0.en.html). Factual code correspondences and dates extracted from the pinned panel. |
+| `compass-cabinets.json.gz` | [WhoGov v4 within-country file](https://doi.org/10.18710/OLPOZK) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Selected July leader observations and party identifiers for 2021–2025. |
 
 CShapes citation. Schvitz, Guy, Luc Girardin, Seraina Rüegger, Lars-Erik Cederman, Nils B. Weidmann and Kristian Skrede Gleditsch. 2022. “Mapping the International System, 1886–2017. The CShapes 2.0 Dataset.” *Journal of Conflict Resolution* 66(1), 144–161. [Article](https://doi.org/10.1177/00220027211013563)
 
