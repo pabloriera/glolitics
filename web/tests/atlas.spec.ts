@@ -143,3 +143,30 @@ test('traces contrasting Argentine government programmes and election-time party
   await evidence(page).getByText(/Party positions at elections/).click();
   await expect(evidence(page).getByRole('link', { name: 'V-Party v2 codebook' })).toBeVisible();
 });
+
+
+test('shows a dated cabinet observation alongside an unknown economic score', async ({ page }) => {
+  await openAtlas(page, '?year=2024&layer=economic&area=m49-826');
+  await expect(evidence(page).locator('.compass-numbers strong').first()).toHaveText('Unknown');
+  await expect(evidence(page).getByText('Cabinet observation · July 2024', { exact: true })).toBeVisible();
+  await expect(evidence(page).getByText('Rishi Sunak', { exact: true }).first()).toBeVisible();
+  await expect(evidence(page).getByRole('link', { name: 'WhoGov v4 cabinet snapshot' })).toHaveAttribute('href', /OLPOZK/);
+});
+
+
+test('traces reviewed recent programmes to independent legislation', async ({ page }) => {
+  await openAtlas(page, '?year=2024&layer=economic&area=m49-840');
+  await expect(evidence(page).locator('.compass-numbers strong').first()).toHaveText('-0.75');
+  await expect(evidence(page).getByRole('link', { name: /CHIPS and Science Act/ })).toHaveAttribute('href', /PLAW-117publ167/);
+  await expect(evidence(page).getByRole('link', { name: /Inflation Reduction Act/ })).toHaveAttribute('href', /PLAW-117publ169/);
+  await page.getByLabel('Explore a territory').selectOption('m49-076');
+  await expect(evidence(page).locator('.compass-numbers strong').first()).toHaveText('-0.75');
+  await expect(evidence(page).getByRole('link', { name: /Lei 14\.902/ })).toHaveAttribute('href', /legis\.senado/);
+  await page.getByLabel('Explore a territory').selectOption('m49-124');
+  await expect(evidence(page).locator('.compass-numbers strong').first()).toHaveText('-0.75');
+  await expect(evidence(page).getByRole('link', { name: 'The Canadian Dental Care Plan' })).toBeVisible();
+  await yearField(page).fill('2025');
+  await yearField(page).press('Enter');
+  await expect(evidence(page).locator('.compass-numbers strong').first()).toHaveText('Unknown');
+  await expect(evidence(page).getByText('Mark Carney', { exact: true }).first()).toBeVisible();
+});

@@ -32,7 +32,8 @@ export type EconomicCoordinate =
   | [number, 'gli', string, string, string, string]
   | [number, 'parlgov', string, string, number];
 export type AuthorityCoordinate = [number, number | null, number | null, string, string];
-export type CompassUnit = { x?: EconomicCoordinate; y?: AuthorityCoordinate; tenure?: string };
+export type CabinetObservation = [string, string, string, string | null, number | null];
+export type CompassUnit = { x?: EconomicCoordinate; y?: AuthorityCoordinate; tenure?: string; cabinet?: CabinetObservation[] };
 export type CompassFrame = { units: Record<string, CompassUnit>; gw: Record<string, string> };
 export type PolicyEvidence = {
   observation: string; domain: string; direction: number; from: string; through: string;

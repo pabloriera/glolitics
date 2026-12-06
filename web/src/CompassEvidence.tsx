@@ -57,6 +57,16 @@ export function CompassEvidence({ compass, unit, year, parties, parlGovUrl }: {
           </>}
         </> : <p>No usable economic assessment for this area and year.</p>}
       </details>
+      {unit?.cabinet && <details className="axis-reading" open={!x || undefined}>
+        <summary>Cabinet observation · July {year}</summary>
+        <ul className="policy-list">
+          {unit.cabinet.map(([id, name, role, party]) => (
+            <li key={id}><strong>{name}</strong><p>{role}{party ? ` · ${party}` : ''}</p>
+              <small>WhoGov record {id}</small></li>
+          ))}
+        </ul>
+        <a href="https://doi.org/10.18710/OLPOZK" target="_blank" rel="noreferrer">WhoGov v4 cabinet snapshot <ArrowUpRight size={12} /></a>
+      </details>}
       <details className="axis-reading">
         <summary>Liberty–authority evidence</summary>
         {y ? <>

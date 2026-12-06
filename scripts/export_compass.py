@@ -99,6 +99,9 @@ def coordinates(year, sources, programmes, baseline):
         if key:
             units[key]["y"] = [value, low, high, text_id, name]
 
+    for iso, leaders in sources["cabinets"].get(str(year), {}).items():
+        units[iso]["cabinet"] = leaders
+
     for key, value in reviewed_scores(programmes, year).items():
         units[key]["x"] = value
 
@@ -209,7 +212,7 @@ def documented_on(row, year):
 
 
 def export_compass(db, territories, last_year, extract, write):
-    sources = {name: extract("compass-" + name) for name in ("crosswalk", "leaders", "institutions", "parties")}
+    sources = {name: extract("compass-" + name) for name in ("crosswalk", "leaders", "institutions", "parties", "cabinets")}
     base = extract("alignment")
     programmes = reviewed_programmes(db)
     frames = {}

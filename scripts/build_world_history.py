@@ -1469,6 +1469,9 @@ def build(output):
         temporary = Path(directory) / "world-history.sqlite3"
         with closing(sqlite3.connect(temporary)) as db, db:
             db.executescript((DATA / "schema.sql").read_text(encoding="utf-8"))
+            db.execute("BEGIN")
+            # Policy rows may cite presidential tenures derived from officeholding below.
+            db.execute("PRAGMA defer_foreign_keys = ON")
             for table in TABLES:
                 columns = [row[1] for row in db.execute(f"PRAGMA table_info({table})")]
                 parameters = ", ".join("?" for _ in columns)
