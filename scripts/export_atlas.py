@@ -206,12 +206,12 @@ def main():
             db.row_factory = sqlite3.Row
             territories = territory_rows(db)
             authorities = export_authorities(db, territories)
-            decisions, reviews = load_reviews(db, latest)
+            decisions, reviews = load_reviews(db, latest, supplemental)
             compass, priors = export_compass(
                 db, territories, CHECKED_THROUGH, extract, write, economic, institutional, supplemental, alignment,
                 decisions, reviews, network_features,
             )
-            export_review_progress(db, decisions, latest, write)
+            export_review_progress(db, decisions, latest, supplemental, write)
             write(f"coverage-{latest}", audit(db, territories, authorities, compass, last_score_year, alignment))
     seats = json.loads((REFERENCE / "network-seat-timeline.json").read_bytes())
     joins = json.loads((REFERENCE / "network-series-joins.json").read_bytes())

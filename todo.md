@@ -1760,7 +1760,7 @@
 
 - [x] Establish the country-ordered review register, decision validation, and shared evidence panel for both atlas views. Verify the offline atlas build.
 - [x] Verify the first reviews for Russia, Canada, and the United States across all 16 features and 227 years. Pass the database checks and browser comparisons of the 2020–21 economic source transition and the 2026 Russian estimate on desktop and mobile.
-- [ ] Confirm the first batch and its review register on the public atlas and merge the source to `main`.
+- [x] Confirm the first batch, its review register, and desktop and mobile evidence panels on the public atlas. Verify the source merge on `main`. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
 - [ ] Continue with China, Brazil, and Australia, then work through the remaining countries and other areas in the surface-area queue.
 
 ### Russia political compass review from 1800

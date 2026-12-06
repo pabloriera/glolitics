@@ -2,6 +2,8 @@
 
 The review covers 1800 through the atlas’s current evidence cutoff. The work follows the existing surface-area queue. Sovereign countries come first, followed by the other inventory areas. A country review follows its historical, colonial, Indigenous, and disputed jurisdictions as their sources support them. The geographic reference in the queue helps organize the work. Each source and decision identifies the jurisdiction it actually describes. [Research order](world-history.md#research-order)
 
+The atlas also shows five supplemental reference areas outside the M49 queue. Their decisions use separate map series and documented governing scopes. The review download tracks them alongside the ranked inventory. A map key identifies an area for comparison and carries the source’s geographic scope and terminology.
+
 ## Choosing an annual reading
 
 Start with the existing territory history and authority records. Establish changes of government and geographic scope before comparing political readings. Read the underlying source passages, including original legislation, published implementation reports, and historical research. Use Wikipedia or another directory to find those sources when it supplies specific citations. Global datasets contribute independent candidates at their published date, scope, and resolution. A claim repeated from the same source counts as one piece of evidence.

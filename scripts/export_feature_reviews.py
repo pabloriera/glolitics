@@ -14,9 +14,10 @@ CARRY = "reviewed-carry"
 WITHHOLD = "withhold"
 
 
-def load_reviews(db, through_year):
+def load_reviews(db, through_year, supplemental):
     decisions = {}
     by_year = defaultdict(lambda: defaultdict(dict))
+    inventory = {row[0] for row in db.execute("SELECT territory_id FROM territory_priority")}
     for row in db.execute("""
         SELECT r.*, scope.name AS scope_name, s.title, s.url
         FROM feature_review r
@@ -28,6 +29,9 @@ def load_reviews(db, through_year):
         allowed = SOURCE_METHODS.get(feature)
         if allowed is None or row["through_year"] > through_year:
             raise ValueError(f"Unknown feature or invalid review year: {row['id']}")
+        supplemental_scope = row["territory_id"] not in inventory
+        if supplemental_scope != (row["unit"] in supplemental):
+            raise ValueError(f"Review must use the matching inventory or supplemental scope: {row['id']}")
         if feature in ("economic", "authority"):
             allowed = allowed | {CARRY}
         if feature == "economic":
@@ -93,19 +97,36 @@ def reviewed_estimates(frames, decisions, network_features):
     return estimates, evidence
 
 
-def export_review_progress(db, decisions, last_year, write):
+def review_counts(totals):
+    return {
+        "selectedFeatureYears": sum(totals[method] for method in totals if method not in (GAP, CARRY, WITHHOLD)),
+        "reviewedEstimateFeatureYears": totals[CARRY], "unresolvedFeatureYears": totals[GAP] + totals[WITHHOLD],
+    }
+
+
+def export_review_progress(db, decisions, last_year, supplemental, write):
     counts = defaultdict(Counter)
+    supplemental_counts = defaultdict(Counter)
     for decision in decisions.values():
-        counts[decision["area"]][decision["method"]] += decision["through"] - decision["from"] + 1
+        if decision["unit"] in supplemental:
+            scope = supplemental_counts[decision["unit"]]
+        else:
+            scope = counts[decision["area"]]
+        scope[decision["method"]] += decision["through"] - decision["from"] + 1
     queue = []
     for rank, area, name, group, km2 in db.execute("""
         SELECT research_priority, territory_id, name, priority_group, surface_area_km2
         FROM territory_research_queue ORDER BY research_priority
     """):
-        totals = counts[area]
         queue.append({
             "priority": rank, "area": area, "name": name, "group": group, "surfaceAreaKm2": km2,
-            "selectedFeatureYears": sum(totals[method] for method in totals if method not in (GAP, CARRY, WITHHOLD)),
-            "reviewedEstimateFeatureYears": totals[CARRY], "unresolvedFeatureYears": totals[GAP] + totals[WITHHOLD],
+            **review_counts(counts[area]),
         })
-    write("feature-reviews", {"scope": [1800, last_year], "inventory": len(queue), "queue": queue, "decisions": decisions})
+    references = [
+        {"unit": unit, "name": item["name"], **review_counts(supplemental_counts[unit])}
+        for unit, item in sorted(supplemental.items(), key=lambda entry: entry[1]["name"])
+    ]
+    write("feature-reviews", {
+        "scope": [1800, last_year], "inventory": len(queue), "queue": queue,
+        "supplemental": references, "decisions": decisions,
+    })
