@@ -1883,3 +1883,10 @@
 - [x] Build the shared database, verify both atlas exports and source horizons, and update the Mexico coverage note.
 - [x] Integrate the selected Mexico source intervals in both atlas views.
 - [ ] Collect comparable 2026 institutional readings, pre-1945 policies and source material for earlier local and Indigenous government.
+
+### Libya political compass review from 1800
+
+- [x] Verify the changing historical scopes, global source coverage and institutional evidence after the national institutions split. [Libya compass and feature review](docs/libya-compass-review.md)
+- [x] Review dated 2020–2021 economic evidence and record separately attributable evidence for the competing 2026 authorities.
+- [x] Verify the SQLite build, README coverage check and common results in both atlas exports, including the 1934–1941 Italian Libya network series join.
+- [ ] Research comparable local indicators for the historical regional governments, 2011 economic transition, the later divergent governments and 2026 institutional readings.
