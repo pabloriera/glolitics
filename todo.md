@@ -1890,3 +1890,11 @@
 - [x] Review dated 2020–2021 economic evidence and record separately attributable evidence for the competing 2026 authorities.
 - [x] Verify the SQLite build, README coverage check and common results in both atlas exports, including the 1934–1941 Italian Libya network series join.
 - [ ] Research comparable local indicators for the historical regional governments, 2011 economic transition, the later divergent governments and 2026 institutional readings.
+
+### Iran political compass review
+
+- [x] Verify the historical and independent national source scopes and distinguish the monarchy, presidency, leadership, and concurrent regional authorities. [Iran feature review](docs/iran-compass-review.md)
+- [x] Check the 2020–21 economic source changes against dated policy evidence and document later changes with their own measures and scopes.
+- [x] Validate the reviewed decisions and underlying evidence in both atlas views.
+- [ ] Integrate the verified Iran decisions into the shared feature review and publish the atlas.
+- [ ] Extend direct economic evidence after 2020 and for historical domestic and regional programmes. Review 2026 institutional evidence after the leadership succession.
