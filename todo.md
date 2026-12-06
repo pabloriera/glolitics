@@ -1775,8 +1775,10 @@
 - [x] Use a cited reference prior when newly documented authorities make extrapolation from the previous government inappropriate. Pass desktop and mobile checks of the Iran 2026 succession and the selected Argentine programme with its GLI alternative.
 - [x] Verify all 81,152 annual feature decisions in both atlas exports, including Peru, Chad, and Niger.
 - [x] Verify the seventh batch on the public atlas and confirm the source merge on `main`. Match the live register to the verified build and pass the desktop and mobile Peru, Chad, and Niger checks. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
-- [ ] Continue with Angola, Mali, and South Africa, then the remaining countries and other areas in the surface-area queue.
-- [ ] Verify that Peru’s review register matches the documented 2022 and 2025 programme selections.
+- [x] Verify all 92,048 feature-years in both atlas exports, including Angola, Mali, and South Africa. Check the distinct French Sudan, Sudanese Republic and federation geography.
+- [ ] Verify the eighth batch on the public atlas and confirm the source merge on `main`.
+- [ ] Continue with Colombia, Ethiopia, and Bolivia, then the remaining countries and other areas in the surface-area queue.
+- [x] Verify that Peru’s review register matches the documented 2022 and 2025 programme selections.
 
 ### Russia political compass review from 1800
 
@@ -1939,7 +1941,7 @@
 - [x] Verify the colonial, regional, competing and national scopes against the numerical sources from 1800. [Angola feature review](docs/angola-compass-review.md)
 - [x] Compare 2020–21 and recent economic readings with dated implementation and legal evidence.
 - [x] Validate the annual features, evidence and unresolved periods in both atlas views.
-- [ ] Integrate the verified Angola decisions into the shared feature review and publish the atlas.
+- [x] Integrate the verified Angola decisions into the shared feature review.
 - [ ] Extend earlier regional and colonial economic evidence and verify 2026 institutional measures and delivery outcomes.
 
 ### Mali political compass review from 1800
@@ -1954,5 +1956,5 @@
 - [x] Check British, Boer, Indigenous, Union, apartheid and post-1994 political scopes across all 16 features through 6 December 2026. [South Africa compass and feature review](docs/south-africa-compass-review.md)
 - [x] Compare enacted 2020–2021 economic policies and verify applicable programme evidence under the current coalition.
 - [x] Verify the SQLite build, README coverage and both atlas exports for the reviewed readings and evidence gaps.
-- [ ] Integrate the verified South Africa source intervals in both atlas views.
+- [x] Integrate the verified South Africa source intervals in both atlas views.
 - [ ] Research early local and national economic programmes, apartheid territorial institutions and comparable 2026 institutional readings.
