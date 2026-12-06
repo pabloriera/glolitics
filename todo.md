@@ -1766,8 +1766,11 @@
 - [x] Verify India, Argentina, and Kazakhstan, with a separate Falkland Islands (Malvinas) evidence-gap review. Validate 37,568 annual feature decisions and browser examples of the 2020–21 comparisons and the incompatible Argentina 2001 source.
 - [x] Confirm India, Argentina, Kazakhstan, and the Falkland Islands (Malvinas) gap review on the public atlas and verify the source merge on `main`. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
 - [x] Verify Algeria, the Democratic Republic of the Congo, and Saudi Arabia and validate all 48,464 published annual feature decisions. Check the original Algeria 1830 sovereignty reading and its exclusion from the liberty–authority estimate.
-- [ ] Verify the fourth batch on the public atlas and confirm the source merge on `main`.
-- [ ] Continue with Mexico, Indonesia, and Sudan, then the remaining countries and other areas in the surface-area queue.
+- [x] Verify the fourth batch on the public atlas and confirm the source merge on `main`. Pass desktop and mobile checks of the Algeria and China source conflicts. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
+- [x] Verify that estimates for earlier years exclude programme measures enacted in later years. Pass the 2024 and 2025 Indonesia regression check on desktop and mobile.
+- [x] Verify all 59,360 annual feature decisions across both atlas exports, including the Mexico, Indonesia, and Sudan reviews.
+- [ ] Verify the fifth batch on the public atlas and confirm the source merge on `main`.
+- [ ] Continue with Libya, Iran, and Mongolia, then the remaining countries and other areas in the surface-area queue.
 
 ### Russia political compass review from 1800
 
@@ -1855,3 +1858,26 @@
 - [x] Compare the 2014 end of Saudi GLI coverage with implemented economic measures from December 2019 and verify independent 2026 institutional and economic evidence.
 - [x] Verify the SQLite build, README coverage check and common economic values in the territory and network exports.
 - [ ] Research multi-domain policy evidence for Saudi Arabia before 1945 and in 2015–2018, comparable indicators for concurrent historical authorities and separately measured institutional features in 2026.
+
+### Indonesia political compass review
+
+- [x] Verify the company, colonial, occupation, independent, and regional scopes against the numerical source units from 1800. [Indonesia feature review](docs/indonesia-compass-review.md)
+- [x] Compare Joko Widodo’s 2020–21 economic readings with implemented policies and review published evidence from Prabowo’s administration.
+- [x] Validate the reviewed dates, values, evidence, and unresolved years in both atlas views.
+- [x] Integrate the verified Indonesia decisions into the shared feature review.
+- [ ] Resolve the 1800 colonial source scope and historical regional and wartime economic programmes. Verify direct economic evidence for 2022–24 and institutional features for 2026.
+
+### Sudan political compass review from 1800
+
+- [x] Verify the geographic scope of the published series from the Anglo-Egyptian condominium through partition and wartime government. [Sudan compass and feature review](docs/sudan-compass-review.md)
+- [x] Compare economic evidence from the civilian transition with the subsequent interruption in programmes and contemporary wartime territorial evidence.
+- [x] Verify the SQLite build, README coverage check, and shared results in both atlas exports.
+- [ ] Research a comparable local economic coordinate for the 1964 transition, 2019, and the post-takeover period. Complete historical authority-specific studies and 2026 wartime coverage where evidence permits.
+
+### Mexico political compass review
+
+- [x] Audit the dated New Spain, independent, local and Indigenous scopes and all 16 features from 1800 to 6 December 2026. [Mexico compass review](docs/mexico-compass-review.md)
+- [x] Compare the 2020–21 economic frames with dated Mexican laws and documented implementation. Verify annual programmes through 6 December 2026 under López Obrador and Sheinbaum.
+- [x] Build the shared database, verify both atlas exports and source horizons, and update the Mexico coverage note.
+- [x] Integrate the selected Mexico source intervals in both atlas views.
+- [ ] Collect comparable 2026 institutional readings, pre-1945 policies and source material for earlier local and Indigenous government.
