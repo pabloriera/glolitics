@@ -1881,3 +1881,11 @@
 - [x] Build the shared database, verify both atlas exports and source horizons, and update the Mexico coverage note.
 - [x] Integrate the selected Mexico source intervals in both atlas views.
 - [ ] Collect comparable 2026 institutional readings, pre-1945 policies and source material for earlier local and Indigenous government.
+
+### Chad political compass review
+
+- [x] Verify precolonial, colonial, independent and competing scopes against the historical and global sources. [Chad feature review](docs/chad-compass-review.md)
+- [x] Check the 2020–21 economic readings, current implementation evidence, and Aouzou’s separate administration.
+- [x] Validate the reviewed feature intervals, measures and remaining gaps in both atlas views.
+- [ ] Integrate the verified Chad decisions into the shared feature review and publish the atlas.
+- [ ] Extend direct evidence for precolonial and colonial economic policies, Aouzou’s local governance, 2022–25 economic programmes and 2026 institutional constraints.

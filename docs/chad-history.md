@@ -2,6 +2,8 @@
 
 Chad is twentieth in the surface-area queue. This initial review covers the 1526–2026 window. Historical jurisdictions have their own entries, including those that extended into present-day neighbouring countries. [Research queue](world-history.md#research-order) · [Coverage register](../data/world-history/coverage_review.csv)
 
+The feature review follows the jurisdictions described here from 1800 through 6 December 2026 and records the annual scope of the political compass and related measures. [Political compass and institutional review](chad-compass-review.md)
+
 ## Periods and evidence
 
 - **Kanem–Bornu and the Lake Chad basin.** The records distinguish Idris Alawma’s rule, the later Sayfawa mais, Muhammad al-Amin al-Kanemi’s effective authority alongside them, and the Shehus who followed. Sources give two chronologies for Alawma’s reign. Rabih Fadlallah’s conquest of Bornu in 1893 and the survival of a reduced authority after his death in 1900 have separate entries. Bornu’s western seats are in present-day Nigeria, and the extent of their authority in Chad changed over time. [Kanem–Bornu history](https://countrystudies.us/chad/6.htm) · [French scholarship on the Bornu chronicles](https://journals.openedition.org/africanistes/8726) · [Idris Alawma](https://www.britannica.com/biography/Idris-Alawma) · [Rabih Fadlallah](https://www.britannica.com/biography/Rabih-az-Zubayr)
