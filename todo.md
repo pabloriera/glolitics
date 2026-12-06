@@ -1932,3 +1932,11 @@
 - [x] Verify the shared SQLite build, README coverage check and numerical agreement in the territory and network exports.
 - [x] Integrate the selected Niger source intervals in both atlas views.
 - [ ] Research precolonial economic institutions, the 2023 transition and comparable 2026 institutional values.
+
+### Angola political compass review
+
+- [x] Verify the colonial, regional, competing and national scopes against the numerical sources from 1800. [Angola feature review](docs/angola-compass-review.md)
+- [x] Compare 2020–21 and recent economic readings with dated implementation and legal evidence.
+- [x] Validate the annual features, evidence and unresolved periods in both atlas views.
+- [ ] Integrate the verified Angola decisions into the shared feature review and publish the atlas.
+- [ ] Extend earlier regional and colonial economic evidence and verify 2026 institutional measures and delivery outcomes.
