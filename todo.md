@@ -1958,3 +1958,11 @@
 - [x] Verify the SQLite build, README coverage and both atlas exports for the reviewed readings and evidence gaps.
 - [x] Integrate the verified South Africa source intervals in both atlas views.
 - [ ] Research early local and national economic programmes, apartheid territorial institutions and comparable 2026 institutional readings.
+
+### Colombia political compass review
+
+- [x] Verify historical boundaries, concurrent governments and date-specific scope for the 16 annual features. [Colombia historical compass review](docs/colombia-compass-review.md)
+- [x] Compare 2020–2022 Duque and Petro annual anchors and the August 2026 transition with dated, implemented economic measures.
+- [x] Validate 3,632 scope and selection decisions and confirm four programme coordinates in both atlas views. Build the shared database and check README coverage.
+- [ ] Integrate the verified Colombia interval selections and regional-reference decisions into the published atlas.
+- [ ] Source comparable pre-1945 and 2023–2025 economic programmes, Indigenous and local historical features, and 2026 national institutional readings.
