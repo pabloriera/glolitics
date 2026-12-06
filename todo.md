@@ -1856,3 +1856,11 @@
 - [x] Compare the 2014 end of Saudi GLI coverage with implemented economic measures from December 2019 and verify independent 2026 institutional and economic evidence.
 - [x] Verify the SQLite build, README coverage check and common economic values in the territory and network exports.
 - [ ] Research multi-domain policy evidence for Saudi Arabia before 1945 and in 2015–2018, comparable indicators for concurrent historical authorities and separately measured institutional features in 2026.
+
+### Indonesia political compass review
+
+- [x] Verify the company, colonial, occupation, independent, and regional scopes against the numerical source units from 1800. [Indonesia feature review](docs/indonesia-compass-review.md)
+- [x] Compare Joko Widodo’s 2020–21 economic readings with implemented policies and review published evidence from Prabowo’s administration.
+- [x] Validate the reviewed dates, values, evidence, and unresolved years in both atlas views.
+- [ ] Integrate the verified Indonesia decisions into the shared feature review and publish the atlas.
+- [ ] Resolve the 1800 colonial source scope and historical regional and wartime economic programmes. Verify direct economic evidence for 2022–24 and institutional features for 2026.
