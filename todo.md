@@ -1726,5 +1726,5 @@
 
 - [x] Review historical geography, economic proxies, and institutional evidence with the three research workers. [Estimation sources](docs/compass-estimates.md)
 - [x] Preserve direct coordinates and build complete, provenance-linked estimates for 1800 onward. The annual audit verifies all 56,296 inventory area-years on each axis.
-- [ ] Render confidence and reference geography, including the 1841 regression, without implying historical sovereignty from modern outlines.
-- [ ] Rebuild and verify the database, run desktop and mobile Playwright cases against the public atlas, and publish the verified branch.
+- [x] Render confidence with color strength and hatching. Verify the 1841 map with 22 dated European polygons and explicitly labeled present-day reference outlines.
+- [x] Verify the SQLite build, repeat the atlas export byte for byte, and pass all 20 desktop and mobile Playwright checks on the public release. [1841 atlas](https://rawcdn.githack.com/pabloriera/glolitics/3115f711a2c90b2d58e44bd28cc12614093302a9/index.html?year=1841&layer=economic)
