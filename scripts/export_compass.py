@@ -5,6 +5,7 @@ import re
 import unicodedata
 
 from estimate_compass import FIRST_ESTIMATE_YEAR, fill_estimates
+from export_feature_reviews import reviewed_estimates
 
 FIRST_YEAR = 1526
 
@@ -71,25 +72,26 @@ def reviewed_scores(programmes, day):
     return {key: values[0] for key, values in candidates.items() if len(values) == 1}
 
 
-def coordinates(year, sources, programmes, baseline, checked_through):
+def coordinates(year, sources, programmes, baseline, checked_through, decisions, reviews):
     panel = sources["crosswalk"].get(str(year), ())
     cow = unambiguous_index(panel, 1)
     gwn = unambiguous_index(panel, 2)
     vdem = unambiguous_index(panel, 3)
     units = defaultdict(dict)
+    economic = defaultdict(dict)
 
     for code, estimate, holder, party, role in sources["leaders"].get(str(year), ()):
         key = cow.get(code)
         if key:
-            units[key]["x"] = [estimate, "gli", holder, party, role, code]
+            economic[key]["gli"] = [estimate, "gli", holder, party, role, code]
 
     day = min(date(year, 12, 31), checked_through).isoformat()
     for iso, row in baseline["years"].get(str(year), {}).items():
         position = row.get("stateMarket")
-        if position is not None and row["asOf"] <= day and "x" not in units.get(iso, {}):
+        if position is not None and row["asOf"] <= day:
             if not 0 <= position <= 10:
                 raise ValueError(f"Unexpected ParlGov state–market position for {iso}, {year}")
-            units[iso]["x"] = [
+            economic[iso]["parlgov"] = [
                 round((position - 5) / 5, 3), "parlgov", row["cabinet"], row["party"], position, row["asOf"],
             ]
 
@@ -102,12 +104,27 @@ def coordinates(year, sources, programmes, baseline, checked_through):
         units[iso]["cabinet"] = leaders
 
     for key, value in reviewed_scores(programmes, day).items():
-        units[key]["x"] = value
+        economic[key]["policy"] = value
 
-    return {
+    priority = ("policy", "gli", "parlgov")
+    for key, candidates in economic.items():
+        review_id = reviews.get(key, {}).get("economic")
+        method = decisions[review_id]["method"] if review_id else ""
+        if method not in priority:
+            method = next(item for item in priority if item in candidates)
+        if method in candidates:
+            units[key]["x"] = candidates[method]
+            if review_id and len(candidates) > 1:
+                units[key]["economicAlternatives"] = [candidates[item] for item in priority
+                                                       if item in candidates and item != method]
+
+    frame = {
         "units": dict(units),
         "gw": {code: key for code, key in gwn.items() if key in units or year >= FIRST_ESTIMATE_YEAR} if year <= 2019 else {},
     }
+    external_economic = {key: (candidates.get("gli") or candidates["parlgov"])[0]
+                         for key, candidates in economic.items() if "gli" in candidates or "parlgov" in candidates}
+    return frame, external_economic
 
 
 def coverage(db, territories, frames, last_year, programmes):
@@ -210,13 +227,17 @@ def documented_on(row, year):
     return True
 
 
-def export_compass(db, territories, checked_through, extract, write, economic, institutional, supplemental, alignment):
+def export_compass(db, territories, checked_through, extract, write, economic, institutional, supplemental, alignment,
+                   decisions, reviews, network_features):
     sources = {name: extract("compass-" + name) for name in ("crosswalk", "leaders", "institutions", "parties", "cabinets")}
     programmes = reviewed_programmes(db)
     frames = {}
+    peer_economic = {}
     last_year = checked_through.year
     for year in range(1789, last_year + 1):
-        frame = coordinates(year, sources, programmes, alignment, checked_through)
+        frame, peer_economic[year] = coordinates(
+            year, sources, programmes, alignment, checked_through, decisions, reviews.get(year, {}),
+        )
         if frame["units"] or frame["gw"]:
             frames[str(year)] = frame
 
@@ -243,7 +264,11 @@ def export_compass(db, territories, checked_through, extract, write, economic, i
             write(f"parties/{area}", rows)
 
     gaps = coverage(db, territories, frames, last_year, programmes)
-    evidence, audited_model, world = fill_estimates(db, territories, frames, last_year, economic, institutional, documented_on, supplemental, sources["crosswalk"])
+    reviewed_points, review_evidence = reviewed_estimates(frames, decisions, network_features)
+    evidence, audited_model, world = fill_estimates(
+        db, territories, frames, last_year, economic, institutional, documented_on, supplemental,
+        sources["crosswalk"], reviewed_points, review_evidence, peer_economic,
+    )
     gaps["model"] = audited_model
     write("compass-coverage", gaps)
     write("compass-model-evidence", evidence)

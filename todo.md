@@ -1755,3 +1755,9 @@
 - [x] Use the latest supported authority and cabinet records within the selected year. Verify authority ordering, December citations in both views, and the archive cutoff on desktop and mobile.
 - [x] Verify the December release and its published audit, pass the public keyboard and December evidence checks on desktop and mobile, and confirm the source merge on `main`. [Public atlas](https://pabloriera.github.io/glolitics/?year=2026) · [Per-area audit](https://pabloriera.github.io/glolitics/data/coverage-2026.json)
 - [ ] Research December attestations for the remaining 30 sovereign countries and 47 other areas, including the 40 areas without direct 2026 records. Review direct policy and institutional evidence for both 2026 compass axes.
+
+### Territory-by-territory political feature review, 1800–present
+
+- [x] Establish the country-ordered review register, decision validation, and shared evidence panel for both atlas views. Verify the offline atlas build.
+- [ ] Verify and publish the first reviews for Russia, Canada, and the United States, including the 2020–21 economic source transition.
+- [ ] Continue with China, Brazil, and Australia, then work through the remaining countries and other areas in the surface-area queue.

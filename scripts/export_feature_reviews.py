@@ -1,0 +1,103 @@
+"""Publish decisions about individual sources in the territorial research queue."""
+from collections import Counter, defaultdict
+
+from export_network import FEATURES
+
+
+SOURCE_METHODS = {
+    "economic": {"policy", "gli", "parlgov"},
+    "authority": {"vdem"},
+    **{feature[0]: {feature[-1]} for feature in FEATURES[2:]},
+}
+GAP = "insufficient-evidence"
+CARRY = "reviewed-carry"
+
+
+def load_reviews(db, through_year):
+    decisions = {}
+    by_year = defaultdict(lambda: defaultdict(dict))
+    for row in db.execute("""
+        SELECT r.*, scope.name AS scope_name, s.title, s.url
+        FROM feature_review r
+        JOIN territory scope ON scope.id = r.scope_id
+        JOIN source s ON s.id = r.source_id
+        ORDER BY r.territory_id, r.feature, r.from_year, r.id
+    """):
+        feature, method = row["feature"], row["method"]
+        allowed = SOURCE_METHODS.get(feature)
+        if allowed is None or row["through_year"] > through_year:
+            raise ValueError(f"Unknown feature or invalid review year: {row['id']}")
+        if feature in ("economic", "authority"):
+            allowed = allowed | {CARRY}
+        if method not in allowed | {GAP}:
+            raise ValueError(f"Source method not applicable to feature: {row['id']}")
+        decision = {
+            "id": row["id"], "area": row["territory_id"], "scopeId": row["scope_id"], "scope": row["scope_name"],
+            "unit": row["unit"], "feature": feature, "from": row["from_year"], "through": row["through_year"],
+            "method": method, "anchorYear": row["anchor_year"], "source": row["source_id"],
+            "title": row["title"], "url": row["url"], "locator": row["locator"], "rationale": row["rationale"],
+        }
+        decisions[row["id"]] = decision
+        for year in range(decision["from"], decision["through"] + 1):
+            unit = by_year[year][decision["unit"]]
+            if feature in unit:
+                raise ValueError(f"Overlapping review choices for {decision['unit']} {feature} {year}")
+            unit[feature] = row["id"]
+    return decisions, by_year
+
+
+def reviewed_estimates(frames, decisions, network_features):
+    estimates = defaultdict(dict)
+    evidence = {}
+    axes = {"economic": "x", "authority": "y"}
+
+    def coordinate(year, unit, axis):
+        return frames.get(str(year), {}).get("units", {}).get(unit, {}).get(axis)
+
+    for decision in decisions.values():
+        identifier, unit, feature, method = (decision[field] for field in ("id", "unit", "feature", "method"))
+        if method == GAP:
+            continue
+        axis = axes.get(feature)
+        for year in range(decision["from"], decision["through"] + 1):
+            if method == CARRY:
+                anchor_year = decision["anchorYear"]
+                anchor = coordinate(anchor_year, unit, axis)
+                if anchor is None or coordinate(year, unit, axis) is not None:
+                    raise ValueError(f"Reviewed estimate needs an observed anchor and a target gap: {identifier}, {year}")
+                estimates[year][unit, axis] = (anchor[0], 0.34, identifier)
+                evidence[identifier] = {
+                    "method": CARRY, "title": decision["title"], "url": decision["url"],
+                    "scope": decision["scope"], "locator": decision["locator"], "note": decision["rationale"],
+                    "from": anchor_year, "through": anchor_year, "sampleSize": 1,
+                    "contributors": [[unit, anchor_year]],
+                }
+                continue
+            if axis:
+                value = coordinate(year, unit, axis)
+                valid = value is not None and (method == "vdem" or value[1] == method)
+            else:
+                row = network_features[method].get(str(year), {}).get(unit)
+                columns = [item[0] for item in FEATURES if item[-1] == method]
+                valid = row is not None and row[-1][columns.index(feature)] is not None
+            if not valid:
+                raise ValueError(f"Reviewed source coordinate is missing for {identifier}, {year}")
+    return estimates, evidence
+
+
+def export_review_progress(db, decisions, last_year, write):
+    counts = defaultdict(Counter)
+    for decision in decisions.values():
+        counts[decision["area"]][decision["method"]] += decision["through"] - decision["from"] + 1
+    queue = []
+    for rank, area, name, group, km2 in db.execute("""
+        SELECT research_priority, territory_id, name, priority_group, surface_area_km2
+        FROM territory_research_queue ORDER BY research_priority
+    """):
+        totals = counts[area]
+        queue.append({
+            "priority": rank, "area": area, "name": name, "group": group, "surfaceAreaKm2": km2,
+            "selectedFeatureYears": sum(totals[method] for method in totals if method not in (GAP, CARRY)),
+            "reviewedEstimateFeatureYears": totals[CARRY], "unresolvedFeatureYears": totals[GAP],
+        })
+    write("feature-reviews", {"scope": [1800, last_year], "inventory": len(queue), "queue": queue, "decisions": decisions})

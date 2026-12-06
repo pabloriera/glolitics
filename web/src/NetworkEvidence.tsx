@@ -75,5 +75,35 @@ export function FeatureEvidence({ index, record, estimates }: {
       </div>)}
       <p>A dash marks an unlinked or missing feature value.</p>
     </details>
+    <FeatureReviewEvidence index={index} record={record} />
   </>;
+}
+
+export function FeatureReviewEvidence({ index, record }: { index: NetworkIndex; record: FeatureRecord }) {
+  const reviews = index.features.flatMap(([id, label]) => {
+    const key = record.reviews?.[id];
+    const review = key ? index.reviews?.[key] : undefined;
+    return review ? [{ label, review }] : [];
+  });
+  if (!reviews.length) return null;
+
+  return <details className="axis-reading">
+    <summary>Territory review</summary>
+    {reviews.map(({ label, review }) => (
+      <div className="network-source" key={review.id}>
+        <p><strong>{label}</strong> · {review.method === 'insufficient-evidence' ? 'No confirmed selection'
+          : review.anchorYear ? `Reviewed estimate from ${review.anchorYear}` : 'Selected source'}</p>
+        <p>{review.scope} · {review.from === review.through ? review.from : `${review.from}–${review.through}`}</p>
+        <p>{review.rationale}</p>
+        <a href={review.url} target="_blank" rel="noreferrer">{review.title} <ArrowUpRight size={12} /></a>
+        <p>{review.locator}</p>
+      </div>
+    ))}
+    {record.economicAlternatives?.map(([value, source, holder]) => (
+      <div className="network-source" key={source}>
+        <p><strong>Alternative economic reading</strong> · {value.toFixed(2)} · {holder}</p>
+        {sourceLink(index, source)}
+      </div>
+    ))}
+  </details>;
 }

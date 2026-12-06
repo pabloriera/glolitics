@@ -132,9 +132,11 @@ Each indented entry is narrower than its immediate parent. Entries use stable ID
 - `political-compass-coordinate`
   - `political-compass-estimate`
     - `compass-reference-prior`
+    - `reviewed-compass-extrapolation`
 - `government-network`
 - `government-network-node`
 - `government-feature-vector`
+- `territory-feature-review`
 - `land-neighbor-link`
 - `source`
 - `source-version`

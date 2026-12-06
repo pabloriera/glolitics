@@ -24,6 +24,7 @@ TABLES = (
     "authority_policy_link",
     "compass_policy_evidence",
     "coverage_review",
+    "feature_review",
     "election",
     "election_summary",
     "result_report",

@@ -13,6 +13,7 @@ const estimateMethods: Record<string, string> = {
   'documented-proxy': 'Documented proxy',
   interpolation: 'Interpolated from nearby years',
   'same-tenure': 'Extrapolated within a documented tenure',
+  'reviewed-carry': 'Reviewed extrapolation within the same scope',
   'regional-prior': 'Regional reference estimate',
   'world-prior': 'World reference estimate',
   'neutral-prior': 'Uninformed reference prior',

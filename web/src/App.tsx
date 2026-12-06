@@ -2,7 +2,7 @@ import { useEffect, useEffectEvent, useMemo, useState, type FormEvent, type Keyb
 import { ArrowUpRight, ChevronLeft, ChevronRight, CircleHelp, Compass, Link2, Map as MapIcon, Network, Pause, Play, Search, X } from 'lucide-react';
 import { AtlasMap } from './AtlasMap';
 import { CompassEvidence } from './CompassEvidence';
-import { FeatureEvidence, NetworkEvidence } from './NetworkEvidence';
+import { FeatureEvidence, FeatureReviewEvidence, NetworkEvidence } from './NetworkEvidence';
 import { featurePalette, featureStyle, networkGeometry, useNetwork, type FeatureStyle, type NetworkFeature, type NetworkFrame, type NetworkIndex } from './network';
 import {
   alignmentColors, alignmentLabels, colors, compassStart, countryScores, dataUrl, episodes, firstYear, isCompassLayer, lastHistoricalYear, layers,
@@ -599,6 +599,7 @@ export function App() {
             {shared && feature?.[2] === -1 && <CompassEvidence key={`${selectedId}-${year}`} compass={atlas.compass}
               unit={unit} year={year} parties={electionParties} parlGovUrl={atlas.alignments.source.url}
               modelEvidence={modelEvidence} reference={!datedNode} evidenceFailed={modelEvidenceFailed} />}
+            {shared && feature?.[2] === -1 && graph.index && featureRecord && <FeatureReviewEvidence index={graph.index} record={featureRecord} />}
             {shared && feature?.[2] === 0 && graph.index && featureRecord && <FeatureEvidence index={graph.index} record={featureRecord} estimates={modelEvidence} />}
             {!shared && layer !== 'territories' && layer !== 'alignment' && (
               <div className="indicator">
