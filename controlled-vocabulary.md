@@ -71,6 +71,9 @@ This register defines the approved terms for the Glolitics project. The register
 | `political-compass-dimension` | Political compass dimension | | A defined axis for a dated position or institutional characteristic, with evidence, an anchor scale, and a stated unit and method. |
 | `economic-left-right` | Economic left–right | State–market dimension | A political compass dimension describing the direction of public economic provision and protection or reliance on private allocation where scope and evidence permit. |
 | `liberty-authority` | Liberty–authority | Institutional liberty dimension | A political compass dimension describing liberty, legal equality, and checks on executive authority for a documented jurisdiction and time. |
+| `political-compass-coordinate` | Political compass coordinate | Compass score | A signed value on a political compass dimension for a defined unit and observation date, with an explicit method and source scope. |
+| `political-compass-estimate` | Political compass estimate | Modeled compass coordinate | A political compass coordinate inferred using documented proxy measures, other dated observations, or a reference prior. Record the estimation method, input scope, and evidence strength. |
+| `compass-reference-prior` | Compass reference prior | | A political compass estimate using a documented reference population or an explicitly uninformed starting value. Its scope is the reference population and year. |
 | `source` | Source | | An identifiable publication or dataset from which evidence is collected. |
 | `source-version` | Source version | Source edition | A specific captured edition of a source. |
 | `field-evidence` | Field evidence | | A link from an asserted value to a source version and a locator precise enough to verify that value. |

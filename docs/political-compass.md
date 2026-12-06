@@ -7,7 +7,7 @@ The atlas plots **economic left–right (x)** and **liberty–authority (y)** in
 | Economic left–right | Greater public provision and social protection | Greater private allocation and contractual discretion | Who owns productive assets? How is social protection organized? Where does collective regulation give way to private decisions? |
 | Liberty–authority | Stronger civil liberty, equality before law, and constraints | Weaker civil liberty, equality before law, and constraints | What liberties and protections are enforceable? Who can constrain the executive and how do the institutions work in practice? |
 
-A midpoint is a published or reviewed value. Unknowns appear gray and have no numeric value. Distances are comparable within a consistent method and scope. Records from different methods may share a directional reading with different units and precision. The plotted point retains the method of each coordinate.
+From 1800 onward the map fills gaps in source scores with labeled estimates. The source coverage audit retains the original gaps. Distances are comparable within a consistent method and scope. [Estimate methods and confidence](compass-estimates.md) Records from different methods may share a directional reading with different units and precision. The plotted point retains the method of each coordinate.
 
 ## Government and leader coordinates
 

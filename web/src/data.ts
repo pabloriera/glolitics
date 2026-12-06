@@ -33,14 +33,36 @@ export type EconomicCoordinate =
   | [number, 'parlgov', string, string, number];
 export type AuthorityCoordinate = [number, number | null, number | null, string, string];
 export type CabinetObservation = [string, string, string, string | null, number | null];
-export type CompassUnit = { x?: EconomicCoordinate; y?: AuthorityCoordinate; tenure?: string; cabinet?: CabinetObservation[] };
+export const compassStart = 1800;
+export type Axis = 'x' | 'y';
+export type Estimate = [value: number, strength: number, evidence: string];
+export type EstimateEvidence = {
+  method: string; title: string; url: string; scope: string; note: string; locator?: string;
+  from?: number; through?: number; sampleSize?: number; range?: [number | null, number | null];
+};
+export type CompassUnit = {
+  x?: EconomicCoordinate; y?: AuthorityCoordinate; tenure?: string; cabinet?: CabinetObservation[];
+  m?: Partial<Record<Axis, Estimate>>;
+};
+export function axisReading(unit: CompassUnit | undefined, axis: Axis): [number, number] | undefined {
+  const observed = unit?.[axis];
+  if (observed) return [observed[0], 1];
+  const modeled = unit?.m?.[axis];
+  return modeled ? [modeled[0], modeled[1]] : undefined;
+}
+export function strengthLabel(strength: number) {
+  if (strength === 1) return 'Source coordinate';
+  if (strength > 0.4) return 'Moderate confidence';
+  if (strength > 0.2) return 'Low confidence';
+  return 'Very low confidence';
+}
 export type CompassFrame = { units: Record<string, CompassUnit>; gw: Record<string, string> };
 export type PolicyEvidence = {
   observation: string; domain: string; direction: number; from: string; through: string;
   summary: string; rationale: string; source: string; title: string; url: string; locator: string; date: string;
 };
 export type Compass = {
-  version: string; defaultYear: number; frames: Record<string, CompassFrame>;
+  version: string; modelStart: number; defaultYear: number; frames: Record<string, CompassFrame>;
   programmes: Record<string, { iso: string; holder: string; records: PolicyEvidence[] }>;
   partyAreas: string[];
 };
@@ -87,7 +109,7 @@ export type HistoricalExtent = {
   note: string;
 };
 export type HistoricalData = FeatureCollection<Geometry, HistoricalExtent>;
-export type MapSelection = { id: string; label: string; code?: string; extent?: HistoricalExtent };
+export type MapSelection = { id: string; label: string; code?: string; extent?: HistoricalExtent; reference?: boolean };
 export type Territory = { id: string; name: string; iso: string; region: string };
 export type Catalog = {
   lastYear: number;
@@ -120,6 +142,11 @@ export type Shape = {
   code: string;
   from: number;
   to: number;
+};
+export type ReferenceShape = { id: string; code: string; label: string; reference?: boolean };
+export type CompassReference = FeatureCollection<Geometry, ReferenceShape> & {
+  points: FeatureCollection<Geometry, ReferenceShape>;
+  metadata: { source: string; sourceUrl?: string };
 };
 export type MapData = {
   land: FeatureCollection;

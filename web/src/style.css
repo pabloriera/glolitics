@@ -265,3 +265,12 @@ select option { background: #192f40; color: var(--text); }
 .policy-list li { padding: 5px 0 6px; border-top: 1px solid var(--border); }
 .policy-list li:first-child { border-top: none; }
 @media (max-width: 680px) { .optional-layers { display: none; } }
+
+.confidence-key i { width: 10px; height: 9px; display: inline-block; border-radius: 2px; }
+.confidence-solid { background: #e6d9bb; }
+.confidence-weak {
+  background: repeating-linear-gradient(135deg, #667783 0, #667783 2px, #4c6270 2px, #4c6270 5px);
+  border: 1px solid #8799a6;
+}
+.reference-note { color: var(--muted); font-size: 10px; margin-top: 4px; }
+.coordinate-strength { color: #e8c588 !important; }

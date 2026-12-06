@@ -3,8 +3,8 @@ import { ArrowDownRight, ArrowUpRight, ChevronLeft, ChevronRight, CircleHelp, Co
 import { AtlasMap } from './AtlasMap';
 import { CompassEvidence } from './CompassEvidence';
 import {
-  alignmentColors, alignmentLabels, colors, compassColors, compassMethod, countryScores, dataUrl, episodes, firstYear, isCompassLayer, lastHistoricalYear, layers,
-  readData, recordedDates, recordsInYear, type Alignment, type Alignments, type Catalog, type Compass as CompassDataset, type HistoricalData,
+  alignmentColors, alignmentLabels, axisReading, colors, compassColors, compassMethod, compassStart, countryScores, dataUrl, episodes, firstYear, isCompassLayer, lastHistoricalYear, layers,
+  readData, recordedDates, recordsInYear, type Alignment, type Alignments, type Catalog, type Compass as CompassDataset, type CompassReference, type EstimateEvidence, type HistoricalData,
   type HistoricalExtent, type Layer, type MapData, type MapSelection, type Measure, type Measures, type PartyYears, type RecordEntry,
 } from './data';
 
@@ -19,7 +19,7 @@ const layerIcons = { economic: Compass, authority: Scale, alignment: Flag, terri
 const layerOrder: Layer[] = ['economic', 'authority', 'alignment', 'territories', 'democracy', 'liberties', 'constraints'];
 const layerOptions = layerOrder.map((id) => layers.find((item) => item.id === id)!);
 type Episode = typeof episodes[number];
-type AtlasData = { catalog: Catalog; geodata: MapData; measures: Measures; alignments: Alignments; historical: HistoricalData; compass: CompassDataset };
+type AtlasData = { catalog: Catalog; geodata: MapData; measures: Measures; alignments: Alignments; historical: HistoricalData; compass: CompassDataset; reference: CompassReference };
 
 function getInitialView() {
   const params = new URLSearchParams(location.search);
@@ -33,8 +33,8 @@ function getInitialView() {
   };
 }
 
-function Timeline({ year, lastYear, playing, onPlay, onChange }: {
-  year: number; lastYear: number; playing: boolean; onPlay: () => void; onChange: (year: number) => void;
+function Timeline({ year, startYear, lastYear, playing, onPlay, onChange }: {
+  year: number; startYear: number; lastYear: number; playing: boolean; onPlay: () => void; onChange: (year: number) => void;
 }) {
   const [field, setField] = useState(String(year));
   useEffect(() => setField(String(year)), [year]);
@@ -42,7 +42,7 @@ function Timeline({ year, lastYear, playing, onPlay, onChange }: {
   function submitYear(event: FormEvent) {
     event.preventDefault();
     const next = Number(field);
-    if (Number.isInteger(next) && next >= firstYear && next <= lastYear) onChange(next);
+    if (Number.isInteger(next) && next >= startYear && next <= lastYear) onChange(next);
     else setField(String(year));
   }
 
@@ -53,9 +53,9 @@ function Timeline({ year, lastYear, playing, onPlay, onChange }: {
           {playing ? <Pause size={17} fill="currentColor" /> : <Play size={17} fill="currentColor" />}
         </button>
         <div className="year-controls">
-          <button type="button" aria-label="Previous year" disabled={year <= firstYear} onClick={() => onChange(year - 1)}><ChevronLeft size={17} /></button>
+          <button type="button" aria-label="Previous year" disabled={year <= startYear} onClick={() => onChange(year - 1)}><ChevronLeft size={17} /></button>
           <form onSubmit={submitYear}>
-            <input aria-label="Enter year" type="number" inputMode="numeric" min={firstYear} max={lastYear}
+            <input aria-label="Enter year" type="number" inputMode="numeric" min={startYear} max={lastYear}
               required value={field} onChange={(event) => setField(event.target.value)} />
             <button type="submit" className="apply-year" aria-label="Go to year"><ArrowDownRight size={14} /></button>
           </form>
@@ -63,13 +63,13 @@ function Timeline({ year, lastYear, playing, onPlay, onChange }: {
         </div>
       </div>
       <div className="timeline-track">
-        <input className="year-range" aria-label="Map year" type="range" min={firstYear} max={lastYear} value={year}
-          style={{ '--year-percent': `${100 * (year - firstYear) / (lastYear - firstYear)}%` } as React.CSSProperties}
+        <input className="year-range" aria-label="Map year" type="range" min={startYear} max={lastYear} value={year}
+          style={{ '--year-percent': `${100 * (year - startYear) / (lastYear - startYear)}%` } as React.CSSProperties}
           onChange={(event) => onChange(event.target.valueAsNumber)} />
         <div className="year-ticks">
-          {[firstYear, 1650, 1750, 1886, 1950, lastYear].map((tick) => (
+          {(startYear === compassStart ? [startYear, 1850, 1900, 1950, 2000, lastYear] : [startYear, 1650, 1750, 1886, 1950, lastYear]).map((tick) => (
             <button key={tick} onClick={() => onChange(tick)} aria-pressed={year === tick}
-              style={{ left: `${100 * (tick - firstYear) / (lastYear - firstYear)}%` }}>{tick}</button>
+              style={{ left: `${100 * (tick - startYear) / (lastYear - startYear)}%` }}>{tick}</button>
           ))}
         </div>
       </div>
@@ -86,15 +86,15 @@ function Sources({ dialog, alignment }: { dialog: React.RefObject<HTMLDialogElem
       </div>
       <dl>
         <dt>Political compass</dt>
-        <dd>Economic left–right uses reviewed government actions where available, published leader categories, or a governing-party estimate. Liberty–authority uses V-Dem country-year institutions. The dimensions run from −1 to +1. Gray indicates missing evidence. The evidence panel identifies the method for each score.
-          <div className="source-links"><a href={compassMethod}>Research, rules, and citations</a><a href={dataUrl('compass-coverage.json')}>Country-year coverage audit</a></div>
+        <dd>Economic left–right uses reviewed government actions where available, published leader categories, or a governing-party estimate. Liberty–authority uses V-Dem country-year institutions. The dimensions run from −1 to +1. From 1800, missing source coordinates are estimated using documented proxies, nearby observations, or explicitly labeled reference priors. Fainter color indicates weaker evidence. A dashed boundary indicates present-day reference geography. The evidence panel identifies the method for each score.
+          <div className="source-links"><a href={compassMethod}>Research, rules, and citations</a><a href={dataUrl('compass-coverage.json')}>Country-year coverage audit</a><a href="https://github.com/pabloriera/glolitics/blob/main/docs/compass-estimates.md">Estimate methods and confidence</a></div>
         </dd>
         <dt>Government alignment (optional)</dt>
         <dd>Colors describe the head of government’s party in the annual ParlGov snapshot. Gray means unavailable. Scores below 4 are Left, 4–6 are Center, and above 6 are Right on ParlGov’s 0–10 scale. Coalition partners and policies enacted in office need separate evidence.
           {alignment && <div className="source-links"><a href={alignment.url}>{alignment.title}</a><a href={alignment.licenseUrl}>{alignment.license}</a><a href={`${repo}/blob/main/web/reference/ALIGNMENT.md`}>Coverage and coding</a></div>}
         </dd>
         <dt>Territories & rulers</dt>
-        <dd>The highlighted historical episodes use sourced snapshots, with direct territory and occupation shown separately. Select a snapshot or click its geometry to inspect the date and source. Background CShapes boundaries are drawn for January 1 from 1886 through 2019. From 2020, Natural Earth supplies present-day reference outlines.
+        <dd>The highlighted historical episodes use sourced snapshots, with direct territory and occupation shown separately. Select a snapshot or click its geometry to inspect the date and source. CShapes-Europe adds regional dated polygons from 1816 to 1885 on the compass. From 1886 to 2019, CShapes 2.0 supplies dated polygons for December 31 on the compass and January 1 elsewhere. Natural Earth supplies the present-day reference geography.
           <div className="source-links"><a href={boundarySource}>CShapes 2.0</a><a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a><a href="https://www.naturalearthdata.com/about/terms-of-use/">Natural Earth (public domain)</a><a href={`${repo}/blob/main/web/reference/HISTORICAL_EXTENTS.md`}>Historical snapshot sources</a></div>
         </dd>
         <dt>Governance indicators</dt>
@@ -130,8 +130,8 @@ function Authority({ record }: { record: RecordEntry }) {
   );
 }
 
-function Legend({ layer, year, count, historical, occupied, focused, reichEnded, onLatest }: {
-  layer: Layer; year: number; count: number; historical: boolean; occupied: boolean; focused: boolean; reichEnded: boolean; onLatest: () => void;
+function Legend({ layer, year, count, estimateCount, datedCount, historical, occupied, focused, reichEnded, onLatest }: {
+  layer: Layer; year: number; count: number; estimateCount: number; datedCount: number; historical: boolean; occupied: boolean; focused: boolean; reichEnded: boolean; onLatest: () => void;
 }) {
   return (
     <section className="legend surface" aria-label="Map legend">
@@ -142,7 +142,9 @@ function Legend({ layer, year, count, historical, occupied, focused, reichEnded,
             <i style={{ background: `linear-gradient(90deg, ${compassColors[layer].join(', ')})` }} />
             <span>{layer === 'economic' ? 'Right' : 'Authority'} +1</span>
           </div>
-          <div className="legend-note"><i className="legend-unknown" /> Unknown · {year < 1886 ? 'Historical polygons unavailable' : `${count} mapped areas`}</div>
+          <div className="legend-note confidence-key"><i className="confidence-solid" /> Source coordinate <i className="confidence-weak" /> Weak estimate</div>
+          <div className="legend-note">{count} reference areas · {estimateCount} estimated</div>
+          <div className="legend-note">{datedCount ? 'Dated polygons and present-day reference outlines' : 'Present-day reference boundaries'}</div>
         </>
       ) : layer === 'alignment' ? (
         <>
@@ -245,6 +247,8 @@ export function App() {
   const [issue, setIssue] = useState('');
   const [records, setRecords] = useState<{ area: string; entries: RecordEntry[] } | null>(null);
   const [recordIssue, setRecordIssue] = useState('');
+  const [modelEvidence, setModelEvidence] = useState<Record<string, EstimateEvidence> | null>(null);
+  const [modelEvidenceFailed, setModelEvidenceFailed] = useState(false);
   const [parties, setParties] = useState<{ area: string; years: PartyYears } | null>(null);
   const [showAll, setShowAll] = useState(false);
   const [playing, setPlaying] = useState(false);
@@ -261,10 +265,11 @@ export function App() {
       readData<Alignments>('alignment.json', signal),
       readData<HistoricalData>('historical-extents.json', signal),
       readData<CompassDataset>('compass.json', signal),
-     ]).then(([catalog, geodata, measures, alignments, historical, compass]) => {
-      setAtlas({ catalog, geodata, measures, alignments, historical, compass });
+      readData<CompassReference>('compass-reference.json', signal),
+    ]).then(([catalog, geodata, measures, alignments, historical, compass, reference]) => {
+      setAtlas({ catalog, geodata, measures, alignments, historical, compass, reference });
       const latest = Math.max(...Object.keys(alignments.years).map(Number));
-      setYear(Math.min(catalog.lastYear, Math.max(firstYear, initial.year ?? (isCompassLayer(initial.layer) ? compass.defaultYear : latest))));
+      setYear(Math.min(catalog.lastYear, Math.max(isCompassLayer(initial.layer) ? compass.modelStart : firstYear, initial.year ?? (isCompassLayer(initial.layer) ? compass.defaultYear : latest))));
       setSelection((value) => value && catalog.territories.some((entry) => entry.id === value.id) ? value : null);
     }).catch((error: unknown) => { if (!signal.aborted) setIssue(String(error)); });
     return () => controller.abort();
@@ -343,6 +348,7 @@ export function App() {
     setPlaying(false);
     setLayer(value);
     if (value !== 'territories') setFocus(undefined);
+    if (isCompassLayer(value) && year < compassStart) setYear(compassStart);
   }
 
   function chooseEpisode(episode: Episode) {
@@ -359,7 +365,7 @@ export function App() {
       return;
     }
     if (layer === 'territories' && focus && year >= (episodeDates.at(-1) ?? 0)) setYear(episodeDates[0] ?? year);
-    else if (year >= (atlas?.catalog.lastYear ?? year)) setYear(firstYear);
+    else if (year >= (atlas?.catalog.lastYear ?? year)) setYear(isCompassLayer(layer) ? compassStart : firstYear);
     setPlaying(true);
   }
 
@@ -383,29 +389,51 @@ export function App() {
   const measure = layers.find((item) => item.id === layer) ?? layers[0];
   const compassFrame = atlas?.compass.frames[year];
   const coordinates = useMemo(() => {
-    if (!compassFrame || !isCompassLayer(layer)) return {};
-    const axis = layer === 'economic' ? 'x' : 'y';
-    const keys = year <= lastHistoricalYear ? Object.entries(compassFrame.gw)
-      : Object.keys(compassFrame.units).map((iso) => [iso, iso]);
-    return Object.fromEntries(keys.flatMap(([shape, unit]) => {
-      const reading = compassFrame.units[unit]?.[axis]?.[0];
-      return reading === undefined ? [] : [[shape, reading]];
-    }));
-  }, [compassFrame, year, layer]);
+    const lookup: Record<string, [number, number]> = {};
+    const referenceLookup: Record<string, [number, number]> = {};
+    if (compassFrame && isCompassLayer(layer)) {
+      const axis = layer === 'economic' ? 'x' : 'y';
+      for (const [code, unit] of Object.entries(compassFrame.units)) {
+        const point = axisReading(unit, axis);
+        if (point) referenceLookup[code] = point;
+      }
+      for (const [shape, unit] of Object.entries(compassFrame.gw)) {
+        if (referenceLookup[unit]) lookup[shape] = referenceLookup[unit];
+      }
+    }
+    return { dated: lookup, reference: referenceLookup };
+  }, [compassFrame, layer]);
   const date = year * 10000 + (isCompassLayer(layer) ? 1231 : 101);
-  const visibleShapes = atlas?.geodata.boundaries.features.filter(({ properties }) => properties.from <= date && properties.to >= date) ?? [];
-  const selectedShape = selectedId
-    ? visibleShapes.find(({ properties }) => properties.id === selectedId)?.properties
-    : visibleShapes.find(({ properties }) => properties.code === selection?.code)?.properties;
-  const unitId = selectedShape && year <= lastHistoricalYear ? compassFrame?.gw[selectedShape.code] : territory?.iso;
+  const visibleShapes = atlas?.geodata.boundaries.features.filter(({ properties }) => properties.from <= date && properties.to >= date && (isCompassLayer(layer) || properties.from >= 18860101)) ?? [];
+  const matchingShapes = visibleShapes.filter(({ properties }) => selection?.code && !selection.reference
+    ? properties.code === selection.code : Boolean(selectedId && properties.id === selectedId));
+  const selectedShape = matchingShapes.length === 1 ? matchingShapes[0].properties : undefined;
+  const datedUnit = selectedShape && !selection?.reference ? compassFrame?.gw[selectedShape.code] : undefined;
+  const unitId = datedUnit || (selection?.reference && selection.code) || territory?.iso || territory?.id;
   const unit = unitId ? compassFrame?.units[unitId] : undefined;
+
+  const usesModel = isCompassLayer(layer) && Boolean(unit?.m);
+  useEffect(() => {
+    if (!usesModel || modelEvidence || modelEvidenceFailed) return;
+    const controller = new AbortController();
+    readData<Record<string, EstimateEvidence>>('compass-model-evidence.json', controller.signal)
+      .then(setModelEvidence)
+      .catch(() => { if (!controller.signal.aborted) setModelEvidenceFailed(true); });
+    return () => controller.abort();
+  }, [usesModel, modelEvidence, modelEvidenceFailed]);
+
   const electionParties = parties?.area === selectedId ? parties.years[year] ?? [] : [];
   const index = layers.findIndex((entry) => entry.id === layer);
   const reading = selectedShape ? scores[selectedShape.code]?.[index] : territory && year > lastHistoricalYear ? scores[territory.iso]?.[index] : undefined;
   const party = selectedShape ? alignment[selectedShape.code] : territory && year > lastHistoricalYear ? alignmentYear[territory.iso] : undefined;
-  const classified = visibleShapes.filter(({ properties }) => isCompassLayer(layer)
-    ? coordinates[properties.code] != null
-    : layer === 'alignment' ? alignment[properties.code] : scores[properties.code]?.[index] != null).length;
+  const mappedReference = isCompassLayer(layer)
+    ? (atlas?.catalog.territories ?? []).flatMap((entry) => {
+        const point = coordinates.reference[entry.iso || entry.id];
+        return point ? [point] : [];
+      }) : [];
+  const classified = isCompassLayer(layer) ? mappedReference.length : visibleShapes.filter(({ properties }) =>
+    layer === 'alignment' ? alignment[properties.code] : scores[properties.code]?.[index] != null).length;
+  const datedCount = visibleShapes.filter(({ properties }) => Boolean(coordinates.dated[properties.code])).length;
   const snapshots = layer === 'territories'
     ? atlas?.historical.features.filter(({ properties }) => properties.year === year && (!focus || properties.episode === focus.id)) ?? []
     : [];
@@ -414,14 +442,15 @@ export function App() {
     : snapshots.filter(({ properties }) => episodes.find((item) => item.id === properties.episode)?.territory === selectedId);
   const reichEnded = layer === 'territories' && focus?.id === 'nazi-germany' && year === reichEndYear;
   const selectedLabel = focus?.territory === selectedId && layer === 'territories'
-    ? focus.label : territory?.name || selection?.label || '';
+    ? focus.label : selection?.code && selectedShape && !selection.reference
+      ? selectedShape.label : territory?.name || selection?.label || '';
   const allRecords = records?.area === selectedId ? records.entries : undefined;
   const active = useMemo(() => recordsInYear(allRecords ?? [], year), [allRecords, year]);
 
   return (
     <main className="atlas-shell" aria-label="Glolitics historical atlas">
-      {atlas && <AtlasMap data={atlas.geodata} history={atlas.historical} year={year} layer={layer} scores={scores}
-        alignment={alignment} coordinates={coordinates} selected={selectedId} focus={focus} onSelect={select} />}
+      {atlas && <AtlasMap data={atlas.geodata} history={atlas.historical} reference={atlas.reference} year={year} layer={layer} scores={scores}
+        alignment={alignment} coordinates={coordinates.dated} referenceCoordinates={coordinates.reference} selected={selectedId} focus={focus} onSelect={select} />}
       <header className="toolbar">
         <a className="wordmark surface" href={location.pathname} aria-label="Glolitics atlas home"><Compass size={22} /> Glolitics</a>
         {atlas && <div className="place-picker surface">
@@ -467,7 +496,8 @@ export function App() {
               </div>
             )}
             {isCompassLayer(layer) && <CompassEvidence key={`${selectedId}-${year}`} compass={atlas.compass}
-              unit={unit} year={year} parties={electionParties} parlGovUrl={atlas.alignments.source.url} />}
+              unit={unit} year={year} parties={electionParties} parlGovUrl={atlas.alignments.source.url}
+              modelEvidence={modelEvidence} reference={!datedUnit} evidenceFailed={modelEvidenceFailed} />}
             {!isCompassLayer(layer) && layer !== 'territories' && layer !== 'alignment' && (
               <div className="indicator">
                 <div><h3>{measure.label}</h3><span>{reading == null ? 'No data' : reading.toFixed(2)}</span></div>
@@ -489,9 +519,9 @@ export function App() {
             </div>
           </aside>
         )}
-        <Legend layer={layer} year={year} count={classified} historical={snapshots.length > 0}
+        <Legend layer={layer} year={year} count={classified} estimateCount={mappedReference.filter((point) => point[1] < 1).length} datedCount={datedCount} historical={snapshots.length > 0}
           occupied={snapshots.some(({ properties }) => properties.kind === 'occupied')} focused={Boolean(focus)} reichEnded={reichEnded} onLatest={() => changeYear(latestAlignment)} />
-        <Timeline year={year} lastYear={atlas.catalog.lastYear} playing={playing} onPlay={togglePlay} onChange={changeYear} />
+        <Timeline year={year} startYear={isCompassLayer(layer) ? atlas.compass.modelStart : firstYear} lastYear={atlas.catalog.lastYear} playing={playing} onPlay={togglePlay} onChange={changeYear} />
       </>}
       {shareStatus && <button className="toast surface" role="status" onClick={() => setShareStatus('')}>{shareStatus}</button>}
       <Sources dialog={dialog} alignment={atlas?.alignments.source} />

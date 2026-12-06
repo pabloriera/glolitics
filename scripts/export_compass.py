@@ -4,6 +4,8 @@ from datetime import date, datetime
 import re
 import unicodedata
 
+from estimate_compass import FIRST_ESTIMATE_YEAR, fill_estimates
+
 FIRST_YEAR = 1526
 
 
@@ -107,7 +109,7 @@ def coordinates(year, sources, programmes, baseline):
 
     return {
         "units": dict(units),
-        "gw": {code: key for code, key in gwn.items() if key in units} if year <= 2019 else {},
+        "gw": {code: key for code, key in gwn.items() if key in units or year >= FIRST_ESTIMATE_YEAR} if year <= 2019 else {},
     }
 
 
@@ -211,15 +213,24 @@ def documented_on(row, year):
     return True
 
 
-def export_compass(db, territories, last_year, extract, write):
+def export_compass(db, territories, last_year, extract, write, economic, institutional, supplemental):
     sources = {name: extract("compass-" + name) for name in ("crosswalk", "leaders", "institutions", "parties", "cabinets")}
     base = extract("alignment")
     programmes = reviewed_programmes(db)
     frames = {}
     for year in range(1789, last_year + 1):
         frame = coordinates(year, sources, programmes, base)
-        if frame["units"]:
+        if frame["units"] or frame["gw"]:
             frames[str(year)] = frame
+
+    for year, rows in institutional.get("years", {}).items():
+        if int(year) > last_year:
+            continue
+        for key, row in rows.items():
+            if row["method"] != "vdem-recovered":
+                continue
+            unit = frames.setdefault(year, {"units": {}, "gw": {}})["units"].setdefault(key, {})
+            unit.setdefault("y", [row["value"], row["low"], row["high"], str(row["vdem"]), row["polity"]])
 
     groups = {item["iso"]: item["id"] for item in territories if item["iso"]}
     party_groups = {item["id"]: defaultdict(list) for item in territories}
@@ -235,11 +246,14 @@ def export_compass(db, territories, last_year, extract, write):
             write(f"parties/{area}", rows)
 
     gaps = coverage(db, territories, frames, last_year, programmes)
+    evidence, audited_model = fill_estimates(db, territories, frames, last_year, economic, institutional, documented_on, supplemental, sources["crosswalk"])
+    gaps["model"] = audited_model
     write("compass-coverage", gaps)
+    write("compass-model-evidence", evidence)
     best_year = max(sources["leaders"], key=int)
-    write("compass", {"version": "1.0", "defaultYear": int(best_year), "frames": frames,
+    write("compass", {"version": "2.0", "modelStart": FIRST_ESTIMATE_YEAR, "defaultYear": int(best_year), "frames": frames,
                       "programmes": programmes, "partyAreas": sorted(with_parties)})
-    summary = {k: v for k, v in gaps.items() if k not in ("territories", "policyReviewCandidates", "reviewQueue")}
+    summary = {k: v for k, v in gaps.items() if k not in ("territories", "policyReviewCandidates", "reviewQueue", "model")}
     summary["partyCountryAreas"] = len(with_parties)
     summary["defaultYear"] = int(best_year)
     print(f"Compass coverage: {summary}")

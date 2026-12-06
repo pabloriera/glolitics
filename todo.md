@@ -1721,3 +1721,10 @@
 
 - [x] Verify newer cabinet and economic-position sources. Keep WhoGov July leadership evidence separate from December coordinates and retain dated party identifiers. Verify the CHES measure, its release documentation, and the GPS download coverage.
 - [x] Publish the recent programme evidence for the United States, Canada and Brazil, the additional Argentine programme evidence, and the refreshed worldwide audit. Reproduce the audit and verify the release with all 16 desktop and mobile Playwright cases. [Public atlas](https://rawcdn.githack.com/pabloriera/glolitics/2259ffe682a76fd1998506086601725d520be2dc/index.html)
+
+### Continuous compass estimates from 1800
+
+- [x] Review historical geography, economic proxies, and institutional evidence with the three research workers. [Estimation sources](docs/compass-estimates.md)
+- [x] Preserve direct coordinates and build complete, provenance-linked estimates for 1800 onward. The annual audit verifies all 56,296 inventory area-years on each axis.
+- [x] Render confidence with color strength and hatching. Verify the 1841 map with 22 dated European polygons and explicitly labeled present-day reference outlines.
+- [x] Verify the SQLite build, repeat the atlas export byte for byte, and pass all 20 desktop and mobile Playwright checks on the public release. [1841 atlas](https://rawcdn.githack.com/pabloriera/glolitics/3115f711a2c90b2d58e44bd28cc12614093302a9/index.html?year=1841&layer=economic)
