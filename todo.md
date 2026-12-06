@@ -1907,3 +1907,11 @@
 - [x] Verify the shared build, README coverage and both atlas exports for the supported economic and institutional readings.
 - [x] Integrate the reviewed Mongolia source intervals in both atlas views.
 - [ ] Research banner and frontier institutions, earlier national economic instruments, 2017–19 and 2022–25 gaps, and comparable 2026 institutional readings.
+
+### South Africa political compass review from 1800
+
+- [x] Check British, Boer, Indigenous, Union, apartheid and post-1994 political scopes across all 16 features through 6 December 2026. [South Africa compass and feature review](docs/south-africa-compass-review.md)
+- [x] Compare enacted 2020–2021 economic policies and verify applicable programme evidence under the current coalition.
+- [x] Verify the SQLite build, README coverage and both atlas exports for the reviewed readings and evidence gaps.
+- [ ] Integrate the verified South Africa source intervals in both atlas views.
+- [ ] Research early local and national economic programmes, apartheid territorial institutions and comparable 2026 institutional readings.
