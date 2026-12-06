@@ -229,6 +229,24 @@ test('withholds the Algeria 1830 sovereignty reading and keeps the original valu
   await expect(evidence(page).getByText(/Original source value.*1\.00/)).toBeVisible();
 });
 
+test('keeps Indonesia’s 2025 programme out of the 2024 estimate', async ({ page }) => {
+  await openAtlas(page, '?year=2024&feature=economic&area=m49-360');
+  const territory = evidence(page);
+  const x = territory.locator('.compass-numbers strong').first();
+  await expect(x).toHaveText(/^≈/);
+  const economicEvidence = territory.locator('details').filter({
+    has: page.getByText('Economic evidence', { exact: true }),
+  });
+  await expect(economicEvidence.getByText('Regional reference estimate')).toBeVisible();
+
+  await yearField(page).press('ArrowRight');
+  await expect(page).toHaveURL(/year=2025/);
+  await expect(x).toHaveText('-0.75');
+  await expect(economicEvidence.getByText(/Reviewed government programme/)).toBeVisible();
+  await page.getByRole('button', { name: 'Network', exact: true }).click();
+  await expect(governmentEvidence(page).locator('[data-feature="economic"] dd')).toHaveText('-0.75');
+});
+
 test('renders clickable reference geography with evidence and confidence in 1841', async ({ page }) => {
   await openAtlas(page, '?year=1841&layer=economic');
   await expect(page.locator('.legend')).toContainText('248 reference areas');

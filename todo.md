@@ -1767,8 +1767,9 @@
 - [x] Confirm India, Argentina, Kazakhstan, and the Falkland Islands (Malvinas) gap review on the public atlas and verify the source merge on `main`. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
 - [x] Verify Algeria, the Democratic Republic of the Congo, and Saudi Arabia and validate all 48,464 published annual feature decisions. Check the original Algeria 1830 sovereignty reading and its exclusion from the liberty–authority estimate.
 - [x] Verify the fourth batch on the public atlas and confirm the source merge on `main`. Pass desktop and mobile checks of the Algeria and China source conflicts. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
-- [ ] Verify that estimates for earlier years exclude programme measures enacted in later years. Use the 2024 and 2025 Indonesia transition as a regression check.
-- [ ] Review and verify Mexico, Indonesia, and Sudan in both atlas views, then publish the fifth batch.
+- [x] Verify that estimates for earlier years exclude programme measures enacted in later years. Pass the 2024 and 2025 Indonesia regression check on desktop and mobile.
+- [x] Verify all 59,360 annual feature decisions across both atlas exports, including the Mexico, Indonesia, and Sudan reviews.
+- [ ] Verify the fifth batch on the public atlas and confirm the source merge on `main`.
 - [ ] Continue with Libya, Iran, and Mongolia, then the remaining countries and other areas in the surface-area queue.
 
 ### Russia political compass review from 1800
@@ -1863,7 +1864,7 @@
 - [x] Verify the company, colonial, occupation, independent, and regional scopes against the numerical source units from 1800. [Indonesia feature review](docs/indonesia-compass-review.md)
 - [x] Compare Joko Widodo’s 2020–21 economic readings with implemented policies and review published evidence from Prabowo’s administration.
 - [x] Validate the reviewed dates, values, evidence, and unresolved years in both atlas views.
-- [ ] Integrate the verified Indonesia decisions into the shared feature review and publish the atlas.
+- [x] Integrate the verified Indonesia decisions into the shared feature review.
 - [ ] Resolve the 1800 colonial source scope and historical regional and wartime economic programmes. Verify direct economic evidence for 2022–24 and institutional features for 2026.
 
 ### Sudan political compass review from 1800
@@ -1878,4 +1879,5 @@
 - [x] Audit the dated New Spain, independent, local and Indigenous scopes and all 16 features from 1800 to 6 December 2026. [Mexico compass review](docs/mexico-compass-review.md)
 - [x] Compare the 2020–21 economic frames with dated Mexican laws and documented implementation. Verify annual programmes through 6 December 2026 under López Obrador and Sheinbaum.
 - [x] Build the shared database, verify both atlas exports and source horizons, and update the Mexico coverage note.
-- [ ] Integrate the selected source intervals and collect comparable 2026 institutional readings, pre-1945 policies and source material for earlier local and Indigenous government.
+- [x] Integrate the selected Mexico source intervals in both atlas views.
+- [ ] Collect comparable 2026 institutional readings, pre-1945 policies and source material for earlier local and Indigenous government.
