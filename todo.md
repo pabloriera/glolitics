@@ -1806,3 +1806,10 @@
 - [x] Verify Morrison and Albanese economic policy observations and review the 2020–2021 change in sources and the 2022 transfer of government. [Australia compass and feature review](docs/australia-compass-review.md)
 - [x] Validate the source choices by year and feature and confirm that both atlas exports use the same local policy values.
 - [ ] Integrate the reviewed source choices and alternate observations in both atlas views.
+
+### India political compass review
+
+- [x] Audit India’s regional, colonial and independent scopes and feature coverage from 1800 through 6 December 2026. [India feature review](docs/india-compass-review.md)
+- [x] Compare the 2020–21 economic frames with dated Indian coal and welfare measures. Add the separate 2022 Air India ownership evidence.
+- [x] Verify the SQLite build, README coverage, both atlas views’ source values, and all proposed India intervals.
+- [ ] Research additional effective economic policies for 2023–2026, programmes for earlier governments, separate princely and regional institutions, and new direct 2026 institutional readings.
