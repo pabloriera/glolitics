@@ -1763,7 +1763,9 @@
 - [x] Confirm the first batch, its review register, and desktop and mobile evidence panels on the public atlas. Verify the source merge on `main`. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
 - [x] Verify China, Brazil, and Australia and the separate Taiwan review from 1949. Check China’s withheld 1945 attribution and Australia’s comparable 2021–22 cabinet measure in desktop and mobile atlas views.
 - [x] Confirm the public register for China, Brazil, Australia, and Taiwan and verify the source merge on `main`. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
-- [ ] Continue with India, Argentina, and Kazakhstan, then the remaining countries and other areas in the surface-area queue.
+- [x] Verify India, Argentina, and Kazakhstan, with a separate Falkland Islands (Malvinas) evidence-gap review. Validate 37,568 annual feature decisions and browser examples of the 2020–21 comparisons and the incompatible Argentina 2001 source.
+- [ ] Confirm the third batch on the public atlas and merge its source and review register to `main`.
+- [ ] Continue with Algeria, the Democratic Republic of the Congo, and Saudi Arabia, then the remaining countries and other areas in the surface-area queue.
 
 ### Russia political compass review from 1800
 
