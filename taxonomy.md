@@ -129,6 +129,9 @@ Each indented entry is narrower than its immediate parent. Entries use stable ID
 - `political-compass-dimension`
   - `economic-left-right`
   - `liberty-authority`
+- `political-compass-coordinate`
+  - `political-compass-estimate`
+    - `compass-reference-prior`
 - `source`
 - `source-version`
 - `field-evidence`

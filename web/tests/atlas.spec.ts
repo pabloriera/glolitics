@@ -122,9 +122,9 @@ test('opens on economic left–right and plots a separately sourced authority ax
   await expect(evidence(page).getByText(/Reported uncertainty/)).toBeVisible();
   await page.getByRole('slider', { name: 'Map year' }).focus();
   await page.keyboard.press('Home');
-  await expect(yearField(page)).toHaveValue('1526');
-  await expect(evidence(page).locator('.compass-numbers strong')).toHaveText(['Unknown', 'Unknown']);
-  await expect(evidence(page).getByRole('img', { name: /Compass point/ })).toHaveCount(0);
+  await expect(yearField(page)).toHaveValue('1800');
+  await expect(evidence(page).locator('.compass-numbers strong')).toHaveText([/^≈/, /^(≈)?[+−-]?\d+\.\d+$/]);
+  await expect(evidence(page).getByRole('img', { name: /Compass point/ })).toBeVisible();
 });
 
 test('traces contrasting Argentine government programmes and election-time party positions', async ({ page }) => {
@@ -145,9 +145,9 @@ test('traces contrasting Argentine government programmes and election-time party
 });
 
 
-test('shows a dated cabinet observation alongside an unknown economic score', async ({ page }) => {
+test('keeps a dated cabinet observation separate from modeled economic evidence', async ({ page }) => {
   await openAtlas(page, '?year=2024&layer=economic&area=m49-826');
-  await expect(evidence(page).locator('.compass-numbers strong').first()).toHaveText('Unknown');
+  await expect(evidence(page).locator('.compass-numbers strong').first()).toHaveText(/^≈/);
   await expect(evidence(page).getByText('Cabinet observation · July 2024', { exact: true })).toBeVisible();
   await expect(evidence(page).getByText('Rishi Sunak', { exact: true }).first()).toBeVisible();
   await expect(evidence(page).getByRole('link', { name: 'WhoGov v4 cabinet snapshot' })).toHaveAttribute('href', /OLPOZK/);
@@ -167,6 +167,43 @@ test('traces reviewed recent programmes to independent legislation', async ({ pa
   await expect(evidence(page).getByRole('link', { name: 'The Canadian Dental Care Plan' })).toBeVisible();
   await yearField(page).fill('2025');
   await yearField(page).press('Enter');
-  await expect(evidence(page).locator('.compass-numbers strong').first()).toHaveText('Unknown');
+  await expect(evidence(page).locator('.compass-numbers strong').first()).toHaveText(/^≈/);
   await expect(evidence(page).getByText('Mark Carney', { exact: true }).first()).toBeVisible();
+});
+
+
+test('renders clickable reference geography with evidence and confidence in 1841', async ({ page }) => {
+  await openAtlas(page, '?year=1841&layer=economic');
+  await expect(page.locator('[data-map-ready="true"]')).toBeVisible();
+  await expect(page.locator('.legend')).toContainText('248 reference areas');
+  await expect(page.locator('.legend')).toContainText('Weak estimate');
+  await expect(page.locator('.legend')).toContainText('Dated polygons and present-day reference outlines');
+
+  // Click well inside Brazil in the atlas's initial world view, outside any historical Europe tile.
+  const canvas = page.locator('.maplibregl-canvas');
+  const box = await canvas.boundingBox();
+  expect(box).toBeTruthy();
+  const { width, height } = box!;
+  const zoom = Math.max(-1.25, Math.min(1.7, Math.log2(Math.min(width / 475, height / 400))));
+  const world = 512 * 2 ** zoom;
+  const mercator = (latitude: number) => Math.log(Math.tan(Math.PI / 4 + latitude * Math.PI / 360));
+  await expect(async () => {
+    await canvas.click({ position: { x: width / 2 + world * (-52 - 4) / 360,
+      y: height / 2 + world * (mercator(17) - mercator(-12)) / (2 * Math.PI) } });
+    await expect(evidence(page).getByRole('heading', { name: 'Brazil', exact: true })).toBeVisible({ timeout: 2500 });
+  }).toPass({ timeout: 14_000 });
+
+  await expect(evidence(page).getByText('Present-day geographic reference')).toBeVisible();
+  await expect(evidence(page).locator('.compass-numbers strong').first()).toHaveText(/^≈/);
+  await expect(evidence(page).getByText(/confidence/i).first()).toBeVisible();
+  await changeLayer(page, 'Liberty–authority', 'authority');
+  await expect(page.locator('.legend')).toContainText('248 reference areas');
+  await expect(evidence(page).getByRole('img', { name: /Compass point/ })).toBeVisible();
+});
+
+test('exposes an early economic proxy and its limited historical scope', async ({ page }) => {
+  await openAtlas(page, '?year=1841&layer=economic&area=m49-156');
+  await expect(evidence(page).getByText('Documented proxy', { exact: true })).toBeVisible();
+  await expect(evidence(page).locator('.compass-numbers strong').first()).toHaveText(/^≈/);
+  await expect(evidence(page).getByRole('link', { name: /Canton system/ })).toHaveAttribute('href', /britannica/);
 });

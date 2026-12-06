@@ -149,6 +149,14 @@ def geodata(territories):
 
 
 def main():
+    economic_path = REFERENCE / "compass-economic-proxies.json"
+    economic = json.loads(economic_path.read_bytes())
+    institutional = extract("compass-institutional-proxies")
+    reference = extract("compass-geographic-reference")
+    supplemental = {
+        props["code"]: {"iso": props["code"], "id": "", "region": props["region"], "name": props["label"]}
+        for props in (item["properties"] for item in reference["features"]) if not props["id"]
+    }
     scores = extract("scores")
     last_score_year = max(map(int, scores))
     with tempfile.TemporaryDirectory() as working:
@@ -158,9 +166,12 @@ def main():
             db.row_factory = sqlite3.Row
             territories = territory_rows(db)
             latest = max(export_authorities(db, territories), last_score_year)
-            export_compass(db, territories, latest, extract, write)
+            export_compass(db, territories, latest, extract, write, economic, institutional, supplemental)
     write("index", {"lastYear": latest, "lastScoreYear": last_score_year, "territories": territories})
-    write("world", geodata(territories))
+    world = geodata(territories)
+    world["boundaries"]["features"].extend(extract("compass-europe-geography")["features"])
+    write("world", world)
+    write("compass-reference", reference)
     write("scores", scores)
     write("alignment", extract("alignment"))
     historical = json.loads((REFERENCE / "historical-extents.json").read_bytes())
