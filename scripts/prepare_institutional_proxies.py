@@ -36,7 +36,7 @@ REFERENCE_ALIASES = {
 }
 
 
-def source_rows(path):
+def source_rows(path, extra_fields=()):
     import openpyxl
 
     if hashlib.sha256(path.read_bytes()).hexdigest() != SHA256:
@@ -46,13 +46,13 @@ def source_rows(path):
         cells = workbook.active.values
         headers = next(cells)
         fields = ("countryn", "cow", "vdem", "year", "lexical_index", "political_liberties", "sovereign")
-        columns = [headers.index(name) for name in fields]
+        columns = [headers.index(name) for name in (*fields, *extra_fields)]
         for values in cells:
-            name, cow, vdem, year, electoral, liberties, sovereign = [values[index] for index in columns]
+            name, cow, vdem, year, electoral, liberties, sovereign, *extra = [values[index] for index in columns]
             if year >= 1800:
                 if not 0 <= electoral <= 6 or liberties not in (0, 1) or sovereign not in (0, 1):
                     raise ValueError(f"Unexpected code for {name} {year}")
-                yield name, cow, vdem, year, electoral, liberties, sovereign
+                yield name, cow, vdem, year, electoral, liberties, sovereign, *extra
     finally:
         workbook.close()
 
@@ -163,12 +163,7 @@ def indexes(panel, column):
     return {key: next(iter(units)) for key, units in choices.items() if len(units) == 1}
 
 
-def create(path):
-    rows = list(source_rows(path))
-    institutions = {
-        int(year): {int(row[0]): row[1:] for row in records}
-        for year, records in load_extract("institutions").items()
-    }
+def identity_tables():
     vdem_keys = {int(year): indexes(records, 3) for year, records in load_extract("crosswalk").items()}
     with (ROOT / "data/world-history/territory.csv").open(newline="", encoding="utf-8") as file:
         records = list(csv.DictReader(file))
@@ -179,17 +174,32 @@ def create(path):
     isos = set(iso_by_name.values())
     if not set(REFERENCE_ALIASES.values()) <= isos:
         raise ValueError("An audited LIED geographic reference is missing from inventory")
+    return vdem_keys, iso_by_name, isos
+
+
+def identify_unit(name, cow, vdem, year, vdem_keys, iso_by_name, isos):
+    mapped = vdem_keys.get(year, {}).get(vdem)
+    reference = REFERENCE_ALIASES.get(name) or iso_by_name.get(name.casefold())
+    if mapped in isos:
+        reference = mapped
+    unit = mapped or reference or (f"lied-cow-{cow}" if cow is not None else f"lied-vdem-{vdem}")
+    return unit, reference
+
+
+def create(path):
+    rows = list(source_rows(path))
+    institutions = {
+        int(year): {int(row[0]): row[1:] for row in records}
+        for year, records in load_extract("institutions").items()
+    }
+    vdem_keys, iso_by_name, isos = identity_tables()
     estimate, validation = fit(rows, institutions)
     years = defaultdict(dict)
     seen = set()
     collisions = set()
     for row in rows:
         name, cow, vdem, year, electoral, liberties, sovereign = row
-        mapped = vdem_keys.get(year, {}).get(vdem)
-        reference = REFERENCE_ALIASES.get(name) or iso_by_name.get(name.casefold())
-        if mapped in isos:
-            reference = mapped
-        unit = mapped or reference or (f"lied-cow-{cow}" if cow is not None else f"lied-vdem-{vdem}")
+        unit, reference = identify_unit(name, cow, vdem, year, vdem_keys, iso_by_name, isos)
         identity = (year, unit)
         if identity in seen:
             collisions.add(identity)

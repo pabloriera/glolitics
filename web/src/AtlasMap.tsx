@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { LocateFixed, Minus, Plus } from 'lucide-react';
-import { Map, setWorkerUrl, type ExpressionSpecification, type FilterSpecification } from 'maplibre-gl';
+import { Map, setWorkerUrl, type ExpressionSpecification, type FilterSpecification, type GeoJSONSource } from 'maplibre-gl';
+import type { NetworkGeometry } from './network';
 import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?url';
 import { alignmentColors, colors, compassColors, episodes, isCompassLayer, lastHistoricalYear, layers, type Alignment, type CompassReference, type HistoricalData, type HistoricalExtent, type Layer, type MapData, type MapSelection, type Measure, type Shape } from './data';
 
@@ -11,6 +12,9 @@ const historicalFill = 'historical-fill';
 const referenceFill = 'reference-fill';
 const referenceDots = 'reference-points';
 const uncertaintyImage = 'weak-evidence';
+const networkNodes = 'network-nodes';
+const networkLayers = ['network-dated-links', 'network-reference-links', networkNodes];
+const emptyGeo: GeoJSON.FeatureCollection = { type: 'FeatureCollection', features: [] };
 const unscored = '#4c5d6d';
 
 type Props = {
@@ -26,6 +30,8 @@ type Props = {
   selected: string;
   focus: typeof episodes[number] | undefined;
   onSelect: (candidate: MapSelection) => void;
+  network: NetworkGeometry | null;
+  onNetworkSelect: (id: string) => void;
 };
 
 function zoomFor(container: HTMLElement) {
@@ -66,14 +72,16 @@ function weakEvidenceTile() {
   return { width, height: width, data };
 }
 
-export function AtlasMap({ data, history, reference, year, layer, scores, alignment, coordinates, referenceCoordinates, selected, focus, onSelect }: Props) {
+export function AtlasMap({ data, history, reference, year, layer, scores, alignment, coordinates, referenceCoordinates, selected, focus, onSelect, network, onNetworkSelect }: Props) {
   const host = useRef<HTMLDivElement>(null);
   const mapRef = useRef<Map | null>(null);
   const selectRef = useRef(onSelect);
+  const networkSelectRef = useRef(onNetworkSelect);
   const [ready, setReady] = useState(false);
   const [failed, setFailed] = useState(false);
 
   useEffect(() => { selectRef.current = onSelect; }, [onSelect]);
+  useEffect(() => { networkSelectRef.current = onNetworkSelect; }, [onNetworkSelect]);
 
   useEffect(() => {
     const container = host.current;
@@ -93,6 +101,8 @@ export function AtlasMap({ data, history, reference, year, layer, scores, alignm
             history: { type: 'geojson', data: history, tolerance: 0.4 },
             reference: { type: 'geojson', data: reference, tolerance: 0.8 },
             referencePoints: { type: 'geojson', data: reference.points },
+            'network-nodes': { type: 'geojson', data: emptyGeo },
+            'network-links': { type: 'geojson', data: emptyGeo },
           },
           layers: [
             { id: 'sea', type: 'background', paint: { 'background-color': '#152a3a' } },
@@ -123,6 +133,25 @@ export function AtlasMap({ data, history, reference, year, layer, scores, alignm
               'circle-radius': ['interpolate', ['linear'], ['zoom'], 0, 2.2, 4, 3.8],
               'circle-stroke-width': 0.8, 'circle-stroke-color': '#456175', 'circle-color': unscored,
             } },
+            ...([false, true] as const).map((reference) => ({
+              id: reference ? 'network-reference-links' : 'network-dated-links', type: 'line' as const, source: 'network-links',
+              filter: ['==', ['get', 'reference'], reference] as ExpressionSpecification,
+              layout: { visibility: 'none' as const, 'line-sort-key': ['case', ['get', 'selected'], 1, 0] as ExpressionSpecification },
+              paint: {
+                'line-color': ['case', ['get', 'selected'], '#ffcf88', reference ? '#8cafc4' : '#9dd2c7'] as ExpressionSpecification,
+                'line-width': ['case', ['get', 'selected'], 2.2, 1.1] as ExpressionSpecification,
+                'line-opacity': ['case', ['get', 'selected'], 0.94, reference ? 0.38 : 0.64] as ExpressionSpecification,
+                ...(reference ? { 'line-dasharray': [2, 2] } : {}),
+              },
+            })),
+            { id: networkNodes, type: 'circle', source: networkNodes, layout: { visibility: 'none',
+              'circle-sort-key': ['case', ['get', 'selected'], 2, ['get', 'located'], 1, 0] }, paint: {
+              'circle-color': ['get', 'color'],
+              'circle-opacity': ['case', ['get', 'located'], ['get', 'opacity'], 0.22],
+              'circle-radius': ['interpolate', ['linear'], ['zoom'], 0, ['case', ['get', 'selected'], 7.5, 4], 4, ['case', ['get', 'selected'], 9, 6]],
+              'circle-stroke-width': ['case', ['get', 'selected'], 2.5, 1.25],
+              'circle-stroke-color': ['case', ['get', 'selected'], '#ffcf88', ['get', 'located'], '#152a3a', '#8ba3b4'],
+            } },
           ],
         },
       });
@@ -143,9 +172,11 @@ export function AtlasMap({ data, history, reference, year, layer, scores, alignm
       if (!map.loaded() && /worker failed/i.test(event.error.message)) setFailed(true);
     });
     map.on('click', (event) => {
-      const feature = map.queryRenderedFeatures(event.point, { layers: [historicalFill, fillId, referenceFill, referenceDots] })[0];
+      const feature = map.queryRenderedFeatures(event.point, { layers: [networkNodes, historicalFill, fillId, referenceFill, referenceDots] })[0];
       if (!feature) return;
-      if (feature.layer.id === historicalFill) {
+      if (feature.layer.id === networkNodes) {
+        networkSelectRef.current(String(feature.properties.id));
+      } else if (feature.layer.id === historicalFill) {
         const extent = feature.properties as HistoricalExtent;
         const episode = episodes.find((entry) => entry.id === extent.episode);
         if (episode) selectRef.current({ id: episode.territory, label: extent.label, extent });
@@ -157,7 +188,7 @@ export function AtlasMap({ data, history, reference, year, layer, scores, alignm
         });
       }
     });
-    for (const id of [fillId, historicalFill, referenceFill, referenceDots]) {
+    for (const id of [fillId, historicalFill, referenceFill, referenceDots, networkNodes]) {
       map.on('mouseenter', id, () => { map.getCanvas().style.cursor = 'pointer'; });
       map.on('mouseleave', id, () => { map.getCanvas().style.cursor = ''; });
     }
@@ -173,7 +204,19 @@ export function AtlasMap({ data, history, reference, year, layer, scores, alignm
   useEffect(() => {
     const map = mapRef.current;
     if (!ready || !map?.getLayer(fillId)) return;
-    const compass = isCompassLayer(layer);
+    const compass = !network && isCompassLayer(layer);
+    for (const id of [fillId, 'jurisdiction-line', 'selection', historicalFill, 'historical-border', 'occupation-border']) {
+      map.setLayoutProperty(id, 'visibility', network ? 'none' : 'visible');
+    }
+    for (const id of networkLayers) map.setLayoutProperty(id, 'visibility', network ? 'visible' : 'none');
+    if (network) {
+      for (const id of [referenceFill, 'reference-line', 'reference-selection', referenceDots, 'reference-weak', 'jurisdiction-weak']) {
+        map.setLayoutProperty(id, 'visibility', 'none');
+      }
+      (map.getSource(networkNodes) as GeoJSONSource).setData(network.nodes);
+      (map.getSource('network-links') as GeoJSONSource).setData(network.links);
+      return;
+    }
     const date = year * 10000 + (compass ? 1231 : 101);
     const active: ExpressionSpecification = ['all', ['<=', ['get', 'from'], date], ['>=', ['get', 'to'], date]];
     const drawn: ExpressionSpecification = compass
@@ -215,7 +258,7 @@ export function AtlasMap({ data, history, reference, year, layer, scores, alignm
       fill = ['step', value, unscored, 0, colors[0], 0.2, colors[1], 0.4, colors[2], 0.6, colors[3], 0.8, colors[4]];
     }
     map.setPaintProperty(fillId, 'fill-color', fill);
-  }, [ready, year, layer, scores, alignment, coordinates, referenceCoordinates, selected, focus]);
+  }, [ready, year, layer, scores, alignment, coordinates, referenceCoordinates, selected, focus, network]);
 
   useEffect(() => {
     if (!ready || !focus) return;
@@ -237,7 +280,7 @@ export function AtlasMap({ data, history, reference, year, layer, scores, alignm
           if (host.current) mapRef.current?.jumpTo({ ...world, zoom: zoomFor(host.current) });
         }}><LocateFixed size={18} /></button>
       </div>
-      <span className="map-credit">Natural Earth{year >= 1886 && year <= lastHistoricalYear ? ` · CShapes 2.0 · ${isCompassLayer(layer) ? '31 Dec' : '1 Jan'}` : isCompassLayer(layer) && year >= 1816 && year < 1886 ? ' · CShapes-Europe' : ' reference outlines'}</span>
+      <span className="map-credit">Natural Earth{network ? ' · Government network' : year >= 1886 && year <= lastHistoricalYear ? ` · CShapes 2.0 · ${isCompassLayer(layer) ? '31 Dec' : '1 Jan'}` : isCompassLayer(layer) && year >= 1816 && year < 1886 ? ' · CShapes-Europe' : ' reference outlines'}</span>
     </>
   );
 }

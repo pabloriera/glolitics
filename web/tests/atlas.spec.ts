@@ -21,6 +21,19 @@ async function changeLayer(page: Page, label: string, value: string) {
 const yearField = (page: Page) => page.getByLabel('Enter year');
 const evidence = (page: Page) => page.getByRole('complementary', { name: 'Territory evidence' });
 
+async function clickMapPoint(page: Page, longitude: number, latitude: number) {
+  const canvas = page.locator('.maplibregl-canvas');
+  const box = await canvas.boundingBox();
+  expect(box).toBeTruthy();
+  const { width, height } = box!;
+  const zoom = Math.max(-1.25, Math.min(1.7, Math.log2(Math.min(width / 475, height / 400))));
+  // MapLibre constrains the world height to the viewport on tall screens.
+  const world = Math.max(height, 512 * 2 ** zoom);
+  const mercator = (latitude: number) => Math.log(Math.tan(Math.PI / 4 + latitude * Math.PI / 360));
+  await canvas.click({ position: { x: width / 2 + world * (longitude - 4) / 360,
+    y: height / 2 + world * (mercator(17) - mercator(latitude)) / (2 * Math.PI) } });
+}
+
 test('fills the viewport and shows sourced blue, white and red alignment', async ({ page }) => {
   const pageErrors: Error[] = [];
   page.on('pageerror', (error) => pageErrors.push(error));
@@ -180,17 +193,8 @@ test('renders clickable reference geography with evidence and confidence in 1841
   await expect(page.locator('.legend')).toContainText('Dated polygons and present-day reference outlines');
 
   // Click well inside Brazil in the atlas's initial world view, outside any historical Europe tile.
-  const canvas = page.locator('.maplibregl-canvas');
-  const box = await canvas.boundingBox();
-  expect(box).toBeTruthy();
-  const { width, height } = box!;
-  const zoom = Math.max(-1.25, Math.min(1.7, Math.log2(Math.min(width / 475, height / 400))));
-  // MapLibre constrains the world height to the viewport on tall screens.
-  const world = Math.max(height, 512 * 2 ** zoom);
-  const mercator = (latitude: number) => Math.log(Math.tan(Math.PI / 4 + latitude * Math.PI / 360));
   await expect(async () => {
-    await canvas.click({ position: { x: width / 2 + world * (-52 - 4) / 360,
-      y: height / 2 + world * (mercator(17) - mercator(-12)) / (2 * Math.PI) } });
+    await clickMapPoint(page, -52, -12);
     await expect(evidence(page).getByRole('heading', { name: 'Brazil', exact: true })).toBeVisible({ timeout: 2500 });
   }).toPass({ timeout: 14_000 });
 
@@ -207,4 +211,53 @@ test('exposes an early economic proxy and its limited historical scope', async (
   await expect(evidence(page).getByText('Documented proxy', { exact: true })).toBeVisible();
   await expect(evidence(page).locator('.compass-numbers strong').first()).toHaveText(/^≈/);
   await expect(evidence(page).getByRole('link', { name: /Canton system/ })).toHaveAttribute('href', /britannica/);
+});
+
+const governmentEvidence = (page: Page) => page.getByRole('complementary', { name: 'Government node evidence' });
+
+test('opens a historical government graph with sourced seats, feature vectors and dated land neighbors', async ({ page }) => {
+  await openAtlas(page, '?year=1841&view=network&node=gw:365&feature=sovereignty');
+  await expect(page.getByRole('button', { name: 'Government network' })).toHaveAttribute('aria-pressed', 'true');
+  const panel = governmentEvidence(page);
+  await expect(panel.getByRole('heading', { name: /Russian Empire/ })).toBeVisible();
+  await expect(panel.getByText('Saint Petersburg (Petrograd)', { exact: true })).toBeVisible();
+  await expect(panel.locator('.network-vector > div')).toHaveCount(16);
+  await expect(panel.locator('[data-feature="freedom-from-forced-labor-men"] dd')).toHaveText(/0\.\d+/);
+  await expect(page.getByLabel('Color by')).toHaveValue('sovereignty');
+  await page.getByLabel('Color by').selectOption('judicial-checks');
+  await expect(page).toHaveURL(/feature=judicial-checks/);
+  const graphUrl = await page.getByRole('link', { name: 'Graph JSON' }).getAttribute('href');
+  expect(graphUrl).toContain('network/1841.json');
+  await expect(panel.getByText(/Land neighbors \([1-9]/)).toBeVisible();
+  await panel.getByRole('button', { name: 'Kingdom of Prussia', exact: true }).click();
+  await expect(panel.getByRole('heading', { name: 'Kingdom of Prussia' })).toBeVisible();
+  await expect(panel.getByText('Berlin', { exact: true })).toBeVisible();
+});
+
+test('updates a government seat with the year and returns to the compass map', async ({ page }) => {
+  await openAtlas(page, '?year=1959&view=network');
+  await expect(page.locator('[data-map-ready="true"]')).toBeVisible();
+  await expect(async () => {
+    await clickMapPoint(page, -43.1964, -22.9083);
+    await expect(governmentEvidence(page).getByText('Rio de Janeiro', { exact: true })).toBeVisible({ timeout: 2500 });
+  }).toPass({ timeout: 14000 });
+  await yearField(page).fill('1960');
+  await yearField(page).press('Enter');
+  await expect(governmentEvidence(page).getByText(/Bras[ií]lia/)).toBeVisible();
+  await page.getByRole('button', { name: 'Government network' }).click();
+  await expect(governmentEvidence(page)).toHaveCount(0);
+  await expect(page.locator('.legend')).toContainText('Left −1');
+  await expect(page).not.toHaveURL(/view=network/);
+});
+
+test('shows colonial institutional observations with their scope and proof', async ({ page }) => {
+  await openAtlas(page, '?year=1940&view=network&node=gw:750&feature=sovereignty');
+  const panel = governmentEvidence(page);
+  await expect(panel.getByRole('heading', { name: 'British India' })).toBeVisible();
+  await expect(panel.getByText('New Delhi (Delhi)', { exact: true })).toBeVisible();
+  await expect(panel.locator('[data-feature="sovereignty"] dd')).toHaveText('0.00');
+  await expect(panel.locator('[data-feature="elected-legislature"] dd')).toHaveText('1.00');
+  await panel.getByText('Feature sources', { exact: true }).click();
+  await expect(panel.getByText(/land outside present-day India/)).toBeVisible();
+  await expect(panel.getByRole('link', { name: /Lexical Index/ })).toHaveAttribute('href', /WPKNIT/);
 });

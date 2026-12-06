@@ -1,7 +1,9 @@
 import { useEffect, useMemo, useRef, useState, type FormEvent } from 'react';
-import { ArrowDownRight, ArrowUpRight, ChevronLeft, ChevronRight, CircleHelp, Compass, Flag, Landmark, Layers, Link2, Map, Pause, Play, Scale, Search, Shield, X } from 'lucide-react';
+import { ArrowDownRight, ArrowUpRight, ChevronLeft, ChevronRight, CircleHelp, Compass, Flag, Landmark, Layers, Link2, Map, Network, Pause, Play, Scale, Search, Shield, X } from 'lucide-react';
 import { AtlasMap } from './AtlasMap';
 import { CompassEvidence } from './CompassEvidence';
+import { NetworkControls, NetworkEvidence } from './NetworkEvidence';
+import { networkGeometry, useNetwork } from './network';
 import {
   alignmentColors, alignmentLabels, axisReading, colors, compassColors, compassMethod, compassStart, countryScores, dataUrl, episodes, firstYear, isCompassLayer, lastHistoricalYear, layers,
   readData, recordedDates, recordsInYear, type Alignment, type Alignments, type Catalog, type Compass as CompassDataset, type CompassReference, type EstimateEvidence, type HistoricalData,
@@ -29,6 +31,9 @@ function getInitialView() {
     year: inputYear && /^\d{4}$/.test(inputYear) ? Number(inputYear) : undefined,
     layer: layers.find((item) => item.id === inputLayer)?.id ?? 'economic',
     area: params.get('area'),
+    network: params.get('view') === 'network',
+    node: params.get('node') || '',
+    feature: params.get('feature') || 'economic',
     episode: episodes.find((item) => item.id === params.get('episode')),
   };
 }
@@ -241,6 +246,16 @@ export function App() {
   const initial = useMemo(getInitialView, []);
   const [year, setYear] = useState(initial.year ?? 2020);
   const [layer, setLayer] = useState<Layer>(initial.layer);
+  const [networkMode, setNetworkMode] = useState(initial.network);
+  const [selectedNode, setSelectedNode] = useState(initial.node);
+  const [networkFeature, setNetworkFeature] = useState(initial.feature);
+  const graph = useNetwork(networkMode, year);
+  const column = Math.max(0, graph.index?.features.findIndex(([id]) => id === networkFeature) ?? 0);
+  const graphFeature = graph.index?.features[column];
+  const graphNode = graph.frame?.nodes.find((candidate) => candidate.id === selectedNode);
+  const graphMap = useMemo(() => networkMode ? networkGeometry(graph.frame, graphFeature, column, selectedNode) : null,
+    [networkMode, graph.frame, graphFeature, column, selectedNode]);
+  const graphOptions = useMemo(() => [...(graph.frame?.nodes ?? [])].sort((a, b) => a.label.localeCompare(b.label)), [graph.frame]);
   const [selection, setSelection] = useState<MapSelection | null>(initial.area ? { id: initial.area, label: '' } : null);
   const [focus, setFocus] = useState(initial.episode);
   const [atlas, setAtlas] = useState<AtlasData | null>(null);
@@ -269,7 +284,7 @@ export function App() {
     ]).then(([catalog, geodata, measures, alignments, historical, compass, reference]) => {
       setAtlas({ catalog, geodata, measures, alignments, historical, compass, reference });
       const latest = Math.max(...Object.keys(alignments.years).map(Number));
-      setYear(Math.min(catalog.lastYear, Math.max(isCompassLayer(initial.layer) ? compass.modelStart : firstYear, initial.year ?? (isCompassLayer(initial.layer) ? compass.defaultYear : latest))));
+      setYear(Math.min(catalog.lastYear, Math.max((initial.network || isCompassLayer(initial.layer)) ? compass.modelStart : firstYear, initial.year ?? (isCompassLayer(initial.layer) ? compass.defaultYear : latest))));
       setSelection((value) => value && catalog.territories.some((entry) => entry.id === value.id) ? value : null);
     }).catch((error: unknown) => { if (!signal.aborted) setIssue(String(error)); });
     return () => controller.abort();
@@ -305,10 +320,20 @@ export function App() {
     url.searchParams.set('layer', layer);
     if (selectedId) url.searchParams.set('area', selectedId);
     else url.searchParams.delete('area');
-    if (focus && layer === 'territories') url.searchParams.set('episode', focus.id);
+    if (networkMode) {
+      url.searchParams.set('view', 'network');
+      url.searchParams.set('feature', graphFeature?.[0] ?? networkFeature);
+      if (selectedNode) url.searchParams.set('node', selectedNode);
+      else url.searchParams.delete('node');
+    } else {
+      url.searchParams.delete('view');
+      url.searchParams.delete('feature');
+      url.searchParams.delete('node');
+    }
+    if (focus && !networkMode && layer === 'territories') url.searchParams.set('episode', focus.id);
     else url.searchParams.delete('episode');
     history.replaceState(null, '', url.href);
-  }, [atlas, year, layer, selectedId, focus]);
+  }, [atlas, year, layer, selectedId, focus, networkMode, graphFeature, networkFeature, selectedNode]);
 
   const episodeDates = useMemo(() => {
     const dates = new Set(atlas?.historical.features.filter((feature) => feature.properties.episode === focus?.id)
@@ -344,6 +369,15 @@ export function App() {
     setShowAll(false);
   }
 
+  function toggleNetwork() {
+    if (!networkMode) {
+      setFocus(undefined);
+      setNetworkFeature(layer === 'authority' ? 'authority' : 'economic');
+      if (year < compassStart) setYear(compassStart);
+    }
+    setNetworkMode(!networkMode);
+  }
+
   function chooseLayer(value: Layer) {
     setPlaying(false);
     setLayer(value);
@@ -365,7 +399,7 @@ export function App() {
       return;
     }
     if (layer === 'territories' && focus && year >= (episodeDates.at(-1) ?? 0)) setYear(episodeDates[0] ?? year);
-    else if (year >= (atlas?.catalog.lastYear ?? year)) setYear(isCompassLayer(layer) ? compassStart : firstYear);
+    else if (year >= (atlas?.catalog.lastYear ?? year)) setYear(networkMode || isCompassLayer(layer) ? compassStart : firstYear);
     setPlaying(true);
   }
 
@@ -412,7 +446,8 @@ export function App() {
   const unitId = datedUnit || (selection?.reference && selection.code) || territory?.iso || territory?.id;
   const unit = unitId ? compassFrame?.units[unitId] : undefined;
 
-  const usesModel = isCompassLayer(layer) && Boolean(unit?.m);
+  const usesModel = networkMode ? graphNode?.compass.some((proof) => proof?.source === 'estimate')
+    : isCompassLayer(layer) && Boolean(unit?.m);
   useEffect(() => {
     if (!usesModel || modelEvidence || modelEvidenceFailed) return;
     const controller = new AbortController();
@@ -450,10 +485,17 @@ export function App() {
   return (
     <main className="atlas-shell" aria-label="Glolitics historical atlas">
       {atlas && <AtlasMap data={atlas.geodata} history={atlas.historical} reference={atlas.reference} year={year} layer={layer} scores={scores}
-        alignment={alignment} coordinates={coordinates.dated} referenceCoordinates={coordinates.reference} selected={selectedId} focus={focus} onSelect={select} />}
+        alignment={alignment} coordinates={coordinates.dated} referenceCoordinates={coordinates.reference} selected={selectedId} focus={networkMode ? undefined : focus} onSelect={select} network={graphMap} onNetworkSelect={setSelectedNode} />}
       <header className="toolbar">
         <a className="wordmark surface" href={location.pathname} aria-label="Glolitics atlas home"><Compass size={22} /> Glolitics</a>
-        {atlas && <div className="place-picker surface">
+        {atlas && networkMode && <div className="place-picker surface">
+          <Search size={16} />
+          <select aria-label="Explore a government node" value={graphNode?.id ?? ''} onChange={(event) => setSelectedNode(event.target.value)}>
+            <option value="">Explore a government node</option>
+            {graphOptions.map((node) => <option key={node.id} value={node.id}>{node.label}</option>)}
+          </select>
+        </div>}
+        {atlas && !networkMode && <div className="place-picker surface">
           <Search size={16} />
           <select aria-label="Explore a territory" value={selectedId} onChange={(event) => {
             const id = event.target.value;
@@ -464,6 +506,7 @@ export function App() {
           </select>
         </div>}
         <div className="toolbar-actions surface">
+          <button type="button" className="network-toggle" title="Government network" aria-label="Government network" aria-pressed={networkMode} onClick={toggleNetwork}><Network size={20} /> <span>Network</span></button>
           <button type="button" title="Sources & methodology" aria-label="Sources & methodology" onClick={() => dialog.current?.showModal()}><CircleHelp size={20} /></button>
           <button type="button" title="Copy view link" aria-label="Copy view link" onClick={share}><Link2 size={20} /></button>
         </div>
@@ -472,7 +515,14 @@ export function App() {
       {issue && <p role="alert" className="load-note surface">The atlas data could not load. <button onClick={() => location.reload()}>Reload the page</button></p>}
       {!atlas && !issue && <p className="load-note surface" role="status">Loading the atlas…</p>}
 
-      {atlas && <>
+      {atlas && networkMode && <>
+        {graph.error && <p className="load-note surface" role="alert">{graph.error}</p>}
+        {!graph.frame && !graph.error && <p className="load-note surface" role="status">Loading the {year} network…</p>}
+        {graph.index && graphFeature && <NetworkControls frame={graph.frame} index={graph.index} active={graphFeature} onChange={setNetworkFeature} />}
+        {graph.index && graph.frame && graphNode && <NetworkEvidence frame={graph.frame} index={graph.index} node={graphNode} estimates={modelEvidence}
+          onSelect={setSelectedNode} onClose={() => setSelectedNode('')} />}
+      </>}
+      {atlas && !networkMode && <>
         <LayerControls layer={layer} onLayer={chooseLayer} onEpisode={chooseEpisode} focus={focus} dates={episodeDates} year={year} onYear={changeYear} />
         {selection && (
           <aside className="details surface" aria-label="Territory evidence">
@@ -521,8 +571,9 @@ export function App() {
         )}
         <Legend layer={layer} year={year} count={classified} estimateCount={mappedReference.filter((point) => point[1] < 1).length} datedCount={datedCount} historical={snapshots.length > 0}
           occupied={snapshots.some(({ properties }) => properties.kind === 'occupied')} focused={Boolean(focus)} reichEnded={reichEnded} onLatest={() => changeYear(latestAlignment)} />
-        <Timeline year={year} startYear={isCompassLayer(layer) ? atlas.compass.modelStart : firstYear} lastYear={atlas.catalog.lastYear} playing={playing} onPlay={togglePlay} onChange={changeYear} />
       </>}
+      {atlas && <Timeline year={year} startYear={networkMode || isCompassLayer(layer) ? atlas.compass.modelStart : firstYear}
+        lastYear={atlas.catalog.lastYear} playing={playing} onPlay={togglePlay} onChange={changeYear} />}
       {shareStatus && <button className="toast surface" role="status" onClick={() => setShareStatus('')}>{shareStatus}</button>}
       <Sources dialog={dialog} alignment={atlas?.alignments.source} />
     </main>

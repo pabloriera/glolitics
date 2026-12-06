@@ -274,3 +274,29 @@ select option { background: #192f40; color: var(--text); }
 }
 .reference-note { color: var(--muted); font-size: 10px; margin-top: 4px; }
 .coordinate-strength { color: #e8c588 !important; }
+
+.toolbar-actions .network-toggle { display: flex; width: auto; gap: 7px; padding: 0 11px; font-size: 12px; font-weight: 650; }
+.network-toggle[aria-pressed='true'] { background: #315372; color: #ffda9d; }
+.network-controls { position: absolute; z-index: 4; top: calc(var(--gutter) + 60px); right: var(--gutter); width: 223px; padding: 11px 12px; }
+.network-controls label { display: block; color: var(--muted); font-size: 11px; margin-bottom: 5px; }
+.network-controls select { width: 100%; color: var(--text); background: #20394c; border: 1px solid var(--border); border-radius: 6px; padding: 6px; font: inherit; font-size: 12px; }
+.network-download, .network-legend a, .network-seat a, .network-source a { display: inline-flex; gap: 5px; align-items: center; color: #f9d59e; }
+.network-download { font-size: 11px; margin-top: 9px; }
+.network-legend { display: grid; gap: 5px; margin-top: 10px; padding-top: 9px; border-top: 1px solid var(--border); font-size: 10px; color: var(--muted); }
+.network-legend .compass-legend { width: 100%; }
+.network-seat { margin: 0 11px 10px; font-size: 11px; }
+.network-seat p { display: flex; gap: 5px; align-items: center; margin: 2px 0 5px; font-size: 13px; }
+.network-vector { display: grid; margin: 5px 0; gap: 0; font-size: 11px; }
+.network-vector div, .network-neighbors li { display: flex; justify-content: space-between; gap: 8px; align-items: baseline; padding: 4px 0; border-top: 1px solid var(--border); }
+.network-vector dt { color: var(--muted); }
+.network-vector dd { margin: 0; font-variant-numeric: tabular-nums; }
+.network-source { padding: 4px 0; border-bottom: 1px solid var(--border); }
+.network-neighbors { list-style: none; margin: 4px 0; padding: 0; }
+.network-neighbors button { padding: 3px 4px 3px 0; text-align: left; text-decoration: underline; font-size: 12px; }
+.network-neighbors small { color: var(--muted); }
+@media (max-width: 680px) {
+  .toolbar-actions .network-toggle { width: 33px; padding: 0; justify-content: center; }
+  .network-toggle span { display: none; }
+  .network-controls { width: min(202px, calc(100vw - 2 * var(--gutter))); top: calc(var(--gutter) + 51px); padding: 7px 8px; }
+  .network-details { bottom: calc(var(--timeline-bottom) + 82px); max-height: 43vh; }
+}
