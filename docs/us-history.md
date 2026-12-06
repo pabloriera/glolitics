@@ -2,6 +2,8 @@
 
 The worldwide database includes the federal presidency across its full history. The data starts with a short founding timeline in 1774, includes elector selections from the 1788–1789 cycle, and reaches the 2024 presidential election and the presidency that began in 2025.
 
+The federal political compass review traces economic and institutional evidence through 6 December 2026. It locates the published country-year series, identifies which periods use reviewed enacted programmes, and documents gaps by governing scope. [United States political compass review](us-compass-review.md)
+
 ## Build and query
 
 Run from the repository root with Python 3 and SQLite 3.37 or later. Python's standard-library SQLite driver is sufficient.
