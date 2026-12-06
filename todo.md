@@ -1777,7 +1777,9 @@
 - [x] Verify the seventh batch on the public atlas and confirm the source merge on `main`. Match the live register to the verified build and pass the desktop and mobile Peru, Chad, and Niger checks. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
 - [x] Verify all 92,048 feature-years in both atlas exports, including Angola, Mali, and South Africa. Check the distinct French Sudan, Sudanese Republic and federation geography.
 - [x] Verify the eighth batch on the public atlas and confirm the source merge on `main`. Match the live register to the verified build and pass the desktop and mobile Angola, Mali, and South Africa checks. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
-- [ ] Continue with Colombia, Ethiopia, and Bolivia, then the remaining countries and other areas in the surface-area queue.
+- [x] Verify all 102,944 feature-years in both atlas exports, including Colombia, Ethiopia, and Bolivia. Verify regional estimates for Colombia’s 1957 junta and the years after the temporary measures expired.
+- [ ] Verify the ninth batch on the public atlas and confirm the source merge on `main`.
+- [ ] Continue with Mauritania, Egypt, and Tanzania, then the remaining countries and other areas in the surface-area queue.
 - [x] Verify that Peru’s review register matches the documented 2022 and 2025 programme selections.
 
 ### Russia political compass review from 1800
@@ -1964,7 +1966,7 @@
 - [x] Verify historical boundaries, concurrent governments and date-specific scope for the 16 annual features. [Colombia historical compass review](docs/colombia-compass-review.md)
 - [x] Compare 2020–2022 Duque and Petro annual anchors and the August 2026 transition with dated, implemented economic measures.
 - [x] Validate 3,632 scope and selection decisions and confirm four programme coordinates in both atlas views. Build the shared database and check README coverage.
-- [ ] Integrate the verified Colombia interval selections and regional-reference decisions into the published atlas.
+- [x] Integrate the verified Colombia interval selections and regional-reference decisions in both atlas exports.
 - [ ] Source comparable pre-1945 and 2023–2025 economic programmes, Indigenous and local historical features, and 2026 national institutional readings.
 
 ### Ethiopia political compass review from 1800
@@ -1979,5 +1981,5 @@
 - [x] Review Upper Peru, independence, the Confederation, and the republic across all 16 atlas features through 6 December 2026. [Bolivia feature review](docs/bolivia-compass-review.md)
 - [x] Compare enacted 2020–2021 economic policies and verify applicable programme evidence under the recent government.
 - [x] Verify the SQLite build, README coverage and both atlas exports.
-- [ ] Integrate the verified Bolivia source intervals in both atlas views.
+- [x] Integrate the verified Bolivia source intervals in both atlas views.
 - [ ] Verify local and historical programme and institutional readings, an additional 2025 year-end policy domain, and comparable 2026 institutional observations.
