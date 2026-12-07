@@ -20,10 +20,11 @@ EARLY_GLI_IDS = {
 }
 
 
-# The chartered CNRD administered national Guinea pending the 2026 investiture.
-# Keep observations attached to the transitional authority and bound their map join.
+# These transitional authorities governed their national institutions during the documented intervals.
+# Keep each observation attached to its actual authority tenure.
 POLICY_SCOPE_UNITS = {
     "hist-gn-cnrd-transition": ("GIN", "2021-09-27", "2026-01-16"),
+    "hist-bd-interim-2024": ("BGD", "2024-08-08", "2026-02-16"),
 }
 
 
