@@ -2675,3 +2675,11 @@ Follow up on early local scopes and economic evidence, the final date of the 201
 - [x] Verify the decisions in both atlas views, SQLite and README coverage.
 - [x] Check the scoped Benin evidence in desktop and mobile Chromium.
 - [x] Integrate the verified Benin review in the atlas. The 2026 review retains one confirmed programme domain and geographic priors.
+
+### Cuba political feature review from 1800
+
+- [ ] Verify the colonial, military occupation, republican and revolutionary governing and geographic scopes.
+- [ ] Audit all sixteen features through 6 December 2026, preserving published source definitions and alternatives.
+- [ ] Check comparable implemented economic policies through the current cutoff and dated authority evidence.
+- [ ] Verify exact atlas exports, SQLite, README coverage and focused desktop and mobile checks.
+- [ ] Integrate the verified Cuba review in the atlas.
