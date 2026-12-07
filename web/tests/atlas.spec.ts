@@ -1353,3 +1353,25 @@ test('preserves the national UK node through the Irish transition and on the mod
     id: 'ref:GBR', seat: 'London', label: 'United Kingdom of Great Britain and Northern Ireland',
   });
 });
+
+test('keeps the separately measured Belarusian SSR alongside the dated USSR', async ({ request }) => {
+  const [lateSoviet, sovereignty, independence] = await Promise.all([1989, 1990, 1991].map(async (year) => {
+    const response = await request.get(`data/network/${year}.json`);
+    expect(response.ok()).toBeTruthy();
+    return await response.json() as NetworkFrame;
+  }));
+  expect(lateSoviet.nodes.find(({ unit }) => unit === 'BLR')).toBeUndefined();
+  expect(sovereignty.nodes.find(({ id }) => id === 'gw:365')).toMatchObject({
+    geography: 'cshapes', evidence: { lied: { scope: 'USSR' } },
+  });
+  const republic = sovereignty.nodes.find(({ unit }) => unit === 'BLR');
+  expect(republic).toMatchObject({
+    id: 'ref:BLR', geography: 'reference', seat: 'Minsk', evidence: { vdem: { record: '107' } },
+  });
+  expect(republic?.vector[1]).toBe(-0.370);
+  expect(republic?.evidence.lied).toBeUndefined();
+  expect(independence.nodes.find(({ unit }) => unit === 'BLR')).toMatchObject({
+    id: 'gw:370', geography: 'cshapes', label: 'Belarus during the transition to independence',
+    evidence: { lied: { record: '370/107' } },
+  });
+});

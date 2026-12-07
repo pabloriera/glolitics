@@ -2466,5 +2466,5 @@
 
 - [x] Separate regional, imperial, occupation and national observations at their documented dates. [Belarus political feature review](docs/belarus-compass-review.md)
 - [x] Review all 16 features and the evidence for implemented economic and institutional measures through 6 December 2026.
-- [ ] Verify the exact decisions in both atlas exports, SQLite and the README, and check the evidence panels in Playwright.
+- [x] Verify the exact decisions in both atlas exports, SQLite and the README, and check the evidence panels in Playwright.
 - [ ] Integrate the verified decisions into the published atlas.
