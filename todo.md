@@ -1852,6 +1852,7 @@
 - [x] Verify the combined register, geographic references, SQLite and README. Pass ten focused desktop and mobile Playwright cases and thirteen production release checks in both atlas views on desktop and mobile.
 - [ ] Publish the thirtieth release and verify the source merge on `main` and the live atlas files.
 - [x] Stage Syria and verify 323,952 feature-years in Territory and Network. Check the original mandate and United Arab Republic readings, Golan boundary dates and the 2026 transition estimate. Verify SQLite and README.
+- [x] Stage Cambodia and verify 327,584 feature-years in Territory and Network. Check the original wartime geography, the separate Phnom Penh reference, the three withheld institutional readings and the 2026 economic coordinate and authority estimate. Verify SQLite and README.
 - [ ] Integrate Syria, Cambodia and Uruguay in surface-area order. Verify mandate, protectorate, war and rival governing scopes, and preserve the original source observations and gaps.
 - [ ] Validate the combined feature register and geographic references in Territory and Network, rebuild SQLite and README, and run production browser checks.
 - [ ] Publish the thirty-first release and verify the source merge on `main` and the live atlas files.
