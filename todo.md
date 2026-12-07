@@ -1860,7 +1860,7 @@
 - [x] Stage Suriname and verify 334,848 feature-years in Territory and Network. Check the original colonial and 1987 electoral readings, the Tigri boundary evidence, comparable 2020–2021 programmes and the 2026 estimate. Rebuild SQLite and verify README.
 - [x] Stage Tunisia and verify 338,480 feature-years in Territory and Network. Check the original 1881 sovereignty flag, the separately scoped 1942 wartime institutions, the independent monarchy and the consistent recent economic programme. Verify SQLite and README.
 - [x] Pass four focused desktop and mobile Playwright cases and eight cross-view production checks on each device for the combined Suriname and Tunisia stage. Verify the separate Bengali references and unchanged original links across all 227 annual frames.
-- [ ] Integrate Suriname, Tunisia and Bangladesh in surface-area order. Verify the colonial, protectorate, partition and independence scopes and preserve original source observations and gaps.
+- [x] Integrate the Suriname and Tunisia feature reviews in surface-area order and verify 338,480 feature-years in Territory and Network. Include the verified Bangladesh historical geography. Continue the Bangladesh feature review with the next release.
 - [ ] Validate the combined feature register and geographic references in Territory and Network, rebuild SQLite and README, and run production browser checks.
 - [ ] Publish the thirty-second release and verify the source merge on `main` and the live atlas files.
 - [x] Verify that Peru’s review register matches the documented 2022 and 2025 programme selections.
