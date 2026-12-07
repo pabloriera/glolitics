@@ -2,6 +2,8 @@
 
 Spain is **51st** in the surface-area queue. The initial review starts in **1526** and keeps earlier start dates where a reign crosses that boundary. It follows the composite monarchy, competing claims and wartime governments, and the development of regional and national institutions. The shared database also contains a separate partial review of Gibraltar. Spanish, Catalan and Basque sources supplement English-language chronologies. Wikipedia and Wikidata helped identify titles, institutions and citations to check. [Shared tables](../data/world-history/) · [Coverage register](../data/world-history/coverage_review.csv) · [Spanish officeholder index](https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Gobierno_de_Espa%C3%B1a) · [Wikidata](https://www.wikidata.org/wiki/Q29)
 
+The separate political feature review follows Spain’s original national and related observations from 1800 through 6 December 2026, with policy evidence and documented geographic caveats. [Spain political features](spain-compass-review.md)
+
 | Period or jurisdiction | Evidence in the database | Research still open |
 | --- | --- | --- |
 | Composite monarchy and crown jurisdictions | The Castilian and Aragonese monarchies, Juana I’s retained title, Carlos I’s authority, Mariana de Austria’s regency, Navarre’s rulers and selected viceroys, French-backed authority in Catalonia, and rivals during the War of the Spanish Succession. | Verify early local offices, the scope of each crown and viceroy, and the timing of institutional changes under the Nueva Planta decrees. |

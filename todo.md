@@ -2154,3 +2154,10 @@
 - [x] Verify the database, README coverage, dated geography, and all 3,632 feature-years in both atlas exports.
 - [x] Integrate the verified Botswana decisions into both atlas exports.
 - [ ] Find comparable early local economic programmes, independently dated colonial franchise evidence, year-end 2024 implementation, and comparable 2026 institutional data.
+
+### Spain political compass review from 1800
+
+- [x] Verify the historical, colonial, wartime and autonomous governing jurisdictions across all 16 features.
+- [x] Compare dated economic implementations through 6 December 2026 and investigate the 2020 source cutoff.
+- [x] Verify the database, README coverage and all 3,632 annual decisions across both atlas views.
+- [ ] Expand historical economic programmes and verify caretaker domestic implementation and auxiliary institutional source coverage. [Spain feature review](docs/spain-compass-review.md)
