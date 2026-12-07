@@ -1831,6 +1831,7 @@
 - [x] Integrate Italy, the Philippines and Burkina Faso in surface-area order. Reconcile the independent historical jurisdictions in both atlas views and preserve the original source observations alongside the reviewed decisions.
 - [x] Validate 276,736 feature-years, preserved colonial graph links across the Upper Volta partition, SQLite and README. Pass 14 focused desktop and mobile Playwright cases covering Italy, the Philippines and Burkina Faso, plus Poland and Malaysia regressions.
 - [ ] Publish the twenty-sixth release and verify the source merge on `main` and the live atlas files.
+- [x] Stage New Zealand and Gabon and verify 284,000 feature-years in both exports. Check the original New Zealand 1853 legislature flag, the Crown seats and separate Pacific jurisdictions, Gabon’s 1940 transition and the 1959–1960 sovereignty change.
 - [ ] Integrate the New Zealand, Gabon and Ecuador feature reviews in surface-area order, preserving scoped readings for earlier jurisdictions, the original source alternatives and current evidence gaps.
 - [ ] Validate the combined feature register and historical joins in Territory and Network, rebuild SQLite and README, and run production browser checks.
 - [ ] Publish the twenty-seventh release and verify the source merge on `main` and the live atlas files.
