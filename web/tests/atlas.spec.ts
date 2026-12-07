@@ -2014,3 +2014,52 @@ test('selects separate Eritrean evidence above the dated Ethiopian extent in bot
   await expect(graph.getByRole('heading', { name: 'Eritrea Province under Ethiopian administration' })).toBeVisible();
   await expect(graph.locator('[data-feature="civil-liberties"] dd')).toHaveText('0.16');
 });
+
+test('shows Honduras’s scoped institutions and implemented 2026 programme in both views', async ({ page, request }) => {
+  const years = [1823, 1824, 1837, 1838, 1879, 1880, 1886, 1953, 1954, 1956, 1957, 2009, 2020, 2021, 2022, 2026];
+  const frames = new Map(await Promise.all(years.map(async (year) => {
+    const response = await request.get(`data/network/${year}.json`);
+    expect(response.ok()).toBeTruthy();
+    return [year, await response.json() as NetworkFrame] as const;
+  })));
+  const node = (year: number) => frames.get(year)!.nodes.find(({ unit }) => unit === 'HND')!;
+  expect(node(1823)).toMatchObject({ id: 'ref:HND', label: 'Honduras geographic reference', seat: null });
+  for (const year of [1824, 1837]) {
+    expect(node(year)).toMatchObject({ label: 'State of Honduras in the Central American federation', evidence: {} });
+    expect(node(year).vector[2]).toBeNull();
+  }
+  expect(node(1838).evidence.vdem?.record).toBe('27');
+  expect(node(1879).seat).toBeNull();
+  expect(node(1880)).toMatchObject({ id: 'ref:HND', seat: 'Tegucigalpa' });
+  expect(node(1886)).toMatchObject({ id: 'gw:91', seat: 'Tegucigalpa' });
+  expect(frames.get(1886)!.links.some(([a, b]) => a === 'gw:91' || b === 'gw:91')).toBe(true);
+  expect(node(1953).vector[15]).toBe(0);
+  for (const year of [1954, 1956]) {
+    expect(node(year).vector[15]).toBeNull();
+    expect(node(year).withheldFeatures?.['female-suffrage']).toEqual([1, 'lied']);
+  }
+  expect(node(1957).vector[15]).toBe(1);
+  expect(node(2009).label).toBe('Honduras during the 2009 executive crisis');
+  expect(node(2009).vector[0]).toBe(0);
+  expect(node(2020).vector[0]).toBe(-0.75);
+  expect(node(2021).compass[0]?.record).toContain('regional-prior');
+  expect(node(2021).withheldFeatures).toMatchObject({ 'electoral-index': [1, 'lied'], 'competitive-elections': [1, 'lied'] });
+  expect(node(2022).vector[0]).toBe(-0.75);
+  expect(node(2026).compass[0]).toMatchObject({ source: 'policy', asOf: '2026-12-06' });
+  expect(node(2026).compass[1]?.record).toContain('regional-prior');
+
+  await openAtlas(page, '?year=2026&view=network&node=ref:HND&feature=economic');
+  const graph = governmentEvidence(page);
+  const territory = evidence(page);
+  await expect(graph.getByRole('heading', { name: 'Honduras', exact: true })).toBeVisible();
+  await expect(graph.locator('[data-feature="economic"] dd')).toHaveText('-0.75');
+  await expect(graph.locator('[data-feature="authority"] dd')).toHaveText(/^≈/);
+  await graph.getByText('Territory review', { exact: true }).click();
+  await expect(graph.getByText(/Asfura executive actually delivered food relief/)).toBeVisible();
+
+  await page.getByRole('button', { name: 'Territory', exact: true }).click();
+  await expect(territory.locator('.compass-numbers strong').first()).toHaveText('-0.75');
+  await expect(territory.locator('.compass-numbers strong').nth(1)).toHaveText(/^≈/);
+  await expect(territory.getByText(/2,452 drought-affected households/)).toBeVisible();
+  await expect(territory.getByText(/L94.1 million and MSMEs received L108.9 million/)).toBeVisible();
+});
