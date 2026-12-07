@@ -2547,3 +2547,10 @@ Follow up on Ottoman and mandate local policy evidence, legislative operation un
 - [x] Review all 16 features and implemented economic and institutional evidence through 6 December 2026.
 - [x] Verify the register in SQLite and both atlas exports, update the README and check the evidence panels in Playwright.
 - [ ] Integrate the verified decisions into the published atlas.
+
+### Uruguay political compass review from 1800
+
+- [ ] Review the 16 features through 6 December 2026 within the documented local, colonial, rival, civic-military and constitutional jurisdictions.
+- [ ] Compare original annual datasets with historical evidence and verify implemented economic measures and contemporary political institutions.
+- [ ] Validate the exact review in both atlas exports, SQLite and README coverage.
+- [ ] Integrate the verified decisions into the published atlas.
