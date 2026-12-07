@@ -2415,3 +2415,51 @@ test('keeps Iceland’s Home Rule, personal union and wartime civil authorities 
   expect(cases[7]?.label).toContain('US military command');
   expect(cases[8]?.label).toBe('Republic of Iceland');
 });
+
+test('follows Cuba’s governing scopes and shares reviewed readings between atlas views', async ({ page, request }) => {
+  const years = [1897, 1898, 1899, 1902, 1958, 1959, 2020, 2021, 2026];
+  const frames = await Promise.all(years.map(async (year) => {
+    const response = await request.get(`data/network/${year}.json`);
+    expect(response.ok()).toBeTruthy();
+    const frame = await response.json() as NetworkFrame;
+    const match = frame.nodes.filter(({ unit }) => unit === 'CUB');
+    expect(match).toHaveLength(1);
+    return match[0];
+  }));
+  const [colonial, transfer, military, republic, batista, revolution, leader, programme, recent] = frames;
+  expect(colonial).toMatchObject({ id: 'gw:40', label: 'Spanish Cuba during the independence war' });
+  expect(transfer).toMatchObject({ id: 'ref:CUB', geography: 'reference', seat: null });
+  expect(transfer.seriesNote?.[0]).toMatch(/10 December Treaty of Paris.*1 January 1899/);
+  expect(military).toMatchObject({ id: 'gw:40', label: 'United States Military Government in Cuba' });
+  expect(republic).toMatchObject({ id: 'gw:40', label: 'Cuba' });
+  expect(batista.vector[0]).toBe(0.75);
+  expect(revolution.vector[0]).toBe(-0.75);
+  expect(revolution.label).toBe('Cuba under the revolutionary transitional government');
+  expect(leader.compass[0]).toMatchObject({ source: 'gli', scope: 'Raul Castro' });
+  expect(programme.compass[0]).toMatchObject({ source: 'policy', scope: 'Manuel Marrero Cruz' });
+  expect(recent.vector.slice(0, 2)).toEqual([0, 0.708]);
+
+  await openAtlas(page, '?year=1898&view=network&node=ref:CUB&feature=authority');
+  const graph = governmentEvidence(page);
+  const territory = evidence(page);
+  await expect(graph.getByRole('heading', { name: 'Cuba geographic reference during the 1898 transfer' })).toBeVisible();
+  await graph.getByText('Feature sources', { exact: true }).click();
+  await expect(graph.getByText(/The dated outline switches at the 10 December Treaty of Paris/)).toBeVisible();
+  await page.getByRole('button', { name: 'Territory', exact: true }).click();
+  await expect(territory.getByRole('heading', { name: 'Cuba geographic reference during the 1898 transfer' })).toBeVisible();
+
+  await openAtlas(page, '?year=1934&view=network&node=gw:40&feature=female-suffrage');
+  for (const [mode, panel] of [['Network', graph], ['Territory', territory]] as const) {
+    await page.getByRole('button', { name: mode, exact: true }).click();
+    await expect(panel.locator('[data-feature="female-suffrage"] dd')).toHaveText('—');
+    await panel.getByText('Territory review', { exact: true }).click();
+    await expect(panel.getByText('Original source value').locator('..')).toHaveText('Original source value · 0.00');
+  }
+
+  await openAtlas(page, '?year=2026&view=network&node=ref:CUB&feature=economic');
+  await expect(graph.locator('[data-feature="economic"] dd')).toHaveText('0.00');
+  await expect(graph.locator('[data-feature="authority"] dd')).toHaveText(/^≈\s*0.71$/);
+  await page.getByRole('button', { name: 'Territory', exact: true }).click();
+  await expect(territory.locator('.compass-numbers strong').first()).toHaveText('0.00');
+  await expect(territory.locator('.compass-numbers strong').nth(1)).toHaveText(/^≈\s*\+0\.71$/);
+});
