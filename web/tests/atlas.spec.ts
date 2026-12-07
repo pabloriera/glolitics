@@ -576,3 +576,61 @@ test('shows the Bukharan protectorate reading in both atlas views', async ({ pag
   await territory.getByText('Territory review', { exact: true }).click();
   await expect(territory.getByText(/surviving Bukharan emirate/)).toBeVisible();
 });
+
+test('keeps the German effective-leader records on the matching dated boundaries', async ({ request }) => {
+  const [worldResponse, compassResponse] = await Promise.all([
+    request.get('data/world.json'),
+    request.get('data/compass.json'),
+  ]);
+  expect(worldResponse.ok()).toBeTruthy();
+  expect(compassResponse.ok()).toBeTruthy();
+  const world = await worldResponse.json();
+  const { frames } = await compassResponse.json();
+  const shapes = world.boundaries.features.map(
+    ({ properties }: { properties: { code: string; from: number; to: number } }) => properties,
+  );
+
+  for (const [year, eastUnit, holder] of [
+    [1949, 'gw-265', 'Wilhelm Pieck'], [1953, 'gw-265', 'Ulbricht'], [1954, 'cow-265', 'Ulbricht'],
+  ] as const) {
+    const response = await request.get(`data/network/${year}.json`);
+    expect(response.ok()).toBeTruthy();
+    const { nodes }: NetworkFrame = await response.json();
+    const east = nodes.find(({ id }) => id === 'gw:265');
+    const west = nodes.find(({ id }) => id === 'gw:260');
+    const reading = frames[year];
+    expect(reading.gw).toMatchObject({ 260: 'DEU', 265: eastUnit });
+    expect(reading.units.DEU.x.slice(0, 3)).toEqual([0.75, 'gli', 'Adenauer']);
+    expect(reading.units[eastUnit].x.slice(0, 3)).toEqual([-0.75, 'gli', holder]);
+    expect(east?.unit).toBe(eastUnit);
+    expect(east?.vector[0]).toBe(reading.units[eastUnit].x[0]);
+    expect(east?.evidence.lied).toMatchObject({ record: '265/137' });
+    expect(west?.unit).toBe('DEU');
+    expect(west?.vector[0]).toBe(reading.units.DEU.x[0]);
+    expect(west?.evidence.lied).toMatchObject({ record: '260/77' });
+    expect(shapes.some(({ code, from, to }: { code: string; from: number; to: number }) =>
+      code === '265' && from <= year * 10000 + 1231 && to >= year * 10000 + 1231)).toBe(true);
+  }
+
+  const response = await request.get('data/network/1990.json');
+  expect(response.ok()).toBeTruthy();
+  const { nodes }: NetworkFrame = await response.json();
+  expect(nodes.some(({ id }) => id === 'gw:265')).toBe(false);
+  expect(nodes.find(({ id }) => id === 'gw:260')?.evidence.lied).toMatchObject({ record: '255/77' });
+  expect(frames[1990].units['cow-265'].x).toBeUndefined();
+  expect(frames[1990].units['cow-265'].y.slice(3)).toEqual(['DDR', 'German Democratic Republic']);
+  expect(shapes.some(({ code, from, to }: { code: string; from: number; to: number }) =>
+    code === '265' && from <= 19901231 && to >= 19901231)).toBe(false);
+});
+
+test('shows the same 1949 East German leader score in both atlas views', async ({ page }) => {
+  await openAtlas(page, '?year=1949&view=network&node=gw:265&feature=economic');
+  await expect(governmentEvidence(page).getByRole('heading', { name: 'German Democratic Republic' })).toBeVisible();
+  await expect(governmentEvidence(page).locator('[data-feature="economic"] dd')).toHaveText('-0.75');
+
+  await page.getByRole('button', { name: 'Territory', exact: true }).click();
+  await expect(evidence(page).getByRole('heading', { name: 'German Democratic Republic' })).toBeVisible();
+  await expect(evidence(page).locator('.compass-numbers strong').first()).toHaveText(/[-−]0\.75/);
+  await expect(evidence(page).getByText('Wilhelm Pieck', { exact: true })).toBeVisible();
+  await expect(evidence(page).getByRole('link', { name: 'Global Leader Ideology · COW 265' })).toBeVisible();
+});
