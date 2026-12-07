@@ -1906,7 +1906,9 @@ test('joins Benin’s colonial and autonomous readings and preserves the modern 
     expect(node!.vector).toEqual(frame.coveredReferences!.BEN.vector);
     expect(node!.vector[10]).toBe(year === 1960 ? 1 : 0);
   }
-  expect(frames.get(1979)!.nodes.find(({ id }) => id === 'gw:434')!.vector[12]).toBe(0);
+  expect(frames.get(1979)!.nodes.find(({ id }) => id === 'gw:434')!.withheldFeatures).toMatchObject({
+    'elected-legislature': [1, 'lied'], 'electoral-index': [0.1667, 'lied'],
+  });
   expect(frames.get(1990)!.nodes.find(({ id }) => id === 'gw:434')!.withheldFeatures).toMatchObject({
     'elected-executive': [1, 'lied'], 'electoral-index': [0.1667, 'lied'],
   });
