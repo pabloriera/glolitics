@@ -2626,3 +2626,10 @@ Follow up on early local scopes and economic evidence, the final date of the 201
 - [ ] Verify exact decisions in both atlas exports, SQLite and README coverage.
 - [ ] Check scope and political feature parity in Playwright.
 - [ ] Integrate the verified Greece review into the published atlas.
+
+### Nicaragua political compass review from 1800
+
+- [x] Reconcile governing jurisdictions, the historical atlas labels and the original global evidence. [Nicaragua political compass review](docs/nicaragua-compass-review.md)
+- [ ] Review all 16 features and independently documented policy implementation through 6 December 2026.
+- [ ] Verify the exact decisions in SQLite, the README and both atlas exports, and check both map views in Playwright.
+- [ ] Integrate the verified decisions into the published atlas.

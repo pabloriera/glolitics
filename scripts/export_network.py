@@ -4,6 +4,8 @@ from collections import Counter, defaultdict
 FIRST_YEAR = 1800
 MALAYSIAN_BORNEO_FIRST_FEATURE_YEAR = 1964
 REFERENCES_IN_PLACE_OF_DATED_BOUNDARIES = {
+    # The pinned Nicaragua outline includes the separately administered Mosquito Reserve.
+    "93": (range(1886, 1894), ("NIC",)),
     # The early colonial outline already uses the boundary established by the 1899 award.
     "110": (range(1886, 1899), ("GUY",)),
     # This outline combines separately administered mandate states and omits Alexandretta.
