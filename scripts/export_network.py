@@ -186,6 +186,9 @@ def capital_override(seats, unit, year, label, seat, point, source):
 
 
 def historical_label(code, year, label):
+    if code == "6631":
+        return ("West Bank and East Jerusalem under Jordanian military control" if year < 1950
+                else "Jordanian administration in the West Bank and East Jerusalem")
     if code == "531" and 1886 <= year <= 1888:
         return "Italian coastal concessions at Assab"
     if code == "434":
@@ -272,6 +275,14 @@ def export_network(territories, last_year, compass, priors, geography, features,
                     "V-Dem excludes the temporarily annexed territories. The separately labeled Hungary geographic reference carries the scoped observations. This dated outline preserves CShapes geography and adjacency.",
                     METHOD.rsplit("/", 1)[0] + "/hungary-compass-review.md",
                 ]
+            if code == "6631":
+                note = (
+                    "The dated outline includes East Jerusalem. The native West Bank institutional observation for 1948–1949 excludes East Jerusalem and is documented separately."
+                    if year < 1950 else
+                    "The West Bank and East Jerusalem had separate administrative records during the union. The Jordan country-year series includes the West Bank for this period. The broader national reading is documented on the Jordan node."
+                )
+                result["seriesNote"] = [note, METHOD.rsplit("/", 1)[0] + "/jordan-history.md"]
+            if unmeasured_hungary_extent or code == "6631":
                 result["vector"] = [None] * len(FEATURES)
                 result["compass"] = [None, None]
             nodes.append(result)
@@ -304,7 +315,7 @@ def export_network(territories, last_year, compass, priors, geography, features,
             covered.difference_update(("BLR", "TJK"))
         # The Ottoman outline includes the local provinces and the post-Ottoman administration.
         if year <= 1919:
-            covered.discard("SYR")
+            covered.difference_update(("SYR", "JOR"))
         # Separate Irish institutions have a coded series before the treaty-date polygon.
         if 1919 <= year <= 1920:
             covered.discard("IRL")
@@ -376,6 +387,12 @@ def export_network(territories, last_year, compass, priors, geography, features,
                     result["label"] = "Hungarian half of the Dual Monarchy geographic reference"
                     note = "The Hungarian institutional series describes Transleithania, including lands outside this present-day reference. The common Austro-Hungarian institutions and the combined dated outline remain separate."
                 result["seriesNote"] = [note, METHOD.rsplit("/", 1)[0] + "/hungary-compass-review.md"]
+            if key == "JOR" and year <= 1919:
+                result["label"] = "Jordan geographic reference before the Transjordan government"
+                result["seriesNote"] = [
+                    "This present-day locator includes separately documented districts, customary authorities and wartime jurisdictions. The Ottoman dated boundaries and edges remain distinct. The Jordan comparative series begins in 1922.",
+                    METHOD.rsplit("/", 1)[0] + "/jordan-history.md",
+                ]
             if key == "BEN" and year < 1900:
                 result["label"] = "Benin geographic reference"
                 if year < 1892:
@@ -511,6 +528,8 @@ def export_network(territories, last_year, compass, priors, geography, features,
             reference_areas_with_links.discard("PRK")
         if year <= 1917 or hungary_wartime_extent:
             reference_areas_with_links.discard("HUN")
+        if year <= 1919:
+            reference_areas_with_links.discard("JOR")
         if year < 1886:
             reference_areas_with_links.difference_update(("LBR", "GTM"))
         links.extend([f"ref:{left}", f"ref:{right}", "reference"] for left, right in reference_links
