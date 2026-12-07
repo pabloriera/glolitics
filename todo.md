@@ -1802,7 +1802,7 @@
 - [x] Verify the eighteenth release on the public atlas and confirm the source merge on `main`. Match the live register to the verified build and pass the desktop and mobile Yemen checks, including independent 1989 readings, the 1990 join, and the 2026 estimate. Pass all 56 Playwright tests. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
 - [x] Stage Thailand and Spain in both atlas exports and verify 193,744 annual decisions. Check their dated institutions, source alternatives and estimates on desktop and mobile.
 - [x] Verify all 197,376 annual feature decisions across both atlas exports, including Thailand, Spain, and Turkmenistan. Recheck Yemen’s dated series joins after the new data.
-- [ ] Verify the nineteenth release on the public atlas and confirm the source merge on `main`.
+- [x] Verify the nineteenth release on the public atlas and confirm the source merge on `main`. Match the live register to the verified build and pass the desktop and mobile Thailand, Spain, and Turkmenistan checks, including the dated names and 2026 estimates. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
 - [ ] Continue with Cameroon, Papua New Guinea, and Uzbekistan, then the remaining countries and other areas in the surface-area queue.
 - [x] Verify that Peru’s review register matches the documented 2022 and 2025 programme selections.
 
