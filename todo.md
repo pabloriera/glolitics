@@ -2749,7 +2749,7 @@ Follow up on early local scopes and economic evidence, the final date of the 201
 - [x] Review the 16 features through 6 December 2026 within their independently documented geographic and governing scope.
 - [x] Verify implemented annual programmes around 2020–21 and the 2024–26 institutional and economic transitions.
 - [x] Validate the exact review in both atlas exports, SQLite and README coverage.
-- [ ] Check both atlas views in desktop and mobile Playwright.
+- [x] Check both atlas views in desktop and mobile Playwright.
 - [ ] Integrate the verified Republic of Korea review into the published atlas.
 
 ### Hungary political feature review from 1800

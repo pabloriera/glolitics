@@ -2751,3 +2751,54 @@ test('shows Portugal’s comparable cabinet readings and present programme in bo
   await expect(graph.locator('[data-feature="authority"] dd')).toHaveText('≈-0.74');
   await expect(graph.locator('[data-feature="legislative-checks"] dd')).toHaveText('—');
 });
+
+test('keeps Korea’s 1910 territorial status conflict available in both views', async ({ page }) => {
+  await openAtlas(page, '?year=1910&view=network&node=gw:730&feature=sovereignty');
+  const government = governmentEvidence(page);
+  const territory = evidence(page);
+  for (const [mode, panel] of [['Network', government], ['Territory', territory]] as const) {
+    await page.getByRole('button', { name: mode, exact: true }).click();
+    await expect(panel.getByRole('heading', { name: 'Korea under Japanese colonial rule', exact: true })).toBeVisible();
+    await expect(panel.locator('[data-feature="sovereignty"] dd')).toHaveText('—');
+    await panel.getByText('Territory review', { exact: true }).click();
+    await expect(panel.getByText('Original source value').locator('..')).toHaveText('Original source value · 1.00');
+    await expect(panel.getByText(/29 August 1910 publication and declarations/)).toBeVisible();
+  }
+});
+
+test('shows Korea’s southern 1947 legislative evidence and the separate 1948 Republic', async ({ page }) => {
+  await openAtlas(page, '?year=1947&view=network&node=gw:732&feature=elected-legislature');
+  const government = governmentEvidence(page);
+  const territory = evidence(page);
+  const legislature = '[data-feature="elected-legislature"] dd';
+  for (const [mode, panel] of [['Network', government], ['Territory', territory]] as const) {
+    await page.getByRole('button', { name: mode, exact: true }).click();
+    await expect(panel.getByRole('heading', { name: 'Southern Korea under U.S. military administration', exact: true })).toBeVisible();
+    await expect(panel.locator(legislature)).toHaveText('—');
+    await expect(panel.locator('[data-feature="authority"] dd')).toHaveText('0.56');
+    await panel.getByText('Territory review', { exact: true }).click();
+    await expect(panel.getByText('Original source value').locator('..')).toHaveText('Original source value · 0.00');
+    await expect(panel.getByText(/Public Act No. 5 signed by the deputy governor/)).toBeVisible();
+  }
+  await yearField(page).press('ArrowRight');
+  await expect(territory.locator(legislature)).toHaveText('1.00');
+  await expect(territory.locator('[data-feature="economic"] dd')).toHaveText('0.75');
+  await page.getByRole('button', { name: 'Network', exact: true }).click();
+  await expect(government.getByRole('heading', { name: 'First Republic of Korea at proclamation', exact: true })).toBeVisible();
+  await expect(government.locator('[data-feature="economic"] dd')).toHaveText('0.75');
+});
+
+test('shows Korea’s 2026 programme alongside a separate regional authority estimate', async ({ page }) => {
+  await openAtlas(page, '?year=2026&view=network&node=ref:KOR&feature=authority');
+  const government = governmentEvidence(page);
+  const territory = evidence(page);
+  await expect(government.locator('[data-feature="economic"] dd')).toHaveText('-0.38');
+  await expect(government.locator('[data-feature="authority"] dd')).toHaveText(/^≈\s*0.15$/);
+  for (const [mode, panel] of [['Network', government], ['Territory', territory]] as const) {
+    await page.getByRole('button', { name: mode, exact: true }).click();
+    await panel.getByText('Territory review', { exact: true }).click();
+    await expect(panel.getByText(/new cases and changed review powers/)).toBeVisible();
+  }
+  await expect(territory.locator('.compass-numbers strong').first()).toHaveText('-0.38');
+  await expect(territory.locator('.compass-numbers strong').nth(1)).toHaveText(/^≈\s*\+0.15$/);
+});
