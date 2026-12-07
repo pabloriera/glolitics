@@ -1889,7 +1889,7 @@
 - [x] Stage Iceland’s historical geography and verify 134 dated frames and 93 references, including home rule, personal union and wartime civil authority. Correct the archived 1941 agreement citation. Pass the focused Iceland request case and six historical geography cases in both views on desktop and mobile.
 - [x] Stage Cuba’s political feature review and verify 385,696 feature-years in Territory and Network. Check the original franchise and electoral readings, implemented policy from 2021 onward, and the reviewed authority estimate.
 - [x] Integrate the Cuba, Guatemala and Iceland reviews in surface-area order. Verify 392,960 feature-years, exact SQLite intervals, colonial, federal, personal union and contemporary scopes, unchanged boundaries and retained dated links in all 227 frames.
-- [ ] Verify the combined register, geographic references and original boundaries, rebuild SQLite and README, and check both views on desktop and mobile.
+- [x] Verify the combined register, exact decisions, geographic references, original boundaries, SQLite and README. Pass 19 Python checks and 14 production Playwright checks on desktop and mobile, including the Cuba transfer, Guatemalan accessions, Icelandic institutional scope and contemporary authority estimates.
 - [ ] Publish the thirty-seventh release and verify the source merge on `main`, public atlas files and production browser cases.
 - [x] Verify that Peru’s review register matches the documented 2022 and 2025 programme selections.
 
