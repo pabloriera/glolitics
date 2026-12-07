@@ -1353,3 +1353,42 @@ test('preserves the national UK node through the Irish transition and on the mod
     id: 'ref:GBR', seat: 'London', label: 'United Kingdom of Great Britain and Northern Ireland',
   });
 });
+
+test('keeps the western award and British Guiana feature dates scoped to Guyana', async ({ page, request }) => {
+  test.setTimeout(90_000);
+  const years = [1830, 1831, 1885, 1886, 1892, 1898, 1899, 1900, 1953, 1965, 1966];
+  const frames = new Map(await Promise.all(years.map(async (year) => {
+    const response = await request.get(`data/network/${year}.json`);
+    expect(response.ok()).toBeTruthy();
+    return [year, await response.json() as NetworkFrame] as const;
+  })));
+  for (const year of [1830, 1831, 1885, 1886, 1892, 1898]) {
+    const frame = frames.get(year)!;
+    expect(frame.nodes.find(({ id }) => id === 'ref:GUY')).toMatchObject({ unit: 'GUY', geography: 'reference' });
+    expect(frame.nodes.some(({ id }) => id === 'gw:110')).toBe(false);
+  }
+  expect(frames.get(1830)!.nodes.find(({ id }) => id === 'ref:GUY')?.seat).toBeNull();
+  const colonialReference = frames.get(1892)!.nodes.find(({ id }) => id === 'ref:GUY');
+  expect(colonialReference).toMatchObject({
+    seat: 'Georgetown (British colonial administration)', evidence: { lied: { record: '110/166' } },
+  });
+  for (const [year, label] of [[1899, 'British Guiana'], [1900, 'British Guiana'], [1965, 'British Guiana'], [1966, 'Guyana']] as const) {
+    const frame = frames.get(year)!;
+    const node = frame.nodes.find(({ id }) => id === 'gw:110');
+    expect(node).toMatchObject({ label, unit: 'GUY', geography: 'cshapes' });
+    expect(node!.vector).toEqual(frame.coveredReferences!.GUY.vector);
+    expect(frame.nodes.find(({ id }) => id === 'gw:101')?.unit).not.toBe('GUY');
+    expect(frame.nodes.find(({ id }) => id === 'gw:115')?.unit).not.toBe('GUY');
+  }
+  expect(frames.get(1900)!.nodes.find(({ id }) => id === 'gw:110')?.evidence?.vdem?.record).toBe('166');
+
+  await openAtlas(page, '?year=1892&view=network&node=ref:GUY&feature=sovereignty');
+  const graph = governmentEvidence(page);
+  await expect(graph.getByRole('heading', { name: 'British Guiana geographic reference before the 1899 award' })).toBeVisible();
+  await expect(graph.locator('[data-feature="sovereignty"] dd')).toHaveText('0.00');
+  await page.getByRole('button', { name: 'Territory', exact: true }).click();
+  const area = evidence(page);
+  await expect(area.locator('[data-feature="sovereignty"] dd')).toHaveText('0.00');
+  await page.getByLabel('Color by').selectOption('authority');
+  await expect(area.getByText('Present-day geographic reference', { exact: true })).toBeVisible();
+});
