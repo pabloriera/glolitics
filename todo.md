@@ -2094,3 +2094,10 @@
 - [x] Validate candidate decisions, both atlas exports, the shared SQLite build and README coverage.
 - [ ] Integrate the verified South Sudan decisions into both published atlas views.
 - [ ] Research dated local historical measures, post-2020 economic programme alternatives, and comparable features for the September 2026 caretaker.
+
+### Afghanistan political compass review from 1800
+
+- [x] Verify Durrani and regional jurisdictions, occupation records, national transitions and the latest documented authority scope across all 16 features.
+- [x] Compare implemented economic decisions and audit the change in source coverage after 2020.
+- [x] Verify the shared database, README coverage and both atlas exports.
+- [ ] Research historical economic programmes, dated local features and comparable 2026 institutional measurements. [Afghanistan feature review](docs/afghanistan-compass-review.md)
