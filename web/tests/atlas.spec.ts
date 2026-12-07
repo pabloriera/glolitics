@@ -2323,3 +2323,70 @@ test('shows Liberia’s modeled economic fallback and reviewed authority continu
   await expect(territory.locator('.compass-numbers strong').first()).toHaveText(/^≈\s*-0.38$/);
   await expect(territory.locator('.compass-numbers strong').nth(1)).toHaveText(/^≈\s*-0.31$/);
 });
+
+test('checks Bulgaria’s 1878 sovereignty and Eastern Rumelia union in both views', async ({ page }) => {
+  test.setTimeout(110_000);
+  const graph = governmentEvidence(page);
+  const territory = evidence(page);
+  await openAtlas(page, '?year=1878&view=network&node=ref:BGR&feature=sovereignty');
+  await expect(graph.getByRole('heading', { name: 'Bulgarian lands under Russian military and provisional administration' })).toBeVisible({ timeout: 35_000 });
+  await expect(graph.locator('[data-feature="sovereignty"] dd')).toHaveText('—');
+  await expect(graph.getByText('Land neighbors (0)', { exact: true })).toBeVisible();
+  await graph.getByText('Territory review', { exact: true }).click();
+  await expect(graph.getByText('Original source value · 1.00')).toBeVisible();
+  await page.getByRole('button', { name: 'Territory', exact: true }).click();
+  await expect(territory.locator('[data-feature="sovereignty"] dd')).toHaveText('—');
+  await territory.getByText('Territory review', { exact: true }).click();
+  await expect(territory.getByText('Original source value · 1.00')).toBeVisible();
+
+  await openAtlas(page, '?year=1885&view=network&node=ref:BGR&feature=authority');
+  await expect(graph.getByRole('heading', { name: 'Principality of Bulgaria after the effective union with Eastern Rumelia' })).toBeVisible({ timeout: 35_000 });
+  await expect(graph.locator('[data-feature="authority"] dd')).toHaveText('0.22');
+  await expect(graph.getByText('Land neighbors (0)', { exact: true })).toBeVisible();
+  await graph.getByText('Territory review', { exact: true }).click();
+  await expect(graph.getByText(/includes Eastern Rumelia from the effective union/)).toBeVisible();
+  await page.getByRole('button', { name: 'Territory', exact: true }).click();
+  await expect(territory.locator('.compass-numbers > div').filter({ hasText: 'Liberty–authority' }).locator('strong')).toHaveText('+0.22');
+  await expect(territory.getByText('Present-day geographic reference', { exact: true })).toBeVisible();
+  await yearField(page).press('ArrowRight');
+  await expect(yearField(page)).toHaveValue('1886');
+  await expect(territory.locator('.compass-numbers > div').filter({ hasText: 'Liberty–authority' }).locator('strong')).toHaveText('+0.10');
+  await page.getByRole('button', { name: 'Network', exact: true }).click();
+  await expect(graph.getByRole('heading', { name: 'Principality of Bulgaria after the union', exact: true })).toBeVisible();
+  await expect(graph.getByText('Land neighbors (3)', { exact: true })).toBeVisible();
+});
+
+test('checks Bulgaria’s comparable economic programmes and current authority in both views', async ({ page }) => {
+  test.setTimeout(105_000);
+  const graph = governmentEvidence(page);
+  const territory = evidence(page);
+  await openAtlas(page, '?year=2020&view=network&node=ref:BGR&feature=economic');
+  await expect(graph.getByRole('heading', { name: 'Republic of Bulgaria', exact: true })).toBeVisible({ timeout: 35_000 });
+  await expect(graph.locator('[data-feature="economic"] dd')).toHaveText('0.00');
+  await graph.getByText('Territory review', { exact: true }).click();
+  await expect(graph.getByText(/Alternative economic reading.*Boyko Borisov/)).toBeVisible();
+  await expect(graph.getByText(/Alternative economic reading.*Borisov III/)).toBeVisible();
+  await page.getByRole('button', { name: 'Territory', exact: true }).click();
+  await expect(territory.locator('.compass-numbers > div').filter({ hasText: 'Economic left–right' }).locator('strong')).toHaveText('0.00');
+  await territory.getByText('Territory review', { exact: true }).click();
+  await expect(territory.getByText(/Alternative economic reading.*Boyko Borisov/)).toBeVisible();
+  await expect(territory.getByText(/Alternative economic reading.*Borisov III/)).toBeVisible();
+
+  await yearField(page).press('ArrowRight');
+  await expect(yearField(page)).toHaveValue('2021');
+  await expect(territory.locator('.compass-numbers > div').filter({ hasText: 'Economic left–right' }).locator('strong')).toHaveText('-0.75');
+  await expect(territory.getByText(/Assembly froze electricity, water and heating tariffs/).first()).toBeVisible();
+
+  await yearField(page).fill('2026');
+  await yearField(page).press('Enter');
+  await expect(territory.getByText('Reviewed government programme · 6 December 2026')).toBeVisible();
+  await expect(territory.locator('.compass-numbers > div').filter({ hasText: 'Economic left–right' }).locator('strong')).toHaveText('-0.38');
+  await expect(territory.locator('.compass-numbers > div').filter({ hasText: 'Liberty–authority' }).locator('strong')).toHaveText('≈-0.65');
+  await territory.getByText('Liberty–authority evidence', { exact: true }).click();
+  await expect(territory.getByText('Reviewed extrapolation within the same scope', { exact: true })).toBeVisible();
+  await page.getByLabel('Color by').selectOption('authority');
+  await page.getByRole('button', { name: 'Network', exact: true }).click();
+  await expect(graph.getByRole('heading', { name: 'Republic of Bulgaria under the Radev cabinet' })).toBeVisible();
+  await expect(graph.locator('[data-feature="authority"] dd')).toHaveText('≈-0.65');
+  await expect(graph.locator('[data-feature="legislative-checks"] dd')).toHaveText('—');
+});
