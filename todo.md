@@ -2565,7 +2565,7 @@ Follow up on Ottoman and mandate local policy evidence, legislative operation un
 - [x] Review sixteen annual features through 6 December 2026, including royal, parliamentary, transitional and federal authority.
 - [x] Compare implemented economic measures under the governments active at each 2020–2026 annual anchor.
 - [x] Verify the exact registry in both atlas views, SQLite, the production build and README coverage.
-- [ ] Run the focused Chromium test from the exact staged dataset.
+- [x] Run the focused Chromium test from the exact staged dataset.
 - [ ] Integrate verified Nepal decisions with original observations and unresolved evidence available.
 
 Follow up on early local scopes and economic evidence, the final date of the 2017 transitional legislature, actual payroll under the November 2026 procurement rules, and the institutional outcomes of the 2026 elected government. See [Nepal political feature review](docs/nepal-compass-review.md).
