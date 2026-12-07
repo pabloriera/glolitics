@@ -38,13 +38,13 @@ The 2026 audit checks authority records through 6 December. All 195 sovereign co
 | Metric | From 1526 onward | All published history |
 | --- | ---: | ---: |
 | Dated record bounds | 1526 CE to 2026 CE | 1479 BCE to 2026 CE |
-| Authority tenures and claims | 52,083 | 52,778 |
-| Scopes with governing tenures | 4,245 | 4,348 |
-| Distinct authority holders | 40,235 | 40,888 |
+| Authority tenures and claims | 52,086 | 52,781 |
+| Scopes with governing tenures | 4,248 | 4,351 |
+| Distinct authority holders | 40,237 | 40,890 |
 | Distinct collective governing bodies | 1,285 | 1,359 |
 | Ongoing governing tenures | 2,438 | 2,438 |
 | Claims to authority | 824 | 832 |
-| Cited source versions | 4,907 | 5,017 |
+| Cited source versions | 4,909 | 5,019 |
 | Average governing tenure | 3.7 years (25,878 tenures) | 3.8 years (25,929 tenures) |
 | Average collective governing tenure | 6.0 years (735 tenures) | 6.0 years (735 tenures) |
 

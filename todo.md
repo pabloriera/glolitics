@@ -2076,3 +2076,11 @@
 - [x] Compare implemented economic policies around the 2020 source cutoff and under the successive presidencies.
 - [x] Validate the decisions against the shared database, README summary and both atlas exports. [Chile compass review](docs/chile-compass-review.md)
 - [ ] Verify comparable early economic programmes, local territorial measurements, the 2025 guarantee detail and 2026 institutional series.
+
+### Myanmar political compass review from 1800
+
+- [x] Review Konbaung and regional states, the British and wartime administrations, and independent and competing contemporary governments across all 16 atlas features. [Myanmar compass review](docs/myanmar-compass-review.md)
+- [x] Add the verified 2015 and 2020 economic policy baskets and keep the post-coup economic observations within their documented scope.
+- [x] Verify the database, README summary and all 3,632 reviewed feature-years in both atlas exports.
+- [ ] Integrate the Myanmar intervals in the published atlas.
+- [ ] Research dated historical local administrations and early economic programmes, independently document local authority and control after 2021, and establish comparable institutional readings through December 2026.
