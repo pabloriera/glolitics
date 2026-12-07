@@ -22,6 +22,8 @@ The 2023 legislative observations cover all 80 Chamber of Deputies seats and 45 
 
 Dated policy observations record, for example, Francia’s concentration of authority and property seizures, the Stroessner government’s repression and Itaipú public works, Peña’s fiscal policy and continuing relations with Taiwan, and Alliana’s reduction of diesel prices. Systematic party, coalition and officeholder profiles remain a follow-up. [Britannica, Colonial period and independence](https://www.britannica.com/place/Paraguay/Colonial-period) · [Britannica, Stroessner](https://www.britannica.com/place/Paraguay/The-Stroessner-regime) · [Britannica, Peña](https://www.britannica.com/place/Paraguay/Paraguay-in-the-21st-century) · [Presidency, diesel announcement](https://www.presidencia.gov.py/noticias/presidente-alliana-anuncia-nueva-reduccion-de-g-300-en-el-precio-del-diesel-y-acumula-una-baja-de-g-600-por-litro/)
 
+The political feature review follows national and historical governing scopes from 1800 and records the government programmes, institutional evidence, and unresolved years in both atlas views. [Paraguay political compass review](paraguay-compass-review.md)
+
 ## Query the shared database
 
 Build with `python3 scripts/build_world_history.py`. The output is `build/world-history.sqlite3`.
