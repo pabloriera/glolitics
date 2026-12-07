@@ -2433,8 +2433,10 @@
 
 ### Ghana political feature review from 1800
 
-- [ ] Review all 16 atlas features through 6 December 2026 against sources for Asante, other local authorities, the British Gold Coast and independent Ghana.
+- [x] Review all 16 atlas features through 6 December 2026 against sources for Asante, other local authorities, the British Gold Coast and independent Ghana.
 - [x] Verify and restore the published 1952–1956 Gold Coast effective-leader readings through the coastal unit identity check.
-- [ ] Compare actual economic measures under the 2020–2021 and 2025–2026 governments and check the current institutional scope.
-- [ ] Validate dated geography, the feature decisions in both atlas views, SQLite and README coverage.
+- [x] Compare actual economic measures under the 2020–2021 and 2025–2026 governments and check the current institutional scope.
+- [x] Validate the feature decisions in both annual exports and verify SQLite and README coverage.
+- [ ] Verify the colonial scope and parity in Chromium.
+- [ ] Verify earlier local powers, dates for elected colonial legislative authority, and comparable economic measures for 2022–2024. [Ghana feature review](docs/ghana-compass-review.md)
 - [ ] Integrate the verified review and preserve unresolved years or scopes for follow-up.
