@@ -1983,3 +1983,10 @@
 - [x] Verify the SQLite build, README coverage and both atlas exports.
 - [x] Integrate the verified Bolivia source intervals in both atlas views.
 - [ ] Verify local and historical programme and institutional readings, an additional 2025 year-end policy domain, and comparable 2026 institutional observations.
+
+### Mauritania political compass review from 1800
+
+- [x] Verify the annual source scope against local emirates, colonial jurisdictions, independence and dated government changes.
+- [x] Review sector measures and household support after 2020 against enacted measures and implementation reports through 6 December 2026.
+- [x] Validate the decisions against the shared database, coverage summary and both atlas views.
+- [ ] Develop comparable evidence for nineteenth-century regional authorities, 2005–2006 economic policies and 2026 institutional observations.
