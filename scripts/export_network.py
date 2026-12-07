@@ -426,6 +426,13 @@ def export_network(territories, last_year, compass, priors, geography, features,
                     "Maryland in Liberia and the Indigenous administrations remain documented separately.",
                     METHOD.rsplit("/", 1)[0] + "/liberia-history.md",
                 ]
+            if key == "KOR" and year < 1886:
+                result["seriesNote"] = [
+                    "This present-day locator marks the historical court of Joseon. "
+                    "The V-Dem unit labeled South Korea and the LIED Korea unit cover the Korean peninsula in this period. "
+                    "The earlier jurisdiction and local authorities have separate geographic records.",
+                    METHOD.rsplit("/", 1)[0] + "/south-korea-history.md",
+                ]
             nodes.append(result)
         reference_links = geography["referenceLinks"]
         if year < MALAYSIAN_BORNEO_FIRST_FEATURE_YEAR:
