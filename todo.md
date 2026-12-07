@@ -2493,3 +2493,11 @@
 - [x] Review implemented policies and comparable institutional evidence through 6 December 2026.
 - [x] Verify both staged atlas exports, the shared database and README.
 - [x] Integrate the verified Laos decisions into the published atlas.
+
+### Suriname political feature review from 1800
+
+- [ ] Compare published source definitions and geography with the Dutch, British, autonomous and independent jurisdictions and concurrent Maroon and Indigenous evidence.
+- [ ] Review all sixteen annual features through 6 December 2026 and resolve matching source and governance dates.
+- [ ] Compare implemented economic measures around 2020–2021 and through the 2026 cutoff and verify recent institutions.
+- [ ] Validate both atlas exports, the SQLite build, README coverage and focused cross-view tests.
+- [ ] Integrate verified Suriname decisions while preserving original source values and unresolved areas.
