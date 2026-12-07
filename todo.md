@@ -2596,5 +2596,5 @@ Follow up on independent policy and institutional measures for early local autho
 - [x] Audit the sixteen feature series through 6 December 2026, including source gaps and differences in institutional definitions.
 - [x] Compare implemented economic programmes from 2020 and verify 2026 institutional evidence.
 - [x] Verify the exact decisions in both atlas exports, SQLite and README coverage.
-- [ ] Verify browser selection of Eritrea above overlapping dated Ethiopian geometry.
+- [x] Verify browser selection of Eritrea above overlapping dated Ethiopian geometry.
 - [ ] Integrate the verified Eritrea review with source alternatives and unresolved questions available.
