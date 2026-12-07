@@ -405,6 +405,13 @@ def export_network(territories, last_year, compass, priors, geography, features,
                     "Separate directly measured northern institutions begin during the 1945 occupation.",
                     METHOD.rsplit("/", 1)[0] + "/north-korea-history.md",
                 ]
+            if key == "LBR" and year < 1886:
+                result["seriesNote"] = [
+                    "The modern reference locates separate Indigenous authorities and the dated coastal governments. "
+                    "The national comparative series starts with Cape Mesurado in 1821 and follows the expansion of that jurisdiction. "
+                    "Maryland in Liberia and the Indigenous administrations remain documented separately.",
+                    METHOD.rsplit("/", 1)[0] + "/liberia-history.md",
+                ]
             nodes.append(result)
         reference_links = geography["referenceLinks"]
         if year < MALAYSIAN_BORNEO_FIRST_FEATURE_YEAR:
@@ -425,6 +432,8 @@ def export_network(territories, last_year, compass, priors, geography, features,
             reference_areas_with_links.discard("ERI")
         if northern_korea_reference:
             reference_areas_with_links.discard("PRK")
+        if year < 1886:
+            reference_areas_with_links.discard("LBR")
         links.extend([f"ref:{left}", f"ref:{right}", "reference"] for left, right in reference_links
                      if left in reference_areas_with_links and right in reference_areas_with_links)
         ids = {item["id"] for item in nodes}

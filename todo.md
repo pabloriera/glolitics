@@ -2686,3 +2686,11 @@ Follow up on early local scopes and economic evidence, the final date of the 201
 - [ ] Verify economic implementation around 2020/21 and following the 2026 presidential accession.
 - [ ] Verify the exact registry, both atlas exports, SQLite and README coverage, and focused browser checks.
 - [ ] Integrate the verified Honduras review in the atlas.
+
+### Liberia political compass review from 1800
+
+- [ ] Review all 16 features through 6 December 2026 against the documented Indigenous, Commonwealth, national and transitional jurisdictions.
+- [ ] Compare original annual readings and verified civil government, election and economic policy implementation within their scope.
+- [ ] Verify exact decisions in both atlas exports, SQLite and README coverage.
+- [ ] Check the historical and recent feature evidence in Playwright.
+- [ ] Integrate the verified Liberia review into the published atlas.
