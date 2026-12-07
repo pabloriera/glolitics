@@ -1857,6 +1857,9 @@
 - [x] Integrate Syria, Cambodia and Uruguay in surface-area order. Verify 331,216 feature-years in Territory and Network, including mandate, protectorate, war and rival governing scopes and the original source observations and gaps. Rebuild SQLite and verify the README summary.
 - [x] Verify the combined register, geographic references, SQLite and README. Pass ten focused desktop and mobile Playwright cases and twelve production release checks in both atlas views on desktop and mobile.
 - [ ] Publish the thirty-first release and verify the source merge on `main` and the live atlas files.
+- [ ] Integrate Suriname, Tunisia and Bangladesh in surface-area order. Verify the colonial, protectorate, partition and independence scopes and preserve original source observations and gaps.
+- [ ] Validate the combined feature register and geographic references in Territory and Network, rebuild SQLite and README, and run production browser checks.
+- [ ] Publish the thirty-second release and verify the source merge on `main` and the live atlas files.
 - [x] Verify that Peru’s review register matches the documented 2022 and 2025 programme selections.
 
 ### Russia political compass review from 1800
