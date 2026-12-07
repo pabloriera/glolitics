@@ -1865,7 +1865,7 @@
 - [x] Publish the thirty-second release and verify the source merge on `main`. Match the live register, application, boundary files and twenty-one Network frames to the audited build. Pass eleven local release checks and six public release checks in both atlas views on desktop and mobile. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
 - [x] Stage Bangladesh and verify 342,112 feature-years in Territory and Network. Check the original 1987, 1990, 2006 and 2008 electoral observations, the separately scoped interim administration, and the 2026 implemented programme and authority estimate. Verify SQLite and README.
 - [x] Integrate the Bangladesh, Nepal and Tajikistan reviews in surface-area order. Verify 349,376 feature-years, preserve original sourced values and links, and verify year-specific historical and contemporary scopes. Rebuild SQLite and verify the README summary.
-- [ ] Validate the combined feature register and geographic references in Territory and Network, rebuild SQLite and README, and run production browser checks.
+- [x] Verify the combined register, geographic references, SQLite and README. Pass ten focused desktop and mobile Playwright cases and ten production release checks in both atlas views on desktop and mobile.
 - [ ] Publish the thirty-third release and verify the source merge on `main` and the live atlas files.
 - [x] Verify that Peru’s review register matches the documented 2022 and 2025 programme selections.
 
