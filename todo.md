@@ -1847,6 +1847,9 @@
 - [x] Integrate Ghana, Romania and Laos in surface-area order. Verify 309,424 feature-years in Territory and Network, including the 1992 Ghana transition, Romania’s dated scopes and Laos’s original electoral observations. Rebuild SQLite and verify the README summary.
 - [x] Pass eight focused desktop and mobile Playwright cases for Ghana’s colonial geography, Romania’s political and territorial transitions, and Laos’s historical and 2026 readings.
 - [ ] Publish the twenty-ninth release and verify the source merge on `main` and the live atlas files.
+- [ ] Integrate Guyana, Belarus and Senegal in surface-area order. Verify their colonial, late-imperial, federal and national scopes and preserve original source readings and gaps.
+- [ ] Validate the combined feature register and geographic references in Territory and Network, rebuild SQLite and README, and run production browser checks.
+- [ ] Publish the thirtieth release and verify the source merge on `main` and the live atlas files.
 - [x] Verify that Peru’s review register matches the documented 2022 and 2025 programme selections.
 
 ### Russia political compass review from 1800
