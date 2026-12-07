@@ -2014,3 +2014,25 @@ test('selects separate Eritrean evidence above the dated Ethiopian extent in bot
   await expect(graph.getByRole('heading', { name: 'Eritrea Province under Ethiopian administration' })).toBeVisible();
   await expect(graph.locator('[data-feature="civil-liberties"] dd')).toHaveText('0.16');
 });
+
+test('keeps Bulgaria’s 1885 union and Dobruja institutional scope separate from earlier borders', async ({ request }) => {
+  const years = [1878, 1884, 1885, 1886, 1915, 1916, 1918, 1920, 1944];
+  const cases = await Promise.all(years.map(async (year) => {
+    const response = await request.get(`data/network/${year}.json`);
+    expect(response.ok()).toBeTruthy();
+    const frame: NetworkFrame = await response.json();
+    const node = frame.nodes.find(({ unit }) => unit === 'BGR');
+    expect(node?.evidence).toMatchObject({ vdem: { record: '152' }, lied: { record: '355/152' } });
+    return node;
+  }));
+  expect(cases.map((node) => node?.id)).toEqual([
+    'ref:BGR', 'gw:355', 'ref:BGR', 'gw:355', 'gw:355', 'ref:BGR', 'ref:BGR', 'gw:355', 'gw:355',
+  ]);
+  expect(cases[0]?.seat).toBeNull();
+  expect(cases[1]?.geography).toBe('europe');
+  expect(cases[2]?.seriesNote?.[0]).toContain('includes Eastern Rumelia after effective union');
+  expect(cases[2]?.vector[1]).toBe(0.224);
+  expect(cases[3]?.geography).toBe('cshapes');
+  expect(cases[5]?.seriesNote?.[0]).toContain('Dobruja and Western Thrace');
+  expect(cases[8]?.label).toBe('Kingdom of Bulgaria under Allied supervision');
+});

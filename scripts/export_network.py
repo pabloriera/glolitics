@@ -4,6 +4,8 @@ from collections import Counter, defaultdict
 FIRST_YEAR = 1800
 MALAYSIAN_BORNEO_FIRST_FEATURE_YEAR = 1964
 REFERENCES_IN_PLACE_OF_DATED_BOUNDARIES = {
+    # The outlines omit Eastern Rumelia after effective union and parts of wartime Dobruja.
+    "355": ((1885, *range(1916, 1920)), ("BGR",)),
     # The pinned Nicaragua outline includes the separately administered Mosquito Reserve.
     "93": (range(1886, 1894), ("NIC",)),
     # The early colonial outline already uses the boundary established by the 1899 award.
@@ -300,6 +302,9 @@ def export_network(territories, last_year, compass, priors, geography, features,
         if early_greek_reference:
             # The Ottoman geometry overlaps a separately observed revolutionary jurisdiction.
             covered.discard("GRC")
+        if year <= 1878:
+            # An imperial outline still covers the locator for these provincial and transitional authorities.
+            covered.discard("BGR")
         # V-Dem also measures Eritrea separately within this Ethiopian extent.
         eritrea_overlay = 1952 <= year <= 1992
         # The small Assab polygon does not represent the surrounding jurisdictions.
@@ -337,6 +342,15 @@ def export_network(territories, last_year, compass, priors, geography, features,
                     "Its dated outline starts in 1829, and Ottoman authority is recorded separately.",
                     METHOD.rsplit("/", 1)[0] + "/greece-history.md",
                 ]
+            if key == "BGR" and replacement_reference_units("355", year):
+                scope = (
+                    "The 1885 V-Dem reading includes Eastern Rumelia after effective union. "
+                    "The original CShapes-Europe outline omits it through December 1885."
+                    if year == 1885 else
+                    "The published country-year institutional scope includes changing wartime jurisdictions in Dobruja "
+                    "and Western Thrace. The original outlines omit part of the geography described by the V-Dem guide."
+                )
+                result["seriesNote"] = [scope, METHOD.rsplit("/", 1)[0] + "/bulgaria-compass-review.md"]
             if key == "ERI" and (assab_scope or eritrea_overlay or replacement_reference_units("531", year)):
                 if assab_scope:
                     result["label"] = "Eritrea geographic reference during Italian coastal expansion"
