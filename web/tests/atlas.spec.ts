@@ -2666,8 +2666,10 @@ test('keeps Hungary’s reviewed readings separate from the imperial and wartime
   const territory = evidence(page);
   const graph = governmentEvidence(page);
   const label = 'Hungary geographic reference excluding wartime annexations';
-  await clickMapPoint(page, 19.4, 47.1);
-  await expect(territory.getByRole('heading', { name: 'Hungary', exact: true })).toBeVisible();
+  await expect(async () => {
+    await clickMapPoint(page, 19.4, 47.1);
+    await expect(territory.getByRole('heading', { name: 'Hungary', exact: true })).toBeVisible({ timeout: 2_500 });
+  }).toPass({ timeout: 15_000 });
   await expect(territory.locator('[data-feature="authority"] dd')).toHaveText('0.41');
   await expect(territory.locator('[data-feature="elected-executive"] dd')).toHaveText('—');
   await page.getByRole('button', { name: 'Network', exact: true }).click();

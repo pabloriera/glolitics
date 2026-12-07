@@ -1893,7 +1893,7 @@
 - [x] Publish the thirty-seventh release and verify the source merge on `main`. Match the live register, application, original boundaries, Iceland authority file and twenty-one Network frames to the audited build. Pass twelve production release cases and six public release cases in both atlas views on desktop and mobile. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
 - [x] Stage South Korea, Hungary and Portugal historical geography. Verify the Seoul and provisional Busan seats, separate Hungarian imperial and wartime scopes, and Portugal’s European regency and divided mainland. Compare the original boundaries and retained links across all 227 frames, and pass the focused Portugal case and six historical cases in both views on desktop and mobile.
 - [x] Integrate the South Korea, Hungary and Portugal reviews in surface-area order. Verify 403,856 feature-years, exact SQLite intervals with original and disputed observations, and geographic scopes in all 227 frames. Preserve the earlier 54,158 decision intervals and the original boundaries and retained links.
-- [ ] Verify the combined register, geographic references and original boundaries, rebuild SQLite and README, and check both views on desktop and mobile.
+- [x] Verify the combined register, geographic references, SQLite and README. Pass 21 Python checks and 18 focused production Playwright cases across desktop and mobile, including shared features, uninterrupted playback and the Hungary overlay.
 - [ ] Publish the thirty-eighth release and verify the source merge on `main`, public atlas files and production browser cases.
 - [x] Verify that Peru’s review register matches the documented 2022 and 2025 programme selections.
 
