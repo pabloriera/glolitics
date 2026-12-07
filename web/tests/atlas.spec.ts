@@ -1637,3 +1637,59 @@ test('keeps Cambodian institutions separate from the wartime outline covering Th
     id: 'gw:811', label: 'Independent Kingdom of Cambodia',
   });
 });
+
+test('keeps Uruguay’s provisional sovereignties separate across the 1828 treaty', async ({ page }) => {
+  await openAtlas(page, '?year=1827&view=network&node=ref:URY&feature=sovereignty');
+  const graph = governmentEvidence(page);
+  const territory = evidence(page);
+  const sovereignty = '[data-feature="sovereignty"] dd';
+  await expect(graph.getByRole('heading', { name: 'Provincia Oriental during the Cisplatine War' })).toBeVisible();
+  await expect(graph.getByText('Area locator · seat undocumented')).toBeVisible();
+  await expect(graph.locator(sovereignty)).toHaveText('—');
+  await graph.getByText('Territory review', { exact: true }).click();
+  await expect(graph.getByText('Original source value').locator('..')).toHaveText('Original source value · 1.00');
+  await page.getByRole('button', { name: 'Territory', exact: true }).click();
+  await expect(territory.locator(sovereignty)).toHaveText('—');
+  await yearField(page).press('ArrowRight');
+  await expect(territory.getByRole('heading', { name: 'Provisional Eastern State of Uruguay' })).toBeVisible();
+  await expect(territory.locator(sovereignty)).toHaveText('1.00');
+  await page.getByRole('button', { name: 'Network', exact: true }).click();
+  await expect(graph.locator(sovereignty)).toHaveText('1.00');
+});
+
+test('shows Uruguay’s 1984 election and actual 1985 transfer in both views', async ({ page }) => {
+  await openAtlas(page, '?year=1984&view=network&node=gw:165&feature=elected-executive');
+  const graph = governmentEvidence(page);
+  const territory = evidence(page);
+  const executive = '[data-feature="elected-executive"] dd';
+  const legislature = '[data-feature="elected-legislature"] dd';
+  await expect(graph.getByRole('heading', { name: 'Uruguay under civic-military rule' })).toBeVisible();
+  await expect(graph.locator(executive)).toHaveText('—');
+  await expect(graph.locator(legislature)).toHaveText('—');
+  await expect(graph.locator('[data-feature="authority"] dd')).toHaveText('0.66');
+  await graph.getByText('Territory review', { exact: true }).click();
+  await expect(graph.getByText('Original source value').locator('..')).toHaveText('Original source value · 1.00');
+  await page.getByRole('button', { name: 'Territory', exact: true }).click();
+  await expect(territory.locator(executive)).toHaveText('—');
+  await expect(territory.locator(legislature)).toHaveText('—');
+  await expect(territory.locator('[data-feature="authority"] dd')).toHaveText('0.66');
+  await yearField(page).press('ArrowRight');
+  await expect(territory.locator(executive)).toHaveText('1.00');
+  await expect(territory.locator(legislature)).toHaveText('1.00');
+});
+
+test('displays Uruguay’s 2026 programme and bounded institutional carry', async ({ page }) => {
+  await openAtlas(page, '?year=2026&view=network&node=ref:URY&feature=economic');
+  const graph = governmentEvidence(page);
+  const territory = evidence(page);
+  await expect(graph.getByRole('heading', { name: 'Uruguay', exact: true })).toBeVisible();
+  await expect(graph.locator('[data-feature="economic"] dd')).toHaveText('-0.75');
+  await expect(graph.locator('[data-feature="authority"] dd')).toHaveText('≈-0.85');
+  await graph.getByText('Territory review', { exact: true }).click();
+  await expect(graph.getByText(/diesel price cushion/)).toBeVisible();
+  await page.getByRole('button', { name: 'Territory', exact: true }).click();
+  await expect(territory.locator('.compass-numbers strong').first()).toHaveText('-0.75');
+  await expect(territory.locator('.compass-numbers strong').nth(1)).toHaveText('≈-0.85');
+  await territory.getByText('Territory review', { exact: true }).click();
+  await expect(territory.getByText(/diesel price cushion/)).toBeVisible();
+});
