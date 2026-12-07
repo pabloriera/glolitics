@@ -1793,6 +1793,7 @@
 - [x] Verify the fourteenth release on the public atlas and confirm the source merge on `main`. Match the live register to the verified build and pass the desktop and mobile South Sudan and Afghanistan checks in both atlas views. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
 - [x] Verify all 168,320 annual feature decisions across both atlas exports, including Somalia, Central African Republic, Ukraine, and the supplemental Somaliland review. Pass the Somaliland source and dated-node join tests.
 - [x] Verify the fifteenth release on the public atlas and confirm the source merge on `main`. Match the live register to the verified build and pass the desktop and mobile Somalia, Somaliland, Central African Republic, and Ukraine checks. Pass all 52 Playwright tests and the three Somaliland source join tests. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
+- [x] Stage Kenya and Madagascar in both atlas exports and verify 175,584 annual decisions. Check their new economic readings, withholding decisions and estimates on desktop and mobile.
 - [ ] Continue with Kenya, Madagascar, and Botswana, then the remaining countries and other areas in the surface-area queue.
 - [x] Verify that Peru’s review register matches the documented 2022 and 2025 programme selections.
 
