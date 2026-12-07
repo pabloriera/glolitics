@@ -18,6 +18,13 @@ EARLY_GLI_IDS = {
 }
 
 
+# The chartered CNRD administered national Guinea pending the 2026 investiture.
+# Keep observations attached to the transitional authority and bound their map join.
+POLICY_SCOPE_UNITS = {
+    "hist-gn-cnrd-transition": ("GIN", "2021-09-27", "2026-01-16"),
+}
+
+
 def unambiguous_index(rows, column):
     candidates = defaultdict(set)
     for row in rows:
@@ -47,14 +54,19 @@ def reviewed_programmes(db):
     if len(evidence) != db.execute("SELECT count(*) FROM compass_policy_evidence").fetchone()[0]:
         raise ValueError("A compass review is missing its authority-policy link")
     for item in evidence:
-        if (not item["iso_alpha3"] or item["kind"] not in ("enacted-policy", "policy-implementation")
+        unit = item["iso_alpha3"]
+        if not unit and (scope := POLICY_SCOPE_UNITS.get(item["territory_id"])):
+            key, start, end = scope
+            if start <= item["applies_from"] <= item["applies_through"] <= end:
+                unit = key
+        if (not unit or item["kind"] not in ("enacted-policy", "policy-implementation")
                 or item["statement_date"] > item["applies_from"]
                 or int(item["applies_from"][:4]) < item["start_min_year"]
                 or (item["end_status"] != "ongoing" and
                     (item["end_max_year"] is None or int(item["applies_through"][:4]) > item["end_max_year"]))):
             raise ValueError(f"Unusable compass policy evidence: {item['observation_id']}")
         programme = programmes.setdefault(item["tenure_id"], {
-            "iso": item["iso_alpha3"], "holder": item["holder"], "records": [],
+            "iso": unit, "holder": item["holder"], "records": [],
         })
         programme["records"].append({
             "observation": item["observation_id"], "domain": item["domain"], "direction": item["direction"],
