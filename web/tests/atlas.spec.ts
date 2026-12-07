@@ -1857,3 +1857,30 @@ test('keeps Nepal’s Shah, Rana and constitutional scopes consistent across bot
   await page.getByLabel('Color by').selectOption('authority');
   await expect(evidence(page).getByText('Present-day geographic reference', { exact: true })).toBeVisible();
 });
+
+test('shows Tajik Soviet evidence separately before the dated independent boundary', async ({ request }) => {
+  const [lateSoviet, sovereignRepublic, independent] = await Promise.all([1989, 1990, 1991].map(async (year) => {
+    const response = await request.get(`data/network/${year}.json`);
+    expect(response.ok()).toBeTruthy();
+    return await response.json() as NetworkFrame;
+  }));
+  expect(lateSoviet.nodes.some(({ unit }) => unit === 'TJK')).toBe(false);
+  expect(sovereignRepublic.nodes.find(({ id }) => id === 'gw:365')).toMatchObject({
+    geography: 'cshapes', evidence: { lied: { scope: 'USSR' } },
+  });
+  const tajikSsr = sovereignRepublic.nodes.find(({ unit }) => unit === 'TJK');
+  expect(tajikSsr).toMatchObject({
+    id: 'ref:TJK', geography: 'reference', seat: 'Dushanbe',
+    label: 'Tajik SSR during the sovereignty transition',
+    evidence: { vdem: { record: '133' }, lied: { record: '702/133' } },
+  });
+  expect(tajikSsr?.vector[1]).toBe(0.394);
+  expect(tajikSsr?.vector[10]).toBe(0);
+  const nationalNode = independent.nodes.find(({ unit }) => unit === 'TJK');
+  expect(nationalNode).toMatchObject({
+    id: 'gw:702', geography: 'cshapes', seat: 'Dushanbe',
+    label: 'Tajikistan during the transition to independence',
+  });
+  expect(nationalNode?.vector[1]).toBe(0.450);
+  expect(nationalNode?.vector[10]).toBe(1);
+});

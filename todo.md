@@ -2607,3 +2607,10 @@ Follow up on independent policy and institutional measures for early local autho
 - [ ] Integrate verified Nepal decisions with original observations and unresolved evidence available.
 
 Follow up on early local scopes and economic evidence, the final date of the 2017 transitional legislature, actual payroll under the November 2026 procurement rules, and the institutional outcomes of the 2026 elected government. See [Nepal political feature review](docs/nepal-compass-review.md).
+
+### Tajikistan political compass review from 1800
+
+- [x] Reconcile governing jurisdictions, historical atlas geography and original global evidence. [Tajikistan political compass review](docs/tajikistan-compass-review.md)
+- [x] Review all 16 features and implemented economic and institutional measures through 6 December 2026.
+- [x] Verify the exact decisions in SQLite, the README and both atlas exports, and check both map views in Playwright.
+- [ ] Integrate the verified decisions into the published atlas.
