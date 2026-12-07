@@ -2,11 +2,14 @@
 from collections import Counter, defaultdict
 
 FIRST_YEAR = 1800
+MALAYSIAN_BORNEO_FIRST_FEATURE_YEAR = 1964
 REFERENCES_IN_PLACE_OF_DATED_BOUNDARIES = {
     # Sweden and Norway retained separate national institutions under the shared sovereign.
     "380": (range(1816, 1905), ("SWE", "NOR")),
     # Early French Congo geometry combines jurisdictions and changes extent before 1906.
     "484": (range(1886, 1906), ("COG",)),
+    # Singapore has a separate institutional series while in the federation.
+    "820": (range(1963, 1965), ("MYS", "SGP")),
 }
 METHOD = "https://github.com/pabloriera/glolitics/blob/main/docs/government-network.md"
 SOURCES = {
@@ -204,6 +207,9 @@ def export_network(territories, last_year, compass, priors, geography, features,
         # From 1991 the separate institutional source supports a selectable node there.
         if year >= 1991 and "y" in reading["units"].get("SOL", {}):
             covered.discard("SOL")
+        if year < 1946:
+            # Separate dated Borneo shapes cover the modern locator for Malaysia.
+            covered.discard("MYS")
         references = set(geography["references"]) - covered
         for key in sorted(references):
             area, label, capital, point, locator = geography["references"][key]
@@ -212,7 +218,11 @@ def export_network(territories, last_year, compass, priors, geography, features,
             label, capital, point, seat_info = capital_override(seats, key, year, label, capital, point, "reference")
             nodes.append(node(reading["units"], features, priors[year], year, key, f"ref:{key}", area, label, capital, point,
                               "reference", seat_info))
-        links.extend([f"ref:{left}", f"ref:{right}", "reference"] for left, right in geography["referenceLinks"]
+        reference_links = geography["referenceLinks"]
+        if year < MALAYSIAN_BORNEO_FIRST_FEATURE_YEAR:
+            reference_links = [pair for pair in reference_links if "MYS" not in pair or
+                               all(unit not in pair for unit in ("BRN", "IDN"))]
+        links.extend([f"ref:{left}", f"ref:{right}", "reference"] for left, right in reference_links
                      if left in references and right in references)
         ids = {item["id"] for item in nodes}
         if len(ids) != len(nodes) or any(left == right or left not in ids or right not in ids for left, right, _ in links):

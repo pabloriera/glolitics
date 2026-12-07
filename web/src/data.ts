@@ -149,7 +149,7 @@ export type Shape = {
   to: number;
   territoryOnly?: boolean;
 };
-export type ReferenceShape = { id: string; code: string; label: string; reference?: boolean };
+export type ReferenceShape = { id: string; code: string; label: string; reference?: boolean; referenceFrom?: number };
 export type CompassReference = FeatureCollection<Geometry, ReferenceShape> & {
   points: FeatureCollection<Geometry, ReferenceShape>;
   metadata: { source: string; sourceUrl?: string };

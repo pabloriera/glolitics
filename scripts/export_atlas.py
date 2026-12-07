@@ -12,7 +12,7 @@ from pathlib import Path
 from build_world_history import build
 from export_compass import export_compass, known_date
 from export_feature_reviews import export_review_progress, load_reviews
-from export_network import export_network, replacement_reference_units
+from export_network import MALAYSIAN_BORNEO_FIRST_FEATURE_YEAR, export_network, replacement_reference_units
 from export_recent_coverage import CHECKED_THROUGH, audit
 from prepare_atlas_sources import HISTORICAL_CODES, REFERENCE
 
@@ -208,12 +208,38 @@ def geodata(territories):
     }
 
 
+def scope_malaysia_reference(reference):
+    """Separate existing Natural Earth components on either side of the South China Sea."""
+    feature = next(item for item in reference["features"] if item["properties"]["code"] == "MYS")
+    geometry = feature["geometry"]
+    if geometry["type"] != "MultiPolygon":
+        raise ValueError("Expected separate Malaysia reference polygons")
+    peninsula, borneo = [], []
+    # The pinned peninsula ends near 104°E and the Borneo components start near 110°E.
+    for polygon in geometry["coordinates"]:
+        sides = {point[0] < 107 for point in polygon[0]}
+        if len(sides) != 1:
+            raise ValueError("Unexpected Malaysia reference component crossing the South China Sea")
+        (peninsula if sides.pop() else borneo).append(polygon)
+    if not peninsula or not borneo:
+        raise ValueError("Expected separate peninsula and Borneo reference polygons")
+    properties = feature["properties"]
+    feature["geometry"] = {"type": "MultiPolygon", "coordinates": peninsula}
+    feature["properties"] = {**properties, "label": "Peninsular Malaysia"}
+    reference["features"].append({
+        **feature,
+        "properties": {**properties, "label": "Malaysian Borneo", "referenceFrom": MALAYSIAN_BORNEO_FIRST_FEATURE_YEAR},
+        "geometry": {"type": "MultiPolygon", "coordinates": borneo},
+    })
+
+
 def main():
     export_vocabulary()
     economic_path = REFERENCE / "compass-economic-proxies.json"
     economic = json.loads(economic_path.read_bytes())
     institutional = extract("compass-institutional-proxies")
     reference = extract("compass-geographic-reference")
+    scope_malaysia_reference(reference)
     supplemental = {
         props["code"]: {"iso": props["code"], "id": "", "region": props["region"], "name": props["label"]}
         for props in (item["properties"] for item in reference["features"]) if not props["id"]
