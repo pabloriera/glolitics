@@ -1830,7 +1830,7 @@
 - [x] Verify unified Italy is selectable in Network at Turin in 1861 and that its seat changes to Florence in the 1865 annual frame.
 - [x] Integrate Italy, the Philippines and Burkina Faso in surface-area order. Reconcile the independent historical jurisdictions in both atlas views and preserve the original source observations alongside the reviewed decisions.
 - [x] Validate 276,736 feature-years, preserved colonial graph links across the Upper Volta partition, SQLite and README. Pass 14 focused desktop and mobile Playwright cases covering Italy, the Philippines and Burkina Faso, plus Poland and Malaysia regressions.
-- [ ] Publish the twenty-sixth release and verify the source merge on `main` and the live atlas files.
+- [x] Publish the twenty-sixth release and verify the source merge on `main`. Match the live register, application, boundary files and seven Network frames to the audited build. Pass ten local release checks and five live release checks in both atlas views on desktop and mobile. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
 - [x] Stage New Zealand and Gabon and verify 284,000 feature-years in both exports. Check the original New Zealand 1853 legislature flag, the Crown seats and separate Pacific jurisdictions, Gabon’s 1940 transition and the 1959–1960 sovereignty change.
 - [ ] Integrate the New Zealand, Gabon and Ecuador feature reviews in surface-area order, preserving scoped readings for earlier jurisdictions, the original source alternatives and current evidence gaps.
 - [ ] Validate the combined feature register and historical joins in Territory and Network, rebuild SQLite and README, and run production browser checks.
@@ -2383,7 +2383,7 @@
 - [x] Verify source scope and dated geography for pre-unification and unified Italy, the wartime kingdom and competing administrations, the republic and neighboring sovereign states.
 - [x] Compare enacted and implemented Italian programmes at the 2020–2021 source gap, the 2022 cabinet change and through 6 December 2026.
 - [x] Verify 5,728 national and supplemental feature-years in both atlas exports, SQLite and README. Check wartime scope, independent microstates and the 1945 suffrage evidence with Playwright on desktop and mobile.
-- [ ] Integrate the verified Italy decisions into the published atlas.
+- [x] Integrate the verified Italy decisions into the published atlas.
 - [ ] Extend historical economic programme evidence, separately dated wartime control boundaries and comparable 2026 institutional observations.
 
 ### Philippines political feature review from 1800
@@ -2392,7 +2392,7 @@
 - [x] Verify both views around the revolutionary, colonial, occupation and restoration anchors. Confirm the original CShapes outlines, date attributes and mixed historical intervals, and verify feature parity with Playwright.
 - [x] Verify four implemented economic programme anchors, the original 1945 legislative evidence and the bounded carry for the 2026 institutional estimate.
 - [x] Validate all 3,632 exact candidate feature-years in both atlas exports, the SQLite build and README coverage.
-- [ ] Integrate the verified decisions into the published atlas.
+- [x] Integrate the verified decisions into the published atlas.
 - [ ] Expand separately scoped local and Bangsamoro institutional evidence, early and 2022–2024 economic evidence, and direct 2026 institutional measurements.
 
 ### Burkina Faso political compass review from 1800
@@ -2402,7 +2402,7 @@
 - [x] Compare documented implemented economic policies through 6 December 2026.
 - [x] Preserve the dated French West Africa graph and expose a separate geographic reference for the Upper Volta source gaps.
 - [x] Validate all 3,632 feature-years in both atlas exports, SQLite and README. Desktop and mobile Playwright verify the source gap and the restored 1947 territory in Territory and Network.
-- [ ] Integrate the verified Burkina Faso decisions into the published atlas.
+- [x] Integrate the verified Burkina Faso decisions into the published atlas.
 - [ ] Extend local economic, labour and institutional research, add comparable programme evidence for 2022–2024, and check newly available 2026 institutional observations.
 
 ### Aotearoa New Zealand political feature review from 1800
