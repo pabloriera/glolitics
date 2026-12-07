@@ -2,6 +2,8 @@
 
 Benin ranks 99th in the [surface-area queue](world-history.md#research-order). The modern geographic reference is `m49-204`. This initial review adds selected authorities across the 500-year research window. It retains Kétou’s approximate court relocation around 1500 because the court continued into the window.
 
+The [Benin political feature review](benin-compass-review.md) documents the annual readings, historical boundaries and implemented policy evidence through 6 December 2026.
+
 ## Historical and geographic coverage
 
 - **Regional courts.** The records distinguish Kétou, Allada, Savi Hweda, Abomey, Porto-Novo, Dassa, Djougou, Kandi, Nikki, Savalou and Agoué. The dated succession lists are uneven. Dahomey conquered Allada in 1724 and Savi Hweda in 1727, where local rulers and Dahomey-appointed officers then coexisted. The source lists Hangbe as Regent of Dahomey and gives an interval that overlaps Akaba for decades. Her start is left undated. The nineteenth-century protection and subsequent customary authority of the Abomey and Porto-Novo courts occupy their own records. [Regional ruler lists](https://www.worldstatesmen.org/Benin_native.html) · [Dahomey](https://www.britannica.com/place/Dahomey-historical-kingdom-Africa) · [Royal Palaces of Abomey](https://whc.unesco.org/en/list/323/)

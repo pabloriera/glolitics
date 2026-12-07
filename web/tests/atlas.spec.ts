@@ -1884,3 +1884,45 @@ test('shows Tajik Soviet evidence separately before the dated independent bounda
   expect(nationalNode?.vector[1]).toBe(0.450);
   expect(nationalNode?.vector[10]).toBe(1);
 });
+
+test('joins Benin’s colonial and autonomous readings and preserves the modern programme evidence', async ({ page, request }) => {
+  const years = [1895, 1898, 1899, 1900, 1957, 1958, 1959, 1960, 1979, 1990, 2020, 2021, 2026];
+  const frames = new Map(await Promise.all(years.map(async (year) => {
+    const result = await request.get(`data/network/${year}.json`);
+    expect(result.ok()).toBeTruthy();
+    return [year, await result.json() as NetworkFrame] as const;
+  })));
+  for (const year of [1895, 1898, 1899]) {
+    const frame = frames.get(year)!;
+    expect(frame.nodes.find(({ id }) => id === 'ref:BEN')).toMatchObject({ unit: 'BEN', seat: null });
+    const dated = frame.nodes.find(({ id }) => id === 'gw:434');
+    if (year === 1895) expect(dated?.unit).toBeNull();
+    else expect(dated).toBeUndefined();
+  }
+  for (const year of [1900, 1957, 1958, 1959, 1960]) {
+    const frame = frames.get(year)!;
+    const node = frame.nodes.find(({ id }) => id === 'gw:434');
+    expect(node).toMatchObject({ unit: 'BEN', geography: 'cshapes' });
+    expect(node!.vector).toEqual(frame.coveredReferences!.BEN.vector);
+    expect(node!.vector[10]).toBe(year === 1960 ? 1 : 0);
+  }
+  expect(frames.get(1979)!.nodes.find(({ id }) => id === 'gw:434')!.vector[12]).toBe(0);
+  expect(frames.get(1990)!.nodes.find(({ id }) => id === 'gw:434')!.withheldFeatures).toMatchObject({
+    'elected-executive': [1, 'lied'], 'electoral-index': [0.1667, 'lied'],
+  });
+  for (const year of [2020, 2021]) {
+    const current = frames.get(year)!.nodes.find(({ id }) => id === 'ref:BEN')!;
+    expect(current.vector[0]).toBe(-0.75);
+    expect(current.compass[0]?.source).toBe('policy');
+  }
+  const current = frames.get(2026)!.nodes.find(({ id }) => id === 'ref:BEN')!;
+  expect(current.compass.map((axis) => axis?.source)).toEqual(['estimate', 'estimate']);
+  expect(current.vector[2]).toBeNull();
+
+  await openAtlas(page, '?year=1959&view=network&node=gw:434&feature=civil-liberties');
+  const graph = governmentEvidence(page);
+  await expect(graph.getByRole('heading', { name: 'Autonomous Republic of Dahomey', exact: true })).toBeVisible();
+  await expect(graph.locator('[data-feature="civil-liberties"] dd')).toHaveText('0.24');
+  await page.getByRole('button', { name: 'Territory', exact: true }).click();
+  await expect(evidence(page).locator('[data-feature="civil-liberties"] dd')).toHaveText('0.24');
+});
