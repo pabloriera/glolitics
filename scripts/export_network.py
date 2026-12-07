@@ -174,6 +174,10 @@ def export_network(territories, last_year, compass, priors, geography, features,
             nodes.append(result)
         links.extend([dated[left], dated[right], geography["dated"][left][-1]] for left, right in geometry["links"])
 
+        # The dated Somali national extent includes Somaliland's reference location.
+        # From 1991 the separate institutional source supports a selectable node there.
+        if year >= 1991 and "y" in reading["units"].get("SOL", {}):
+            covered.discard("SOL")
         references = set(geography["references"]) - covered
         for key in sorted(references):
             area, label, capital, point, locator = geography["references"][key]

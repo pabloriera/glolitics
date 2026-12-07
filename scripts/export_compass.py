@@ -234,8 +234,9 @@ def documented_on(row, year):
 
 
 def export_compass(db, territories, checked_through, extract, write, economic, institutional, supplemental, alignment,
-                   decisions, reviews, network_features):
-    sources = {name: extract("compass-" + name) for name in ("crosswalk", "leaders", "institutions", "parties", "cabinets")}
+                   decisions, reviews, network_features, crosswalk):
+    sources = {name: extract("compass-" + name) for name in ("leaders", "institutions", "parties", "cabinets")}
+    sources["crosswalk"] = crosswalk
     programmes = reviewed_programmes(db)
     frames = {}
     peer_economic = {}

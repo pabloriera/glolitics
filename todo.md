@@ -2118,3 +2118,11 @@
 - [x] Compare economic evidence around the 2020 source cutoff and through 6 December 2026.
 - [x] Verify the database, README coverage and both atlas exports.
 - [ ] Research pre-independence institutional measures, 1994–2004 economic programmes and locality-level features for occupation jurisdictions. [Ukraine compass review](docs/ukraine-compass-review.md)
+
+### Somalia political compass review from 1800
+
+- [x] Review the governing scopes and all 16 atlas features for Somalia and the separate Somaliland reference. [Somalia and Somaliland compass review](docs/somalia-compass-review.md)
+- [x] Verify implemented economic policies, institutional transitions and limits of geographic attribution through 6 December 2026.
+- [x] Verify the database, README summary, and dated Somaliland source join, and validate all 7,264 feature-years in both atlas exports.
+- [ ] Integrate the verified Somalia and Somaliland decisions in the published atlas.
+- [ ] Find comparable 2024 year-end implementation and pre-1960 economic evidence, comparable 2026 institutional readings, and cross-source geographic links and scopes for separately governed and disputed areas.
