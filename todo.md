@@ -2737,3 +2737,11 @@ Follow up on early local scopes and economic evidence, the final date of the 201
 - [x] Review all 16 features and independently documented policy implementation through 6 December 2026.
 - [x] Verify the exact decisions in SQLite, the README and both atlas exports, and check both map views in Playwright.
 - [x] Integrate the verified decisions into the published atlas.
+
+### Jordan political feature review from 1800
+
+- [ ] Verify Ottoman, customary, occupation, Emirate, kingdom and West Bank governing scopes and geographic joins.
+- [ ] Audit all sixteen annual features through 6 December 2026 with original source readings and unresolved evidence preserved.
+- [ ] Check implemented economic policy around the 2020–2021 boundary and under the current government, and verify 2026 dates and authority.
+- [ ] Verify the exact SQLite and atlas exports, README coverage and focused desktop and mobile checks.
+- [ ] Integrate the verified Jordan review in the atlas.
