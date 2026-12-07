@@ -2,6 +2,8 @@
 
 Honduras ranks 100th in the project's surface-area research queue. This initial review covers 1526 onward, retaining earlier start dates for tenures that cross 1526. The records use geographic scopes alongside the national executive to show where authorities overlapped. [Research scope](world-history.md#research-order)
 
+The [Honduras political feature review](honduras-compass-review.md) records the annual scope and policy evidence through 6 December 2026.
+
 ## Historical and regional authority
 
 - The batch records Lempira’s leadership in the Cerquín resistance as an attested role with uncertain tenure dates. The shared Miskitu kingdom and Mosquito Coast scopes now link to present-day Honduras. Local government at Black River has a dated roster of British superintendents and a separate record of Matías de Gálvez’s Spanish occupation. [Biographical account of Lempira](https://es.wikipedia.org/wiki/Lempira_(cacique)) · [Lenca background](https://www.britannica.com/topic/Lenca) · [Miskitu background](https://www.britannica.com/topic/Miskito) · [Black River chronology](https://www.worldstatesmen.org/Honduras.htm)
