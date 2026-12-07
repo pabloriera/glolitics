@@ -1797,7 +1797,7 @@
 - [x] Verify all 179,216 annual feature decisions across both atlas exports, including Kenya, Madagascar, and Botswana. Pass the Botswana dated geography test and keep the southern crown colony’s readings distinct.
 - [x] Verify the sixteenth release on the public atlas and confirm the source merge on `main`. Match the live register to the verified build and pass the desktop and mobile Kenya, Madagascar, and Botswana checks, including the dated seats. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
 - [x] Verify all 182,848 annual feature decisions across both atlas exports, including France’s comparable 2016–2026 policy series and the retained global alternatives.
-- [ ] Verify the seventeenth release on the public atlas and confirm the source merge on `main`.
+- [x] Verify the seventeenth release on the public atlas and confirm the source merge on `main`. Match the live register to the verified build and pass the desktop and mobile France checks, including the 2020 alternatives, 2021 continuity, and the 2026 authority estimate. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
 - [ ] Continue with Yemen, Thailand, and Spain, then the remaining countries and other areas in the surface-area queue.
 - [x] Verify that Peru’s review register matches the documented 2022 and 2025 programme selections.
 
