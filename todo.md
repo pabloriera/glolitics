@@ -1822,7 +1822,7 @@
 - [x] Verify the twenty-third release on the public atlas and confirm the source merge on `main`. Match the live register and sampled files to the build. Pass 18 focused Playwright cases and ten live cases on desktop and mobile covering Germany, the Republic of the Congo and Finland in both views. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
 - [x] Stage Viet Nam and Malaysia and verify 249,216 annual decisions in both exports. Check the separate northern reference and southern readings, the 1975 boundary transition, and the distinct Malaysian and Singaporean cases in the federation.
 - [x] Verify all 252,848 feature-years across both exports for Viet Nam, Malaysia and Norway. Check the original Norwegian 1941 reading, all five occupation frames, the independent Norwegian institution readings during the union, and the 2026 continuity estimate.
-- [ ] Verify the twenty-fourth release on the public atlas and confirm the source merge on `main`.
+- [x] Verify the twenty-fourth release on the public atlas and confirm the source merge on `main`. Match the live register and sampled files to the build. Pass 16 focused serial Playwright cases, ten local release cases, and five live cases on desktop and mobile in both views. The broader concurrent run was interrupted after rendering timeouts. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
 - [ ] Continue with Côte d’Ivoire, Poland, Oman and the remaining areas in the surface-area queue.
 - [x] Verify that Peru’s review register matches the documented 2022 and 2025 programme selections.
 
@@ -2321,7 +2321,7 @@
 - [x] Verify the 16 features against dynastic, colonial, competing occupation and republic jurisdictions, and post-unification sources.
 - [x] Compare national implemented economic programmes across the 2020 source boundary and through 6 December 2026.
 - [x] Verify both atlas views, the exact decisions and README summary.
-- [ ] Integrate the verified Viet Nam decisions into the published atlas.
+- [x] Integrate the verified Viet Nam decisions into the published atlas.
 - [ ] Research comparable local and colonial measurements before 1945, separately scoped contested and provincial authorities, and direct nationwide institutional measurements for 2026.
 
 ### Malaysia political compass review from 1800
@@ -2330,7 +2330,7 @@
 - [x] Verify Malaya and Singapore reference geography in both atlas views at the historical boundaries. Reuse the separately committed Congo reference helper.
 - [x] Verify implemented economic policy evidence across the 2020–2021 and 2025–2026 anchors, including the distinction between the raw 2020 GLI fields.
 - [x] Verify all 3,632 feature-years in both atlas exports, the SQLite build and README coverage. Playwright checks the colonial, independence, federation and separation boundaries in both atlas views.
-- [ ] Integrate the verified decisions into the published atlas.
+- [x] Integrate the verified decisions into the published atlas.
 - [ ] Research pre-independence and 2022–2024 economic evidence, independent local and wartime practices, and direct 2026 institutional readings.
 
 ### Norway political compass review from 1800
@@ -2338,5 +2338,5 @@
 - [x] Verify all 16 features within the Danish, constitutional, Swedish-union, occupation, exile and postwar governing scopes. [Norway feature review](docs/norway-compass-review.md)
 - [x] Compare enacted and implemented national economic evidence through 6 December 2026.
 - [x] Validate all 3,632 feature-years in both atlas exports, SQLite and README. Playwright verifies Norway’s 1905 independence frame and the selected and original 1941 legislative evidence in both atlas views.
-- [ ] Integrate the verified Norway decisions into the published atlas.
+- [x] Integrate the verified Norway decisions into the published atlas.
 - [ ] Research early economic programmes, comparable wartime policy, independent Svalbard, Jan Mayen and Sámi features, and newly released 2026 institutional observations.
