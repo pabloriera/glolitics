@@ -1782,7 +1782,7 @@
 - [x] Verify all 113,840 feature-years in both atlas exports, including Mauritania, Egypt, and Tanzania. Verify the Tanzania reference label and documented Dodoma seat from 2023.
 - [x] Verify the tenth batch on the public atlas and confirm the source merge on `main`. Match the live register to the verified build and pass the desktop and mobile Mauritania, Egypt, and Tanzania checks. Pass the full 52-test Playwright suite on the 30-country build. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
 - [x] Verify all 124,736 feature-years in both atlas exports, including Venezuela, Nigeria, and Namibia. Check Venezuela’s withheld 1958 readings and Nigeria’s separate 1993–98 transition estimates.
-- [ ] Verify the eleventh batch on the public atlas and confirm the source merge on `main`.
+- [x] Verify the eleventh batch on the public atlas and confirm the source merge on `main`. Match the live register to the verified build and pass the desktop and mobile Venezuela, Nigeria, and Namibia checks. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
 - [ ] Continue with Mozambique, Pakistan, and Türkiye, then the remaining countries and other areas in the surface-area queue.
 - [x] Verify that Peru’s review register matches the documented 2022 and 2025 programme selections.
 
