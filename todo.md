@@ -2437,6 +2437,6 @@
 - [x] Verify and restore the published 1952–1956 Gold Coast effective-leader readings through the coastal unit identity check.
 - [x] Compare actual economic measures under the 2020–2021 and 2025–2026 governments and check the current institutional scope.
 - [x] Validate the feature decisions in both annual exports and verify SQLite and README coverage.
-- [ ] Verify the colonial scope and parity in Chromium.
+- [x] Verify Ghana’s coastal scope, Togoland union and feature parity in desktop Chromium.
 - [ ] Verify earlier local powers, dates for elected colonial legislative authority, and comparable economic measures for 2022–2024. [Ghana feature review](docs/ghana-compass-review.md)
 - [ ] Integrate the verified review and preserve unresolved years or scopes for follow-up.
