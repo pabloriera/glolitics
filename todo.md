@@ -1990,3 +1990,11 @@
 - [x] Review sector measures and household support after 2020 against enacted measures and implementation reports through 6 December 2026.
 - [x] Validate the decisions against the shared database, coverage summary and both atlas views.
 - [ ] Develop comparable evidence for nineteenth-century regional authorities, 2005–2006 economic policies and 2026 institutional observations.
+
+### Egypt political compass review from 1800
+
+- [x] Check historical and concurrent governing scopes and all 16 pinned features through 6 December 2026. [Egypt compass and feature review](docs/egypt-compass-review.md)
+- [x] Verify public cash transfers and dated retail fuel decisions, and confirm independently supported economic directions at the 2026 cutoff.
+- [x] Validate all 3,632 feature-years, including early geographic coverage, the 2011 transition and the 2026 economic reading, and verify both atlas views, SQLite and README coverage.
+- [ ] Integrate the verified Egypt interval selections into the published atlas.
+- [ ] Resolve the LIED 1856 sovereignty shift, locate comparable historical and 2014–2025 economic programmes, and verify 2026 national institutional measures.
