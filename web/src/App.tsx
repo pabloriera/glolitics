@@ -543,6 +543,7 @@ export function App() {
     <main className="atlas-shell" aria-label="Glolitics historical atlas">
       {atlas && <AtlasMap data={atlas.geodata} history={atlas.historical} reference={atlas.reference} year={year} date={date} layer={layer} scores={scores}
         alignment={alignment} datedStyles={styles.dated} referenceStyles={styles.references} selected={selectedId} selectedCode={selection?.reference ? '' : selection?.code ?? ''}
+        foregroundReferences={frame?.foregroundReferences}
         focus={networkMode ? undefined : focus} onSelect={select} network={graphMap} networkMode={networkMode} onNetworkSelect={selectNode} />}
       <header className="toolbar">
         <a className="wordmark surface" href={location.pathname} aria-label="Glolitics atlas home"><Compass size={22} /> Glolitics</a>

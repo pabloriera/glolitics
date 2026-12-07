@@ -10,6 +10,9 @@ const world = { center: [4, 17] as [number, number], bearing: 0, pitch: 0 };
 const fillId = 'jurisdiction-fill';
 const historicalFill = 'historical-fill';
 const referenceFill = 'reference-fill';
+const foregroundReferenceFill = 'foreground-reference-fill';
+const referenceLayers = [referenceFill, 'reference-weak', 'reference-line', 'reference-selection'];
+const foregroundReferenceLayers = referenceLayers.map((id) => `foreground-${id}`);
 const referenceDots = 'reference-points';
 const uncertaintyImage = 'weak-evidence';
 const networkNodes = 'network-nodes';
@@ -27,6 +30,7 @@ type Props = {
   alignment: Record<string, Alignment>;
   datedStyles: Record<string, FeatureStyle | undefined>;
   referenceStyles: Record<string, FeatureStyle | undefined>;
+  foregroundReferences?: string[];
   networkMode: boolean;
   selected: string;
   selectedCode: string;
@@ -58,7 +62,7 @@ function weakEvidenceTile() {
   return { width, height: width, data };
 }
 
-export function AtlasMap({ data, history, reference, year, date, layer, scores, alignment, datedStyles, referenceStyles, selected, selectedCode, focus, onSelect, network, networkMode, onNetworkSelect }: Props) {
+export function AtlasMap({ data, history, reference, year, date, layer, scores, alignment, datedStyles, referenceStyles, foregroundReferences, selected, selectedCode, focus, onSelect, network, networkMode, onNetworkSelect }: Props) {
   const host = useRef<HTMLDivElement>(null);
   const mapRef = useRef<Map | null>(null);
   const selectRef = useRef(onSelect);
@@ -148,8 +152,13 @@ export function AtlasMap({ data, history, reference, year, date, layer, scores, 
     mapRef.current = map;
     map.touchZoomRotate.disableRotation();
     map.on('load', () => {
+      for (const id of referenceLayers) {
+        const style = map.getStyle().layers.find((entry) => entry.id === id);
+        if (style) map.addLayer({ ...style, id: `foreground-${id}` }, historicalFill);
+      }
       map.addImage(uncertaintyImage, weakEvidenceTile());
       map.setPaintProperty('reference-weak', 'fill-pattern', uncertaintyImage);
+      map.setPaintProperty('foreground-reference-weak', 'fill-pattern', uncertaintyImage);
       map.setPaintProperty('jurisdiction-weak', 'fill-pattern', uncertaintyImage);
       setReady(true);
     });
@@ -157,7 +166,7 @@ export function AtlasMap({ data, history, reference, year, date, layer, scores, 
       if (!map.loaded() && /worker failed/i.test(event.error.message)) setFailed(true);
     });
     map.on('click', (event) => {
-      const feature = map.queryRenderedFeatures(event.point, { layers: [networkNodes, historicalFill, fillId, referenceFill, referenceDots] })[0];
+      const feature = map.queryRenderedFeatures(event.point, { layers: [networkNodes, historicalFill, foregroundReferenceFill, fillId, referenceFill, referenceDots] })[0];
       if (!feature) return;
       if (feature.layer.id === networkNodes) {
         networkSelectRef.current(String(feature.properties.id));
@@ -169,11 +178,11 @@ export function AtlasMap({ data, history, reference, year, date, layer, scores, 
         const shape = feature.properties as Shape;
         selectRef.current({
           id: shape.id, label: shape.label, code: shape.code,
-          reference: feature.layer.id === referenceFill || feature.layer.id === referenceDots,
+          reference: [foregroundReferenceFill, referenceFill, referenceDots].includes(feature.layer.id),
         });
       }
     });
-    for (const id of [fillId, historicalFill, referenceFill, referenceDots, networkNodes]) {
+    for (const id of [fillId, historicalFill, foregroundReferenceFill, referenceFill, referenceDots, networkNodes]) {
       map.on('mouseenter', id, () => { map.getCanvas().style.cursor = 'pointer'; });
       map.on('mouseleave', id, () => { map.getCanvas().style.cursor = ''; });
     }
@@ -190,12 +199,13 @@ export function AtlasMap({ data, history, reference, year, date, layer, scores, 
     const map = mapRef.current;
     if (!ready || !map?.getLayer(fillId)) return;
     const compass = isCompassLayer(layer);
+    const referenceVisibility = [...referenceLayers, ...foregroundReferenceLayers, referenceDots, 'jurisdiction-weak'];
     for (const id of [fillId, 'jurisdiction-line', 'selection', historicalFill, 'historical-border', 'occupation-border']) {
       map.setLayoutProperty(id, 'visibility', networkMode ? 'none' : 'visible');
     }
     for (const id of networkLayers) map.setLayoutProperty(id, 'visibility', networkMode ? 'visible' : 'none');
     if (networkMode) {
-      for (const id of [referenceFill, 'reference-line', 'reference-selection', referenceDots, 'reference-weak', 'jurisdiction-weak']) {
+      for (const id of referenceVisibility) {
         map.setLayoutProperty(id, 'visibility', 'none');
       }
       return;
@@ -216,7 +226,7 @@ export function AtlasMap({ data, history, reference, year, date, layer, scores, 
     map.setFilter(historicalFill, snapshot);
     map.setFilter('historical-border', ['all', snapshot, ['!=', ['get', 'kind'], 'occupied']]);
     map.setFilter('occupation-border', ['all', snapshot, ['==', ['get', 'kind'], 'occupied']]);
-    for (const id of [referenceFill, 'reference-line', 'reference-selection', referenceDots, 'reference-weak', 'jurisdiction-weak']) {
+    for (const id of referenceVisibility) {
       map.setLayoutProperty(id, 'visibility', compass ? 'visible' : 'none');
     }
 
@@ -228,13 +238,20 @@ export function AtlasMap({ data, history, reference, year, date, layer, scores, 
       const weak = (styles: Props['datedStyles']): ExpressionSpecification =>
         ['in', ['get', 'code'], ['literal', Object.entries(styles).filter(([, style]) => style && style.strength <= 0.2).map(([code]) => code)]];
       fill = colorsFor(datedStyles);
-      map.setPaintProperty(referenceFill, 'fill-color', colorsFor(referenceStyles));
+      const referenceColor = colorsFor(referenceStyles);
       map.setPaintProperty(referenceDots, 'circle-color', colorsFor(referenceStyles));
       const activeReference: ExpressionSpecification = ['<=', ['coalesce', ['get', 'referenceFrom'], 0], year];
-      for (const id of [referenceFill, 'reference-line', referenceDots]) map.setFilter(id, activeReference);
-      map.setFilter('reference-weak', ['all', activeReference, weak(referenceStyles)]);
+      const foreground: ExpressionSpecification = ['in', ['get', 'code'], ['literal', foregroundReferences ?? []]];
+      map.setFilter(referenceDots, activeReference);
+      for (const prefix of ['', 'foreground-']) {
+        const visibleReference: ExpressionSpecification = ['all', activeReference, prefix ? foreground : ['!', foreground]];
+        map.setPaintProperty(`${prefix}${referenceFill}`, 'fill-color', referenceColor);
+        map.setFilter(`${prefix}${referenceFill}`, visibleReference);
+        map.setFilter(`${prefix}reference-line`, visibleReference);
+        map.setFilter(`${prefix}reference-weak`, ['all', visibleReference, weak(referenceStyles)]);
+        map.setFilter(`${prefix}reference-selection`, ['all', visibleReference, ['==', ['get', 'id'], selected || 'none']]);
+      }
       map.setFilter('jurisdiction-weak', ['all', drawn, weak(datedStyles)]);
-      map.setFilter('reference-selection', ['all', activeReference, ['==', ['get', 'id'], selected || 'none']]);
     } else if (layer === 'alignment') {
       fill = propertyMatch('code', Object.entries(alignment).map(([iso, value]) => [iso, alignmentColors[value.category]]), unscored);
     } else if (layer !== 'territories') {
@@ -246,7 +263,7 @@ export function AtlasMap({ data, history, reference, year, date, layer, scores, 
       fill = ['step', value, unscored, 0, colors[0], 0.2, colors[1], 0.4, colors[2], 0.6, colors[3], 0.8, colors[4]];
     }
     map.setPaintProperty(fillId, 'fill-color', fill);
-  }, [ready, year, date, layer, scores, alignment, datedStyles, referenceStyles, selected, selectedCode, focus, networkMode]);
+  }, [ready, year, date, layer, scores, alignment, datedStyles, referenceStyles, foregroundReferences, selected, selectedCode, focus, networkMode]);
 
   useEffect(() => {
     if (!ready || !network) return;
