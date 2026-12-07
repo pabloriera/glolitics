@@ -2291,3 +2291,12 @@
 - [x] Compare dated government programmes around 2020–2021 and the 2025 change of federal government through 6 December 2026.
 - [x] Validate the dated choices, both atlas views, database build and README summary.
 - [ ] Obtain comparable 2026 institutional readings, earlier Prussian and imperial economic programmes, and independently coded occupation zone and local GDR features. Verify the specific exercise of effective party and state authority at the end of 1989. [Germany political compass review](docs/germany-compass-review.md)
+
+### Republic of the Congo political compass review from 1800
+
+- [x] Verify the local, colonial, autonomous, independent and contested governing scopes and all 16 features through 6 December 2026. [Republic of the Congo review](docs/republic-of-the-congo-compass-review.md)
+- [x] Record documented Lisungi payments and public health insurance implementation.
+- [x] Verify comparable implemented economic measures for 2020, 2021, 2025 and 2026.
+- [x] Verify all 3,632 feature-years in both atlas exports, the early reference boundaries, the SQLite build and README coverage.
+- [ ] Integrate the verified decisions into the published atlas.
+- [ ] Extend precolonial and locally contested institutional evidence, 2022–2024 economic assessment and national institutional measurements for 2026.
