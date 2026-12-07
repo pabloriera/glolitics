@@ -2314,8 +2314,9 @@
 
 ### Philippines political feature review from 1800
 
-- [ ] Review all 16 features through 6 December 2026 with Spanish, local, revolutionary, Commonwealth, occupation, independent and Bangsamoro governing scopes.
-- [ ] Verify historical geometry and separately documented authorities in both atlas views.
-- [ ] Verify implemented policy evidence at the 2020–2021 and 2025–2026 economic anchors.
-- [ ] Validate the exact decisions in both atlas exports, SQLite and README coverage.
+- [x] Review all 16 features through 6 December 2026 with Spanish, local, revolutionary, Commonwealth, occupation, independent and Bangsamoro governing scopes. [Philippines political feature review](docs/philippines-compass-review.md)
+- [x] Verify both views around the revolutionary, colonial, occupation and restoration anchors. Confirm the original CShapes outlines, date attributes and mixed historical intervals, and verify feature parity with Playwright.
+- [x] Verify four implemented economic programme anchors, the original 1945 legislative evidence and the bounded carry for the 2026 institutional estimate.
+- [x] Validate all 3,632 exact candidate feature-years in both atlas exports, the SQLite build and README coverage.
 - [ ] Integrate the verified decisions into the published atlas.
+- [ ] Expand separately scoped local and Bangsamoro institutional evidence, early and 2022–2024 economic evidence, and direct 2026 institutional measurements.

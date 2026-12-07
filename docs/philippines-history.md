@@ -2,6 +2,8 @@
 
 The Philippines is **72nd** in the surface-area research queue. This initial review covers **1526 onward**. The first Sulu and Maguindanao records include original dates before 1526 where the reported terms cross the boundary. The batch uses distinct geographic scopes for concurrent governments, including areas that colonial governments claimed and local rulers continued to govern. It reuses the existing Sulu Sultanate and North Borneo scope. [Shared tables](../data/world-history/) · [Coverage register](../data/world-history/coverage_review.csv) · [Historical chronology](https://www.worldstatesmen.org/Philippines.htm) · [Wikidata](https://www.wikidata.org/wiki/Q928)
 
+The political feature review connects the distinct governing scopes with published annual features and implemented economic evidence from 1800 through 6 December 2026. [Philippines political feature review](philippines-compass-review.md)
+
 | Jurisdiction or period | Evidence in the database | Research still open |
 | --- | --- | --- |
 | Sultanates and other local polities | Early and later sultans of Sulu and Maguindanao, rivals and regents, Buayan, Basilan, Rajah Tupas in Cebu, and the Maynila and Tondo rulers. The Sulu records retain links to Brunei and North Borneo. | Corroborate early genealogies, local boundaries, overlaps and undated rulers, including Lanao and additional Mindanao and Visayan authorities. |
