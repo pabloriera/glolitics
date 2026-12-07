@@ -2400,3 +2400,11 @@
 - [x] Validate all 3,632 feature-years in both atlas exports, SQLite and README. Desktop and mobile Playwright verify the source gap and the restored 1947 territory in Territory and Network.
 - [ ] Integrate the verified Burkina Faso decisions into the published atlas.
 - [ ] Extend local economic, labour and institutional research, add comparable programme evidence for 2022–2024, and check newly available 2026 institutional observations.
+
+### Guinea political feature review from 1800
+
+- [ ] Review all 16 features through 6 December 2026 with distinct Futa Jallon, other local, colonial, and independent scopes.
+- [ ] Verify dated geometry and evidence in both atlas views.
+- [ ] Verify the economic evidence around 2020–2021 and current annual anchors.
+- [ ] Validate exact decisions in both exports, SQLite and README coverage.
+- [ ] Integrate the verified decisions into the published atlas.
