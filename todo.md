@@ -2311,3 +2311,11 @@
 - [x] Verify all 3,632 feature-years in both atlas exports, SQLite and README. Playwright checks the 1906–1907 legal and legislative split and the original wartime party evidence in both atlas views.
 - [ ] Integrate the verified Finland decisions into the published atlas.
 - [ ] Expand historical programme evidence before 1917 and in the disputed wartime frames, complete independent local features and boundaries, and review the other 2026 features when comparable observations appear.
+
+### Philippines political feature review from 1800
+
+- [ ] Review all 16 features through 6 December 2026 with Spanish, local, revolutionary, Commonwealth, occupation, independent and Bangsamoro governing scopes.
+- [ ] Verify historical geometry and separately documented authorities in both atlas views.
+- [ ] Verify implemented policy evidence at the 2020–2021 and 2025–2026 economic anchors.
+- [ ] Validate the exact decisions in both atlas exports, SQLite and README coverage.
+- [ ] Integrate the verified decisions into the published atlas.
