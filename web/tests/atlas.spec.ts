@@ -1753,3 +1753,32 @@ test('keeps Tunisia’s Beylik, divided wartime institutions and independent mon
   expect(republic.nodes.find(({ unit }) => unit === 'TUN')?.label).toBe('Tunisia during proclamation of the republic');
   expect(transition.nodes.find(({ unit }) => unit === 'TUN')?.vector[1]).toBe(-0.148);
 });
+
+test('keeps the Nicaragua national reading separate from the Mosquito Reserve outline', async ({ request }) => {
+  const [federation, sovereignty, reserve, incorporation] = await Promise.all([1837, 1838, 1893, 1894].map(async (year) => {
+    const response = await request.get(`data/network/${year}.json`);
+    expect(response.ok()).toBeTruthy();
+    return await response.json() as NetworkFrame;
+  }));
+  const provincial = federation.nodes.find(({ unit }) => unit === 'NIC');
+  expect(provincial).toMatchObject({ id: 'ref:NIC', geography: 'reference', seat: null, evidence: {} });
+  expect(provincial?.vector[10]).toBeNull();
+  const independent = sovereignty.nodes.find(({ unit }) => unit === 'NIC');
+  expect(independent).toMatchObject({
+    id: 'ref:NIC', label: 'Sovereign State of Nicaragua geographic reference',
+    evidence: { vdem: { record: '59' }, lied: { record: '93/59' } },
+  });
+  expect(independent?.vector[10]).toBe(1);
+  expect(reserve.nodes.some(({ id }) => id === 'gw:93')).toBe(false);
+  const nationalReference = reserve.nodes.find(({ unit }) => unit === 'NIC');
+  expect(nationalReference).toMatchObject({
+    id: 'ref:NIC', geography: 'reference', seat: 'Managua',
+    label: 'Nicaragua alongside the self-governing Mosquito Reserve',
+  });
+  expect(nationalReference?.vector[1]).toBe(0.664);
+  const nationalBoundary = incorporation.nodes.find(({ unit }) => unit === 'NIC');
+  expect(nationalBoundary).toMatchObject({
+    id: 'gw:93', geography: 'cshapes', label: 'Nicaragua during the incorporation of the Mosquito Reserve',
+  });
+  expect(nationalBoundary?.vector[1]).toBe(0.622);
+});
