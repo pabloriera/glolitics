@@ -159,6 +159,13 @@ def export_authorities(db, territories):
     return groups
 
 
+def replacement_only_boundary(code, start, end):
+    first_year = start // 10000
+    final_year, final_day = divmod(end, 10000)
+    anchor_years = range(first_year, final_year + (final_day == 1231))
+    return bool(anchor_years) and all(replacement_reference_units(code, year) for year in anchor_years)
+
+
 def geodata(territories):
     by_iso = {item["iso"]: item["id"] for item in territories if item["iso"]}
     by_name = {item["name"].casefold(): item["id"] for item in territories}
@@ -253,7 +260,7 @@ def main():
     boundaries.extend(extract("compass-europe-geography")["features"])
     for feature in boundaries:
         properties = feature["properties"]
-        if replacement_reference_units(properties["code"], properties["from"] // 10000):
+        if replacement_only_boundary(properties["code"], properties["from"], properties["to"]):
             properties["territoryOnly"] = True
             if properties["code"] == "380":
                 properties["label"] = "Sweden–Norway"
