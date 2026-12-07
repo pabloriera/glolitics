@@ -2499,6 +2499,6 @@
 - [x] Review the 16 features through 6 December 2026 within the documented local, colonial, rival, civic-military and constitutional jurisdictions.
 - [x] Compare original annual datasets with historical evidence and verify implemented economic measures and contemporary political institutions.
 - [x] Validate all 3,632 feature-years and source originals in both atlas exports, SQLite and README coverage.
-- [ ] Verify the holdovers and 2026 estimates and programme in desktop Chromium.
+- [x] Verify the 1828 treaty boundary, actual 1985 elected transfer, and 2026 estimate and programme in desktop Chromium.
 - [ ] Integrate the verified decisions into the published atlas.
 - [ ] Extend locally scoped Indigenous, colonial and rival-authority measures, verify additional economic policy domains before 1945, and reassess institutional continuity with the next direct source release. [Uruguay political feature review](docs/uruguay-compass-review.md)
