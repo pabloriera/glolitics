@@ -352,6 +352,13 @@ def export_network(territories, last_year, compass, priors, geography, features,
                 else:
                     scope = "The Eritrean provisional government exercised authority from May 1991. This present-day reference locates that jurisdiction. V-Dem's publisher classification continues the Ethiopian territorial phase until formal independence in 1993."
                 result["seriesNote"] = [scope, METHOD.rsplit("/", 1)[0] + "/eritrea-compass-review.md"]
+            if key == "LBR" and year < 1886:
+                result["seriesNote"] = [
+                    "The modern reference locates separate Indigenous authorities and the dated coastal governments. "
+                    "The national comparative series starts with Cape Mesurado in 1821 and follows the expansion of that jurisdiction. "
+                    "Maryland in Liberia and the Indigenous administrations remain documented separately.",
+                    METHOD.rsplit("/", 1)[0] + "/liberia-history.md",
+                ]
             nodes.append(result)
         reference_links = geography["referenceLinks"]
         if year < MALAYSIAN_BORNEO_FIRST_FEATURE_YEAR:
@@ -368,6 +375,8 @@ def export_network(territories, last_year, compass, priors, geography, features,
             reference_areas_with_links.discard("GRC")
         if eritrea_overlay or assab_scope:
             reference_areas_with_links.discard("ERI")
+        if year < 1886:
+            reference_areas_with_links.discard("LBR")
         links.extend([f"ref:{left}", f"ref:{right}", "reference"] for left, right in reference_links
                      if left in reference_areas_with_links and right in reference_areas_with_links)
         ids = {item["id"] for item in nodes}

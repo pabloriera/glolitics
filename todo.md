@@ -2644,3 +2644,11 @@ Follow up on early local scopes and economic evidence, the final date of the 201
 - [x] Verify the exact decisions in both atlas exports, SQLite and README coverage.
 - [x] Verify browser selection of Eritrea above overlapping dated Ethiopian geometry.
 - [x] Integrate the verified Eritrea review with source alternatives and unresolved questions available.
+
+### Liberia political compass review from 1800
+
+- [ ] Review all 16 features through 6 December 2026 against the documented Indigenous, Commonwealth, national and transitional jurisdictions.
+- [ ] Compare original annual readings and verified civil government, election and economic policy implementation within their scope.
+- [ ] Verify exact decisions in both atlas exports, SQLite and README coverage.
+- [ ] Check the historical and recent feature evidence in Playwright.
+- [ ] Integrate the verified Liberia review into the published atlas.
