@@ -442,6 +442,8 @@ def export_network(territories, last_year, compass, priors, geography, features,
             reference_areas_with_links.discard("BGD")
         if early_greek_reference:
             reference_areas_with_links.discard("GRC")
+        if year <= 1878 or replacement_reference_units("355", year):
+            reference_areas_with_links.discard("BGR")
         if eritrea_overlay or assab_scope:
             reference_areas_with_links.discard("ERI")
         if northern_korea_reference:

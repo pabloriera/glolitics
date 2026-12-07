@@ -2208,6 +2208,9 @@ test('keeps Bulgaria’s 1885 union and Dobruja institutional scope separate fro
     const frame: NetworkFrame = await response.json();
     const node = frame.nodes.find(({ unit }) => unit === 'BGR');
     expect(node?.evidence).toMatchObject({ vdem: { record: '152' }, lied: { record: '355/152' } });
+    if (node?.id === 'ref:BGR') {
+      expect(frame.links.some(([left, right]) => left === node.id || right === node.id)).toBe(false);
+    }
     return node;
   }));
   expect(cases.map((node) => node?.id)).toEqual([
