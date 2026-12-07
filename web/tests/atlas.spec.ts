@@ -2199,3 +2199,57 @@ test('keeps Malawi’s recent programme and authority estimate paired across vie
   await expect(graph.locator('[data-feature="authority"] dd')).toHaveText('≈-0.63');
   await expect(graph.locator('[data-feature="legislative-checks"] dd')).toHaveText('—');
 });
+
+test('keeps Guatemala’s regional reference distinct through federation and sovereignty', async ({ page }) => {
+  await openAtlas(page, '?year=1838&view=network&node=ref:GTM&feature=authority');
+  const graph = governmentEvidence(page);
+  const territory = evidence(page);
+  const federation = 'State of Guatemala during the federation’s dissolution';
+  for (const [mode, panel] of [['Network', graph], ['Territory', territory]] as const) {
+    await page.getByRole('button', { name: mode, exact: true }).click();
+    await expect(panel.getByRole('heading', { name: federation, exact: true })).toBeVisible();
+    await panel.getByText('Territory review', { exact: true }).click();
+    await expect(panel.getByText(/broader source definitions still overlap this year/)).toBeVisible();
+  }
+  await yearField(page).press('ArrowRight');
+  const sovereign = 'Sovereign State of Guatemala';
+  await expect(territory.getByRole('heading', { name: sovereign, exact: true })).toBeVisible();
+  await page.getByRole('button', { name: 'Network', exact: true }).click();
+  await expect(graph.getByRole('heading', { name: sovereign, exact: true })).toBeVisible();
+  await expect(graph.getByText('Guatemala City', { exact: true })).toBeVisible();
+});
+
+test('preserves Guatemala’s 1985 legislative reading and the separate civilian accession', async ({ page }) => {
+  await openAtlas(page, '?year=1985&view=network&node=gw:90&feature=elected-executive');
+  const graph = governmentEvidence(page);
+  const territory = evidence(page);
+  const executive = '[data-feature="elected-executive"] dd';
+  for (const [mode, panel] of [['Network', graph], ['Territory', territory]] as const) {
+    await page.getByRole('button', { name: mode, exact: true }).click();
+    await expect(panel.getByRole('heading', { name: 'Guatemala during the civilian election transition', exact: true })).toBeVisible();
+    await expect(panel.locator(executive)).toHaveText('—');
+    await expect(panel.locator('[data-feature="elected-legislature"] dd')).toHaveText('1.00');
+    await panel.getByText('Territory review', { exact: true }).click();
+    await expect(panel.getByText('Original source value').locator('..')).toHaveText('Original source value · 1.00');
+    await expect(panel.getByText(/installation 14 January 1986/)).toBeVisible();
+  }
+  await yearField(page).press('ArrowRight');
+  await expect(territory.locator(executive)).toHaveText('1.00');
+  await page.getByRole('button', { name: 'Network', exact: true }).click();
+  await expect(graph.locator(executive)).toHaveText('1.00');
+});
+
+test('shows Guatemala’s implemented 2026 programme alongside a provisional authority estimate', async ({ page }) => {
+  await openAtlas(page, '?year=2026&view=network&node=ref:GTM&feature=economic');
+  const graph = governmentEvidence(page);
+  const territory = evidence(page);
+  await expect(graph.locator('[data-feature="economic"] dd')).toHaveText('-0.38');
+  await expect(graph.locator('[data-feature="authority"] dd')).toHaveText(/^≈\s*-0.63$/);
+  for (const [mode, panel] of [['Network', graph], ['Territory', territory]] as const) {
+    await page.getByRole('button', { name: mode, exact: true }).click();
+    await panel.getByText('Territory review', { exact: true }).click();
+    await expect(panel.getByText(/reintroduced domestic rice purchase requirement/)).toBeVisible();
+  }
+  await expect(territory.locator('.compass-numbers strong').first()).toHaveText('-0.38');
+  await expect(territory.locator('.compass-numbers strong').nth(1)).toHaveText(/^≈\s*-0.63$/);
+});
