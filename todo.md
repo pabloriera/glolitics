@@ -2755,9 +2755,9 @@ Follow up on early local scopes and economic evidence, the final date of the 201
 ### Hungary political feature review from 1800
 
 - [x] Verify the Habsburg, Dual Monarchy, 1918–1920, occupation, 1956 and modern governing and geographic scopes.
-- [ ] Audit all sixteen features through 6 December 2026 with the original sources and uncertainties preserved.
-- [ ] Check implemented economic measures at the 2020–2021 coverage boundary and under the 2026 government.
-- [ ] Verify exact atlas exports, SQLite, README coverage and desktop and mobile checks.
+- [x] Audit all sixteen features through 6 December 2026 with the original sources and uncertainties preserved.
+- [x] Check implemented economic measures at the 2020–2021 coverage boundary and under the 2026 government.
+- [x] Verify exact atlas exports, SQLite, README coverage and desktop and mobile checks.
 - [ ] Integrate the verified Hungary review in the atlas.
 
 ### Portugal political compass review from 1800

@@ -2627,3 +2627,59 @@ test('keeps Portugal’s European regency and divided Liberal Wars institutions 
   expect(cases[8]?.label).toBe('Portuguese Estado Novo');
   expect(cases[9]?.label).toBe('Portuguese revolutionary transition');
 });
+
+test('keeps Hungary’s reviewed readings separate from the imperial and wartime outlines', async ({ page, request }) => {
+  const years = [1815, 1816, 1867, 1917, 1918, 1937, 1938, 1944, 1946, 1947, 2020, 2021, 2026];
+  const frames = new Map(await Promise.all(years.map(async (year) => {
+    const response = await request.get(`data/network/${year}.json`);
+    expect(response.ok()).toBeTruthy();
+    return [year, await response.json() as NetworkFrame] as const;
+  })));
+  for (const year of [1816, 1867, 1917]) {
+    const frame = frames.get(year)!;
+    expect(frame.foregroundReferences).toContain('HUN');
+    expect(frame.nodes.find(({ id }) => id === 'gw:300')).toMatchObject({ unit: 'cow-300' });
+    expect(frame.nodes.find(({ id }) => id === 'ref:HUN')).toMatchObject({ unit: 'HUN', geography: 'reference' });
+    expect(frame.links.some(([left, right]) => left === 'gw:300' || right === 'gw:300')).toBe(true);
+    expect(frame.links.some(([left, right]) => left === 'ref:HUN' || right === 'ref:HUN')).toBe(false);
+  }
+  expect(frames.get(1815)?.foregroundReferences).toBeUndefined();
+  expect(frames.get(1917)?.nodes.find(({ id }) => id === 'ref:HUN')?.seat).toBe('Budapest');
+  for (const year of [1918, 1937, 1947]) {
+    expect(frames.get(year)?.foregroundReferences).toBeUndefined();
+    expect(frames.get(year)?.nodes.find(({ id }) => id === 'gw:310')?.unit).toBe('HUN');
+  }
+  for (const year of [1938, 1944, 1946]) {
+    const frame = frames.get(year)!;
+    expect(frame.foregroundReferences).toContain('HUN');
+    expect(frame.nodes.find(({ id }) => id === 'gw:310')).toMatchObject({ unit: null, vector: Array(16).fill(null) });
+    expect(frame.nodes.find(({ id }) => id === 'ref:HUN')).toMatchObject({ unit: 'HUN', geography: 'reference' });
+    expect(frame.links.some(([left, right]) => left === 'gw:310' || right === 'gw:310')).toBe(true);
+  }
+  for (const year of [2020, 2021, 2026]) {
+    const local = frames.get(year)?.nodes.find(({ id }) => id === 'ref:HUN');
+    expect(local?.compass[0]?.source).toBe('policy');
+    expect(local?.vector[0]).toBe(-0.75);
+  }
+
+  await openAtlas(page, '?year=1944&feature=elected-executive');
+  const territory = evidence(page);
+  const graph = governmentEvidence(page);
+  const label = 'Hungary geographic reference excluding wartime annexations';
+  await clickMapPoint(page, 19.4, 47.1);
+  await expect(territory.getByRole('heading', { name: 'Hungary', exact: true })).toBeVisible();
+  await expect(territory.locator('[data-feature="authority"] dd')).toHaveText('0.41');
+  await expect(territory.locator('[data-feature="elected-executive"] dd')).toHaveText('—');
+  await page.getByRole('button', { name: 'Network', exact: true }).click();
+  await expect(graph.getByRole('heading', { name: label })).toBeVisible();
+  await expect(graph.locator('[data-feature="elected-executive"] dd')).toHaveText('—');
+  await graph.getByText('Territory review', { exact: true }).click();
+  await expect(graph.getByText('Original source value').locator('..')).toHaveText('Original source value · 1.00');
+
+  await openAtlas(page, '?year=2026&view=network&node=ref:HUN&feature=economic');
+  await expect(graph.locator('[data-feature="economic"] dd')).toHaveText('-0.75');
+  await expect(graph.locator('[data-feature="authority"] dd')).toHaveText(/^≈/);
+  await page.getByRole('button', { name: 'Territory', exact: true }).click();
+  await expect(territory.locator('.compass-numbers strong').first()).toHaveText('-0.75');
+  await expect(territory.locator('.compass-numbers strong').nth(1)).toHaveText(/^≈/);
+});
