@@ -668,3 +668,55 @@ test('shows the original Iraqi sovereignty field separately from the 2003 select
   await territory.getByText('Territory review', { exact: true }).click();
   await expect(territory.getByText('Original source value').locator('..')).toHaveText('Original source value · 1.00');
 });
+
+test('joins Vietnamese institutions only to the matching dated geography', async ({ request }) => {
+  const compass = await request.get('data/compass.json');
+  expect(compass.ok()).toBeTruthy();
+  const { frames } = await compass.json();
+  const frame = async (year: number): Promise<NetworkFrame> => {
+    const response = await request.get(`data/network/${year}.json`);
+    expect(response.ok()).toBeTruthy();
+    return response.json();
+  };
+  const node = (record: NetworkFrame, code: string) => record.nodes.find(({ id }) => id === `gw:${code}`);
+  const [colonial, parallel, divided, transition, unified] = await Promise.all([
+    frame(1902), frame(1949), frame(1954), frame(1975), frame(1976),
+  ]);
+
+  expect(node(colonial, '815')?.unit).toBe('vdem-35');
+  expect(node(colonial, '815')?.compass[1]).toMatchObject({ source: 'vdem' });
+  expect(node(parallel, '815')?.unit).toBeNull();
+  expect(node(parallel, '815')?.compass[1]).toMatchObject({ source: 'estimate' });
+  expect(parallel.coveredReferences?.VNM?.vector[1]).toBe(frames[1949].units.VNM.y[0]);
+  expect(frames[1949].units['vdem-35'].y[0]).toBe(0.624);
+
+  expect(node(divided, '816')?.label).toBe('Democratic Republic of Viet Nam');
+  expect(node(divided, '816')?.vector[1]).toBe(frames[1954].units.VNM.y[0]);
+  expect(node(divided, '817')?.label).toBe('State of Viet Nam');
+  expect(node(divided, '817')?.vector[1]).toBe(frames[1954].units['cow-817'].y[0]);
+  expect(node(transition, '816')?.unit).toBeNull();
+  expect(node(transition, '817')).toBeUndefined();
+  expect(frames[1975].units['cow-817'].y[0]).toBe(0.056);
+  expect(node(unified, '816')?.label).toBe('Socialist Republic of Viet Nam');
+  expect(node(unified, '816')?.vector[1]).toBe(frames[1976].units.VNM.y[0]);
+});
+
+test('shows the separate northern score in both Viet Nam map views', async ({ page }) => {
+  await openAtlas(page, '?year=1954&view=network&node=gw:816&feature=authority');
+  const graph = governmentEvidence(page);
+  await expect(graph.getByRole('heading', { name: 'Democratic Republic of Viet Nam' })).toBeVisible();
+  await expect(graph.locator('[data-feature="authority"] dd')).toHaveText('0.60');
+  await page.getByRole('button', { name: 'Territory', exact: true }).click();
+  const territory = evidence(page);
+  await expect(territory.getByRole('heading', { name: 'Democratic Republic of Viet Nam' })).toBeVisible();
+  await expect(territory.locator('.compass-numbers strong').nth(1)).toHaveText('+0.60');
+});
+
+test('opens a reference panel for Viet Nam during the competing 1949 governments', async ({ page }) => {
+  await openAtlas(page, '?year=1949&area=m49-704&feature=authority');
+  const territory = evidence(page);
+  await expect(territory.locator('.compass-numbers strong').nth(1)).toHaveText('+0.39');
+  await expect(territory.getByText('Present-day geographic reference', { exact: true })).toBeVisible();
+  await territory.getByText('Territory review', { exact: true }).click();
+  await expect(territory.getByText(/The annual measurements describe the DRV only/)).toBeVisible();
+});
