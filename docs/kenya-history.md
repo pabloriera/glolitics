@@ -17,6 +17,8 @@ Kenya’s **9 August 2022** presidential election result was announced on **15 A
 
 The **23 August 2022** gazette lists winning governor and deputy tickets, party names or independent status, and winning vote totals. The current governor directory was retrieved on **1 December 2026**. Entries preserve that observation with open installation dates where additional evidence is needed. Meru illustrates why the two records matter. The gazette lists Kawira Mwangaza as governor-elect and Isaac Mutuma M’Ethingia as her deputy, and the later directory lists Mutuma as governor. [2022 Kenya Gazette, pp. 6701–6703](https://iebc.or.ke/uploads/resources/p3sivVm8LM.pdf) · [Council of Governors directory](https://cog.go.ke/current-governors/)
 
+The political feature review scopes Protectorate, colonial, independent and devolved evidence from 1800, and records recent economic programme choices and remaining gaps. [Kenya political feature review](kenya-compass-review.md)
+
 ## Query the Meru election and later officeholder
 
 The query returns one row for the 2022 election and a separate row for the Council of Governors directory.
