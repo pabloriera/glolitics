@@ -2163,3 +2163,11 @@
 - [x] Compare dated economic implementation and original alternatives around the 2020 source cutoff, using independently documented 2016–26 programme evidence.
 - [x] Verify the database, README coverage and all 3,632 annual decisions in both atlas exports.
 - [ ] Expand historical and local programme evidence and compare the 14 auxiliary features with future 2026 source releases. [France feature review](docs/france-compass-review.md)
+
+### Yemen political compass review from 1800
+
+- [x] Verify dated regional, colonial, northern, southern and contemporary governing jurisdictions across all 16 atlas features. [Yemen compass review](docs/yemen-compass-review.md)
+- [x] Review actual economic measures and constraints on assigning national values through 6 December 2026.
+- [x] Validate candidate decisions, native and unified geography in both atlas views, and the SQLite and README checks.
+- [ ] Integrate the verified Yemen review into both published atlas views.
+- [ ] Research scoped wage payments, import and port activity, and a comparable institution snapshot for the separate recent administrations.

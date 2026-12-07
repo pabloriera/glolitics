@@ -36,9 +36,10 @@ function ModelEvidence({ estimate, evidence, failed }: {
   </>;
 }
 
-export function CompassEvidence({ compass, unit, year, parties, parlGovUrl, modelEvidence, reference, evidenceFailed }: {
+export function CompassEvidence({ compass, unit, year, parties, parlGovUrl, modelEvidence, reference, evidenceFailed, authorityScope }: {
   compass: Compass; unit?: CompassUnit; year: number; parties: PartyPosition[]; parlGovUrl: string;
   modelEvidence: Record<string, EstimateEvidence> | null; reference: boolean; evidenceFailed: boolean;
+  authorityScope?: string;
 }) {
   const x = unit?.x;
   const y = unit?.y;
@@ -109,6 +110,7 @@ export function CompassEvidence({ compass, unit, year, parties, parlGovUrl, mode
         <summary>Liberty–authority evidence</summary>
         {y ? <>
           <p>{y[4]} · Country-year institutions</p>
+          {authorityScope && <p>{authorityScope}</p>}
           {y[1] != null && y[2] != null && <p>Reported uncertainty {signed(y[1])} to {signed(y[2])}</p>}
           <a href={institutionalSource} target="_blank" rel="noreferrer">V-Dem v16 · {y[3]} · Liberal component index <ArrowUpRight size={12} /></a>
         </> : estimatedY ? <ModelEvidence estimate={estimatedY} evidence={modelEvidence?.[estimatedY[2]]} failed={evidenceFailed} />

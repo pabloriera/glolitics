@@ -21,7 +21,7 @@ export type FeatureRecord = {
   compass: ({ source: string; strength: number; asOf?: string } & Evidence | null)[];
 };
 export type NetworkNode = FeatureRecord & {
-  id: string; area: string; unit: string | null; label: string; seat: string | null; point: [number, number];
+  id: string; area: string; unit: string | null; institutionUnit?: string; label: string; seat: string | null; point: [number, number];
   geography: 'reference' | 'europe' | 'cshapes'; seatSource: { source?: string; title?: string; url?: string } | null;
 };
 export type NetworkFrame = {

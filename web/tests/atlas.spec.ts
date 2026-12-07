@@ -1,4 +1,5 @@
 import { expect, test, type Page } from '@playwright/test';
+import type { NetworkFrame } from '../src/network';
 
 async function openAtlas(page: Page, query = '?') {
   await page.goto(query);
@@ -488,4 +489,71 @@ test('opens full documentation with sources and the glossary and returns to the 
   await expect(yearField(page)).toHaveValue('1940');
   await expect(page.getByLabel('Color by')).toHaveValue('sovereignty');
   await expect(governmentEvidence(page).getByRole('heading', { name: 'British India' })).toBeVisible();
+});
+
+test('keeps Yemeni institutional and economic series paired with their dated geography', async ({ request }) => {
+  const loadFrame = async (year: number): Promise<NetworkFrame> => {
+    const response = await request.get(`data/network/${year}.json`);
+    expect(response.ok()).toBeTruthy();
+    return response.json();
+  };
+  const [imamate, divided, united, dated, reference, world] = await Promise.all([
+    loadFrame(1918), loadFrame(1989), loadFrame(1990), loadFrame(2019), loadFrame(2020),
+    request.get('data/world.json'),
+  ]);
+  expect(imamate.nodes.find(({ id }) => id === 'gw:678')?.compass[1]).toMatchObject({ source: 'vdem' });
+
+  const north = divided.nodes.find(({ id }) => id === 'gw:678');
+  const south = divided.nodes.find(({ id }) => id === 'gw:680');
+  expect(north?.vector.slice(0, 2)).toEqual([0.75, 0.59]);
+  expect(north?.compass[0]).toMatchObject({ source: 'gli', scope: 'Saleh al-Hashidi' });
+  expect(north?.evidence.lied).toMatchObject({ record: '678/14' });
+  expect(south?.vector.slice(0, 2)).toEqual([-0.75, 0.394]);
+  expect(south?.evidence.lied).toMatchObject({ record: '680/23' });
+
+  const unified = united.nodes.find(({ id }) => id === 'gw:678');
+  expect(unified?.unit).toBe('YEM');
+  expect(unified?.vector.slice(0, 2)).toEqual([0.75, 0.388]);
+  expect(unified?.evidence.lied).toMatchObject({ record: '679/14' });
+  expect(united.nodes.some(({ id }) => id === 'gw:680')).toBe(false);
+  expect(dated.nodes.find(({ id }) => id === 'gw:678')?.seriesNote?.[0]).toContain('competing governments');
+  expect(reference.nodes.find(({ id }) => id === 'ref:YEM')?.geography).toBe('reference');
+
+  expect(world.ok()).toBeTruthy();
+  const shapes = (await world.json()).boundaries.features.map(
+    ({ properties }: { properties: { code: string; from: number; to: number } }) => properties,
+  );
+  expect(shapes).toEqual(expect.arrayContaining([
+    expect.objectContaining({ code: '680', to: 19900521 }),
+    expect.objectContaining({ code: '678', from: 19900522 }),
+    expect.objectContaining({ code: '678', to: 20191231 }),
+    expect.objectContaining({ code: 'YEM', from: 20200101 }),
+  ]));
+});
+
+test('shows the same northern Yemeni authority reading and source in both atlas views', async ({ page }) => {
+  await openAtlas(page, '?year=1989&view=network&node=gw:678&feature=authority');
+  const graph = governmentEvidence(page);
+  await expect(graph.getByRole('heading', { name: 'Yemen Arab Republic' })).toBeVisible();
+  await expect(graph.locator('[data-feature="economic"] dd')).toHaveText('0.75');
+  await expect(graph.locator('[data-feature="authority"] dd')).toHaveText('0.59');
+  await graph.getByText('Feature sources', { exact: true }).click();
+  await expect(graph.getByRole('link', { name: 'V-Dem Country-Year v16' }).first()).toBeVisible();
+
+  await page.getByRole('button', { name: 'Territory', exact: true }).click();
+  const territory = evidence(page);
+  await expect(territory.getByRole('heading', { name: 'Yemen Arab Republic' })).toBeVisible();
+  await expect(territory.locator('.compass-numbers strong').first()).toHaveText('+0.75');
+  await expect(territory.locator('.compass-numbers strong').nth(1)).toHaveText('+0.59');
+  await territory.getByText('Liberty–authority evidence', { exact: true }).click();
+  await expect(territory.getByText(/Northern republican institutions stay separate/)).toBeVisible();
+  await expect(territory.getByText('Reported uncertainty +0.48 to +0.73')).toBeVisible();
+  await expect(territory.getByRole('link', { name: 'V-Dem v16 · YEM · Liberal component index' })).toBeVisible();
+
+  await yearField(page).press('ArrowRight');
+  await expect(territory.getByRole('heading', { name: 'Republic of Yemen' })).toBeVisible();
+  await expect(territory.locator('.compass-numbers strong').nth(1)).toHaveText('+0.39');
+  await page.getByRole('button', { name: 'Network', exact: true }).click();
+  await expect(graph.getByRole('heading', { name: 'Republic of Yemen' })).toBeVisible();
+  await expect(graph.locator('[data-feature="authority"] dd')).toHaveText('0.39');
 });

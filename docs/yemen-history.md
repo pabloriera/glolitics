@@ -18,6 +18,8 @@ The election observations include the **1999**, **2006** and **2012** presidenti
 
 The **January 2026** reversal of STC control in Aden has separate evidence from the announcement of the council’s dissolution and its spokesman’s rejection. The council’s own November publications still describe Aidarous al-Zubaidi as president and affirm its independence claim. The record for the replacement of his seat on the internationally recognized Presidential Leadership Council cites the appointment decree. The evidence dates the transfer of powers to that council to **7 April 2022** and the chair’s installation to **19 April 2022**. [January reversal](https://commonslibrary.parliament.uk/research-briefings/cbp-10427/) · [Dissolution announcement](https://www.aljazeera.com/news/2026/1/9/yemens-separatist-southern-transitional-council-announces-its-dissolution) · [STC November statement](https://stcaden.com/posts/34585) · [PLC appointment decree](https://presidentalalimi.net/en/news1547.html)
 
+The political feature review records the northern, southern and unified comparison series from 1800, alongside recent economic measures with separate governing scope. [Yemen political feature review](yemen-compass-review.md)
+
 ## Query recent authority and claim attestations
 
 This query returns three dated November and December 2026 records for the internationally recognized chair, the head of the San‘a-based council, and the STC leadership claim.
