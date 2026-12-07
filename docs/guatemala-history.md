@@ -2,6 +2,8 @@
 
 Guatemala is 104th in the surface-area queue. The initial review covers 1526 onward, including earlier starts for terms still in progress at the boundary. It adds 321 authority records across Guatemala, two shared regional jurisdictions and 51 newly documented scopes. The election data distinguish voting, preliminary returns, declaration of results and taking office. [Research scope](world-history.md#research-order)
 
+The [political compass review](guatemala-compass-review.md) compares governing institutions and economic programme evidence in the atlas from 1800 through 6 December 2026.
+
 ## Historical and local authority
 
 - Kaqchikel co-rulers Belehe Qat and Cahi Imox are recorded through the 1530 surrender episode. The K’iche’ kingdom centred at Q’umarkaj and the Mam court at Zaculeu provide context for the 1526 boundary. The last central rulers documented for those courts fall immediately before it. Further records cover Lake Atitlán, Ixil and Uspantek jurisdictions, Verapaz and the Ch’orti’ borderlands with Honduras. [Highland chronology](https://en.wikipedia.org/wiki/Spanish_conquest_of_Guatemala) · [K’iche’ kingdom](https://en.wikipedia.org/wiki/K%CA%BCiche%CA%BC_Kingdom_of_Q%CA%BCumarkaj)

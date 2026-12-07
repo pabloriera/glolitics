@@ -2679,7 +2679,8 @@ Follow up on early local scopes and economic evidence, the final date of the 201
 ### Guatemala political compass review from 1800
 
 - [x] Verify the Captaincy General, provisional provinces, Mexican affiliation, federation, separate state and local governing scope in both views.
-- [ ] Review all 16 features through 6 December 2026 against original comparisons and dated Guatemalan records.
-- [ ] Verify implemented annual economic measures and institutional continuity with independent and primary sources.
-- [ ] Check the exact decisions in both atlas exports, SQLite, README coverage and Playwright.
+- [x] Review all 16 features through 6 December 2026 against original comparisons and dated Guatemalan records.
+- [x] Verify implemented annual economic measures and institutional continuity with independent and primary sources.
+- [x] Check the exact decisions in both atlas exports, SQLite and README coverage.
+- [ ] Check both atlas views in desktop and mobile Playwright.
 - [ ] Integrate the verified Guatemala review into the published atlas.
