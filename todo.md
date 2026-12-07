@@ -2357,3 +2357,12 @@
 - [x] Validate all 3,632 exact candidate feature-years in both atlas exports, the SQLite build and README coverage.
 - [ ] Integrate the verified decisions into the published atlas.
 - [ ] Research local governing institutions and election history, pre-1945 and 2023–2024 economic programmes, and comparable 2026 direct institutional readings.
+
+### Oman political compass review from 1800
+
+- [x] Audit all 16 features across the Sultanate, interior imamate, Dhofar and separate maritime jurisdictions. [Oman feature review](docs/oman-compass-review.md)
+- [x] Match the newly reviewed 1945–1970 sultanic leader readings through the dated geographic and institutional source identities while preserving the ordinary 1971 mapping.
+- [x] Compare documented implemented economic policies through 6 December 2026.
+- [x] Validate all 3,632 feature-years in both atlas exports, SQLite and README. Desktop and mobile Playwright verify the selected and original Shura readings across the 2011 lawmaking transition.
+- [ ] Integrate the verified Oman decisions into the published atlas.
+- [ ] Extend historical economy and inland or Dhofari comparisons, review further economic domains and compare direct 2026 institutional observations as they become available.

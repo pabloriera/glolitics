@@ -9,9 +9,13 @@ from export_feature_reviews import WITHHOLD, reviewed_estimates
 
 FIRST_YEAR = 1526
 
-# GLI dates the two German governments from 1949. The countrycode COW
-# identifiers start later, while Gleditsch–Ward and V-Dem identify both.
-EARLY_GERMAN_GLI_IDS = {"260": "77", "265": "137"}
+# These GLI leadership series begin before the countrycode COW crosswalk.
+# During the audited years, Gleditsch–Ward and V-Dem identify the same unit.
+EARLY_GLI_IDS = {
+    "260": (1949, 1954, "77"),
+    "265": (1949, 1954, "137"),
+    "698": (1945, 1970, "187"),
+}
 
 
 def unambiguous_index(rows, column):
@@ -86,9 +90,10 @@ def coordinates(year, sources, programmes, baseline, checked_through, decisions,
 
     for code, estimate, holder, party, role in sources["leaders"].get(str(year), ()):
         key = cow.get(code)
-        if key is None and 1949 <= year <= 1954 and code in EARLY_GERMAN_GLI_IDS:
+        if key is None and code in EARLY_GLI_IDS:
+            start, end, vdem_id = EARLY_GLI_IDS[code]
             unit = gwn.get(code)
-            if unit == vdem.get(EARLY_GERMAN_GLI_IDS[code]):
+            if start <= year <= end and unit == vdem.get(vdem_id):
                 key = unit
         if key:
             economic[key]["gli"] = [estimate, "gli", holder, party, role, code]
