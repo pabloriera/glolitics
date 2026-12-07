@@ -1805,7 +1805,8 @@
 - [x] Verify the nineteenth release on the public atlas and confirm the source merge on `main`. Match the live register to the verified build and pass the desktop and mobile Thailand, Spain, and Turkmenistan checks, including the dated names and 2026 estimates. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
 - [x] Stage Cameroon and Papua New Guinea in both atlas exports and verify 204,640 annual decisions. Check their 2026 readings, historical scopes and retained original source values on desktop and mobile.
 - [x] Verify all 208,272 annual feature decisions across both atlas exports, including Cameroon, Papua New Guinea and Uzbekistan. Recheck Yemen’s dated joins and verify all 34 dated Bukhara joins, the 1920 boundary and independent Khiva.
-- [ ] Verify the twentieth release on the public atlas and confirm the source merge on `main`.
+- [x] Verify that the twentieth release reached `main` and Pages, and match the public register, HTML, JavaScript and representative historical and 2026 network frames to the tested build. Pass 14 local desktop and mobile cases plus six focused Playwright tests. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
+- [ ] Repeat Cameroon, Papua New Guinea and Uzbekistan checks on the public page when cloud requests stop returning HTTP 503.
 - [ ] Continue with Morocco, Sweden, and Iraq, then the remaining countries and other areas in the surface-area queue.
 - [x] Verify that Peru’s review register matches the documented 2022 and 2025 programme selections.
 
