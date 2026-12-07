@@ -2419,6 +2419,6 @@
 - [x] Match customary, French colonial and nationally governed scope to the original feature sources and dated map units.
 - [x] Check independently documented implemented economic measures across 2020–2021, the 2023 political transition and through 6 December 2026. [Gabon political feature review](docs/gabon-compass-review.md)
 - [x] Verify all 3,632 feature-years in both atlas exports, SQLite and the README.
-- [ ] Check the colonial scope and economic evidence panels in Territory and Network with Playwright.
+- [x] Check the 1940 colonial scope, the 2020–2021 economic source choice, and the 2026 evidence in Territory and Network with desktop and mobile Playwright.
 - [ ] Integrate the verified decisions into the published atlas.
 - [ ] Expand pre-independence economic evidence and review national institutional data for 2026 when comparable observations become available.
