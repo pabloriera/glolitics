@@ -820,3 +820,47 @@ test('makes Grand Duchy of Finland readings accessible alongside the Russian Emp
   await page.getByLabel('Color by').selectOption('authority');
   await expect(territory.getByText('Present-day geographic reference', { exact: true })).toBeVisible();
 });
+
+test('keeps separately scoped Polish readings through partitions and occupation', async ({ page, request }) => {
+  test.setTimeout(90_000);
+  const years = [1815, 1816, 1867, 1917, 1918, 1937, 1938, 1939, 1944, 1945];
+  const frames = new Map(await Promise.all(years.map(async (year) => {
+    const response = await request.get(`data/network/${year}.json`);
+    expect(response.ok()).toBeTruthy();
+    return [year, await response.json() as NetworkFrame] as const;
+  })));
+  for (const year of [1815, 1816, 1867, 1917, 1939, 1944]) {
+    const nodes = frames.get(year)!.nodes;
+    expect(nodes.find(({ id }) => id === 'ref:POL')).toMatchObject({ unit: 'POL', geography: 'reference' });
+    expect(nodes.some(({ id }) => id === 'gw:290')).toBe(false);
+  }
+  expect(frames.get(1816)!.nodes.some(({ id }) => id === 'gw:365')).toBe(true);
+  expect(frames.get(1816)!.links.some(([a, b]) => a === 'gw:365' || b === 'gw:365')).toBe(true);
+  for (const year of [1918, 1937, 1938, 1945]) {
+    expect(frames.get(year)!.nodes.find(({ id }) => id === 'gw:290')).toMatchObject({ unit: 'POL', geography: 'cshapes' });
+  }
+  expect(frames.get(1937)!.nodes.find(({ id }) => id === 'gw:291')).toMatchObject({ label: 'Danzig', unit: null });
+  expect(frames.get(1939)!.nodes.find(({ id }) => id === 'ref:POL')).toMatchObject({ label: 'Occupied Poland', seat: null });
+  expect(frames.get(1944)!.nodes.find(({ id }) => id === 'ref:POL')).toMatchObject({
+    label: 'Polish provisional institutions', seat: null, evidence: { vdem: { record: '17' } },
+  });
+
+  await openAtlas(page, '?year=1816&view=network&node=ref:POL&feature=civil-liberties');
+  await expect(governmentEvidence(page).getByRole('heading', { name: 'Congress Poland', exact: true })).toBeVisible();
+  await expect(governmentEvidence(page).getByText('Warsaw', { exact: true })).toBeVisible();
+  const civilLiberties = await governmentEvidence(page).locator('[data-feature="civil-liberties"] dd').textContent();
+  expect(civilLiberties).not.toBe('—');
+  await page.getByRole('button', { name: 'Territory', exact: true }).click();
+  await expect(evidence(page).locator('[data-feature="civil-liberties"] dd')).toHaveText(civilLiberties!);
+  await page.getByLabel('Color by').selectOption('authority');
+  await expect(evidence(page).getByText('Present-day geographic reference', { exact: true })).toBeVisible();
+
+  await openAtlas(page, '?year=1944&view=network&node=ref:POL&feature=civil-liberties');
+  await expect(governmentEvidence(page).getByRole('heading', { name: 'Polish provisional institutions', exact: true })).toBeVisible();
+  await expect(governmentEvidence(page).getByText('Area locator · seat undocumented')).toBeVisible();
+  await expect(governmentEvidence(page).locator('[data-feature="civil-liberties"] dd')).toHaveText('0.28');
+  await page.getByRole('button', { name: 'Territory', exact: true }).click();
+  await expect(evidence(page).locator('[data-feature="civil-liberties"] dd')).toHaveText('0.28');
+  await page.getByLabel('Color by').selectOption('authority');
+  await expect(evidence(page).getByText('Present-day geographic reference', { exact: true })).toBeVisible();
+});
