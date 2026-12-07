@@ -2551,7 +2551,9 @@ Follow up on Ottoman and mandate local policy evidence, legislative operation un
 
 ### Uruguay political compass review from 1800
 
-- [ ] Review the 16 features through 6 December 2026 within the documented local, colonial, rival, civic-military and constitutional jurisdictions.
-- [ ] Compare original annual datasets with historical evidence and verify implemented economic measures and contemporary political institutions.
-- [ ] Validate the exact review in both atlas exports, SQLite and README coverage.
+- [x] Review the 16 features through 6 December 2026 within the documented local, colonial, rival, civic-military and constitutional jurisdictions.
+- [x] Compare original annual datasets with historical evidence and verify implemented economic measures and contemporary political institutions.
+- [x] Validate all 3,632 feature-years and source originals in both atlas exports, SQLite and README coverage.
+- [ ] Verify the holdovers and 2026 estimates and programme in desktop Chromium.
 - [ ] Integrate the verified decisions into the published atlas.
+- [ ] Extend locally scoped Indigenous, colonial and rival-authority measures, verify additional economic policy domains before 1945, and reassess institutional continuity with the next direct source release. [Uruguay political feature review](docs/uruguay-compass-review.md)
