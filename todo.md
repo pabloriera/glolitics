@@ -2482,3 +2482,11 @@
 - [ ] Review 16 political features across dated institutions and implemented economic policies through 6 December 2026.
 - [ ] Verify the exact decisions and original alternatives in Territory and Network, SQLite and README coverage.
 - [ ] Integrate the verified decisions into the published atlas.
+
+
+### Laos political compass review from 1800
+
+- [ ] Audit sixteen features for the separately governed kingdoms, protectorate, wartime authorities and national governments.
+- [ ] Review implemented policies and comparable institutional evidence through 6 December 2026.
+- [ ] Verify both staged atlas exports, the shared database and README.
+- [ ] Integrate the verified Laos decisions into the published atlas.
