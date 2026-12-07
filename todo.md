@@ -2225,3 +2225,11 @@
 - [x] Verify the exact decisions in both atlas exports, the database build and README summary.
 - [x] Integrate the verified Uzbekistan decisions into both atlas exports.
 - [ ] Find additional early local institutional measurements, 2022–2024 programme implementation and comparable 2026 auxiliary data.
+
+### Zimbabwe political compass review from 1800
+
+- [x] Verify locally documented authorities, colonial and effective administration, institutions and all 16 features through 6 December 2026. [Zimbabwe feature review](docs/zimbabwe-compass-review.md)
+- [x] Verify implemented economic measures and preserve uncertainty and conflicting observations.
+- [x] Validate the database, README summary and decisions in both atlas exports.
+- [ ] Integrate the verified decisions into the published atlas.
+- [ ] Find additional local evidence on precolonial political institutions, 2022–2024 economic programmes and comparable 2026 institutional measurements.
