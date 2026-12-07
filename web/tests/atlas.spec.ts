@@ -820,3 +820,70 @@ test('makes Grand Duchy of Finland readings accessible alongside the Russian Emp
   await page.getByLabel('Color by').selectOption('authority');
   await expect(territory.getByText('Present-day geographic reference', { exact: true })).toBeVisible();
 });
+
+test('joins Piedmont–Sardinia within its dated source extent and retains separate Italian series', async ({ request }) => {
+  const compass = await request.get('data/compass.json');
+  expect(compass.ok()).toBeTruthy();
+  const { frames } = await compass.json();
+  const frame = async (year: number): Promise<NetworkFrame> => {
+    const response = await request.get(`data/network/${year}.json`);
+    expect(response.ok()).toBeTruthy();
+    return response.json();
+  };
+  const [restored, enlargement, unification, wartime] = await Promise.all([
+    frame(1816), frame(1859), frame(1861), frame(1944),
+  ]);
+  expect(restored.nodes.find(({ id }) => id === 'gw:10023')).toMatchObject({
+    label: 'Kingdom of Piedmont–Sardinia', unit: 'vdem-373', seat: 'Turin',
+    evidence: { vdem: { record: '373' }, lied: { record: '325/373' } },
+  });
+  expect(enlargement.nodes.some(({ id }) => id === 'gw:10023')).toBeFalsy();
+  expect(frames[1859].units['vdem-373'].y[3]).toBe('SPD');
+  expect(unification.nodes.some(({ id }) => id === 'gw:325')).toBeFalsy();
+  expect(unification.coveredReferences?.ITA?.vector[1]).toBe(-0.202);
+  expect(unification.nodes.find(({ id }) => id === 'gw:327')?.unit).toBe('VAT');
+  expect(wartime.nodes.find(({ id }) => id === 'gw:325')).toMatchObject({
+    unit: 'ITA', institutionUnit: 'ITA', label: 'Italy during divided wartime rule',
+  });
+  expect(wartime.nodes.find(({ id }) => id === 'ref:VAT')?.unit).toBe('VAT');
+  expect(wartime.nodes.find(({ id }) => id === 'ref:SMR')?.unit).toBe('SMR');
+  expect(frames[2020].units.ITA.x.slice(0, 2)).toEqual([-0.75, 'policy']);
+  expect(frames[2021].units.ITA.x.slice(0, 2)).toEqual([-0.75, 'policy']);
+  expect(frames[2022].units.ITA.economicAlternatives[0].slice(0, 2)).toEqual([0.18, 'parlgov']);
+});
+
+test('shows divided wartime Italy and an independent microstate in both atlas views', async ({ page }) => {
+  test.setTimeout(90_000);
+  await page.goto('?year=1944&view=network&node=gw:325&feature=authority');
+  const graph = governmentEvidence(page);
+  await expect(graph.getByRole('heading', { name: 'Italy during divided wartime rule' })).toBeVisible({ timeout: 45_000 });
+  await expect(graph.locator('[data-feature="authority"] dd')).toHaveText('0.34');
+  await graph.getByText('Feature sources', { exact: true }).click();
+  await expect(graph.getByText(/held different and changing areas/)).toBeVisible();
+
+  await page.getByRole('button', { name: 'Territory', exact: true }).click();
+  const territory = evidence(page);
+  await expect(territory.getByRole('heading', { name: 'Italy during divided wartime rule' })).toBeVisible();
+  await expect(territory.locator('.compass-numbers strong').nth(1)).toHaveText('+0.34');
+  await territory.getByText('Liberty–authority evidence', { exact: true }).click();
+  await expect(territory.getByText(/held different and changing areas/)).toBeVisible();
+
+  await page.getByLabel('Explore a territory').selectOption('m49-336');
+  await expect(territory.getByRole('heading', { name: /Holy See|Vatican/ })).toBeVisible();
+  await page.getByRole('button', { name: 'Network', exact: true }).click();
+  await expect(graph.getByRole('heading', { name: 'Vatican' })).toBeVisible();
+});
+
+test('preserves Italy’s original 1945 suffrage reading alongside the legal right in both atlas views', async ({ page }) => {
+  test.setTimeout(90_000);
+  await page.goto('?year=1945&view=network&node=gw:325&feature=female-suffrage');
+  const graph = governmentEvidence(page);
+  await expect(graph.locator('[data-feature="female-suffrage"] dd')).toHaveText('—', { timeout: 45_000 });
+  await graph.getByText('Territory review', { exact: true }).click();
+  await expect(graph.getByText('Original source value').locator('..')).toHaveText('Original source value · 0.00');
+  await page.getByRole('button', { name: 'Territory', exact: true }).click();
+  const territory = evidence(page);
+  await expect(territory.locator('[data-feature="female-suffrage"] dd')).toHaveText('—');
+  await territory.getByText('Territory review', { exact: true }).click();
+  await expect(territory.getByText(/Italian law extended the vote/)).toBeVisible();
+});
