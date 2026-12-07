@@ -2388,3 +2388,11 @@
 - [x] Validate all 3,632 exact candidate feature-years in both atlas exports, the SQLite build and README coverage.
 - [ ] Integrate the verified decisions into the published atlas.
 - [ ] Expand separately scoped local and Bangsamoro institutional evidence, early and 2022–2024 economic evidence, and direct 2026 institutional measurements.
+
+### Burkina Faso political compass review from 1800
+
+- [ ] Audit all 16 features across local authorities, divided and reconstituted Upper Volta, independent governments and recent transitional regimes.
+- [x] Verify the dated source joins on both sides of the colonial partition, French Community autonomy, 1960 independence and 1984 renaming.
+- [ ] Compare documented implemented economic policies through 6 December 2026.
+- [ ] Validate the staged audit in both atlas exports, SQLite and README.
+- [ ] Integrate the verified Burkina Faso decisions into the published atlas.
