@@ -1,6 +1,6 @@
 # Guyana authority history
 
-Guyana is 83rd in the surface-area research queue. This initial review covers 1526–2026. Recorded jurisdictions include local and regional authorities and changes in colonial and national government.
+Guyana is 83rd in the surface-area research queue. This initial review covers 1526–2026. Recorded jurisdictions include local and regional authorities and changes in colonial and national government. [Political feature review, 1800–2026](guyana-compass-review.md)
 
 | Scope | Recorded authorities | Follow-up |
 | --- | --- | --- |
