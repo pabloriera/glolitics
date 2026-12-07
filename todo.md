@@ -2400,3 +2400,10 @@
 - [x] Validate all 3,632 feature-years in both atlas exports, SQLite and README. Desktop and mobile Playwright verify the source gap and the restored 1947 territory in Territory and Network.
 - [ ] Integrate the verified Burkina Faso decisions into the published atlas.
 - [ ] Extend local economic, labour and institutional research, add comparable programme evidence for 2022–2024, and check newly available 2026 institutional observations.
+
+### United Kingdom political compass review from 1800
+
+- [x] Reconcile Great Britain, the 1801 union and the 1919–1923 Irish transition with the original political and boundary sources. [United Kingdom political feature review](docs/united-kingdom-compass-review.md)
+- [ ] Check the 16 features at dated transitions in rights, devolution and parliamentary government, with recent economic programme evidence through 6 December 2026.
+- [ ] Verify the selected and original readings in both atlas exports, SQLite and README coverage.
+- [ ] Integrate the verified decisions into the published atlas.
