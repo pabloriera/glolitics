@@ -1877,7 +1877,7 @@
 - [x] Stage North Korea’s political feature review and verify 363,904 feature-years in Territory and Network. Check the historical Korean capital names, independently sourced economic programmes and the original legislative readings with their documented inactive interval.
 - [x] Integrate the North Korea, Malawi and Benin reviews in surface-area order. Verify 371,168 feature-years and compare all new intervals with SQLite. Preserve original source observations and unresolved intervals, and verify historical boundaries and unaffected links in all 227 frames.
 - [x] Verify the combined register, exact decisions, original boundaries, affected references, SQLite and README. Pass 19 Python checks and 14 production Playwright checks on desktop and mobile, including the Korean historical seats, Nyasaland federation scope, and Malawi and Benin source discrepancies.
-- [ ] Publish the thirty-fifth release. Verify the source merge on `main`, compare the live files with the audited build, and check both views on desktop and mobile.
+- [x] Publish the thirty-fifth release and verify the source merge on `main`. Match the live register, application, boundary files and twenty-one Network frames to the audited build. Pass twelve production release cases and six public release cases in both atlas views on desktop and mobile. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
 - [x] Verify that Peru’s review register matches the documented 2022 and 2025 programme selections.
 
 ### Russia political compass review from 1800
@@ -2657,7 +2657,7 @@ Follow up on early local scopes and economic evidence, the final date of the 201
 - [x] Compare source observations against civilian policy implementation, documented government changes, and scope of access.
 - [x] Verify all 3,632 feature-year decisions in both atlas exports, SQLite and README coverage.
 - [x] Check the historical capital names, 1947/48 occupation transition and recent programme and estimate parity in Playwright.
-- [ ] Integrate the verified review into the published atlas.
+- [x] Integrate the verified review into the published atlas.
 - [ ] Extend northern local measures before partition and verified region-specific implementation and current institutional data. [North Korea political feature review](docs/north-korea-compass-review.md)
 
 ### Malawi political compass review from 1800
@@ -2665,7 +2665,7 @@ Follow up on early local scopes and economic evidence, the final date of the 201
 - [x] Reconcile local, protectorate, federal and national jurisdictions with the comparative observations and atlas geography. [Malawi political compass review](docs/malawi-compass-review.md)
 - [x] Review all 16 features and independently documented policy implementation through 6 December 2026.
 - [x] Verify the exact decisions in SQLite, the README and both atlas exports, and check both map views in Playwright.
-- [ ] Integrate the verified decisions into the published atlas.
+- [x] Integrate the verified decisions into the published atlas.
 
 ### Benin political feature review from 1800
 
@@ -2674,4 +2674,4 @@ Follow up on early local scopes and economic evidence, the final date of the 201
 - [x] Check comparable 2020–2026 implemented economic measures and the 2026 institutional succession.
 - [x] Verify the decisions in both atlas views, SQLite and README coverage.
 - [x] Check the scoped Benin evidence in desktop and mobile Chromium.
-- [ ] Integrate the verified Benin review in the atlas. The 2026 review retains one confirmed programme domain and geographic priors.
+- [x] Integrate the verified Benin review in the atlas. The 2026 review retains one confirmed programme domain and geographic priors.
