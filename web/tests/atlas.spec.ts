@@ -1455,3 +1455,49 @@ test('preserves Wallachian, Romanian wartime and national evidence at the scoped
   expect(occupation).toMatchObject({ id: 'ref:ROU', label: 'Romanian wartime institutions' });
   expect(republic).toMatchObject({ id: 'gw:360' });
 });
+
+test('keeps Syria mandate states and the UAR regional reading on their own scopes', async ({ page, request }) => {
+  test.setTimeout(90_000);
+  const years = [1917, 1918, 1919, 1920, 1922, 1938, 1939, 1945, 1946, 1957, 1958, 1959, 1960, 1961, 1967, 2011, 2025];
+  const frames = new Map(await Promise.all(years.map(async (year) => {
+    const response = await request.get(`data/network/${year}.json`);
+    expect(response.ok()).toBeTruthy();
+    return [year, await response.json() as NetworkFrame] as const;
+  })));
+  for (const year of [1917, 1918, 1919, 1920, 1922, 1938]) {
+    const frame = frames.get(year)!;
+    expect(frame.nodes.find(({ id }) => id === 'ref:SYR')).toMatchObject({ unit: 'SYR', geography: 'reference' });
+    expect(frame.nodes.some(({ id }) => id === 'gw:652')).toBe(false);
+    expect(frame.nodes.some(({ id }) => id === 'gw:640')).toBe(true);
+  }
+  expect(frames.get(1917)!.nodes.find(({ id }) => id === 'ref:SYR')?.seat).toBeNull();
+  expect(frames.get(1918)!.nodes.find(({ id }) => id === 'ref:SYR')?.seat).toBe('Damascus (Arab administration)');
+  expect(frames.get(1945)!.nodes.find(({ id }) => id === 'gw:652')).toMatchObject({
+    label: 'Syrian Republic before French troop withdrawal', unit: 'SYR', compass: [{ source: 'gli' }, { source: 'vdem' }],
+  });
+  for (const year of [1939, 1946, 1957, 1958, 1959, 1960, 1961, 1967, 2011]) {
+    const frame = frames.get(year)!;
+    const node = frame.nodes.find(({ id }) => id === 'gw:652');
+    expect(node).toMatchObject({ unit: 'SYR', geography: 'cshapes' });
+    expect(node!.vector).toEqual(frame.coveredReferences!.SYR.vector);
+    expect(frame.nodes.find(({ id }) => id === 'gw:651')?.unit).not.toBe('SYR');
+    expect(frame.nodes.find(({ id }) => id === 'gw:660')?.unit).not.toBe('SYR');
+  }
+  for (const year of [1958, 1959, 1960]) {
+    const node = frames.get(year)!.nodes.find(({ id }) => id === 'gw:652');
+    expect(node!.label).toBe('Syrian Region of the United Arab Republic');
+    expect(node!.vector[0]).toBe(-0.75);
+  }
+  expect(frames.get(1961)!.nodes.find(({ id }) => id === 'gw:652')!.vector[0]).toBe(0.75);
+  expect(frames.get(2025)!.nodes.find(({ id }) => id === 'ref:SYR')?.label)
+    .toBe('Syria transitional administration geographic reference');
+
+  await openAtlas(page, '?year=1922&view=network&node=ref:SYR&feature=civil-liberties');
+  const graph = governmentEvidence(page);
+  await expect(graph.getByRole('heading', { name: 'Syrian Federation geographic reference' })).toBeVisible();
+  await expect(graph.locator('[data-feature="civil-liberties"] dd')).toHaveText('0.26');
+  await page.getByRole('button', { name: 'Territory', exact: true }).click();
+  await expect(evidence(page).locator('[data-feature="civil-liberties"] dd')).toHaveText('0.26');
+  await page.getByLabel('Color by').selectOption('authority');
+  await expect(evidence(page).getByText('Present-day geographic reference', { exact: true })).toBeVisible();
+});

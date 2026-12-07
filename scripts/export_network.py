@@ -4,6 +4,8 @@ from collections import Counter, defaultdict
 FIRST_YEAR = 1800
 MALAYSIAN_BORNEO_FIRST_FEATURE_YEAR = 1964
 REFERENCES_IN_PLACE_OF_DATED_BOUNDARIES = {
+    # This outline combines separately administered mandate states and omits Alexandretta.
+    "652": (range(1920, 1939), ("SYR",)),
     # Sweden and Norway retained separate national institutions under the shared sovereign.
     "380": (range(1816, 1905), ("SWE", "NOR")),
     # Early French Congo geometry combines jurisdictions and changes extent before 1906.
@@ -248,6 +250,9 @@ def export_network(territories, last_year, compass, priors, geography, features,
         # Imperial boundaries cover separately assessed Polish territories and institutions.
         if 1816 <= year <= 1917:
             covered.discard("POL")
+        # The Ottoman outline includes the local provinces and the post-Ottoman administration.
+        if year <= 1919:
+            covered.discard("SYR")
         # Separate Irish institutions have a coded series before the treaty-date polygon.
         if 1919 <= year <= 1920:
             covered.discard("IRL")
