@@ -1891,6 +1891,9 @@
 - [x] Integrate the Cuba, Guatemala and Iceland reviews in surface-area order. Verify 392,960 feature-years, exact SQLite intervals, colonial, federal, personal union and contemporary scopes, unchanged boundaries and retained dated links in all 227 frames.
 - [x] Verify the combined register, exact decisions, geographic references, original boundaries, SQLite and README. Pass 19 Python checks and 14 production Playwright checks on desktop and mobile, including the Cuba transfer, Guatemalan accessions, Icelandic institutional scope and contemporary authority estimates.
 - [ ] Publish the thirty-seventh release and verify the source merge on `main`, public atlas files and production browser cases.
+- [ ] Integrate the South Korea, Hungary and Portugal feature reviews in surface-area order. Verify their imperial, occupation, divided, postwar and contemporary jurisdictions.
+- [ ] Verify the combined register, geographic references and original boundaries, rebuild SQLite and README, and check both views on desktop and mobile.
+- [ ] Publish the thirty-eighth release and verify the source merge on `main`, public atlas files and production browser cases.
 - [x] Verify that Peru’s review register matches the documented 2022 and 2025 programme selections.
 
 ### Russia political compass review from 1800
