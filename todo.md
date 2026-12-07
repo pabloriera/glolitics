@@ -2593,6 +2593,6 @@ Follow up on independent policy and institutional measures for early local autho
 ### Nicaragua political compass review from 1800
 
 - [x] Reconcile governing jurisdictions, the historical atlas labels and the original global evidence. [Nicaragua political compass review](docs/nicaragua-compass-review.md)
-- [ ] Review all 16 features and independently documented policy implementation through 6 December 2026.
+- [x] Review all 16 features and independently documented policy implementation through 6 December 2026.
 - [ ] Verify the exact decisions in SQLite, the README and both atlas exports, and check both map views in Playwright.
 - [ ] Integrate the verified decisions into the published atlas.
