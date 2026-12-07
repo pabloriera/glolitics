@@ -1,6 +1,6 @@
 # Uruguay authority history
 
-Uruguay ranks 88th in the surface-area research queue. This initial review surveys authority within and overlapping present-day Uruguay from 1526 through 2026. Recorded territorial scopes and offices follow the historical evidence.
+Uruguay ranks 88th in the surface-area research queue. This initial review surveys authority within and overlapping present-day Uruguay from 1526 through 2026. Recorded territorial scopes and offices follow the historical evidence. [Uruguay political feature review](uruguay-compass-review.md)
 
 | Scope | Recorded authorities and events | Follow-up |
 | --- | --- | --- |
