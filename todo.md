@@ -2225,3 +2225,10 @@
 - [x] Verify the exact decisions in both atlas exports, the database build and README summary.
 - [x] Integrate the verified Uzbekistan decisions into both atlas exports.
 - [ ] Find additional early local institutional measurements, 2022–2024 programme implementation and comparable 2026 auxiliary data.
+
+### Morocco political compass review from 1800
+
+- [x] Review the Sultanate, separate protectorates and Tangier, the independent Kingdom and Western Sahara across all 16 source features.
+- [x] Compare actual economic policy implementation across the 2020 dataset cutoff and the 2021 and 2026 cabinet changes.
+- [x] Verify the database, README coverage and all 3,632 annual decisions in both atlas exports.
+- [ ] Extend historical local economic evidence and compare the remaining institutional features when new 2026 releases are available. [Morocco feature review](docs/morocco-compass-review.md)

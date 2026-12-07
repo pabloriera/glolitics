@@ -2,6 +2,8 @@
 
 Morocco is **56th** in the surface-area research queue. This initial review covers the 1526–2026 window, retaining earlier accessions for tenures that cross 1526. It follows central and regional authorities and shifting jurisdictions. Fez, Marrakesh, Tafilalt, the Rif, Tangier and the coastal enclaves have period-specific records. Western Sahara retains its separate modern inventory entry. The research used Arabic, French and Spanish discovery alongside legal texts, archives, parliamentary records and historical studies. [Coverage register](../data/world-history/coverage_review.csv) · [Arabic discovery](https://ar.wikipedia.org/wiki/تاريخ_المغرب) · [French discovery](https://fr.wikipedia.org/wiki/Histoire_du_Maroc) · [Spanish discovery](https://es.wikipedia.org/wiki/Protectorado_español_de_Marruecos)
 
+The political feature review follows the Morocco series from 1800 to 6 December 2026 and records which source jurisdictions apply at each date. [Morocco political features](morocco-compass-review.md)
+
 | Period or scope | Evidence in the database | Research still open |
 | --- | --- | --- |
 | Wattasid and Saadian courts | Late Wattasid rulers in Fez, the southern Saadian rulers, the 1554 restoration and recapture, and the later rival Saadian courts. The Saadian expedition links to the existing Timbuktu pashalik. | Corroborate early reign boundaries and district-level control, including the Wattasid regency. |
