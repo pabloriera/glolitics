@@ -1785,7 +1785,7 @@
 - [x] Verify the eleventh batch on the public atlas and confirm the source merge on `main`. Match the live register to the verified build and pass the desktop and mobile Venezuela, Nigeria, and Namibia checks. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
 - [x] Stage Mozambique and Pakistan in both atlas exports and verify 132,000 annual decisions. Check both countries on desktop and mobile.
 - [x] Verify all 135,632 annual feature decisions across both atlas exports, including Mozambique, Pakistan, and Türkiye. Preserve the original value alongside Türkiye’s withheld 1930–1933 national-suffrage reading.
-- [ ] Verify the twelfth batch on the public atlas and confirm the source merge on `main`.
+- [x] Verify the twelfth batch on the public atlas and confirm the source merge on `main`. Match the live register to the verified build and pass the desktop and mobile Mozambique, Pakistan, and Türkiye checks in both atlas views. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
 - [ ] Continue with Chile, Zambia, and Myanmar, then the remaining countries and other areas in the surface-area queue.
 - [x] Verify that Peru’s review register matches the documented 2022 and 2025 programme selections.
 
