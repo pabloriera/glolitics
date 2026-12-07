@@ -1958,3 +1958,10 @@
 - [x] Verify the SQLite build, README coverage and both atlas exports for the reviewed readings and evidence gaps.
 - [x] Integrate the verified South Africa source intervals in both atlas views.
 - [ ] Research early local and national economic programmes, apartheid territorial institutions and comparable 2026 institutional readings.
+
+### Mauritania political compass review from 1800
+
+- [x] Verify the annual source scope against local emirates, colonial jurisdictions, independence and dated government changes.
+- [x] Review sector measures and household support after 2020 against enacted measures and implementation reports through 6 December 2026.
+- [x] Validate the decisions against the shared database, coverage summary and both atlas views.
+- [ ] Develop comparable evidence for nineteenth-century regional authorities, 2005–2006 economic policies and 2026 institutional observations.
