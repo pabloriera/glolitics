@@ -2199,3 +2199,10 @@
 - [x] Verify the candidate decisions, both atlas exports, shared SQLite build and README summary.
 - [x] Integrate the verified Turkmenistan decisions into both atlas exports.
 - [ ] Find dated comparative evidence for earlier jurisdictions, the unresolved recent economic years and the remaining 2026 institutional features.
+
+### Papua New Guinea political compass review from 1800
+
+- [x] Verify customary, colonial, wartime, national and autonomous scope across all 16 features.
+- [x] Examine the 2020 source cutoff, the 2026 horizon and actual delivery across independent policy domains. Verify and record the December vote and contradictory official accounts.
+- [x] Verify the database, README coverage and all 3,632 annual decisions in both atlas exports.
+- [ ] Trace the final Bougainville division record, extend early local measures and review the next 2026 institutional source releases. [Papua New Guinea review](docs/papua-new-guinea-compass-review.md)
