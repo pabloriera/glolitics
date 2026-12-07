@@ -2682,5 +2682,5 @@ Follow up on early local scopes and economic evidence, the final date of the 201
 - [x] Audit all sixteen features through 6 December 2026, preserving published source definitions and alternatives.
 - [x] Check comparable implemented economic policies through the current cutoff and dated authority evidence.
 - [x] Verify exact atlas exports, SQLite and README coverage.
-- [ ] Check the dated scopes and reviewed evidence on desktop and mobile Chromium.
+- [x] Check the dated scopes and reviewed evidence on desktop and mobile Chromium.
 - [ ] Integrate the verified Cuba review in the atlas.
