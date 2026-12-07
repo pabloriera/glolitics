@@ -2501,7 +2501,7 @@
 - [x] Verify the dates and geographic reach of the published institutional and leader readings.
 - [x] Compare actually implemented economic programmes at the 2020–2021 and recent annual anchors and check the 2026 authority evidence.
 - [x] Validate exact decisions in both atlas views, SQLite and README coverage.
-- [ ] Run the focused Syria Chromium case against the exact staged candidate after the active release checks finish.
+- [x] Run the focused Syria Chromium case against the exact staged candidate.
 - [ ] Integrate the verified review and retain open scope and evidence gaps.
 
 Follow up on Ottoman and mandate local policy evidence, legislative operation under the early Federation and mandate, 2022–2024 programme implementation, and 2026 institution and exercise-of-authority evidence in individual districts. See [Syria political feature review](docs/syria-compass-review.md).
