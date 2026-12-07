@@ -1211,3 +1211,22 @@ test('shows the Upper Volta source gap and the restored French territory in both
   await expect(graph.getByText('Ouagadougou', { exact: true })).toBeVisible();
   await expect(graph.locator('[data-feature="sovereignty"] dd')).toHaveText('0.00');
 });
+
+test('preserves the national UK node through the Irish transition and on the modern reference', async ({ request }) => {
+  const frames = await Promise.all([1920, 1922, 1924, 2026].map(async (year) => {
+    const response = await request.get(`data/network/${year}.json`);
+    expect(response.ok()).toBeTruthy();
+    return await response.json() as NetworkFrame;
+  }));
+  const [union, partition, afterPartition, modern] = frames;
+  expect(union.nodes.find(({ unit }) => unit === 'GBR')).toMatchObject({ id: 'gw:200' });
+  expect(union.nodes.find(({ unit }) => unit === 'IRL')).toMatchObject({ id: 'ref:IRL', seat: 'Dublin' });
+  expect(partition.nodes.find(({ unit }) => unit === 'GBR')).toMatchObject({
+    id: 'ref:GBR', seat: 'London', label: 'United Kingdom institutions during the Irish transition',
+  });
+  expect(partition.nodes.find(({ unit }) => unit === 'IRL')).toMatchObject({ id: 'gw:205', seat: 'Dublin' });
+  expect(afterPartition.nodes.find(({ unit }) => unit === 'GBR')).toMatchObject({ id: 'gw:200' });
+  expect(modern.nodes.find(({ unit }) => unit === 'GBR')).toMatchObject({
+    id: 'ref:GBR', seat: 'London', label: 'United Kingdom of Great Britain and Northern Ireland',
+  });
+});
