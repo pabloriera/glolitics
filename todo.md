@@ -1871,7 +1871,7 @@
 - [x] Stage Nicaraguan historical geography. Verify the 1838 national series, the 1886–1893 Mosquito Reserve references, the restored 1894 dated node, retained original boundaries and unaffected links in all 227 annual frames.
 - [x] Integrate the Greece, Nicaragua and Eritrea feature reviews in surface-area order. Verify 360,272 feature-years in Territory and Network, including revolutionary, colonial, occupation, autonomous and contemporary authorities. Preserve the original boundaries and unaffected links in all 227 frames, including 41 separate Eritrean references above the combined Ethiopian dated outline.
 - [x] Verify the combined register, exact country decisions, geographic references, SQLite and README. Pass 19 Python checks and 14 production Playwright checks on desktop and mobile, including shared color controls, uninterrupted playback and the Eritrea overlay.
-- [ ] Publish the thirty-fourth release and verify the source merge on `main` and the live atlas files.
+- [x] Publish the thirty-fourth release and verify the source merge on `main`. Match the live register, application, boundary files and twenty-one Network frames to the audited build. Pass ten production release cases and six public release cases in both atlas views on desktop and mobile. Verify live map selection of Eritrea above the dated Ethiopian extent. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
 - [x] Verify that Peru’s review register matches the documented 2022 and 2025 programme selections.
 
 ### Russia political compass review from 1800
@@ -2626,7 +2626,7 @@ Follow up on early local scopes and economic evidence, the final date of the 201
 - [x] Compare original global observations with historical evidence and implemented economic and institutional measures at the annual cutoff.
 - [x] Verify all 3,632 feature-years in both atlas exports, SQLite and README coverage.
 - [x] Check the 1828/1830 scope and sovereignty, 1944 original and 1946 restoration, and 2026 programme and authority estimate in Playwright.
-- [ ] Integrate the verified Greece review into the published atlas.
+- [x] Integrate the verified Greece review into the published atlas.
 - [ ] Develop separate measures for earlier regional authorities, confirm additional historical economic programmes, and verify directly observed 2026 institutional values when comparable evidence is available. [Greece political feature review](docs/greece-compass-review.md)
 
 ### Nicaragua political compass review from 1800
@@ -2634,7 +2634,7 @@ Follow up on early local scopes and economic evidence, the final date of the 201
 - [x] Reconcile governing jurisdictions, the historical atlas labels and the original global evidence. [Nicaragua political compass review](docs/nicaragua-compass-review.md)
 - [x] Review all 16 features and independently documented policy implementation through 6 December 2026.
 - [x] Verify the exact decisions in SQLite, the README and both atlas exports, and check both map views in Playwright.
-- [ ] Integrate the verified decisions into the published atlas.
+- [x] Integrate the verified decisions into the published atlas.
 
 ### Eritrea political feature review from 1800
 
@@ -2643,4 +2643,4 @@ Follow up on early local scopes and economic evidence, the final date of the 201
 - [x] Compare implemented economic programmes from 2020 and verify 2026 institutional evidence.
 - [x] Verify the exact decisions in both atlas exports, SQLite and README coverage.
 - [x] Verify browser selection of Eritrea above overlapping dated Ethiopian geometry.
-- [ ] Integrate the verified Eritrea review with source alternatives and unresolved questions available.
+- [x] Integrate the verified Eritrea review with source alternatives and unresolved questions available.
