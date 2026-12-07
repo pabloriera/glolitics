@@ -2372,5 +2372,8 @@
 ### Gabon political compass review from 1800
 
 - [x] Match customary, French colonial and nationally governed scope to the original feature sources and dated map units.
-- [ ] Check independently documented enacted and implemented economic measures across 2020–2021, the 2023 political transition and through 6 December 2026.
-- [ ] Verify sixteen annual features in both atlas exports, SQLite and the README, including the colonial jurisdiction and recent programme evidence.
+- [x] Check independently documented implemented economic measures across 2020–2021, the 2023 political transition and through 6 December 2026. [Gabon political feature review](docs/gabon-compass-review.md)
+- [x] Verify all 3,632 feature-years in both atlas exports, SQLite and the README.
+- [ ] Check the colonial scope and economic evidence panels in Territory and Network with Playwright.
+- [ ] Integrate the verified decisions into the published atlas.
+- [ ] Expand pre-independence economic evidence and review national institutional data for 2026 when comparable observations become available.

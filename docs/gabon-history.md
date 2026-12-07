@@ -2,6 +2,8 @@
 
 Gabon is 75th in the surface-area research queue. This initial review covers the 1526–2026 collection window. The shared Loango record covers a kingdom that extended into southern present-day Gabon. Gabon-specific named mandates are more detailed from about 1700. Earlier coastal and inland authority and precise boundaries remain research gaps. [Loango historical geography](https://en.wikipedia.org/wiki/Kingdom_of_Loango) · [Gabon chronology](https://www.worldstatesmen.org/Gabon.html)
 
+The [Gabon political feature review](gabon-compass-review.md) connects these jurisdictions and authorities to the original and reviewed atlas measurements from 1800.
+
 ## Authorities and territory
 
 - The local records cover the Orungu kingdom at Cape Lopez and multiple Mpongwè jurisdictions in the Gabon Estuary, including the Rapontchombo line, King Louis Dowé, King Quaben and Glass-town. The French treaty claims, coastal commandants and broader naval division have their own records. Early succession and individual agreements vary in documentary precision. [Traditional states and coastal chronology](https://www.worldstatesmen.org/Gabon.html) · [Orungu genealogy](https://www.mandji.net/genealogie.shtml) · [Mpongwè chiefs](https://www.miboue.com/les-souverains-de-lestuaire-ces-grands-chefs-mpongwe-qui-ont-faconne-lhistoire-du-gabon-au-xixe-siecle/)
