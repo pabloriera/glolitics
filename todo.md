@@ -1812,6 +1812,7 @@
 - [x] Pass the full 60-test desktop and mobile suite with the Morocco and Sweden build, then recheck the Bukhara and Iraq evidence panels in the combined build.
 - [ ] Verify the twenty-first release on the public atlas and confirm the source merge on `main`.
 - [x] Stage Paraguay and verify 222,800 annual decisions in both atlas exports, including Francia’s scoped economic readings and the original 2020 GLI reading.
+- [x] Stage Zimbabwe and verify 226,432 annual decisions in both exports. Check the different governing scopes around December 1979 and confirm the same-scope interpolation still applies to Argentina in 2001.
 - [ ] Continue with Paraguay, Zimbabwe, Japan and the remaining areas in the surface-area queue.
 - [x] Verify that Peru’s review register matches the documented 2022 and 2025 programme selections.
 
