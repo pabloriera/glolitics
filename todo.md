@@ -2539,3 +2539,10 @@
 - [ ] Integrate the verified review and retain open scope and evidence gaps.
 
 Follow up on Ottoman and mandate local policy evidence, legislative operation under the early Federation and mandate, 2022–2024 programme implementation, and 2026 institution and exercise-of-authority evidence in individual districts. See [Syria political feature review](docs/syria-compass-review.md).
+
+### Cambodia political compass review from 1800
+
+- [x] Reconcile the dated Cambodian authorities, geographical frame and original global readings. [Cambodia political compass review](docs/cambodia-compass-review.md)
+- [x] Review all 16 features and implemented economic and institutional evidence through 6 December 2026.
+- [x] Verify the register in SQLite and both atlas exports, update the README and check the evidence panels in Playwright.
+- [ ] Integrate the verified decisions into the published atlas.

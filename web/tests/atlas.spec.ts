@@ -1612,3 +1612,28 @@ test('keeps Syria mandate states and the UAR regional reading on their own scope
   await page.getByLabel('Color by').selectOption('authority');
   await expect(evidence(page).getByText('Present-day geographic reference', { exact: true })).toBeVisible();
 });
+
+test('keeps Cambodian institutions separate from the wartime outline covering Thai-administered districts', async ({ request }) => {
+  const [royalCourt, protectorate, beforeWar, occupation, restoration, independent] = await Promise.all(
+    [1862, 1907, 1940, 1945, 1947, 1953].map(async (year) => {
+      const response = await request.get(`data/network/${year}.json`);
+      expect(response.ok()).toBeTruthy();
+      return await response.json() as NetworkFrame;
+    }),
+  );
+  expect(royalCourt.nodes.find(({ unit }) => unit === 'KHM')).toMatchObject({
+    id: 'ref:KHM', seat: 'Oudong', evidence: { lied: { record: '811/55' } },
+  });
+  expect(protectorate.nodes.find(({ unit }) => unit === 'KHM')).toMatchObject({
+    id: 'gw:811', seat: 'Phnom Penh', evidence: { vdem: { record: '55' } },
+  });
+  expect(beforeWar.nodes.find(({ unit }) => unit === 'KHM')?.id).toBe('gw:811');
+  expect(occupation.nodes.some(({ id }) => id === 'gw:811')).toBe(false);
+  const wartimeNode = occupation.nodes.find(({ unit }) => unit === 'KHM');
+  expect(wartimeNode).toMatchObject({ id: 'ref:KHM', seat: 'Phnom Penh', geography: 'reference' });
+  expect(wartimeNode?.vector[1]).toBe(0.676);
+  expect(restoration.nodes.find(({ unit }) => unit === 'KHM')?.id).toBe('gw:811');
+  expect(independent.nodes.find(({ unit }) => unit === 'KHM')).toMatchObject({
+    id: 'gw:811', label: 'Independent Kingdom of Cambodia',
+  });
+});
