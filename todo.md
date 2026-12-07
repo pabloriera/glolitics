@@ -2199,3 +2199,11 @@
 - [x] Verify the candidate decisions, both atlas exports, shared SQLite build and README summary.
 - [x] Integrate the verified Turkmenistan decisions into both atlas exports.
 - [ ] Find dated comparative evidence for earlier jurisdictions, the unresolved recent economic years and the remaining 2026 institutional features.
+
+### Sweden political compass review from 1800
+
+- [x] Verify the Swedish, Finnish and Norwegian scope boundaries, franchise reforms and all 16 features through 6 December 2026. [Sweden political compass review](docs/sweden-compass-review.md)
+- [x] Record the 4 December cabinet transition, verify policy readings for 2020, 2021, 2025 and 2026, and preserve competing party and leader readings.
+- [x] Validate the database coverage and both atlas exports. Test the Swedish and Norwegian map and network transitions and the historical union outline in Chromium.
+- [ ] Integrate the verified decisions into the published atlas.
+- [ ] Extend comparable economic evidence for 2024 and earlier gaps, separately sourced Sámi and historical local features, and independent 2026 institutional observations.

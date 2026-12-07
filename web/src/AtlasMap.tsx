@@ -201,9 +201,13 @@ export function AtlasMap({ data, history, reference, year, date, layer, scores, 
       return;
     }
     const active: ExpressionSpecification = ['all', ['<=', ['get', 'from'], date], ['>=', ['get', 'to'], date]];
-    const drawn: ExpressionSpecification = compass
-      ? ['all', active, ['in', ['get', 'code'], ['literal', Object.keys(datedStyles)]]]
-      : ['all', active, ['>=', ['get', 'from'], 18860101]];
+    const ordinaryBoundary: ExpressionSpecification = compass
+      ? ['in', ['get', 'code'], ['literal', Object.keys(datedStyles)]]
+      : ['>=', ['get', 'from'], 18860101];
+    const territoryOnly: ExpressionSpecification = ['==', ['get', 'territoryOnly'], true];
+    const drawn: ExpressionSpecification = ['all', active, layer === 'territories'
+      ? ['any', ordinaryBoundary, territoryOnly]
+      : ['all', ordinaryBoundary, ['!', territoryOnly]]];
     map.setFilter(fillId, drawn);
     map.setFilter('jurisdiction-line', drawn);
     map.setFilter('selection', ['all', drawn, selectedCode ? ['==', ['get', 'code'], selectedCode] : ['==', ['get', 'id'], selected || 'none']]);

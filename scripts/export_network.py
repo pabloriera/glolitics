@@ -2,6 +2,7 @@
 from collections import Counter, defaultdict
 
 FIRST_YEAR = 1800
+SWEDEN_NORWAY_COMBINED_BOUNDARY_YEARS = range(1816, 1905)
 METHOD = "https://github.com/pabloriera/glolitics/blob/main/docs/government-network.md"
 SOURCES = {
     "cshapes": ["CShapes 2.0", "https://icr.ethz.ch/data/cshapes/", "CC BY-NC-SA 4.0"],
@@ -159,8 +160,14 @@ def export_network(territories, last_year, compass, priors, geography, features,
         geometry = geography["years"].get(str(year), {"nodes": [], "links": [], "covered": []})
         covered = set(geometry["covered"])
         nodes, links, dated = [], [], {}
+        union_index = None
         for index in geometry["nodes"]:
             code, label, capital, point, _, _, source = geography["dated"][index]
+            if code == "380" and year in SWEDEN_NORWAY_COMBINED_BOUNDARY_YEARS:
+                # Both countries retained separate national institutions under the shared sovereign.
+                union_index = index
+                covered.difference_update(("SWE", "NOR"))
+                continue
             local = reviewed.get(year, {}).get(code) if source == "cshapes" else None
             unit = reading["gw"].get(code) or (local["unit"] if local else None)
             if local:
@@ -183,7 +190,8 @@ def export_network(territories, last_year, compass, priors, geography, features,
             if local:
                 result["seriesNote"] = [local["scope"], METHOD.rsplit("/", 1)[0] + "/" + local["history"]]
             nodes.append(result)
-        links.extend([dated[left], dated[right], geography["dated"][left][-1]] for left, right in geometry["links"])
+        links.extend([dated[left], dated[right], geography["dated"][left][-1]]
+                     for left, right in geometry["links"] if union_index not in (left, right))
 
         # The dated Somali national extent includes Somaliland's reference location.
         # From 1991 the separate institutional source supports a selectable node there.
