@@ -2463,3 +2463,84 @@ test('follows Cuba’s governing scopes and shares reviewed readings between atl
   await expect(territory.locator('.compass-numbers strong').first()).toHaveText('0.00');
   await expect(territory.locator('.compass-numbers strong').nth(1)).toHaveText(/^≈\s*\+0\.71$/);
 });
+
+test('shows Iceland’s consultative Alþingi and personal-union sovereignty evidence in both views', async ({ page }) => {
+  test.setTimeout(120_000);
+  const graph = governmentEvidence(page);
+  const territory = evidence(page);
+  const assembly = '[data-feature="elected-legislature"] dd';
+  const sovereignty = '[data-feature="sovereignty"] dd';
+
+  await openAtlas(page, '?year=1873&view=network&node=ref:ISL&feature=elected-legislature');
+  await expect(graph.getByRole('heading', { name: 'Iceland under Danish administration' })).toBeVisible();
+  await expect(graph.locator(assembly)).toHaveText('—');
+  await graph.getByText('Territory review', { exact: true }).click();
+  await expect(graph.getByText('Original source value · 1.00')).toBeVisible();
+  await page.getByRole('button', { name: 'Territory', exact: true }).click();
+  await expect(territory.locator(assembly)).toHaveText('—');
+  await territory.getByText('Territory review', { exact: true }).click();
+  await expect(territory.getByText('Original source value · 1.00')).toBeVisible();
+  await yearField(page).press('ArrowRight');
+  await expect(yearField(page)).toHaveValue('1874');
+  await expect(territory.locator(assembly)).toHaveText('1.00');
+
+  await openAtlas(page, '?year=1918&view=network&node=gw:395&feature=sovereignty');
+  await expect(graph.getByRole('heading', { name: 'Kingdom of Iceland in personal union with Denmark' })).toBeVisible();
+  await expect(graph.locator(sovereignty)).toHaveText('—');
+  await graph.getByText('Territory review', { exact: true }).click();
+  await expect(graph.getByText('Original source value · 0.00')).toBeVisible();
+  await page.getByRole('button', { name: 'Territory', exact: true }).click();
+  await expect(territory.locator(sovereignty)).toHaveText('—');
+  await territory.getByText('Territory review', { exact: true }).click();
+  await expect(territory.getByText('Original source value · 0.00')).toBeVisible();
+
+  await openAtlas(page, '?year=1941&view=network&node=gw:395&feature=sovereignty');
+  await expect(graph.getByRole('heading', { name: 'Kingdom of Iceland under the regency and Allied military presence' })).toBeVisible();
+  await expect(graph.locator(sovereignty)).toHaveText('—');
+  await graph.getByText('Territory review', { exact: true }).click();
+  await expect(graph.getByRole('link', { name: /United States defense agreement/ })).toBeVisible();
+});
+
+test('keeps Iceland’s economic sources, 2024 uncertainty and 2026 institutional estimate accessible', async ({ page }) => {
+  test.setTimeout(115_000);
+  const graph = governmentEvidence(page);
+  const territory = evidence(page);
+  const economic = territory.locator('.compass-numbers > div').filter({ hasText: 'Economic left–right' }).locator('strong');
+  const authority = territory.locator('.compass-numbers > div').filter({ hasText: 'Liberty–authority' }).locator('strong');
+
+  await openAtlas(page, '?year=2020&view=network&node=ref:ISL&feature=economic');
+  await expect(graph.getByRole('heading', { name: 'Republic of Iceland', exact: true })).toBeVisible();
+  await expect(graph.locator('[data-feature="economic"] dd')).toHaveText('-0.71');
+  await graph.getByText('Territory review', { exact: true }).click();
+  await expect(graph.getByText(/Alternative economic reading.*Katrín Jakobsdóttir/)).toBeVisible();
+  await expect(graph.getByText(/Alternative economic reading.*Katrin Jakobsdottir/)).toBeVisible();
+  await page.getByRole('button', { name: 'Territory', exact: true }).click();
+  await expect(economic).toHaveText('-0.71');
+  await territory.getByText('Territory review', { exact: true }).click();
+  await expect(territory.getByText(/Alternative economic reading.*Katrín Jakobsdóttir/)).toBeVisible();
+  await expect(territory.getByText(/Alternative economic reading.*Katrin Jakobsdottir/)).toBeVisible();
+
+  await yearField(page).press('ArrowRight');
+  await expect(yearField(page)).toHaveValue('2021');
+  await expect(economic).toHaveText('-0.71');
+  await expect(territory.getByText(/Alternative economic reading.*Katrín Jakobsdóttir/)).toBeVisible();
+  await expect(territory.getByText(/Alternative economic reading.*Katrin Jakobsdottir/)).toHaveCount(0);
+
+  await openAtlas(page, '?year=2024&area=m49-352&feature=economic');
+  await expect(economic).toHaveText(/^≈/);
+  await territory.getByText('Territory review', { exact: true }).click();
+  await expect(territory.getByText(/cannot identify two programme implementations/)).toBeVisible();
+
+  await yearField(page).fill('2026');
+  await yearField(page).press('Enter');
+  await expect(territory.getByText('Reviewed government programme · 6 December 2026')).toBeVisible();
+  await expect(economic).toHaveText('-0.38');
+  await expect(authority).toHaveText('≈-0.80');
+  await territory.getByText('Liberty–authority evidence', { exact: true }).click();
+  await expect(territory.getByText('Reviewed extrapolation within the same scope', { exact: true })).toBeVisible();
+  await page.getByLabel('Color by').selectOption('authority');
+  await page.getByRole('button', { name: 'Network', exact: true }).click();
+  await expect(graph.getByRole('heading', { name: 'Republic of Iceland under the Frostadóttir cabinet' })).toBeVisible();
+  await expect(graph.locator('[data-feature="authority"] dd')).toHaveText('≈-0.80');
+  await expect(graph.locator('[data-feature="legislative-checks"] dd')).toHaveText('—');
+});
