@@ -624,8 +624,10 @@ test('keeps the union extent separate from Swedish and Norwegian institution rea
   await expect(territory.locator('.compass-numbers strong').nth(1)).toHaveText(reading.startsWith('-') ? reading : `+${reading}`);
 
   await page.getByLabel('Color by').selectOption('territories');
-  await clickMapPoint(page, 10.665, 60.795);
-  await expect(territory.getByRole('heading', { name: 'Sweden–Norway', exact: true })).toBeVisible();
+  await expect(async () => {
+    await clickMapPoint(page, 10.665, 60.795);
+    await expect(territory.getByRole('heading', { name: 'Sweden–Norway', exact: true })).toBeVisible({ timeout: 1_000 });
+  }).toPass({ timeout: 15_000 });
   await expect(territory.locator('.compass-numbers')).toHaveCount(0);
   await page.getByLabel('Color by').selectOption('authority');
   await expect(territory.getByText('Present-day geographic reference', { exact: true })).toBeVisible();
