@@ -1866,7 +1866,7 @@
 - [x] Stage Bangladesh and verify 342,112 feature-years in Territory and Network. Check the original 1987, 1990, 2006 and 2008 electoral observations, the separately scoped interim administration, and the 2026 implemented programme and authority estimate. Verify SQLite and README.
 - [x] Integrate the Bangladesh, Nepal and Tajikistan reviews in surface-area order. Verify 349,376 feature-years, preserve original sourced values and links, and verify year-specific historical and contemporary scopes. Rebuild SQLite and verify the README summary.
 - [x] Verify the combined register, geographic references, SQLite and README. Pass ten focused desktop and mobile Playwright cases and ten production release checks in both atlas views on desktop and mobile.
-- [ ] Publish the thirty-third release and verify the source merge on `main` and the live atlas files.
+- [x] Publish the thirty-third release and verify the source merge on `main`. Match the live register, application, boundary files and twenty-one Network frames to the audited build. Pass ten local release checks and six public release checks in both atlas views on desktop and mobile. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
 - [x] Stage Greek historical geography and verify the early separate reference, the 1828 Aegina and 1829 Nafplio seats, and unchanged original dated links across the annual frames.
 - [ ] Integrate the Greece, Nicaragua and Eritrea feature reviews in surface-area order. Verify separately scoped revolutionary, colonial, occupation, autonomous and contemporary authorities and preserve original source observations and gaps.
 - [ ] Validate the combined feature register and geographic references in Territory and Network, rebuild SQLite and README, and run production browser checks.
@@ -2597,7 +2597,7 @@ Follow up on independent policy and institutional measures for early local autho
 - [x] Compare original annual observations against scoped local institutions and verified implementation of recent policies.
 - [x] Verify all 3,632 feature-years in both atlas exports, SQLite and README coverage.
 - [x] Check the 1970/71 scope transition, 2008 institutional evidence, and 2026 programme and authority in Playwright.
-- [ ] Integrate the verified review into the published atlas.
+- [x] Integrate the verified Bangladesh decisions into the published atlas.
 - [ ] Measure earlier institutions for their own jurisdictions and verify comparable 2026 institutional data as it becomes available. [Bangladesh political feature review](docs/bangladesh-compass-review.md)
 
 ### Nepal political feature review from 1800
@@ -2608,7 +2608,7 @@ Follow up on independent policy and institutional measures for early local autho
 - [x] Compare implemented economic measures under the governments active at each 2020–2026 annual anchor.
 - [x] Verify the exact registry in both atlas views, SQLite, the production build and README coverage.
 - [x] Run the focused Chromium test from the exact staged dataset.
-- [ ] Integrate verified Nepal decisions with original observations and unresolved evidence available.
+- [x] Integrate the verified Nepal decisions into the published atlas.
 
 Follow up on early local scopes and economic evidence, the final date of the 2017 transitional legislature, actual payroll under the November 2026 procurement rules, and the institutional outcomes of the 2026 elected government. See [Nepal political feature review](docs/nepal-compass-review.md).
 
@@ -2617,7 +2617,7 @@ Follow up on early local scopes and economic evidence, the final date of the 201
 - [x] Reconcile governing jurisdictions, historical atlas geography and original global evidence. [Tajikistan political compass review](docs/tajikistan-compass-review.md)
 - [x] Review all 16 features and implemented economic and institutional measures through 6 December 2026.
 - [x] Verify the exact decisions in SQLite, the README and both atlas exports, and check both map views in Playwright.
-- [ ] Integrate the verified decisions into the published atlas.
+- [x] Integrate the verified Tajikistan decisions into the published atlas.
 
 ### Greece political compass review from 1800
 
