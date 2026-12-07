@@ -2,6 +2,8 @@
 
 Nepal is 92nd in the surface-area research queue. This initial review starts in 1526 and retains original dates for tenures that cross that boundary. The historical jurisdictions cover areas within and beyond present-day borders, and some exercised authority at the same time. [Worldwide coverage procedure](world-history.md)
 
+The [political feature review](nepal-compass-review.md) compares national and local authority, electoral and economic evidence across the sixteen atlas features from 1800.
+
 ## Kathmandu Valley and regional kingdoms
 
 - **Kantipur, Lalitpur and Bhaktapur** have separate Malla court rosters. Surya Malla and Prana Malla held office when the window begins. Several reigns overlap or have different dates in the available chronologies. Jaya Prakash Malla and Ranajit Malla held authority in more than one valley kingdom. Banepa has a separate scope pending fuller evidence on its locally autonomous period. [Britannica history](https://www.britannica.com/place/Nepal/History) · [Malla court chronologies](https://en.wikipedia.org/wiki/List_of_Malla_Kings_of_Nepal) · [Bhaktapur history](https://www.bhaktapur.com/malla-kings-of-bhaktapur/)
