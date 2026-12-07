@@ -2423,3 +2423,10 @@
 - [x] Check the 1940 colonial scope, the 2020–2021 economic source choice, and the 2026 evidence in Territory and Network with desktop and mobile Playwright.
 - [ ] Integrate the verified decisions into the published atlas.
 - [ ] Expand pre-independence economic evidence and review national institutional data for 2026 when comparable observations become available.
+
+### Ecuador political compass review from 1800
+
+- [ ] Audit 16 features across Indigenous and colonial authorities, Gran Colombia, the independent republic and recent succession.
+- [ ] Review implemented economic policy and contemporary institutional evidence through 6 December 2026.
+- [ ] Verify both staged atlas exports, the shared database and README.
+- [ ] Integrate the verified Ecuador decisions into the published atlas.
