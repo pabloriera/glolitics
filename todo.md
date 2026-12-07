@@ -1882,7 +1882,7 @@
 - [x] Stage Bulgaria’s historical geography and verify the separate reference at the 1885 effective union and in the unmatched wartime frames. Preserve original polygon dates and shapes, keep present-day reference links out of the historical Bulgarian frames, and check the atlas on desktop and mobile.
 - [x] Stage Honduras’s political feature review and verify 374,800 feature-years in Territory and Network. Check the restricted voting eligibility, original electoral observations, separately documented 2020 and 2022–2026 programmes and 2021 geographic estimate.
 - [x] Integrate the Honduras, Liberia and Bulgaria reviews in surface-area order. Verify 382,064 feature-years, exact SQLite intervals, separately governed jurisdictions, and original geometry and unaffected links in all 227 frames.
-- [ ] Validate the combined feature register and historic references in both atlas views, rebuild SQLite and README, and run production browser checks.
+- [x] Verify the combined register, exact decisions, historical references, SQLite and README. Pass 19 Python checks and 14 production Playwright checks on desktop and mobile, including disputed accessions and suffrage, the Bulgarian effective union, and observed versus estimated programme evidence.
 - [ ] Publish the thirty-sixth release and verify the source merge on `main`, public atlas files, and both views on desktop and mobile.
 - [x] Verify that Peru’s review register matches the documented 2022 and 2025 programme selections.
 
