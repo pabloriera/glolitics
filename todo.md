@@ -2614,3 +2614,10 @@ Follow up on early local scopes and economic evidence, the final date of the 201
 - [x] Review all 16 features and implemented economic and institutional measures through 6 December 2026.
 - [x] Verify the exact decisions in SQLite, the README and both atlas exports, and check both map views in Playwright.
 - [x] Integrate the verified Tajikistan decisions into the published atlas.
+
+### Malawi political compass review from 1800
+
+- [x] Reconcile local, protectorate, federal and national jurisdictions with the comparative observations and atlas geography. [Malawi political compass review](docs/malawi-compass-review.md)
+- [ ] Review all 16 features and independently documented policy implementation through 6 December 2026.
+- [ ] Verify the exact decisions in SQLite, the README and both atlas exports, and check both map views in Playwright.
+- [ ] Integrate the verified decisions into the published atlas.
