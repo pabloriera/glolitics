@@ -1841,6 +1841,12 @@
 - [x] Integrate Guinea, the United Kingdom and Uganda in surface-area order. Verify 298,528 feature-years in Territory and Network, including Uganda’s original 1966–1970 executive-election values. Rebuild SQLite and verify the README summary.
 - [x] Pass eight focused desktop and mobile Playwright cases for Guinea’s colonial geography, the UK and Irish references, and Uganda’s protectorate and constitutional records.
 - [x] Publish the twenty-eighth release and verify the source merge on `main`. Match the live register, application, boundary files and ten Network frames to the audited build. Pass eight local release checks and five live release checks in both atlas views on desktop and mobile. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
+- [x] Stage Ghana and verify 302,160 feature-years in both exports. Check the original 1992 electoral readings, the 1952–1956 Gold Coast leader observations and the separate Gold Coast and Togoland geography.
+- [x] Verify the early Romanian geographic references and the 1951–1952 Laos leader observations alongside the staged Ghana review. Confirm the pre-protectorate Laos reference preserves Siam’s dated connections.
+- [x] Stage Romania and verify 305,792 feature-years in both exports. Check Wallachia and the principalities, the first dated boundary and wartime references, the original 2020 alternatives, and the 2026 estimate.
+- [x] Integrate Ghana, Romania and Laos in surface-area order. Verify 309,424 feature-years in Territory and Network, including the 1992 Ghana transition, Romania’s dated scopes and Laos’s original electoral observations. Rebuild SQLite and verify the README summary.
+- [x] Pass eight focused desktop and mobile Playwright cases for Ghana’s colonial geography, Romania’s political and territorial transitions, and Laos’s historical and 2026 readings.
+- [ ] Publish the twenty-ninth release and verify the source merge on `main` and the live atlas files.
 - [x] Verify that Peru’s review register matches the documented 2022 and 2025 programme selections.
 
 ### Russia political compass review from 1800
@@ -2461,6 +2467,32 @@
 - [x] Review implemented economic policy and direct institutional evidence through 6 December 2026.
 - [x] Verify both staged atlas exports, the database and README.
 - [x] Integrate the verified Uganda decisions into the published atlas.
+
+### Ghana political feature review from 1800
+
+- [x] Review all 16 atlas features through 6 December 2026 against sources for Asante, other local authorities, the British Gold Coast and independent Ghana.
+- [x] Verify and restore the published 1952–1956 Gold Coast effective-leader readings through the coastal unit identity check.
+- [x] Compare actual economic measures under the 2020–2021 and 2025–2026 governments and check the current institutional scope.
+- [x] Validate the feature decisions in both annual exports and verify SQLite and README coverage.
+- [x] Verify Ghana’s coastal scope, Togoland union and feature parity in desktop Chromium.
+- [ ] Verify earlier local powers, dates for elected colonial legislative authority, and comparable economic measures for 2022–2024. [Ghana feature review](docs/ghana-compass-review.md)
+- [ ] Integrate the verified review and preserve unresolved years or scopes for follow-up.
+
+### Romania political compass review from 1800
+
+- [x] Reconcile the original Wallachian and national series with the union, warfare and changing territorial scope. [Romania political feature review](docs/romania-compass-review.md)
+- [x] Review 16 political features across dated institutions and implemented economic policies through 6 December 2026.
+- [x] Verify the exact 3,632 feature-year decisions and original alternatives in both atlas exports, SQLite and the README.
+- [x] Check the historical reference scopes, wartime readings, 2020–2021 programme evidence and 2026 estimate with desktop and mobile Playwright.
+- [ ] Integrate the verified decisions into the published atlas.
+
+
+### Laos political compass review from 1800
+
+- [x] Audit sixteen features for the separately governed kingdoms, protectorate, wartime authorities and national governments.
+- [x] Review implemented policies and comparable institutional evidence through 6 December 2026.
+- [x] Verify both staged atlas exports, the shared database and README.
+- [ ] Integrate the verified Laos decisions into the published atlas.
 
 ### Syria political feature review from 1800
 

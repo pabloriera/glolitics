@@ -1,6 +1,6 @@
 # Ghana authority history
 
-Ghana is 80th in the surface-area research queue. This initial review covers 1526–2026. Historical jurisdictions have their own records where the sources establish authority and place.
+Ghana is 80th in the surface-area research queue. This initial review covers 1526–2026. Historical jurisdictions have their own records where the sources establish authority and place. [Political feature review, 1800–2026](ghana-compass-review.md)
 
 | Scope | Recorded authorities | Follow-up |
 | --- | --- | --- |

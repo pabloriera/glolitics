@@ -1,6 +1,6 @@
 # Lao People’s Democratic Republic governing history
 
-Laos is 82nd in the surface-area research queue. This initial review starts in 1526 and treats modern Laos as a geographic reference. It links the historical courts, local administrations, military authorities and governments that exercised or claimed power in the area. An overlapping reign retains its original start date. [Worldwide coverage procedure](world-history.md)
+Laos is 82nd in the surface-area research queue. This initial review starts in 1526 and treats modern Laos as a geographic reference. It links the historical courts, local administrations, military authorities and governments that exercised or claimed power in the area. An overlapping reign retains its original start date. [Worldwide coverage procedure](world-history.md) The [Laos political compass and institutional review](laos-compass-review.md) covers sixteen atlas features from 1800 through 6 December 2026.
 
 ## Kingdoms and changing authority
 
