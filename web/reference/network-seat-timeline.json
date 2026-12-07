@@ -1,4 +1,7 @@
 [
+  {"unit":"TUN","from":1800,"through":1880,"label":"Husaynid Beylik of Tunis","seat":"Tunis","point":[10.17972,36.80278],"title":"TDV İslâm Ansiklopedisi · Regency of Tunis and the Husaynid beys","url":"https://islamansiklopedisi.org.tr/tunus"},
+  {"unit":"TUN","from":1881,"through":1885,"label":"French Protectorate of Tunisia and the Bey of Tunis","seat":"Tunis","point":[10.17972,36.80278],"title":"Britannica · Bardo Treaty and protectorate institutions","url":"https://www.britannica.com/place/Tunisia/The-protectorate-1881-1956"},
+  {"unit":"TUN","from":1942,"through":1942,"label":"Tunisia during divided wartime control","seat":"Tunis","point":[10.17972,36.80278],"title":"World Statesmen · Separate civil authorities and Axis and Allied commands","url":"https://www.worldstatesmen.org/Tunisia.html"},
   {"unit":"USA","from":1800,"through":1885,"label":"United States","seat":"Washington, D.C.","point":[-77.03667,38.895],"title":"U.S. Senate · Moving to Washington","url":"https://www.senate.gov/about/historic-buildings-spaces/capitol/moving-to-washington.htm"},
   {"unit":"CHN","from":1800,"through":1911,"label":"Qing Empire","seat":"Beijing","point":[116.3883,39.92889],"title":"Britannica · Qing dynasty","url":"https://www.britannica.com/topic/Qing-dynasty"},
   {"unit":"CHN","from":1928,"through":1936,"label":"Republic of China","seat":"Nanjing","point":[118.7969,32.0603],"title":"Archontology · Heads of State, Nanjing and Chongqing","url":"https://www.archontology.org/nations/china/china-roc/00_1927_48_s.php"},

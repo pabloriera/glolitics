@@ -20,6 +20,8 @@ REFERENCES_IN_PLACE_OF_DATED_BOUNDARIES = {
     "290": (range(1939, 1945), ("POL",)),
     # The pinned UK institutional scope includes Ireland after the treaty-date geometry changes.
     "200": (range(1921, 1924), ("GBR",)),
+    # The French protectorate outline at year-end 1942 covers rival military administrations.
+    "616": ((1942,), ("TUN",)),
     # Romania’s published institutional geography differs from the pinned settlement and wartime shapes.
     "360": ((1918, 1919, *range(1940, 1948)), ("ROU",)),
     # The same outline spans overlapping revolutionary and wartime administrations.

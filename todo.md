@@ -2523,3 +2523,10 @@
 - [x] Check the 1956 suffrage transition, 1959 Federation component and 2026 programme and authority estimate in desktop Playwright.
 - [ ] Integrate the verified decisions into the published atlas.
 - [ ] Develop separately scoped earlier institutional measures, verify further economic domains for 2020 and 2022–2025, and check direct 2026 institutions when comparable sources are available. [Senegal political feature review](docs/senegal-compass-review.md)
+
+### Tunisia political compass review from 1800
+
+- [x] Reconcile the Tunisian governing jurisdictions, historical atlas geography and original global source scopes. [Tunisia political compass review](docs/tunisia-compass-review.md)
+- [ ] Review all 16 features and implemented economic and institutional evidence through 6 December 2026.
+- [ ] Verify SQLite, the README and both atlas exports, then check both map views in Playwright.
+- [ ] Integrate the verified decisions into the published atlas.
