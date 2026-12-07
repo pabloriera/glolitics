@@ -1,6 +1,6 @@
 # Pakistan authority history
 
-Pakistan ranks 35th in the surface-area research queue. This initial review covers 1526 through November 2026. It links the shared Mughal, Sur, Afsharid and British India records to documented places in present-day Pakistan. Where reigns cross 1526, the database preserves their original dates. [Coverage register](../data/world-history/coverage_review.csv) · [Lahore Fort and Shalamar Gardens](https://whc.unesco.org/en/list/171/) · [Rohtas Fort](https://whc.unesco.org/en/list/586/)
+Pakistan ranks 35th in the surface-area research queue. This initial review covers 1526 through November 2026. It links the shared Mughal, Sur, Afsharid and British India records to documented places in present-day Pakistan. Where reigns cross 1526, the database preserves their original dates. [Coverage register](../data/world-history/coverage_review.csv) · [Political compass and institutional review](pakistan-compass-review.md) · [Lahore Fort and Shalamar Gardens](https://whc.unesco.org/en/list/171/) · [Rohtas Fort](https://whc.unesco.org/en/list/586/)
 
 | Period | Published authority coverage | Evidence and limits |
 | --- | --- | --- |
