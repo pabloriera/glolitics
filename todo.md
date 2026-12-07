@@ -2173,3 +2173,10 @@
 - [x] Validate candidate decisions, native and unified geography in both atlas views, and the SQLite and README checks.
 - [x] Integrate the verified Yemen review into both atlas exports.
 - [ ] Research scoped wage payments, import and port activity, and a comparable institution snapshot for the separate recent administrations.
+
+### Papua New Guinea political compass review from 1800
+
+- [x] Verify customary, colonial, wartime, national and autonomous scope across all 16 features.
+- [x] Examine the 2020 source cutoff, the 2026 horizon and actual delivery across independent policy domains. Verify and record the December vote and contradictory official accounts.
+- [x] Verify the database, README coverage and all 3,632 annual decisions in both atlas exports.
+- [ ] Trace the final Bougainville division record, extend early local measures and review the next 2026 institutional source releases. [Papua New Guinea review](docs/papua-new-guinea-compass-review.md)
