@@ -1780,8 +1780,10 @@
 - [x] Verify all 102,944 feature-years in both atlas exports, including Colombia, Ethiopia, and Bolivia. Verify regional estimates for Colombia’s 1957 junta and the years after the temporary measures expired.
 - [x] Verify the ninth batch on the public atlas and confirm the source merge on `main`. Match the live register to the verified build and pass the desktop and mobile Colombia, Ethiopia, and Bolivia checks. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
 - [x] Verify all 113,840 feature-years in both atlas exports, including Mauritania, Egypt, and Tanzania. Verify the Tanzania reference label and documented Dodoma seat from 2023.
-- [x] Verify the tenth batch on the public atlas and confirm the source merge on `main`. Match the live register to the verified build and pass the desktop and mobile Mauritania, Egypt, and Tanzania checks. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
-- [ ] Continue with Venezuela, Nigeria, and Namibia, then the remaining countries and other areas in the surface-area queue.
+- [x] Verify the tenth batch on the public atlas and confirm the source merge on `main`. Match the live register to the verified build and pass the desktop and mobile Mauritania, Egypt, and Tanzania checks. Pass the full 52-test Playwright suite on the 30-country build. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
+- [x] Verify all 124,736 feature-years in both atlas exports, including Venezuela, Nigeria, and Namibia. Check Venezuela’s withheld 1958 readings and Nigeria’s separate 1993–98 transition estimates.
+- [ ] Verify the eleventh batch on the public atlas and confirm the source merge on `main`.
+- [ ] Continue with Mozambique, Pakistan, and Türkiye, then the remaining countries and other areas in the surface-area queue.
 - [x] Verify that Peru’s review register matches the documented 2022 and 2025 programme selections.
 
 ### Russia political compass review from 1800
@@ -2022,7 +2024,7 @@
 - [x] Verify the historical jurisdictions, military succession and 16 pinned features through 6 December 2026. [Nigeria compass and feature review](docs/nigeria-compass-review.md)
 - [x] Compare published leader categories with dated petrol and exchange-rate reforms, cash transfer delivery and student loan disbursements.
 - [x] Validate all annual selections and both atlas views, and verify the shared database and published coverage.
-- [ ] Integrate the verified Nigeria selections into the published atlas.
+- [x] Integrate the verified Nigeria selections in both atlas exports.
 - [ ] Research pre-amalgamation and 1993–1998 economic programmes, local and competing governing features and comparable 2026 institutional measurements.
 
 ### Namibia political compass review from 1800
@@ -2030,5 +2032,5 @@
 - [x] Assess Indigenous, colonial, mandate, transitional and independent jurisdictions across all 16 atlas features through 6 December 2026. [Namibia compass review](docs/namibia-compass-review.md)
 - [x] Compare 2020–2021 programme evidence and verify recent implemented economic measures under each successive government.
 - [x] Verify the database build, README coverage, and both atlas views.
-- [ ] Integrate the Namibia intervals in the published territory review.
+- [x] Integrate the Namibia intervals in both atlas exports.
 - [ ] Research earlier local and national economic programmes and comparable 2026 institutional evidence.
