@@ -17,6 +17,8 @@ The High Constitutional Court declared **2,586,938 votes (55.66%)** for Andry Ra
 
 The October 2025 council and Michaël Randrianirina’s **17 October** swearing-in have separate records. The sources identify him as head of state at a November 2026 event. In the National Assembly, reporting documents Marco Tsaradia taking up the presidency on **30 November 2026** and Siteny Randrianasoloniaiko challenging his removal before the court. The coverage register leaves the outcome of that challenge open. [October 2025 oath](https://www.aljazeera.com/video/newsfeed/2025/10/17/military-leader-sworn-in-as-madagascars-new-president) · [Head of state attestation](https://www.lexpress.mg/2026/12/assises-nationales-le-chef-de-letat.html) · [Assembly handover and challenge](https://newsmada.com/2026/12/01/passation-a-lassemblee-nationale-siteny-r-absent-marco-tsaradia-prend-fonction/)
 
+The political compass review checks the governing jurisdiction of each annual source and records implemented cash transfers, public utility operations and recent changes to published institutional indicators. [Madagascar political compass review](madagascar-compass-review.md)
+
 ## Query competing authority in the Îles Éparses
 
 This query retrieves the two kinds of evidence for Europa. The dates indicate when the cited source reports or lists the authority and claim.

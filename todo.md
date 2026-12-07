@@ -2103,3 +2103,10 @@
 - [x] Compare implemented economic decisions and audit the change in source coverage after 2020.
 - [x] Verify the shared database, README coverage and both atlas exports.
 - [ ] Research historical economic programmes, dated local features and comparable 2026 institutional measurements. [Afghanistan feature review](docs/afghanistan-compass-review.md)
+
+### Madagascar political compass review from 1800
+
+- [x] Verify regional, imperial, protectorate, colonial and sovereign jurisdictions across all 16 features.
+- [x] Compare economic evidence around the 2020 source cutoff and through 6 December 2026.
+- [x] Verify the database, README coverage and both atlas exports.
+- [ ] Research comparable local economic and institutional measurements, 2009–2015 programmes and 2026 institutional source updates. [Madagascar compass review](docs/madagascar-compass-review.md)
