@@ -668,3 +668,31 @@ test('shows the original Iraqi sovereignty field separately from the 2003 select
   await territory.getByText('Territory review', { exact: true }).click();
   await expect(territory.getByText('Original source value').locator('..')).toHaveText('Original source value · 1.00');
 });
+
+test('keeps the elected Diet evidence and sovereignty separate across the end of Allied occupation', async ({ page }) => {
+  await openAtlas(page, '?year=1951&view=network&node=gw:740&feature=elected-legislature');
+  const graph = governmentEvidence(page);
+  const occupation = 'Japan under Allied occupation';
+  await expect(graph.getByRole('heading', { name: occupation })).toBeVisible();
+  await expect(graph.locator('[data-feature="economic"] dd')).toHaveText('0.28');
+  await expect(graph.locator('[data-feature="sovereignty"] dd')).toHaveText('0.00');
+  await expect(graph.locator('[data-feature="elected-legislature"] dd')).toHaveText('—');
+  await graph.getByText('Territory review', { exact: true }).click();
+  await expect(graph.getByText('Original source value').locator('..')).toHaveText('Original source value · 0.00');
+
+  await page.getByRole('button', { name: 'Territory', exact: true }).click();
+  const territory = evidence(page);
+  await expect(territory.getByRole('heading', { name: occupation })).toBeVisible();
+  await expect(territory.locator('[data-feature="elected-legislature"] dd')).toHaveText('—');
+  await territory.getByText('Territory review', { exact: true }).click();
+  await expect(territory.getByText('Original source value').locator('..')).toHaveText('Original source value · 0.00');
+
+  await yearField(page).press('ArrowRight');
+  await expect(territory.getByRole('heading', { name: 'Japan', exact: true })).toBeVisible();
+  await expect(territory.locator('[data-feature="elected-legislature"] dd')).toHaveText('1.00');
+  await expect(territory.locator('[data-feature="sovereignty"] dd')).toHaveText('1.00');
+  await page.getByRole('button', { name: 'Network', exact: true }).click();
+  await expect(graph.getByRole('heading', { name: 'Japan', exact: true })).toBeVisible();
+  await expect(graph.locator('[data-feature="elected-legislature"] dd')).toHaveText('1.00');
+  await expect(graph.locator('[data-feature="economic"] dd')).toHaveText('0.75');
+});

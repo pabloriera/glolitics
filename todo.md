@@ -2271,3 +2271,11 @@
 - [x] Validate the database, README summary and decisions in both atlas exports.
 - [ ] Integrate the verified decisions into the published atlas.
 - [ ] Find additional local evidence on precolonial political institutions, 2022–2024 economic programmes and comparable 2026 institutional measurements.
+
+### Japan political compass review from 1800
+
+- [x] Verify all 16 features across the dated shogunal, imperial, domain, occupation and postwar authorities. [Japan feature review](docs/japan-compass-review.md)
+- [x] Compare original policy implementation and competing economic evidence through 6 December 2026.
+- [x] Validate all 3,632 feature-years in both atlas exports, SQLite and README. Playwright verifies selected and original source values across the 1951 and 1952 year-end transition in both views.
+- [ ] Integrate the verified Japan review into the published atlas.
+- [ ] Research domain, Ainu, Ryukyu and other regional programme evidence, economic programmes before 1946 and during 2024, and comparable direct 2026 institutional readings.

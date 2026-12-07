@@ -19,6 +19,8 @@ In the **8 February 2026** House of Representatives election, the LDP won **315 
 
 On 18 February the House of Representatives designated Sanae Takaichi with 354 of 464 ballots. The House of Councillors designated her after a runoff. The February designation and the September cabinet reshuffle have separate evidence. A sourced policy entry records Takaichi’s proposal for a temporary food consumption tax exemption. The wider economic and social policy record for governments and parties remains sparse. [House of Representatives](https://kokkai.ndl.go.jp/txt/122105254X00120260218) · [House of Councillors](https://www.sangiin.go.jp/eng/featurednews/2026/260218en.htm) · [Cabinet reshuffle](https://english.cctv.com/2026/09/18/ARTI1nCPSbKlgNdHELgvfknP260918.shtml) · [Policy briefing](https://www.europarl.europa.eu/RegData/etudes/BRIE/2026/782667/EPRS_BRI(2026)782667_EN.pdf)
 
+The [Japan political compass review](japan-compass-review.md) connects governing history with all 16 atlas features across 1800–2026. It documents source scope, the occupation-era electoral evidence and the recent economic programme decisions.
+
 ## Query imperial and shogunal authority in 1604
 
 ```sql
