@@ -1844,8 +1844,8 @@
 - [x] Stage Ghana and verify 302,160 feature-years in both exports. Check the original 1992 electoral readings, the 1952–1956 Gold Coast leader observations and the separate Gold Coast and Togoland geography.
 - [x] Verify the early Romanian geographic references and the 1951–1952 Laos leader observations alongside the staged Ghana review. Confirm the pre-protectorate Laos reference preserves Siam’s dated connections.
 - [x] Stage Romania and verify 305,792 feature-years in both exports. Check Wallachia and the principalities, the first dated boundary and wartime references, the original 2020 alternatives, and the 2026 estimate.
-- [ ] Integrate Ghana, Romania and Laos in surface-area order. Verify their historical jurisdiction and boundary transitions and preserve the original source observations and gaps.
-- [ ] Validate the combined feature register and geographic references in Territory and Network, rebuild SQLite and README, and run production browser checks.
+- [x] Integrate Ghana, Romania and Laos in surface-area order. Verify 309,424 feature-years in Territory and Network, including the 1992 Ghana transition, Romania’s dated scopes and Laos’s original electoral observations. Rebuild SQLite and verify the README summary.
+- [x] Pass eight focused desktop and mobile Playwright cases for Ghana’s colonial geography, Romania’s political and territorial transitions, and Laos’s historical and 2026 readings.
 - [ ] Publish the twenty-ninth release and verify the source merge on `main` and the live atlas files.
 - [x] Verify that Peru’s review register matches the documented 2022 and 2025 programme selections.
 
