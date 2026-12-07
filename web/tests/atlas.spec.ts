@@ -557,3 +557,22 @@ test('shows the same northern Yemeni authority reading and source in both atlas 
   await expect(graph.getByRole('heading', { name: 'Republic of Yemen' })).toBeVisible();
   await expect(graph.locator('[data-feature="authority"] dd')).toHaveText('0.39');
 });
+
+test('shows the Bukharan protectorate reading in both atlas views', async ({ page }) => {
+  await openAtlas(page, '?year=1919&view=network&node=gw:7020&feature=authority');
+  const heading = 'Emirate of Bukhara (Russian protectorate)';
+  const graph = governmentEvidence(page);
+  await expect(graph.getByRole('heading', { name: heading })).toBeVisible();
+  await expect(graph.locator('[data-feature="authority"] dd')).toHaveText('0.87');
+  await graph.getByText('Territory review', { exact: true }).click();
+  await expect(graph.getByText(/surviving Bukharan emirate/)).toBeVisible();
+
+  await page.getByRole('button', { name: 'Territory', exact: true }).click();
+  const territory = evidence(page);
+  await expect(territory.getByRole('heading', { name: heading })).toBeVisible();
+  await expect(territory.locator('.compass-numbers strong').nth(1)).toHaveText('+0.87');
+  await territory.getByText('Liberty–authority evidence', { exact: true }).click();
+  await expect(territory.getByText('Reported uncertainty +0.81 to +0.95')).toBeVisible();
+  await territory.getByText('Territory review', { exact: true }).click();
+  await expect(territory.getByText(/surviving Bukharan emirate/)).toBeVisible();
+});

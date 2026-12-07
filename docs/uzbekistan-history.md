@@ -50,3 +50,5 @@ JOIN source AS s ON s.id = p.source_id
 WHERE p.id LIKE 'uz-leg-2024-district-%'
 ORDER BY p.id;
 ```
+
+The [Uzbekistan political feature review](uzbekistan-compass-review.md) records historical and national compass decisions from 1800 through 6 December 2026, including the separate Bukhara institutional source and its map geometry.
