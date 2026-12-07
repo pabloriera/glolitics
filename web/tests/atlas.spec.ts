@@ -1455,3 +1455,41 @@ test('preserves Wallachian, Romanian wartime and national evidence at the scoped
   expect(occupation).toMatchObject({ id: 'ref:ROU', label: 'Romanian wartime institutions' });
   expect(republic).toMatchObject({ id: 'gw:360' });
 });
+
+test('joins Suriname’s dated civilian institutions in both views', async ({ page, request }) => {
+  test.setTimeout(90_000);
+  const years = [1801, 1802, 1804, 1815, 1816, 1828, 1845, 1885, 1886, 1900, 1941, 1943, 1948, 1953, 1954, 1974, 1975];
+  const frames = new Map(await Promise.all(years.map(async (year) => {
+    const response = await request.get(`data/network/${year}.json`);
+    expect(response.ok()).toBeTruthy();
+    return [year, await response.json() as NetworkFrame] as const;
+  })));
+  for (const year of years) {
+    const frame = frames.get(year)!;
+    const node = frame.nodes.filter(({ unit }) => unit === 'SUR');
+    expect(node).toHaveLength(1);
+    expect(node[0].id).toBe(year < 1886 ? 'ref:SUR' : 'gw:115');
+    if (year >= 1886) {
+      expect(node[0].vector).toEqual(frame.coveredReferences!.SUR.vector);
+      expect(frame.nodes.find(({ id }) => id === 'gw:110')?.unit).not.toBe('SUR');
+      expect(frame.nodes.find(({ id }) => id === 'gw:120')?.unit).not.toBe('SUR');
+    }
+  }
+  expect(frames.get(1801)!.nodes.find(({ id }) => id === 'ref:SUR')?.label).toContain('British protection');
+  expect(frames.get(1802)!.nodes.find(({ id }) => id === 'ref:SUR')?.label).toContain('Dutch Suriname');
+  expect(frames.get(1804)!.nodes.find(({ id }) => id === 'ref:SUR')?.label).toContain('British-administered');
+  expect(frames.get(1816)!.nodes.find(({ id }) => id === 'ref:SUR')?.label).toContain('Dutch Guiana');
+  expect(frames.get(1828)!.nodes.find(({ id }) => id === 'ref:SUR')?.seat).toContain('combined Dutch West Indies');
+  expect(frames.get(1845)!.nodes.find(({ id }) => id === 'ref:SUR')?.seat).toContain('Dutch colonial administration');
+  expect(frames.get(1941)!.nodes.find(({ id }) => id === 'gw:115')?.seat).toBe('Paramaribo (continuing Dutch civilian administration)');
+  expect(frames.get(1943)!.nodes.find(({ id }) => id === 'gw:115')?.label).toBe('Dutch Guiana');
+  expect(frames.get(1954)!.nodes.find(({ id }) => id === 'gw:115')?.label).toContain('Autonomous Suriname');
+  expect(frames.get(1975)!.nodes.find(({ id }) => id === 'gw:115')?.seat).toBe('Paramaribo');
+
+  await openAtlas(page, '?year=1900&view=network&node=gw:115&feature=civil-liberties');
+  const graph = governmentEvidence(page);
+  await expect(graph.getByRole('heading', { name: 'Dutch Guiana', exact: true })).toBeVisible();
+  await expect(graph.locator('[data-feature="civil-liberties"] dd')).toHaveText('0.69');
+  await page.getByRole('button', { name: 'Territory', exact: true }).click();
+  await expect(evidence(page).locator('[data-feature="civil-liberties"] dd')).toHaveText('0.69');
+});

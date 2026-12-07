@@ -2496,7 +2496,8 @@
 
 ### Suriname political feature review from 1800
 
-- [ ] Compare published source definitions and geography with the Dutch, British, autonomous and independent jurisdictions and concurrent Maroon and Indigenous evidence.
+- [x] Verify Dutch, British, autonomous and independent map joins, seat dates and scope, including the publisher’s treatment of the New River Triangle.
+- [ ] Compare published source definitions with concurrent Maroon and Indigenous evidence and the separate colonial and national institutions.
 - [ ] Review all sixteen annual features through 6 December 2026 and resolve matching source and governance dates.
 - [ ] Compare implemented economic measures around 2020–2021 and through the 2026 cutoff and verify recent institutions.
 - [ ] Validate both atlas exports, the SQLite build, README coverage and focused cross-view tests.
