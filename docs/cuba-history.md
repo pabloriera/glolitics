@@ -1,6 +1,6 @@
 # Cuba authority history
 
-Cuba ranks 103rd in the project’s surface-area research queue. This initial review covers 1526 onward. It preserves earlier start dates for tenures that cross 1526 and records concurrent institutions under the geographic scopes where the sources place them. [Research scope](world-history.md#research-order)
+Cuba ranks 103rd in the project’s surface-area research queue. This initial review covers 1526 onward. It preserves earlier start dates for tenures that cross 1526 and records concurrent institutions under the geographic scopes where the sources place them. [Research scope](world-history.md#research-order) · [Political feature review for 1800–2026](cuba-compass-review.md)
 
 ## Historical and regional authority
 
