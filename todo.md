@@ -1958,3 +1958,11 @@
 - [x] Verify the SQLite build, README coverage and both atlas exports for the reviewed readings and evidence gaps.
 - [x] Integrate the verified South Africa source intervals in both atlas views.
 - [ ] Research early local and national economic programmes, apartheid territorial institutions and comparable 2026 institutional readings.
+
+### Egypt political compass review from 1800
+
+- [x] Check historical and concurrent governing scopes and all 16 pinned features through 6 December 2026. [Egypt compass and feature review](docs/egypt-compass-review.md)
+- [x] Verify public cash transfers and dated retail fuel decisions, and confirm independently supported economic directions at the 2026 cutoff.
+- [x] Validate all 3,632 feature-years, including early geographic coverage, the 2011 transition and the 2026 economic reading, and verify both atlas views, SQLite and README coverage.
+- [ ] Integrate the verified Egypt interval selections into the published atlas.
+- [ ] Resolve the LIED 1856 sovereignty shift, locate comparable historical and 2014–2025 economic programmes, and verify 2026 national institutional measures.

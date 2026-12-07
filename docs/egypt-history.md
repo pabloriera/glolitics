@@ -1,6 +1,6 @@
 # Egypt authority history
 
-Egypt ranks 29th in the surface-area research queue. This initial review covers 1526 through November 2026. Some authorities began before 1526 and continued into the window. The separate ancient Egypt records remain available for earlier history.
+Egypt ranks 29th in the surface-area research queue. This initial review covers 1526 through November 2026. Some authorities began before 1526 and continued into the window. The separate ancient Egypt records remain available for earlier history. [Political compass and institutional review](egypt-compass-review.md)
 
 | Period | Published authority coverage | Evidence and limits |
 | --- | --- | --- |
