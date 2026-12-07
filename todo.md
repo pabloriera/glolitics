@@ -2009,3 +2009,10 @@
 - [x] Verify the SQLite build, README coverage, and both atlas exports for supported readings and evidence gaps.
 - [x] Integrate the verified Tanzania source intervals in both atlas views.
 - [ ] Research remaining local and historical programme and institutional readings, 2025 year-end economic evidence, and comparable 2026 institutional observations.
+
+### Mozambique political compass review from 1800
+
+- [x] Verify source boundaries, transition years and the scope of separately documented local administrations.
+- [x] Compare implemented economic policies before and after the 2020 source cutoff and the 2025 change in national government.
+- [x] Validate the decisions against the shared database, README summary and both atlas exports.
+- [ ] Research comparable measurements for regional precolonial administrations, wartime jurisdictions and directly measured 2026 institutions.
