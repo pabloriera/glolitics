@@ -1794,7 +1794,9 @@
 - [x] Verify all 168,320 annual feature decisions across both atlas exports, including Somalia, Central African Republic, Ukraine, and the supplemental Somaliland review. Pass the Somaliland source and dated-node join tests.
 - [x] Verify the fifteenth release on the public atlas and confirm the source merge on `main`. Match the live register to the verified build and pass the desktop and mobile Somalia, Somaliland, Central African Republic, and Ukraine checks. Pass all 52 Playwright tests and the three Somaliland source join tests. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
 - [x] Stage Kenya and Madagascar in both atlas exports and verify 175,584 annual decisions. Check their new economic readings, withholding decisions and estimates on desktop and mobile.
-- [ ] Continue with Kenya, Madagascar, and Botswana, then the remaining countries and other areas in the surface-area queue.
+- [x] Verify all 179,216 annual feature decisions across both atlas exports, including Kenya, Madagascar, and Botswana. Pass the Botswana dated geography test and keep the southern crown colony’s readings distinct.
+- [ ] Verify the sixteenth release on the public atlas and confirm the source merge on `main`.
+- [ ] Continue with France, Yemen, and Thailand, then the remaining countries and other areas in the surface-area queue.
 - [x] Verify that Peru’s review register matches the documented 2022 and 2025 programme selections.
 
 ### Russia political compass review from 1800
@@ -2142,7 +2144,7 @@
 - [x] Verify dated coastal, protectorate, colonial, national and county jurisdictions across all 16 atlas features. [Kenya compass review](docs/kenya-compass-review.md)
 - [x] Review implemented national economic measures and competing evidence through 6 December 2026.
 - [x] Validate the candidate decisions, both atlas views, the SQLite build and README coverage.
-- [ ] Integrate the verified Kenya decisions into both published atlas views.
+- [x] Integrate the verified Kenya decisions into both atlas exports.
 - [ ] Research early local institutions, a comparable second 2022 economic domain, and direct 2026 institutional measurements.
 
 ### Botswana political compass review from 1800
@@ -2150,5 +2152,5 @@
 - [x] Verify the historical jurisdictions and all 16 pinned features through 6 December 2026. [Botswana compass review](docs/botswana-compass-review.md)
 - [x] Compare implemented economic programmes and the 2024 change of governing party, with cited scope and dates.
 - [x] Verify the database, README coverage, dated geography, and all 3,632 feature-years in both atlas exports.
-- [ ] Integrate the verified Botswana decisions in the published atlas.
+- [x] Integrate the verified Botswana decisions into both atlas exports.
 - [ ] Find comparable early local economic programmes, independently dated colonial franchise evidence, year-end 2024 implementation, and comparable 2026 institutional data.
