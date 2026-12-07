@@ -1799,7 +1799,7 @@
 - [x] Verify all 182,848 annual feature decisions across both atlas exports, including France’s comparable 2016–2026 policy series and the retained global alternatives.
 - [x] Verify the seventeenth release on the public atlas and confirm the source merge on `main`. Match the live register to the verified build and pass the desktop and mobile France checks, including the 2020 alternatives, 2021 continuity, and the 2026 authority estimate. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
 - [x] Verify all 186,480 annual feature decisions across both atlas exports. Verify Yemen’s 72 pre-unification joins, all 30 unified dated frames, and the 2020 reference boundary.
-- [ ] Verify the eighteenth release on the public atlas and confirm the source merge on `main`.
+- [x] Verify the eighteenth release on the public atlas and confirm the source merge on `main`. Match the live register to the verified build and pass the desktop and mobile Yemen checks, including independent 1989 readings, the 1990 join, and the 2026 estimate. Pass all 56 Playwright tests. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
 - [ ] Continue with Thailand, Spain, and Turkmenistan, then the remaining countries and other areas in the surface-area queue.
 - [x] Verify that Peru’s review register matches the documented 2022 and 2025 programme selections.
 
