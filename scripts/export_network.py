@@ -235,6 +235,10 @@ def export_network(territories, last_year, compass, priors, geography, features,
                 name = local["label"]
             name, capital, point, seat_info = capital_override(seats, unit, year, name, capital, point, source)
             identifier = dated[index] = f"gw:{code}"
+            if code == "550":
+                capital = "Salisbury (now Harare)"
+                seat_info = {"title": "Britannica · Capital of the Federation of Rhodesia and Nyasaland",
+                             "url": "https://www.britannica.com/place/Federation-of-Rhodesia-and-Nyasaland"}
             institution_unit = local.get("institutionUnit") if local else None
             result = node(reading["units"], features, priors[year], year, unit, identifier, area, name, capital, point,
                           source, seat_info, institution_unit)
@@ -289,6 +293,9 @@ def export_network(territories, last_year, compass, priors, geography, features,
         volta_reference = upper_volta_reference(year)
         if volta_reference:
             covered.discard("BFA")
+        nyasaland_reference = 1953 <= year <= 1963
+        if nyasaland_reference:
+            covered.discard("MWI")
         # Senegal's independent institutional series covers only its component of the Federation.
         if year == 1959:
             covered.discard("SEN")
@@ -321,6 +328,12 @@ def export_network(territories, last_year, compass, priors, geography, features,
             if key == "BFA" and volta_reference:
                 result["label"], scope = volta_reference
                 result["seriesNote"] = [scope, METHOD.rsplit("/", 1)[0] + "/burkina-faso-compass-review.md"]
+            if key == "MWI" and nyasaland_reference:
+                result["seriesNote"] = [
+                    "Nyasaland had separate local institutions within the Federation. The published V-Dem Malawi "
+                    "series describes the whole Federation here, and LIED retains the original Malawi-coded series.",
+                    METHOD.rsplit("/", 1)[0] + "/malawi-compass-review.md",
+                ]
             if key == "SEN" and year == 1959:
                 result["seriesNote"] = [
                     "This reference shows Senegal's own component institutions. "

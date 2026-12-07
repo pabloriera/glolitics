@@ -2014,3 +2014,40 @@ test('selects separate Eritrean evidence above the dated Ethiopian extent in bot
   await expect(graph.getByRole('heading', { name: 'Eritrea Province under Ethiopian administration' })).toBeVisible();
   await expect(graph.locator('[data-feature="civil-liberties"] dd')).toHaveText('0.16');
 });
+
+test('keeps Nyasaland’s Zomba reference distinct from the Salisbury federation boundary', async ({ request }) => {
+  const [earlyProtectorate, beforeFederation, federation, dissolution, independent, relocated] = await Promise.all(
+    [1891, 1952, 1953, 1963, 1964, 1975].map(async (year) => {
+      const response = await request.get(`data/network/${year}.json`);
+      expect(response.ok()).toBeTruthy();
+      return await response.json() as NetworkFrame;
+    }),
+  );
+  const early = earlyProtectorate.nodes.find(({ unit }) => unit === 'MWI');
+  expect(early).toMatchObject({
+    id: 'gw:553', label: 'Nyasaland Districts Protectorate', seat: 'Zomba',
+    evidence: { lied: { record: '553/87' } },
+  });
+  expect(early?.evidence.vdem).toBeUndefined();
+  expect(beforeFederation.nodes.find(({ unit }) => unit === 'MWI')).toMatchObject({
+    id: 'gw:553', label: 'Nyasaland Protectorate', seat: 'Zomba',
+  });
+  expect(federation.nodes.find(({ id }) => id === 'gw:550')).toMatchObject({
+    seat: 'Salisbury (now Harare)', geography: 'cshapes', unit: null, evidence: {},
+  });
+  const nyasaland = federation.nodes.find(({ unit }) => unit === 'MWI');
+  expect(nyasaland).toMatchObject({
+    id: 'ref:MWI', label: 'Nyasaland in the Central African Federation', seat: 'Zomba',
+    evidence: { vdem: { record: '87' } },
+  });
+  expect(nyasaland?.seriesNote?.[0]).toContain('whole Federation');
+  expect(nyasaland?.vector[1]).toBe(0.678);
+  expect(dissolution.nodes.find(({ unit }) => unit === 'MWI')).toMatchObject({
+    id: 'ref:MWI', label: 'Self-governing Nyasaland during federal dissolution',
+  });
+  expect(independent.nodes.some(({ id }) => id === 'gw:550')).toBe(false);
+  expect(independent.nodes.find(({ unit }) => unit === 'MWI')).toMatchObject({
+    id: 'gw:553', label: 'Independent Malawi under the Crown', seat: 'Zomba',
+  });
+  expect(relocated.nodes.find(({ unit }) => unit === 'MWI')?.seat).toBe('Lilongwe');
+});
