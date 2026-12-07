@@ -2068,3 +2068,10 @@
 - [x] Check the candidate registry in both atlas views, the shared SQLite build and README coverage.
 - [ ] Integrate the verified Zambia source intervals into the published atlas.
 - [ ] Resolve the federal versus territorial attribution of the LIED electoral readings, and research comparable early, 2025 and December 2026 feature evidence.
+
+### Chile political compass review from 1800
+
+- [x] Verify historical source boundaries, transitions and the scope of separately documented local authorities.
+- [x] Compare implemented economic policies around the 2020 source cutoff and under the successive presidencies.
+- [x] Validate the decisions against the shared database, README summary and both atlas exports. [Chile compass review](docs/chile-compass-review.md)
+- [ ] Verify comparable early economic programmes, local territorial measurements, the 2025 guarantee detail and 2026 institutional series.
