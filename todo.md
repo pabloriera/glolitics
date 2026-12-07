@@ -1810,7 +1810,7 @@
 - [x] Stage Morocco and Sweden in both atlas exports and verify 215,536 annual feature decisions. Check all 89 separately scoped Sweden–Norway frames and the 1905 separation.
 - [x] Verify all 219,168 annual feature decisions across both atlas exports, including Morocco, Sweden, and Iraq. Check Iraq’s 12 mandate-era joins, the sovereignty selection for 2003–04, and its 2026 federal programme.
 - [x] Pass the full 60-test desktop and mobile suite with the Morocco and Sweden build, then recheck the Bukhara and Iraq evidence panels in the combined build.
-- [ ] Verify the twenty-first release on the public atlas and confirm the source merge on `main`.
+- [x] Verify the twenty-first release on the public atlas and confirm the source merge on `main`. Match the live register and sampled files to the build. Pass desktop and mobile checks of Morocco, Sweden–Norway, and Iraq in both atlas views. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
 - [ ] Continue with Paraguay, Zimbabwe, Japan and the remaining areas in the surface-area queue.
 - [x] Verify that Peru’s review register matches the documented 2022 and 2025 programme selections.
 
