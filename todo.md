@@ -1867,6 +1867,7 @@
 - [x] Integrate the Bangladesh, Nepal and Tajikistan reviews in surface-area order. Verify 349,376 feature-years, preserve original sourced values and links, and verify year-specific historical and contemporary scopes. Rebuild SQLite and verify the README summary.
 - [x] Verify the combined register, geographic references, SQLite and README. Pass ten focused desktop and mobile Playwright cases and ten production release checks in both atlas views on desktop and mobile.
 - [ ] Publish the thirty-third release and verify the source merge on `main` and the live atlas files.
+- [x] Stage Greek historical geography and verify the early separate reference, the 1828 Aegina and 1829 Nafplio seats, and unchanged original dated links across the annual frames.
 - [ ] Integrate the Greece, Nicaragua and Eritrea feature reviews in surface-area order. Verify separately scoped revolutionary, colonial, occupation, autonomous and contemporary authorities and preserve original source observations and gaps.
 - [ ] Validate the combined feature register and geographic references in Territory and Network, rebuild SQLite and README, and run production browser checks.
 - [ ] Publish the thirty-fourth release and verify the source merge on `main` and the live atlas files.
