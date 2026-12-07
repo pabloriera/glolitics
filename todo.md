@@ -2614,3 +2614,11 @@ Follow up on early local scopes and economic evidence, the final date of the 201
 - [x] Review all 16 features and implemented economic and institutional measures through 6 December 2026.
 - [x] Verify the exact decisions in SQLite, the README and both atlas exports, and check both map views in Playwright.
 - [x] Integrate the verified Tajikistan decisions into the published atlas.
+
+### Benin political feature review from 1800
+
+- [ ] Verify regional courts, coastal jurisdictions and the scopes of the colonial, autonomous and national observations.
+- [ ] Audit sixteen features through 6 December 2026 and preserve the published alternatives and gaps.
+- [ ] Check comparable 2020–2026 implemented economic measures and the 2026 institutional succession.
+- [ ] Verify the decisions in both atlas views, SQLite and README coverage.
+- [ ] Integrate the verified Benin review in the atlas.
