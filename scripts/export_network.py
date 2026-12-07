@@ -289,6 +289,10 @@ def export_network(territories, last_year, compass, priors, geography, features,
         if bengal_reference:
             # Preserve the larger British Indian or Pakistani geometry and expose the eastern reference.
             covered.discard("BGD")
+        early_greek_reference = year <= 1828
+        if early_greek_reference:
+            # The Ottoman geometry overlaps a separately observed revolutionary jurisdiction.
+            covered.discard("GRC")
         references = set(geography["references"]) - covered
         for key in sorted(references):
             area, label, capital, point, locator = geography["references"][key]
@@ -313,6 +317,13 @@ def export_network(territories, last_year, compass, priors, geography, features,
                     "The comparative Bangladesh series begins in 1971.",
                     METHOD.rsplit("/", 1)[0] + "/bangladesh-history.md",
                 ]
+            if key == "GRC" and early_greek_reference:
+                result["seriesNote"] = [
+                    "The reference locates different Greek mainland and island authorities. "
+                    "The national comparative series begins with the Provisional Administration in 1822. "
+                    "Its dated outline starts in 1829, and Ottoman authority is recorded separately.",
+                    METHOD.rsplit("/", 1)[0] + "/greece-history.md",
+                ]
             nodes.append(result)
         reference_links = geography["referenceLinks"]
         if year < MALAYSIAN_BORNEO_FIRST_FEATURE_YEAR:
@@ -325,6 +336,8 @@ def export_network(territories, last_year, compass, priors, geography, features,
             reference_areas_with_links.discard("SEN")
         if bengal_reference:
             reference_areas_with_links.discard("BGD")
+        if early_greek_reference:
+            reference_areas_with_links.discard("GRC")
         links.extend([f"ref:{left}", f"ref:{right}", "reference"] for left, right in reference_links
                      if left in reference_areas_with_links and right in reference_areas_with_links)
         ids = {item["id"] for item in nodes}
