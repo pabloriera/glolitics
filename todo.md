@@ -2373,7 +2373,7 @@
 
 - [x] Review all 16 features through 6 December 2026 with Māori, colonial, Dominion, and modern governing scopes. [Aotearoa New Zealand political feature review](docs/new-zealand-compass-review.md)
 - [x] Verify the historical geography, separately scoped national and local institutions, and reference keys in both atlas exports.
-- [ ] Verify the New Zealand colonial views in a focused Playwright browser case.
+- [x] Verify the New Zealand colonial views, documented Crown seats, separate dependencies and feature parity in the focused Playwright browser case.
 - [x] Verify implemented 2020–2022 and 2025–2026 economic evidence and the 2026 caretaker scope.
 - [x] Validate all 3,632 exact candidate feature-years in both atlas exports, SQLite and README coverage.
 - [ ] Integrate the verified decisions into the published atlas.
