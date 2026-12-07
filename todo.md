@@ -2103,3 +2103,11 @@
 - [x] Compare implemented economic decisions and audit the change in source coverage after 2020.
 - [x] Verify the shared database, README coverage and both atlas exports.
 - [ ] Research historical economic programmes, dated local features and comparable 2026 institutional measurements. [Afghanistan feature review](docs/afghanistan-compass-review.md)
+
+### Botswana political compass review from 1800
+
+- [x] Verify the historical jurisdictions and all 16 pinned features through 6 December 2026. [Botswana compass review](docs/botswana-compass-review.md)
+- [x] Compare implemented economic programmes and the 2024 change of governing party, with cited scope and dates.
+- [x] Verify the database, README coverage, dated geography, and all 3,632 feature-years in both atlas exports.
+- [ ] Integrate the verified Botswana decisions in the published atlas.
+- [ ] Find comparable early local economic programmes, independently dated colonial franchise evidence, year-end 2024 implementation, and comparable 2026 institutional data.
