@@ -2589,3 +2589,11 @@ Follow up on independent policy and institutional measures for early local autho
 - [ ] Compare original annual observations against scoped local institutions and verified implementation of recent policies.
 - [ ] Verify the exact decisions in both atlas exports, SQLite and README coverage.
 - [ ] Integrate the verified review into the published atlas.
+
+### Eritrea political feature review from 1800
+
+- [ ] Verify governing and geographic scope for local, coastal, colonial, federal and independent jurisdictions.
+- [ ] Audit the sixteen feature series through 6 December 2026, including source gaps and differences in institutional definitions.
+- [ ] Compare implemented economic programmes from 2020 and verify 2026 institutional evidence.
+- [ ] Verify the exact decisions in both atlas views, SQLite, README coverage and focused browser regression.
+- [ ] Integrate the verified Eritrea review with source alternatives and unresolved questions available.
