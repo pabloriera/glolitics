@@ -2523,3 +2523,10 @@
 - [x] Check the 1956 suffrage transition, 1959 Federation component and 2026 programme and authority estimate in desktop Playwright.
 - [x] Integrate the verified Senegal decisions into the published atlas.
 - [ ] Develop separately scoped earlier institutional measures, verify further economic domains for 2020 and 2022–2025, and check direct 2026 institutions when comparable sources are available. [Senegal political feature review](docs/senegal-compass-review.md)
+
+### Bangladesh political compass review from 1800
+
+- [ ] Review the 16 features through 6 December 2026 within the documented Bengal, East Pakistan, independent, military, caretaker and interim jurisdictions.
+- [ ] Compare original annual observations against scoped local institutions and verified implementation of recent policies.
+- [ ] Verify the exact decisions in both atlas exports, SQLite and README coverage.
+- [ ] Integrate the verified review into the published atlas.
