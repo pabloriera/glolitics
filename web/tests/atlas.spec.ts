@@ -1975,3 +1975,42 @@ test('shows Greece’s implemented 2026 programme and reviewed authority estimat
   await territory.getByText('Territory review', { exact: true }).click();
   await expect(territory.getByText(/higher annual €400 support/)).toBeVisible();
 });
+
+test('selects separate Eritrean evidence above the dated Ethiopian extent in both views', async ({ page, request }) => {
+  const frames = new Map(await Promise.all([1886, 1888, 1889, 1951, 1952, 1962, 1992, 1993].map(async (year) => {
+    const response = await request.get(`data/network/${year}.json`);
+    expect(response.ok()).toBeTruthy();
+    return [year, await response.json() as NetworkFrame] as const;
+  })));
+  for (const year of [1886, 1888]) {
+    const frame = frames.get(year)!;
+    expect(frame.nodes.find(({ id }) => id === 'gw:531')).toMatchObject({ unit: null, label: 'Italian coastal concessions at Assab' });
+    expect(frame.nodes.find(({ id }) => id === 'ref:ERI')).toMatchObject({ unit: 'ERI', geography: 'reference' });
+  }
+  expect(frames.get(1889)!.nodes.some(({ id }) => id === 'gw:531')).toBe(false);
+  for (const year of [1952, 1962, 1992]) {
+    const frame = frames.get(year)!;
+    expect(frame.foregroundReferences).toEqual(['ERI']);
+    expect(frame.nodes.find(({ id }) => id === 'gw:530')).toMatchObject({ unit: 'ETH', geography: 'cshapes' });
+    expect(frame.links.some(([left, right]) => left === 'gw:530' || right === 'gw:530')).toBe(true);
+    expect(frame.nodes.find(({ id }) => id === 'ref:ERI')).toMatchObject({ unit: 'ERI', geography: 'reference' });
+  }
+  for (const year of [1951, 1993]) {
+    const frame = frames.get(year)!;
+    expect(frame.foregroundReferences).toBeUndefined();
+    expect(frame.nodes.find(({ id }) => id === 'gw:531')).toMatchObject({ unit: 'ERI', geography: 'cshapes' });
+  }
+
+  await openAtlas(page, '?year=1962&feature=civil-liberties');
+  const territory = evidence(page);
+  await clickMapPoint(page, 38.925, 15.338);
+  await expect(territory.getByRole('heading', { name: 'Eritrea', exact: true })).toBeVisible();
+  await expect(territory.locator('[data-feature="civil-liberties"] dd')).toHaveText('0.16');
+  await page.getByLabel('Color by').selectOption('authority');
+  await expect(territory.getByText('Present-day geographic reference', { exact: true })).toBeVisible();
+  await page.getByLabel('Color by').selectOption('civil-liberties');
+  await page.getByRole('button', { name: 'Network', exact: true }).click();
+  const graph = governmentEvidence(page);
+  await expect(graph.getByRole('heading', { name: 'Eritrea Province under Ethiopian administration' })).toBeVisible();
+  await expect(graph.locator('[data-feature="civil-liberties"] dd')).toHaveText('0.16');
+});

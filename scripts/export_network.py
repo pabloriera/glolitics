@@ -302,7 +302,9 @@ def export_network(territories, last_year, compass, priors, geography, features,
             covered.discard("GRC")
         # V-Dem also measures Eritrea separately within this Ethiopian extent.
         eritrea_overlay = 1952 <= year <= 1992
-        if eritrea_overlay:
+        # The small Assab polygon does not represent the surrounding jurisdictions.
+        assab_scope = 1886 <= year <= 1888
+        if eritrea_overlay or assab_scope:
             covered.discard("ERI")
         references = set(geography["references"]) - covered
         for key in sorted(references):
@@ -335,8 +337,11 @@ def export_network(territories, last_year, compass, priors, geography, features,
                     "Its dated outline starts in 1829, and Ottoman authority is recorded separately.",
                     METHOD.rsplit("/", 1)[0] + "/greece-history.md",
                 ]
-            if key == "ERI" and (eritrea_overlay or replacement_reference_units("531", year)):
-                if year == 1889:
+            if key == "ERI" and (assab_scope or eritrea_overlay or replacement_reference_units("531", year)):
+                if assab_scope:
+                    result["label"] = "Eritrea geographic reference during Italian coastal expansion"
+                    scope = "This present-day reference includes distinct local, inland and coastal authorities. The separate dated Assab concessions outline covers only part of the coast. There is no comparable institutional observation for this reference."
+                elif year == 1889:
                     scope = "This present-day reference locates Italian expansion before the Eritrean civil colony was established on 1 January 1890. Different areas remained under separate local authorities."
                 elif 1936 <= year <= 1940:
                     scope = "The institutional source describes the Eritrea Governorate in Italian East Africa. This present-day geographic reference omits adjoining districts that it administered."
@@ -361,7 +366,7 @@ def export_network(territories, last_year, compass, priors, geography, features,
             reference_areas_with_links.discard("BGD")
         if early_greek_reference:
             reference_areas_with_links.discard("GRC")
-        if eritrea_overlay:
+        if eritrea_overlay or assab_scope:
             reference_areas_with_links.discard("ERI")
         links.extend([f"ref:{left}", f"ref:{right}", "reference"] for left, right in reference_links
                      if left in reference_areas_with_links and right in reference_areas_with_links)
