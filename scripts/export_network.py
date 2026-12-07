@@ -470,6 +470,13 @@ def export_network(territories, last_year, compass, priors, geography, features,
                     scope = ("The reference locates the sovereign Guatemalan State and subsequent Republic before the first dated "
                              "CShapes frame. Los Altos and locally exercised authority have separate geographic and governing histories.")
                 result["seriesNote"] = [scope, METHOD.rsplit("/", 1)[0] + "/guatemala-history.md"]
+            if key == "KOR" and year < 1886:
+                result["seriesNote"] = [
+                    "This present-day locator marks the historical court of Joseon. "
+                    "The V-Dem unit labeled South Korea and the LIED Korea unit cover the Korean peninsula in this period. "
+                    "The earlier jurisdiction and local authorities have separate geographic records.",
+                    METHOD.rsplit("/", 1)[0] + "/south-korea-history.md",
+                ]
             nodes.append(result)
         reference_links = geography["referenceLinks"]
         if year < MALAYSIAN_BORNEO_FIRST_FEATURE_YEAR:
