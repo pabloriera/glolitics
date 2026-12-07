@@ -2595,3 +2595,15 @@ Follow up on independent policy and institutional measures for early local autho
 - [x] Check the 1970/71 scope transition, 2008 institutional evidence, and 2026 programme and authority in Playwright.
 - [ ] Integrate the verified review into the published atlas.
 - [ ] Measure earlier institutions for their own jurisdictions and verify comparable 2026 institutional data as it becomes available. [Bangladesh political feature review](docs/bangladesh-compass-review.md)
+
+### Nepal political feature review from 1800
+
+- [x] Verify Nepal’s existing geographic boundaries and add date-bounded governing and seat labels for both views.
+- [x] Verify published historical source identities, territorial scope and counterevidence.
+- [x] Review sixteen annual features through 6 December 2026, including royal, parliamentary, transitional and federal authority.
+- [x] Compare implemented economic measures under the governments active at each 2020–2026 annual anchor.
+- [x] Verify the exact registry in both atlas views, SQLite, the production build and README coverage.
+- [ ] Run the focused Chromium test from the exact staged dataset.
+- [ ] Integrate verified Nepal decisions with original observations and unresolved evidence available.
+
+Follow up on early local scopes and economic evidence, the final date of the 2017 transitional legislature, actual payroll under the November 2026 procurement rules, and the institutional outcomes of the 2026 elected government. See [Nepal political feature review](docs/nepal-compass-review.md).

@@ -1815,3 +1815,44 @@ test('shows Bangladesh’s implemented 2026 programme and estimated authority in
   await territory.getByText('Territory review', { exact: true }).click();
   await expect(territory.getByText(/Actual Family Card cash receipts/)).toBeVisible();
 });
+
+test('keeps Nepal’s Shah, Rana and constitutional scopes consistent across both views', async ({ page, request }) => {
+  test.setTimeout(90_000);
+  const labels = new Map([
+    [1800, 'Shah Kingdom of Nepal · geographic reference'],
+    [1818, 'Shah Kingdom of Nepal after the Anglo-Nepalese War · geographic reference'],
+    [1846, 'Rana executive and Shah monarchy · geographic reference'],
+    [1886, 'Rana executive and Shah monarchy'],
+    [1951, 'Shah monarchy after the 1951 transition'],
+    [1959, 'Kingdom of Nepal under the first elected ministry'],
+    [1960, 'Kingdom of Nepal under direct royal government'],
+    [1963, 'Kingdom of Nepal under the Panchayat system'],
+    [1990, 'Kingdom of Nepal during the 1990 democratic transition'],
+    [2006, 'Kingdom of Nepal after the restoration of Parliament'],
+    [2007, 'Nepal under the Interim Constitution'],
+    [2008, 'Federal Democratic Republic of Nepal'],
+    [2025, 'Nepal under the interim government · geographic reference'],
+  ]);
+  for (const [year, label] of labels) {
+    const response = await request.get(`data/network/${year}.json`);
+    expect(response.ok()).toBeTruthy();
+    const frame = await response.json() as NetworkFrame;
+    const nodes = frame.nodes.filter(({ unit }) => unit === 'NPL');
+    expect(nodes).toHaveLength(1);
+    const dated = 1886 <= year && year <= 2019;
+    expect(nodes[0]).toMatchObject({
+      id: dated ? 'gw:790' : 'ref:NPL', label, seat: 'Kathmandu', geography: dated ? 'cshapes' : 'reference',
+    });
+    if (dated) expect(nodes[0].vector).toEqual(frame.coveredReferences!.NPL.vector);
+    for (const neighbor of ['gw:750', 'gw:760']) {
+      expect(frame.nodes.find(({ id }) => id === neighbor)?.unit).not.toBe('NPL');
+    }
+  }
+  await openAtlas(page, '?year=1800&view=network&node=ref:NPL&feature=civil-liberties');
+  const graph = governmentEvidence(page);
+  await expect(graph.getByRole('heading', { name: 'Shah Kingdom of Nepal · geographic reference' })).toBeVisible();
+  await expect(graph.locator('[data-feature="civil-liberties"] dd')).toHaveText('0.11');
+  await page.getByRole('button', { name: 'Territory', exact: true }).click();
+  await expect(evidence(page).locator('[data-feature="civil-liberties"] dd')).toHaveText('0.11');
+  await expect(evidence(page).getByText('Present-day geographic reference', { exact: true })).toBeVisible();
+});
