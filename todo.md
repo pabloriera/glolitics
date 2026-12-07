@@ -2426,7 +2426,7 @@
 
 ### Ecuador political compass review from 1800
 
-- [ ] Audit 16 features across Indigenous and colonial authorities, Gran Colombia, the independent republic and recent succession.
-- [ ] Review implemented economic policy and contemporary institutional evidence through 6 December 2026.
-- [ ] Verify both staged atlas exports, the shared database and README.
+- [x] Audit 16 features across Indigenous and colonial authorities, Gran Colombia, the independent republic and recent succession.
+- [x] Review implemented economic policy and contemporary institutional evidence through 6 December 2026.
+- [x] Verify both staged atlas exports, the shared database and README.
 - [ ] Integrate the verified Ecuador decisions into the published atlas.

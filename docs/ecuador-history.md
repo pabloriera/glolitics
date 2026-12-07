@@ -1,6 +1,6 @@
 # Ecuador authority history
 
-Ecuador is 76th in the surface-area research queue. This initial review covers 1526–2026 and keeps original start dates when authority crossed into the window.
+Ecuador is 76th in the surface-area research queue. This initial review covers 1526–2026 and keeps original start dates when authority crossed into the window. The separate [Ecuador political compass and institutional review](ecuador-compass-review.md) follows all sixteen atlas features from 1800 through 6 December 2026.
 
 | Scope | Recorded authorities | Follow-up |
 | --- | --- | --- |
