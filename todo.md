@@ -1870,7 +1870,7 @@
 - [x] Stage Greek historical geography and verify the early separate reference, the 1828 Aegina and 1829 Nafplio seats, and unchanged original dated links across the annual frames.
 - [x] Stage Nicaraguan historical geography. Verify the 1838 national series, the 1886–1893 Mosquito Reserve references, the restored 1894 dated node, retained original boundaries and unaffected links in all 227 annual frames.
 - [x] Integrate the Greece, Nicaragua and Eritrea feature reviews in surface-area order. Verify 360,272 feature-years in Territory and Network, including revolutionary, colonial, occupation, autonomous and contemporary authorities. Preserve the original boundaries and unaffected links in all 227 frames, including 41 separate Eritrean references above the combined Ethiopian dated outline.
-- [ ] Validate the combined feature register and geographic references in Territory and Network, rebuild SQLite and README, and run production browser checks.
+- [x] Verify the combined register, exact country decisions, geographic references, SQLite and README. Pass 19 Python checks and 14 production Playwright checks on desktop and mobile, including shared color controls, uninterrupted playback and the Eritrea overlay.
 - [ ] Publish the thirty-fourth release and verify the source merge on `main` and the live atlas files.
 - [x] Verify that Peru’s review register matches the documented 2022 and 2025 programme selections.
 
