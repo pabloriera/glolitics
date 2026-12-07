@@ -1838,8 +1838,8 @@
 - [x] Stage Guinea and verify 291,264 feature-years in both exports. Check the original 1891–1897 sovereignty readings, the local colonial join and the separately dated 2025 and 2026 programmes.
 - [x] Stage the United Kingdom and verify 294,896 feature-years in both exports. Check the Great Britain and Irish transition scopes, the separate Irish readings and the original economic source alternatives.
 - [x] Verify the modern United Kingdom label and London seat in all seven reference frames from 2020 through 2026. Pass the focused desktop and mobile checks for the UK and Irish scopes.
-- [ ] Integrate Guinea, the United Kingdom and Uganda in surface-area order. Verify their colonial, transitional and constitutional scopes and preserve the original source alternatives.
-- [ ] Validate the combined feature register and geographic references in Territory and Network, rebuild SQLite and README, and run production browser checks.
+- [x] Integrate Guinea, the United Kingdom and Uganda in surface-area order. Verify 298,528 feature-years in Territory and Network, including Uganda’s original 1966–1970 executive-election values. Rebuild SQLite and verify the README summary.
+- [ ] Run the production browser checks for the three reviewed countries.
 - [ ] Publish the twenty-eighth release and verify the source merge on `main` and the live atlas files.
 - [x] Verify that Peru’s review register matches the documented 2022 and 2025 programme selections.
 
