@@ -2403,8 +2403,10 @@
 
 ### Guinea political feature review from 1800
 
-- [ ] Review all 16 features through 6 December 2026 with distinct Futa Jallon, other local, colonial, and independent scopes.
-- [ ] Verify dated geometry and evidence in both atlas views.
-- [ ] Verify the economic evidence around 2020–2021 and current annual anchors.
-- [ ] Validate exact decisions in both exports, SQLite and README coverage.
+- [x] Review all 16 features through 6 December 2026 with distinct Futa Jallon, other local, colonial, and independent scopes.
+- [x] Check dated geometry, original outlines, and feature parity across all 227 annual exports.
+- [ ] Run the focused Guinea browser test in Chromium.
+- [x] Verify the economic evidence around 2020–2021 and current annual anchors.
+- [x] Validate exact decisions in both exports, SQLite and README coverage.
+- [ ] Recover separately scoped early institutional records, compare CNRD policy pairs for 2021–2024 and check the next annual sources for the constitutional government. [Guinea feature review](docs/guinea-compass-review.md)
 - [ ] Integrate the verified decisions into the published atlas.
