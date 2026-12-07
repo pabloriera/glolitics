@@ -4,6 +4,8 @@ France is **48th** in the surface-area queue. The initial review covers mainland
 
 French-language searches identified office titles, regime transitions and regional names. The review used the French Wikipedia chronology and Wikidata identifiers to find records and checked the resulting claims against constitutional decisions, government records and specialist chronologies. [French Wikipedia chronology](https://fr.wikipedia.org/wiki/Liste_des_chefs_d%27%C3%89tat_fran%C3%A7ais) · [Wikidata entry](https://www.wikidata.org/wiki/Q142) · [Specialist chronologies and sources](https://www.archontology.org/nations/france/01_sources.php)
 
+The separate political feature review follows the France series from 1800 through 6 December 2026 and records where original measurements cover specific metropolitan and wartime institutions. [France political features](france-compass-review.md)
+
 | Period or scope | Published coverage | Research still open |
 | --- | --- | --- |
 | 1526–1792 | Valois and Bourbon kings, selected regents, Catholic League rivals and the suspensions of Louis XVI. | First ministers, provincial and estate offices, and local authority during the religious wars. |

@@ -2154,3 +2154,10 @@
 - [x] Verify the database, README coverage, dated geography, and all 3,632 feature-years in both atlas exports.
 - [x] Integrate the verified Botswana decisions into both atlas exports.
 - [ ] Find comparable early local economic programmes, independently dated colonial franchise evidence, year-end 2024 implementation, and comparable 2026 institutional data.
+
+### France political compass review from 1800
+
+- [x] Verify the historical, wartime, metropolitan and overseas jurisdictions across all 16 features.
+- [x] Compare dated economic implementation and original alternatives around the 2020 source cutoff, using independently documented 2016–26 programme evidence.
+- [x] Verify the database, README coverage and all 3,632 annual decisions in both atlas exports.
+- [ ] Expand historical and local programme evidence and compare the 14 auxiliary features with future 2026 source releases. [France feature review](docs/france-compass-review.md)
