@@ -696,3 +696,51 @@ test('keeps the elected Diet evidence and sovereignty separate across the end of
   await expect(graph.locator('[data-feature="elected-legislature"] dd')).toHaveText('1.00');
   await expect(graph.locator('[data-feature="economic"] dd')).toHaveText('0.75');
 });
+
+test('shows Malaysia and Singapore measurements only on their dated or reference geography', async ({ page, request }) => {
+  test.setTimeout(140_000);
+  const dates = [1945, 1946, 1956, 1957, 1962, 1963, 1964, 1965];
+  const frames: NetworkFrame[] = await Promise.all(dates.map(async (year) => {
+    const response = await request.get(`data/network/${year}.json`);
+    expect(response.ok()).toBeTruthy();
+    return response.json();
+  }));
+  const byYear = new Map(frames.map((frame) => [frame.year, frame]));
+  const historical = await (await request.get('data/world.json')).json();
+  const combined = historical.boundaries.features.find((shape: { properties: { code: string; from: number } }) =>
+    shape.properties.code === '820' && shape.properties.from === 19630916);
+  expect(combined.properties).toMatchObject({ to: 19650808, territoryOnly: true });
+  const reference = await (await request.get('data/compass-reference.json')).json();
+  const malaysia = reference.features.filter((shape: { properties: { code: string } }) => shape.properties.code === 'MYS');
+  expect(malaysia.map((shape: { properties: { label: string; referenceFrom?: number } }) =>
+    [shape.properties.label, shape.properties.referenceFrom])).toEqual([['Peninsular Malaysia', undefined], ['Malaysian Borneo', 1964]]);
+
+  for (const [year, id, name] of [
+    [1945, 'ref:MYS', 'Peninsular Malaysia geographic reference'], [1946, 'gw:820', 'Malayan Union'],
+    [1956, 'gw:820', 'Federation of Malaya under British protection'], [1957, 'gw:820', 'Federation of Malaya'],
+    [1962, 'gw:830', 'Self-governing Singapore'], [1963, 'ref:SGP', 'Singapore · state of Malaysia'],
+    [1964, 'ref:SGP', 'Singapore · state of Malaysia'], [1965, 'gw:830', 'Singapore'],
+  ] as const) {
+    const frame = byYear.get(year)!;
+    const node = frame.nodes.find((item) => item.id === id)!;
+    expect(node.label).toBe(name);
+    expect(node.evidence.vdem?.record).toBe(year < 1962 ? '177' : '200');
+    if (year === 1945) {
+      expect(node.seat).toBeNull();
+      expect(node.point[0]).toBeLessThan(105);
+    }
+    if (year === 1963 || year === 1964) {
+      expect(frame.nodes.some((item) => item.id === 'gw:820')).toBe(false);
+      expect(frame.nodes.find((item) => item.id === 'ref:MYS')?.evidence.vdem?.record).toBe('177');
+    }
+    await openAtlas(page, `?year=${year}&view=network&node=${id}&feature=authority`);
+    const network = governmentEvidence(page);
+    await expect(network.getByRole('heading', { name, exact: true })).toBeVisible();
+    const reading = await network.locator('[data-feature="authority"] dd').innerText();
+    await page.getByRole('button', { name: 'Territory', exact: true }).click();
+    const territory = evidence(page);
+    await expect(territory.getByRole('heading', { name, exact: true })).toBeVisible();
+    if (id.startsWith('ref:')) await expect(territory.getByText('Present-day geographic reference', { exact: true })).toBeVisible();
+    await expect(territory.locator('.compass-numbers strong').nth(1)).toHaveText(reading.startsWith('-') ? reading : `+${reading}`);
+  }
+});
