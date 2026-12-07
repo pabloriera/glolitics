@@ -2514,3 +2514,10 @@
 - [x] Review all 16 features and the evidence for implemented economic and institutional measures through 6 December 2026.
 - [x] Verify the exact decisions in both atlas exports, SQLite and the README, and check the evidence panels in Playwright.
 - [ ] Integrate the verified decisions into the published atlas.
+
+### Senegal political compass review from 1800
+
+- [ ] Match all 16 features to the documented local, colonial, federal and independent authorities through 6 December 2026.
+- [ ] Evaluate local sources against the original global readings and verify recent implemented economic policies and institutional changes.
+- [ ] Verify the exact decisions in both atlas exports, SQLite and README coverage.
+- [ ] Integrate the verified decisions into the published atlas.
