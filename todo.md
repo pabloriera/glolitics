@@ -2430,3 +2430,10 @@
 - [x] Review implemented economic policy and contemporary institutional evidence through 6 December 2026.
 - [x] Verify both staged atlas exports, the shared database and README.
 - [x] Integrate the verified Ecuador decisions into the published atlas.
+
+### Ghana political feature review from 1800
+
+- [ ] Review all 16 atlas features through 6 December 2026 against sources for Asante, other local authorities, the British Gold Coast and independent Ghana.
+- [ ] Compare actual economic measures under the 2020–2021 and 2025–2026 governments and check the current institutional scope.
+- [ ] Validate dated geography, the feature decisions in both atlas views, SQLite and README coverage.
+- [ ] Integrate the verified review and preserve unresolved years or scopes for follow-up.
