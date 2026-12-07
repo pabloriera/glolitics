@@ -2144,3 +2144,11 @@
 - [x] Validate the candidate decisions, both atlas views, the SQLite build and README coverage.
 - [ ] Integrate the verified Kenya decisions into both published atlas views.
 - [ ] Research early local institutions, a comparable second 2022 economic domain, and direct 2026 institutional measurements.
+
+### Botswana political compass review from 1800
+
+- [x] Verify the historical jurisdictions and all 16 pinned features through 6 December 2026. [Botswana compass review](docs/botswana-compass-review.md)
+- [x] Compare implemented economic programmes and the 2024 change of governing party, with cited scope and dates.
+- [x] Verify the database, README coverage, dated geography, and all 3,632 feature-years in both atlas exports.
+- [ ] Integrate the verified Botswana decisions in the published atlas.
+- [ ] Find comparable early local economic programmes, independently dated colonial franchise evidence, year-end 2024 implementation, and comparable 2026 institutional data.
