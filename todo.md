@@ -2253,3 +2253,11 @@
 - [x] Verify 3,632 feature-years in both atlas exports, the SQLite build and README summary. Test mandate authority and original sovereignty source evidence in both browser views.
 - [ ] Integrate the verified Iraq decisions into the published atlas.
 - [ ] Research comparable local institutions before 1920, additional implemented programmes for 2005–2025, dated regional and disputed-area features, and direct institutional coverage for 2026.
+
+### Republic of the Congo political compass review from 1800
+
+- [ ] Verify the local, colonial, autonomous, independent and contested governing scopes and all 16 features through 6 December 2026.
+- [x] Record documented Lisungi payments and public health insurance implementation.
+- [ ] Find comparable independently documented economic measures across 2020–2021 and through December 2026.
+- [ ] Verify the exact decisions in both atlas exports, the SQLite build and README summary.
+- [ ] Integrate the verified decisions into the published atlas.
