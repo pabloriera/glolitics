@@ -2498,5 +2498,5 @@
 
 - [x] Reconcile the dated Cambodian authorities, geographical frame and original global readings. [Cambodia political compass review](docs/cambodia-compass-review.md)
 - [x] Review all 16 features and implemented economic and institutional evidence through 6 December 2026.
-- [ ] Verify the register in SQLite and both atlas exports, update the README and check the evidence panels in Playwright.
+- [x] Verify the register in SQLite and both atlas exports, update the README and check the evidence panels in Playwright.
 - [ ] Integrate the verified decisions into the published atlas.
