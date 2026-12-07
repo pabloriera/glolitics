@@ -2683,3 +2683,71 @@ test('keeps Hungary’s reviewed readings separate from the imperial and wartime
   await expect(territory.locator('.compass-numbers strong').first()).toHaveText('-0.75');
   await expect(territory.locator('.compass-numbers strong').nth(1)).toHaveText(/^≈/);
 });
+
+test('shows Portugal’s first elected chamber and the Liberal Wars reference in both views', async ({ page }) => {
+  test.setTimeout(110_000);
+  const graph = governmentEvidence(page);
+  const territory = evidence(page);
+  const chamber = '[data-feature="elected-legislature"] dd';
+  await openAtlas(page, '?year=1820&view=network&node=gw:235&feature=elected-legislature');
+  await expect(graph.getByRole('heading', { name: 'Portuguese provisional government after the Liberal Revolution' })).toBeVisible({ timeout: 35_000 });
+  await expect(graph.locator(chamber)).toHaveText('—');
+  await graph.getByText('Territory review', { exact: true }).click();
+  await expect(graph.getByText('Original source value · 1.00')).toBeVisible();
+  await page.getByRole('button', { name: 'Territory', exact: true }).click();
+  await expect(territory.locator(chamber)).toHaveText('—');
+  await territory.getByText('Territory review', { exact: true }).click();
+  await expect(territory.getByText('Original source value · 1.00')).toBeVisible();
+  await yearField(page).press('ArrowRight');
+  await expect(yearField(page)).toHaveValue('1821');
+  await expect(territory.locator(chamber)).toHaveText('1.00');
+
+  await openAtlas(page, '?year=1833&view=network&node=ref:PRT&feature=authority');
+  await expect(graph.getByRole('heading', { name: 'Portugal during the Liberal Wars' })).toBeVisible({ timeout: 35_000 });
+  await expect(graph.getByText('Land neighbors (0)', { exact: true })).toBeVisible();
+  await expect(graph.locator('[data-feature="authority"] dd')).toHaveText('0.61');
+  await page.getByRole('button', { name: 'Territory', exact: true }).click();
+  await expect(territory.locator('.compass-numbers > div').filter({ hasText: 'Liberty–authority' }).locator('strong')).toHaveText('+0.61');
+  await expect(territory.getByText('Present-day geographic reference', { exact: true })).toBeVisible();
+});
+
+test('shows Portugal’s comparable cabinet readings and present programme in both views', async ({ page }) => {
+  test.setTimeout(120_000);
+  const graph = governmentEvidence(page);
+  const territory = evidence(page);
+  const economic = territory.locator('.compass-numbers > div').filter({ hasText: 'Economic left–right' }).locator('strong');
+  const authority = territory.locator('.compass-numbers > div').filter({ hasText: 'Liberty–authority' }).locator('strong');
+  await openAtlas(page, '?year=2020&view=network&node=ref:PRT&feature=economic');
+  await expect(graph.getByRole('heading', { name: 'Portuguese Republic under the 1976 Constitution' })).toBeVisible({ timeout: 35_000 });
+  await expect(graph.locator('[data-feature="economic"] dd')).toHaveText('-0.15');
+  await graph.getByText('Territory review', { exact: true }).click();
+  await expect(graph.getByText(/Alternative economic reading.*António Costa/)).toBeVisible();
+  await expect(graph.getByText(/Alternative economic reading.*de Sousa/)).toBeVisible();
+  await page.getByRole('button', { name: 'Territory', exact: true }).click();
+  await expect(economic).toHaveText('-0.15');
+  await territory.getByText('Territory review', { exact: true }).click();
+  await expect(territory.getByText(/Alternative economic reading.*António Costa/)).toBeVisible();
+  await expect(territory.getByText(/Alternative economic reading.*de Sousa/)).toBeVisible();
+
+  await yearField(page).press('ArrowRight');
+  await expect(yearField(page)).toHaveValue('2021');
+  await expect(economic).toHaveText('-0.15');
+  await expect(territory.getByText(/Alternative economic reading.*António Costa/)).toBeVisible();
+  await expect(territory.getByText('Alternative economic reading', { exact: true })).toHaveCount(1);
+
+  await yearField(page).fill('2024');
+  await yearField(page).press('Enter');
+  await expect(economic).toHaveText('0.00');
+  await yearField(page).fill('2026');
+  await yearField(page).press('Enter');
+  await expect(territory.getByText('Reviewed government programme · 6 December 2026')).toBeVisible();
+  await expect(economic).toHaveText('-0.38');
+  await expect(authority).toHaveText('≈-0.74');
+  await territory.getByText('Liberty–authority evidence', { exact: true }).click();
+  await expect(territory.getByText('Reviewed extrapolation within the same scope', { exact: true })).toBeVisible();
+  await page.getByLabel('Color by').selectOption('authority');
+  await page.getByRole('button', { name: 'Network', exact: true }).click();
+  await expect(graph.getByRole('heading', { name: 'Portuguese Republic under the second Montenegro cabinet' })).toBeVisible();
+  await expect(graph.locator('[data-feature="authority"] dd')).toHaveText('≈-0.74');
+  await expect(graph.locator('[data-feature="legislative-checks"] dd')).toHaveText('—');
+});

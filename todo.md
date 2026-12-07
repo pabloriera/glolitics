@@ -2763,6 +2763,6 @@ Follow up on early local scopes and economic evidence, the final date of the 201
 ### Portugal political compass review from 1800
 
 - [x] Reconcile court, regency, competing mainland and island jurisdictions, and republican institutions with the original series and atlas geography. [Portugal political compass review](docs/portugal-compass-review.md)
-- [ ] Review all 16 features and independently documented policy implementation through 6 December 2026.
-- [ ] Verify the exact decisions in SQLite, the README and both atlas exports, and check both map views in Playwright.
+- [x] Review all 16 features and independently documented policy implementation through 6 December 2026.
+- [x] Verify the exact decisions in SQLite, the README and both atlas exports, and check both map views in Playwright.
 - [ ] Integrate the verified decisions into the published atlas.
