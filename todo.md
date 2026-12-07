@@ -1856,7 +1856,7 @@
 - [x] Pass four focused desktop and mobile Playwright cases and six cross-view production checks on each device for the combined Syria and Cambodia stage. Confirm the original links across thirteen Uruguay geography frames.
 - [x] Integrate Syria, Cambodia and Uruguay in surface-area order. Verify 331,216 feature-years in Territory and Network, including mandate, protectorate, war and rival governing scopes and the original source observations and gaps. Rebuild SQLite and verify the README summary.
 - [x] Verify the combined register, geographic references, SQLite and README. Pass ten focused desktop and mobile Playwright cases and twelve production release checks in both atlas views on desktop and mobile.
-- [ ] Publish the thirty-first release and verify the source merge on `main` and the live atlas files.
+- [x] Publish the thirty-first release and verify the source merge on `main`. Match the live register, application, boundary files and nineteen Network frames to the audited build. Pass twelve local release checks and six public release checks in both atlas views on desktop and mobile. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
 - [x] Verify that Peru’s review register matches the documented 2022 and 2025 programme selections.
 
 ### Russia political compass review from 1800
@@ -2538,7 +2538,7 @@
 - [x] Compare actually implemented economic programmes at the 2020–2021 and recent annual anchors and check the 2026 authority evidence.
 - [x] Validate exact decisions in both atlas views, SQLite and README coverage.
 - [x] Run the focused Syria Chromium case against the exact staged candidate.
-- [ ] Integrate the verified review and retain open scope and evidence gaps.
+- [x] Integrate the verified Syria decisions into the published atlas.
 
 Follow up on Ottoman and mandate local policy evidence, legislative operation under the early Federation and mandate, 2022–2024 programme implementation, and 2026 institution and exercise-of-authority evidence in individual districts. See [Syria political feature review](docs/syria-compass-review.md).
 
@@ -2547,7 +2547,7 @@ Follow up on Ottoman and mandate local policy evidence, legislative operation un
 - [x] Reconcile the dated Cambodian authorities, geographical frame and original global readings. [Cambodia political compass review](docs/cambodia-compass-review.md)
 - [x] Review all 16 features and implemented economic and institutional evidence through 6 December 2026.
 - [x] Verify the register in SQLite and both atlas exports, update the README and check the evidence panels in Playwright.
-- [ ] Integrate the verified decisions into the published atlas.
+- [x] Integrate the verified Cambodia decisions into the published atlas.
 
 ### Uruguay political compass review from 1800
 
@@ -2555,5 +2555,5 @@ Follow up on Ottoman and mandate local policy evidence, legislative operation un
 - [x] Compare original annual datasets with historical evidence and verify implemented economic measures and contemporary political institutions.
 - [x] Validate all 3,632 feature-years and source originals in both atlas exports, SQLite and README coverage.
 - [x] Verify the 1828 treaty boundary, actual 1985 elected transfer, and 2026 estimate and programme in desktop Chromium.
-- [ ] Integrate the verified decisions into the published atlas.
+- [x] Integrate the verified Uruguay decisions into the published atlas.
 - [ ] Extend locally scoped Indigenous, colonial and rival-authority measures, verify additional economic policy domains before 1945, and reassess institutional continuity with the next direct source release. [Uruguay political feature review](docs/uruguay-compass-review.md)
