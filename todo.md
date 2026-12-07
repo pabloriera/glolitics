@@ -1846,7 +1846,7 @@
 - [x] Stage Romania and verify 305,792 feature-years in both exports. Check Wallachia and the principalities, the first dated boundary and wartime references, the original 2020 alternatives, and the 2026 estimate.
 - [x] Integrate Ghana, Romania and Laos in surface-area order. Verify 309,424 feature-years in Territory and Network, including the 1992 Ghana transition, Romania’s dated scopes and Laos’s original electoral observations. Rebuild SQLite and verify the README summary.
 - [x] Pass eight focused desktop and mobile Playwright cases for Ghana’s colonial geography, Romania’s political and territorial transitions, and Laos’s historical and 2026 readings.
-- [ ] Publish the twenty-ninth release and verify the source merge on `main` and the live atlas files.
+- [x] Publish the twenty-ninth release and verify the source merge on `main`. Match the live register, application, boundary files and eleven Network frames to the audited build. Pass nine local release checks and five public release checks in both atlas views on desktop and mobile. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
 - [x] Stage Guyana and Belarus and verify 316,688 feature-years in Territory and Network. Check the original 1953 Guyana election readings, the separate 1990 Byelorussian SSR observation and the implemented policy evidence through 6 December 2026. Verify SQLite and README.
 - [ ] Integrate Guyana, Belarus and Senegal in surface-area order. Verify their colonial, late-imperial, federal and national scopes and preserve original source readings and gaps.
 - [ ] Validate the combined feature register and geographic references in Territory and Network, rebuild SQLite and README, and run production browser checks.
@@ -2480,7 +2480,7 @@
 - [x] Validate the feature decisions in both annual exports and verify SQLite and README coverage.
 - [x] Verify Ghana’s coastal scope, Togoland union and feature parity in desktop Chromium.
 - [ ] Verify earlier local powers, dates for elected colonial legislative authority, and comparable economic measures for 2022–2024. [Ghana feature review](docs/ghana-compass-review.md)
-- [ ] Integrate the verified review and preserve unresolved years or scopes for follow-up.
+- [x] Integrate the verified Ghana review and preserve unresolved years or scopes for follow-up.
 
 ### Romania political compass review from 1800
 
@@ -2488,7 +2488,7 @@
 - [x] Review 16 political features across dated institutions and implemented economic policies through 6 December 2026.
 - [x] Verify the exact 3,632 feature-year decisions and original alternatives in both atlas exports, SQLite and the README.
 - [x] Check the historical reference scopes, wartime readings, 2020–2021 programme evidence and 2026 estimate with desktop and mobile Playwright.
-- [ ] Integrate the verified decisions into the published atlas.
+- [x] Integrate the verified Romania decisions into the published atlas.
 
 
 ### Laos political compass review from 1800
@@ -2496,7 +2496,7 @@
 - [x] Audit sixteen features for the separately governed kingdoms, protectorate, wartime authorities and national governments.
 - [x] Review implemented policies and comparable institutional evidence through 6 December 2026.
 - [x] Verify both staged atlas exports, the shared database and README.
-- [ ] Integrate the verified Laos decisions into the published atlas.
+- [x] Integrate the verified Laos decisions into the published atlas.
 
 ### Guyana political feature review from 1800
 
