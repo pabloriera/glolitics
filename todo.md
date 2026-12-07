@@ -2708,3 +2708,11 @@ Follow up on early local scopes and economic evidence, the final date of the 201
 - [x] Review all 16 features and independently documented policy implementation through 6 December 2026.
 - [x] Verify the exact decisions in SQLite, the README and both atlas exports, and check both map views in Playwright.
 - [ ] Integrate the verified decisions into the published atlas.
+
+### Cuba political feature review from 1800
+
+- [ ] Verify the colonial, military occupation, republican and revolutionary governing and geographic scopes.
+- [ ] Audit all sixteen features through 6 December 2026, preserving published source definitions and alternatives.
+- [ ] Check comparable implemented economic policies through the current cutoff and dated authority evidence.
+- [ ] Verify exact atlas exports, SQLite, README coverage and focused desktop and mobile checks.
+- [ ] Integrate the verified Cuba review in the atlas.
