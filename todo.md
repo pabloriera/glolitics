@@ -2311,3 +2311,9 @@
 - [x] Verify all 3,632 feature-years in both atlas exports, SQLite and README. Playwright checks the 1906–1907 legal and legislative split and the original wartime party evidence in both atlas views.
 - [ ] Integrate the verified Finland decisions into the published atlas.
 - [ ] Expand historical programme evidence before 1917 and in the disputed wartime frames, complete independent local features and boundaries, and review the other 2026 features when comparable observations appear.
+
+### Italy political compass review from 1800
+
+- [x] Verify source scope and dated geography for pre-unification and unified Italy, the wartime kingdom and competing administrations, the republic and neighboring sovereign states.
+- [ ] Compare enacted and implemented Italian programmes at the 2020–2021 source gap, the 2022 cabinet change and through 6 December 2026.
+- [ ] Verify the sixteen annual features in both atlas exports, the SQLite database and README.

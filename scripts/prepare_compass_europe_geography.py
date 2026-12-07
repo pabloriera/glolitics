@@ -55,6 +55,11 @@ JOIN_KEYS = {
 }
 
 
+# This historical publisher identifier has no Gleditsch–Ward equivalent in the
+# annual panel. The polygon predates the territorial additions of 1859–1860.
+REVIEWED_SOURCE_CODES = {10023: ("vdem-373", "373", 1816, 1858)}
+
+
 def load_source(cache):
     path = cache / FILENAME
     if not path.exists():
@@ -117,16 +122,23 @@ def prepare(cache):
     for feature in load_source(cache):
         props = feature["properties"]
         code = props["Id"]
-        if code not in JOIN_KEYS:
+        if code not in JOIN_KEYS and code not in REVIEWED_SOURCE_CODES:
             continue
         geometry = feature["geometry"]
         if geometry is None or geometry["type"] not in ("Polygon", "MultiPolygon"):
             raise ValueError(f"Non-polygon source extent for {code}, {props['From']}")
         groups = {}
         for year in range(max(FIRST_YEAR, props["From"]), min(LAST_YEAR, props["To"]) + 1):
-            key = gw_index[year].get(str(code))
-            if key not in JOIN_KEYS[code]:
-                continue
+            if code in REVIEWED_SOURCE_CODES:
+                key, vdem, first, last = REVIEWED_SOURCE_CODES[code]
+                if not first <= year <= last or not any(
+                    row[0] == key and str(row[3]) == vdem for row in panel[str(year)]
+                ):
+                    continue
+            else:
+                key = gw_index[year].get(str(code))
+                if key not in JOIN_KEYS[code]:
+                    continue
             if (code, year) in polity_years:
                 raise ValueError(f"Duplicate source extent for {code}, {year}")
             polity_years.add((code, year))
@@ -144,7 +156,7 @@ def prepare(cache):
                     "geometry": geometry,
                 })
 
-    if {year for _, year in polity_years} != set(gw_index) or {code for code, _ in polity_years} != set(JOIN_KEYS):
+    if {year for _, year in polity_years} != set(gw_index) or {code for code, _ in polity_years} != set(JOIN_KEYS) | set(REVIEWED_SOURCE_CODES):
         raise ValueError("CShapes-Europe release or annual crosswalk lost expected coverage")
     shapes.sort(key=lambda f: (int(f["properties"]["code"]), f["properties"]["from"]))
     result = {
@@ -165,8 +177,8 @@ def prepare(cache):
             "lastYear": LAST_YEAR,
             "datePrecision": "year",
             "basis": "dated-historical-geography-within-source-extent",
-            "codeSystem": "Gleditsch–Ward",
-            "polities": len(JOIN_KEYS),
+            "codeSystem": "Gleditsch–Ward and dated CShapes-Europe identifiers",
+            "polities": len(JOIN_KEYS) + len(REVIEWED_SOURCE_CODES),
             "polityYears": len(polity_years),
         },
     }

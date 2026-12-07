@@ -175,7 +175,7 @@ def export_network(territories, last_year, compass, priors, geography, features,
             if references := replacement_reference_units(code, year):
                 covered.difference_update(references)
                 continue
-            local = reviewed.get(year, {}).get(code) if source == "cshapes" else None
+            local = reviewed.get(year, {}).get(code)
             unit = reading["gw"].get(code) or (local["unit"] if local else None)
             if local:
                 if unit != local.get("crosswalkUnit", local["unit"]):
@@ -207,6 +207,9 @@ def export_network(territories, last_year, compass, priors, geography, features,
         # The imperial outline covers Finland, whose Grand Duchy institutions have a separate series.
         if 1816 <= year <= 1916 and "y" in reading["units"].get("FIN", {}):
             covered.discard("FIN")
+        # Italy's national outline surrounds the independent enclave established in 1929.
+        if year >= 1929:
+            covered.discard("VAT")
         references = set(geography["references"]) - covered
         for key in sorted(references):
             area, label, capital, point, locator = geography["references"][key]
