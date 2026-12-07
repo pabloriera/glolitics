@@ -147,7 +147,9 @@ def reviewed_series(rows, features):
                 raise ValueError(f"V-Dem identity changed for {institution_unit}, {year}")
             if lied and lied[1:3] != [row["cow"], row["vdem"]]:
                 raise ValueError(f"LIED identity changed for {institution_unit}, {year}")
-            if vdem or lied:
+            if row.get("geographyOnly") and (vdem or lied):
+                raise ValueError(f"Observed series for geography-only join {institution_unit}, {year}")
+            if vdem or lied or row.get("geographyOnly"):
                 groups[year][code] = row
     return groups
 
@@ -256,6 +258,9 @@ def export_network(territories, last_year, compass, priors, geography, features,
         volta_reference = upper_volta_reference(year)
         if volta_reference:
             covered.discard("BFA")
+        # Senegal's independent institutional series covers only its component of the Federation.
+        if year == 1959:
+            covered.discard("SEN")
         references = set(geography["references"]) - covered
         for key in sorted(references):
             area, label, capital, point, locator = geography["references"][key]
@@ -267,12 +272,22 @@ def export_network(territories, last_year, compass, priors, geography, features,
             if key == "BFA" and volta_reference:
                 result["label"], scope = volta_reference
                 result["seriesNote"] = [scope, METHOD.rsplit("/", 1)[0] + "/burkina-faso-compass-review.md"]
+            if key == "SEN" and year == 1959:
+                result["seriesNote"] = [
+                    "This reference shows Senegal's own component institutions. "
+                    "The separately dated Mali Federation boundary includes the Sudanese Republic as well.",
+                    METHOD.rsplit("/", 1)[0] + "/senegal-history.md",
+                ]
             nodes.append(result)
         reference_links = geography["referenceLinks"]
         if year < MALAYSIAN_BORNEO_FIRST_FEATURE_YEAR:
             reference_links = [pair for pair in reference_links if "MYS" not in pair or
                                all(unit not in pair for unit in ("BRN", "IDN"))]
-        reference_areas_with_links = references - {"BFA"} if volta_reference else references
+        reference_areas_with_links = set(references)
+        if volta_reference:
+            reference_areas_with_links.discard("BFA")
+        if year == 1959:
+            reference_areas_with_links.discard("SEN")
         links.extend([f"ref:{left}", f"ref:{right}", "reference"] for left, right in reference_links
                      if left in reference_areas_with_links and right in reference_areas_with_links)
         ids = {item["id"] for item in nodes}
