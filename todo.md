@@ -2060,3 +2060,11 @@
 - [x] Verify the database build, README coverage, and both atlas views.
 - [x] Integrate the verified Türkiye decisions into both atlas exports.
 - [ ] Research Ottoman, early republican and local economic policy evidence, the GLI gaps, and comparable 2026 institutions.
+
+### South Sudan political compass review from 1800
+
+- [x] Verify historical, autonomous, independent and concurrent authority scopes for all 16 pinned features. [South Sudan compass review](docs/south-sudan-compass-review.md)
+- [x] Compare independently documented implemented national and local economic measures through 6 December 2026.
+- [x] Validate candidate decisions, both atlas exports, the shared SQLite build and README coverage.
+- [ ] Integrate the verified South Sudan decisions into both published atlas views.
+- [ ] Research dated local historical measures, post-2020 economic programme alternatives, and comparable features for the September 2026 caretaker.
