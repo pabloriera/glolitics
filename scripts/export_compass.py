@@ -12,11 +12,12 @@ FIRST_YEAR = 1526
 # These GLI leadership series begin before the countrycode COW crosswalk.
 # Verify the V-Dem identity against the dated Gleditsch–Ward join or a documented local series.
 EARLY_GLI_IDS = {
-    "260": (1949, 1954, "77", None),
-    "265": (1949, 1954, "137", None),
-    "452": (1952, 1956, "7", "GHA"),
-    "698": (1945, 1970, "187", None),
-    "812": (1951, 1952, "123", "LAO"),
+    "260": ((1949, 1954, "77", None),),
+    "265": ((1949, 1954, "137", None),),
+    "452": ((1952, 1956, "7", "GHA"),),
+    "652": ((1945, 1945, "97", "SYR"), (1959, 1960, "97", None)),
+    "698": ((1945, 1970, "187", None),),
+    "812": ((1951, 1952, "123", "LAO"),),
 }
 
 
@@ -104,11 +105,12 @@ def coordinates(year, sources, programmes, baseline, checked_through, decisions,
 
     for code, estimate, holder, party, role in sources["leaders"].get(str(year), ()):
         key = cow.get(code)
-        if key is None and code in EARLY_GLI_IDS:
-            start, end, vdem_id, known_unit = EARLY_GLI_IDS[code]
-            unit = known_unit or gwn.get(code)
-            if start <= year <= end and unit == vdem.get(vdem_id):
-                key = unit
+        if key is None:
+            for start, end, vdem_id, known_unit in EARLY_GLI_IDS.get(code, ()):
+                unit = known_unit or gwn.get(code)
+                if unit and start <= year <= end and unit == vdem.get(vdem_id):
+                    key = unit
+                    break
         if key:
             economic[key]["gli"] = [estimate, "gli", holder, party, role, code]
 

@@ -2497,6 +2497,7 @@
 ### Syria political feature review from 1800
 
 - [ ] Review all 16 atlas features through 6 December 2026 against Ottoman, mandate, united, independent and concurrent governing scopes.
+- [x] Restore and test the published 1945 and 1959–1960 Syrian effective-leader readings.
 - [ ] Verify the dates and geographic reach of the published institutional and leader readings.
 - [ ] Compare actually implemented economic programmes at the 2020–2021 and recent annual anchors and check the 2026 authority evidence.
 - [ ] Validate exact decisions in both atlas views, SQLite and README coverage.
