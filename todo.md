@@ -2588,7 +2588,9 @@ Follow up on independent policy and institutional measures for early local autho
 
 ### Bangladesh political compass review from 1800
 
-- [ ] Review the 16 features through 6 December 2026 within the documented Bengal, East Pakistan, independent, military, caretaker and interim jurisdictions.
-- [ ] Compare original annual observations against scoped local institutions and verified implementation of recent policies.
-- [ ] Verify the exact decisions in both atlas exports, SQLite and README coverage.
+- [x] Review the 16 features through 6 December 2026 within the documented Bengal, East Pakistan, independent, military, caretaker and interim jurisdictions.
+- [x] Compare original annual observations against scoped local institutions and verified implementation of recent policies.
+- [x] Verify all 3,632 feature-years in both atlas exports, SQLite and README coverage.
+- [ ] Check the 1970/71 scope transition, 2008 institutional evidence, and 2026 programme and authority in Playwright.
 - [ ] Integrate the verified review into the published atlas.
+- [ ] Measure earlier institutions for their own jurisdictions and verify comparable 2026 institutional data as it becomes available. [Bangladesh political feature review](docs/bangladesh-compass-review.md)
