@@ -2009,3 +2009,11 @@
 - [x] Verify the SQLite build, README coverage, and both atlas exports for supported readings and evidence gaps.
 - [x] Integrate the verified Tanzania source intervals in both atlas views.
 - [ ] Research remaining local and historical programme and institutional readings, 2025 year-end economic evidence, and comparable 2026 institutional observations.
+
+### Pakistan political compass review from 1800
+
+- [x] Verify earlier governing jurisdictions, Partition and 1971 transitions, and all 16 pinned features through 6 December 2026. [Pakistan compass and feature review](docs/pakistan-compass-review.md)
+- [x] Check implemented Ehsaas and BISP payments and verify separate dated tariff, subsidy and consumer cost directions.
+- [x] Verify the shared SQLite build, README coverage and agreement in both atlas views.
+- [ ] Integrate the verified Pakistan decisions into the published atlas.
+- [ ] Find comparable economic measures across earlier regional authorities, verify additional 2020 and 2025 programme scope, and seek comparable December 2026 market and institutional evidence.
