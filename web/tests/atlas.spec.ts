@@ -1264,3 +1264,23 @@ test('keeps New Zealand colonial features and documented seats in scope', async 
   await page.getByRole('button', { name: 'Territory', exact: true }).click();
   await expect(evidence(page).locator('[data-feature="judicial-checks"] dd')).toHaveText('0.92');
 });
+
+test('preserves Wallachian, Romanian wartime and national evidence at the scoped seats', async ({ request }) => {
+  const years = [1859, 1862, 1879, 1916, 1919, 1941, 1948];
+  const frames = await Promise.all(years.map(async (year) => {
+    const response = await request.get(`data/network/${year}.json`);
+    expect(response.ok()).toBeTruthy();
+    return await response.json() as NetworkFrame;
+  }));
+  const [wallachia, united, dated, wartime, settlement, occupation, republic] =
+    frames.map(({ nodes }) => nodes.find(({ unit }) => unit === 'ROU'));
+  expect(wallachia).toMatchObject({
+    id: 'ref:ROU', seat: 'Bucharest', label: 'Wallachia during the personal union with Moldavia',
+  });
+  expect(united).toMatchObject({ id: 'ref:ROU', label: 'United Principalities of Moldavia and Wallachia' });
+  expect(dated).toMatchObject({ id: 'gw:360', seat: 'Bucharest' });
+  expect(wartime).toMatchObject({ id: 'gw:360', seat: 'Iași' });
+  expect(settlement).toMatchObject({ id: 'ref:ROU', label: 'Kingdom of Romania during the territorial settlement' });
+  expect(occupation).toMatchObject({ id: 'ref:ROU', label: 'Romanian wartime institutions' });
+  expect(republic).toMatchObject({ id: 'gw:360' });
+});

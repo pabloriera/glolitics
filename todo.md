@@ -2436,5 +2436,5 @@
 - [x] Reconcile the original Wallachian and national series with the union, warfare and changing territorial scope. [Romania political feature review](docs/romania-compass-review.md)
 - [x] Review 16 political features across dated institutions and implemented economic policies through 6 December 2026.
 - [x] Verify the exact 3,632 feature-year decisions and original alternatives in both atlas exports, SQLite and the README.
-- [ ] Check wartime scope and recent programme evidence in Territory and Network on desktop and mobile.
+- [x] Check the historical reference scopes, wartime readings, 2020–2021 programme evidence and 2026 estimate with desktop and mobile Playwright.
 - [ ] Integrate the verified decisions into the published atlas.
