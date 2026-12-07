@@ -2647,3 +2647,11 @@ Follow up on early local scopes and economic evidence, the final date of the 201
 - [x] Verify the exact decisions in both atlas exports, SQLite and README coverage.
 - [x] Verify browser selection of Eritrea above overlapping dated Ethiopian geometry.
 - [ ] Integrate the verified Eritrea review with source alternatives and unresolved questions available.
+
+### North Korea political compass review from 1800
+
+- [ ] Review all 16 features through 6 December 2026 across the recorded Korean, colonial, occupation and national jurisdictions.
+- [ ] Compare source observations against civilian policy implementation, documented government changes, and scope of access.
+- [ ] Verify all feature-year decisions in both atlas exports, SQLite and README coverage.
+- [ ] Check scoped reference and feature parity in Playwright.
+- [ ] Integrate the verified review into the published atlas.

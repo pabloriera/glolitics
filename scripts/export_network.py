@@ -306,6 +306,10 @@ def export_network(territories, last_year, compass, priors, geography, features,
         assab_scope = 1886 <= year <= 1888
         if eritrea_overlay or assab_scope:
             covered.discard("ERI")
+        northern_korea_reference = year <= 1944
+        if northern_korea_reference:
+            # The peninsula-wide outline and institutional series have a broader historical scope.
+            covered.discard("PRK")
         references = set(geography["references"]) - covered
         for key in sorted(references):
             area, label, capital, point, locator = geography["references"][key]
@@ -352,6 +356,13 @@ def export_network(territories, last_year, compass, priors, geography, features,
                 else:
                     scope = "The Eritrean provisional government exercised authority from May 1991. This present-day reference locates that jurisdiction. V-Dem's publisher classification continues the Ethiopian territorial phase until formal independence in 1993."
                 result["seriesNote"] = [scope, METHOD.rsplit("/", 1)[0] + "/eritrea-compass-review.md"]
+            if key == "PRK" and northern_korea_reference:
+                result["seriesNote"] = [
+                    "The geographic reference locates the northern portion of the Korean peninsula. "
+                    "The earlier observed series describes the combined Korean jurisdiction. "
+                    "Separate directly measured northern institutions begin during the 1945 occupation.",
+                    METHOD.rsplit("/", 1)[0] + "/north-korea-history.md",
+                ]
             nodes.append(result)
         reference_links = geography["referenceLinks"]
         if year < MALAYSIAN_BORNEO_FIRST_FEATURE_YEAR:
@@ -368,6 +379,8 @@ def export_network(territories, last_year, compass, priors, geography, features,
             reference_areas_with_links.discard("GRC")
         if eritrea_overlay or assab_scope:
             reference_areas_with_links.discard("ERI")
+        if northern_korea_reference:
+            reference_areas_with_links.discard("PRK")
         links.extend([f"ref:{left}", f"ref:{right}", "reference"] for left, right in reference_links
                      if left in reference_areas_with_links and right in reference_areas_with_links)
         ids = {item["id"] for item in nodes}
