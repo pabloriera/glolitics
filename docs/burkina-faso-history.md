@@ -2,6 +2,8 @@
 
 Burkina Faso is 73rd in the surface-area research queue. This initial review covers the 1526–2026 collection window. Early dates for Mossi institutions and Boussouma’s founding are approximate. Individual succession is denser from the late seventeenth century onward, with some early and recent customary mandates represented by attestations. [Mossi states](https://www.britannica.com/place/Mossi-states) · [Traditional authority chronologies](https://www.worldstatesmen.org/Burkina_Faso_native.html)
 
+The [political compass review](burkina-faso-compass-review.md) traces the territory’s applicable source scopes and policy evidence from 1800 through 6 December 2026.
+
 ## Authorities and territory
 
 - Local records cover Wogodogo at Ouagadougou, Yatenga, Tenkodogo, Boussouma, the Liptako emirate, Gwiriko, Zarma authority in parts of Gurunsi country, and several Gurma jurisdictions including Nungu at Fada N’Gourma. The Wogodogo records distinguish the ruler’s effective authority, his subsequent claim from exile and the continuing customary office after the French takeover. Several other local successions cross into colonial rule with their changing context recorded in notes. [Traditional states](https://www.worldstatesmen.org/Burkina_Faso_native.html) · [Boussouma historical account](https://fr.wikipedia.org/wiki/Royaume_de_Boussouma)
