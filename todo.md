@@ -2173,3 +2173,11 @@
 - [x] Validate candidate decisions, native and unified geography in both atlas views, and the SQLite and README checks.
 - [x] Integrate the verified Yemen review into both atlas exports.
 - [ ] Research scoped wage payments, import and port activity, and a comparable institution snapshot for the separate recent administrations.
+
+### Thailand political compass review from 1800
+
+- [x] Verify Siamese boundaries, historical and regional jurisdictions, constitutional transitions and all 16 features through 6 December 2026. [Thailand political compass review](docs/thailand-compass-review.md)
+- [x] Reconcile comparable economic evidence for 2020, 2021, 2025 and 2026, and verify the dates of elected institutions and the 2026 ballot ruling.
+- [x] Validate the database, README coverage and 3,632 feature-years in both atlas exports, including dated network labels and source readings withheld from the feature vector.
+- [ ] Integrate the verified decisions in the published atlas.
+- [ ] Find comparable historical economic observations, review the effective-leadership discrepancies for 1945 and 1957, and extend the independent 2026 institutional and regional evidence.
