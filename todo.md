@@ -1834,7 +1834,7 @@
 - [x] Stage New Zealand and Gabon and verify 284,000 feature-years in both exports. Check the original New Zealand 1853 legislature flag, the Crown seats and separate Pacific jurisdictions, Gabon’s 1940 transition and the 1959–1960 sovereignty change.
 - [x] Integrate the New Zealand, Gabon and Ecuador feature reviews in surface-area order, preserving scoped readings for earlier jurisdictions, the original source alternatives and current evidence gaps.
 - [x] Verify 287,632 feature-years, historical joins, SQLite and README. Pass four focused desktop and mobile Playwright cases for the New Zealand Crown seats and Ecuador’s withheld 1978 suffrage observations.
-- [ ] Publish the twenty-seventh release and verify the source merge on `main` and the live atlas files.
+- [x] Publish the twenty-seventh release and verify the source merge on `main`. Match the live register, application, boundary files and nine Network frames to the audited build. Pass ten local release checks and five live release checks in both atlas views on desktop and mobile. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
 - [x] Verify that Peru’s review register matches the documented 2022 and 2025 programme selections.
 
 ### Russia political compass review from 1800
@@ -2412,7 +2412,7 @@
 - [x] Verify the New Zealand colonial views, documented Crown seats, separate dependencies and feature parity in the focused Playwright browser case.
 - [x] Verify implemented 2020–2022 and 2025–2026 economic evidence and the 2026 caretaker scope.
 - [x] Validate all 3,632 exact candidate feature-years in both atlas exports, SQLite and README coverage.
-- [ ] Integrate the verified decisions into the published atlas.
+- [x] Integrate the verified decisions into the published atlas.
 - [ ] Develop comparable iwi and hapū measures, evidence for 2023–2024 economic baskets, and direct 2026 institutional readings.
 
 ### Gabon political compass review from 1800
@@ -2421,7 +2421,7 @@
 - [x] Check independently documented implemented economic measures across 2020–2021, the 2023 political transition and through 6 December 2026. [Gabon political feature review](docs/gabon-compass-review.md)
 - [x] Verify all 3,632 feature-years in both atlas exports, SQLite and the README.
 - [x] Check the 1940 colonial scope, the 2020–2021 economic source choice, and the 2026 evidence in Territory and Network with desktop and mobile Playwright.
-- [ ] Integrate the verified decisions into the published atlas.
+- [x] Integrate the verified decisions into the published atlas.
 - [ ] Expand pre-independence economic evidence and review national institutional data for 2026 when comparable observations become available.
 
 ### Ecuador political compass review from 1800
@@ -2429,4 +2429,4 @@
 - [x] Audit 16 features across Indigenous and colonial authorities, Gran Colombia, the independent republic and recent succession.
 - [x] Review implemented economic policy and contemporary institutional evidence through 6 December 2026.
 - [x] Verify both staged atlas exports, the shared database and README.
-- [ ] Integrate the verified Ecuador decisions into the published atlas.
+- [x] Integrate the verified Ecuador decisions into the published atlas.
