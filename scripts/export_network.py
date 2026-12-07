@@ -7,6 +7,8 @@ REFERENCES_IN_PLACE_OF_DATED_BOUNDARIES = {
     "380": (range(1816, 1905), ("SWE", "NOR")),
     # Early French Congo geometry combines jurisdictions and changes extent before 1906.
     "484": (range(1886, 1906), ("COG",)),
+    # A prewar national outline does not identify the wartime authorities on the ground.
+    "290": (range(1939, 1945), ("POL",)),
 }
 METHOD = "https://github.com/pabloriera/glolitics/blob/main/docs/government-network.md"
 SOURCES = {
@@ -207,6 +209,9 @@ def export_network(territories, last_year, compass, priors, geography, features,
         # The imperial outline covers Finland, whose Grand Duchy institutions have a separate series.
         if 1816 <= year <= 1916 and "y" in reading["units"].get("FIN", {}):
             covered.discard("FIN")
+        # Imperial boundaries cover separately assessed Polish territories and institutions.
+        if 1816 <= year <= 1917:
+            covered.discard("POL")
         references = set(geography["references"]) - covered
         for key in sorted(references):
             area, label, capital, point, locator = geography["references"][key]
