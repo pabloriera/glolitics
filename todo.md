@@ -2103,3 +2103,10 @@
 - [x] Compare implemented economic decisions and audit the change in source coverage after 2020.
 - [x] Verify the shared database, README coverage and both atlas exports.
 - [ ] Research historical economic programmes, dated local features and comparable 2026 institutional measurements. [Afghanistan feature review](docs/afghanistan-compass-review.md)
+
+### France political compass review from 1800
+
+- [x] Verify the historical, wartime, metropolitan and overseas jurisdictions across all 16 features.
+- [x] Compare dated economic implementation and original alternatives around the 2020 source cutoff, using independently documented 2016–26 programme evidence.
+- [x] Verify the database, README coverage and all 3,632 annual decisions in both atlas exports.
+- [ ] Expand historical and local programme evidence and compare the 14 auxiliary features with future 2026 source releases. [France feature review](docs/france-compass-review.md)
