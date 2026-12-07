@@ -2679,6 +2679,6 @@ Follow up on early local scopes and economic evidence, the final date of the 201
 ### Iceland political compass review from 1800
 
 - [x] Reconcile Danish rule, home rule, the personal union, wartime authorities and the republic with the original political series and atlas geometry. [Iceland political compass review](docs/iceland-compass-review.md)
-- [ ] Review all 16 features and independently documented policy implementation through 6 December 2026.
+- [x] Review all 16 features and independently documented policy implementation through 6 December 2026.
 - [ ] Verify the exact decisions in SQLite, the README and both atlas exports, and check both map views in Playwright.
 - [ ] Integrate the verified decisions into the published atlas.
