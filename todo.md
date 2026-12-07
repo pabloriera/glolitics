@@ -2330,3 +2330,11 @@
 - [x] Verify all 3,632 feature-years in both atlas exports, the SQLite build and README coverage. Playwright checks the colonial, independence, federation and separation boundaries in both atlas views.
 - [ ] Integrate the verified decisions into the published atlas.
 - [ ] Research pre-independence and 2022–2024 economic evidence, independent local and wartime practices, and direct 2026 institutional readings.
+
+### Norway political compass review from 1800
+
+- [x] Verify all 16 features within the Danish, constitutional, Swedish-union, occupation, exile and postwar governing scopes. [Norway feature review](docs/norway-compass-review.md)
+- [x] Compare enacted and implemented national economic evidence through 6 December 2026.
+- [x] Validate all 3,632 feature-years in both atlas exports, SQLite and README. Playwright verifies Norway’s 1905 independence frame and the selected and original 1941 legislative evidence in both atlas views.
+- [ ] Integrate the verified Norway decisions into the published atlas.
+- [ ] Research early economic programmes, comparable wartime policy, independent Svalbard, Jan Mayen and Sámi features, and newly released 2026 institutional observations.
