@@ -2621,5 +2621,5 @@ Follow up on early local scopes and economic evidence, the final date of the 201
 - [x] Audit sixteen features through 6 December 2026 and preserve the published alternatives and gaps.
 - [x] Check comparable 2020–2026 implemented economic measures and the 2026 institutional succession.
 - [x] Verify the decisions in both atlas views, SQLite and README coverage.
-- [ ] Check the scoped Benin evidence in desktop and mobile Chromium.
+- [x] Check the scoped Benin evidence in desktop and mobile Chromium.
 - [ ] Integrate the verified Benin review in the atlas. The 2026 review retains one confirmed programme domain and geographic priors.
