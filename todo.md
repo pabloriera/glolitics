@@ -2740,3 +2740,11 @@ Follow up on early local scopes and economic evidence, the final date of the 201
 - [x] Review all 16 features and independently documented policy implementation through 6 December 2026.
 - [x] Verify the exact decisions in SQLite, the README and both atlas exports, and check both map views in Playwright.
 - [ ] Integrate the verified decisions into the published atlas.
+
+### Hungary political feature review from 1800
+
+- [ ] Verify the Habsburg, Dual Monarchy, 1918–1920, occupation, 1956 and modern governing and geographic scopes.
+- [ ] Audit all sixteen features through 6 December 2026 with the original sources and uncertainties preserved.
+- [ ] Check implemented economic measures at the 2020–2021 coverage boundary and under the 2026 government.
+- [ ] Verify exact atlas exports, SQLite, README coverage and desktop and mobile checks.
+- [ ] Integrate the verified Hungary review in the atlas.
