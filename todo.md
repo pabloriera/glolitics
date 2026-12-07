@@ -2103,3 +2103,11 @@
 - [x] Compare implemented economic decisions and audit the change in source coverage after 2020.
 - [x] Verify the shared database, README coverage and both atlas exports.
 - [ ] Research historical economic programmes, dated local features and comparable 2026 institutional measurements. [Afghanistan feature review](docs/afghanistan-compass-review.md)
+
+### Central African Republic political compass review from 1800
+
+- [x] Verify historical, colonial, imperial, transitional and local authority scopes for all 16 atlas features. [Central African Republic compass review](docs/central-african-republic-compass-review.md)
+- [x] Check enacted and implemented economic measures and distinguish local delivery from national policy through 6 December 2026.
+- [x] Validate the candidate decisions, both atlas views, the SQLite build and README coverage.
+- [ ] Integrate the verified Central African Republic decisions into both published atlas views.
+- [ ] Research early jurisdiction-specific measures, Ndoye cash transfers, operation of new mining companies, and comparable institutional features for 2026.
