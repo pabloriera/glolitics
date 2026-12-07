@@ -2288,6 +2288,6 @@
 
 - [x] Verify all 16 features within the Danish, constitutional, Swedish-union, occupation, exile and postwar governing scopes. [Norway feature review](docs/norway-compass-review.md)
 - [x] Compare enacted and implemented national economic evidence through 6 December 2026.
-- [ ] Validate both atlas exports, the shared SQLite build and README coverage.
+- [x] Validate all 3,632 feature-years in both atlas exports, SQLite and README. Playwright verifies Norway’s 1905 independence frame and the selected and original 1941 legislative evidence in both atlas views.
 - [ ] Integrate the verified Norway decisions into the published atlas.
 - [ ] Research early economic programmes, comparable wartime policy, independent Svalbard, Jan Mayen and Sámi features, and newly released 2026 institutional observations.

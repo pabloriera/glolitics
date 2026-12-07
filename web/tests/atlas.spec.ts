@@ -696,3 +696,39 @@ test('keeps the elected Diet evidence and sovereignty separate across the end of
   await expect(graph.locator('[data-feature="elected-legislature"] dd')).toHaveText('1.00');
   await expect(graph.locator('[data-feature="economic"] dd')).toHaveText('0.75');
 });
+
+test('retains Norway’s separate institutions through its independence frame', async ({ page }) => {
+  await openAtlas(page, '?year=1904&view=network&node=ref:NOR&feature=sovereignty');
+  const graph = governmentEvidence(page);
+  await expect(graph.getByRole('heading', { name: 'Norway', exact: true })).toBeVisible();
+  await expect(graph.getByText('Kristiania', { exact: true })).toBeVisible();
+  await expect(graph.locator('[data-feature="sovereignty"] dd')).toHaveText('0.00');
+  await expect(graph.locator('[data-feature="elected-legislature"] dd')).toHaveText('1.00');
+
+  await yearField(page).press('ArrowRight');
+  await expect(graph.locator('[data-feature="sovereignty"] dd')).toHaveText('1.00');
+  await expect(graph.getByText('Kristiania', { exact: true })).toBeVisible();
+  await page.getByRole('button', { name: 'Territory', exact: true }).click();
+  await expect(evidence(page).locator('[data-feature="sovereignty"] dd')).toHaveText('1.00');
+});
+
+test('preserves the 1941 Norwegian legislature source beside the withheld selection', async ({ page }) => {
+  await openAtlas(page, '?year=1940&view=network&node=gw:385&feature=legislative-checks');
+  const graph = governmentEvidence(page);
+  const occupation = 'Norway under German occupation';
+  await expect(graph.getByRole('heading', { name: occupation })).toBeVisible();
+  await expect(graph.locator('[data-feature="legislative-checks"] dd')).toHaveText('0.72');
+
+  await yearField(page).press('ArrowRight');
+  await expect(graph.locator('[data-feature="legislative-checks"] dd')).toHaveText('—');
+  await expect(graph.locator('[data-feature="sovereignty"] dd')).toHaveText('0.00');
+  await graph.getByText('Territory review', { exact: true }).click();
+  await expect(graph.getByText('Original source value').locator('..')).toHaveText('Original source value · 0.73');
+
+  await page.getByRole('button', { name: 'Territory', exact: true }).click();
+  const territory = evidence(page);
+  await expect(territory.getByRole('heading', { name: occupation })).toBeVisible();
+  await expect(territory.locator('[data-feature="legislative-checks"] dd')).toHaveText('—');
+  await territory.getByText('Territory review', { exact: true }).click();
+  await expect(territory.getByText('Original source value').locator('..')).toHaveText('Original source value · 0.73');
+});
