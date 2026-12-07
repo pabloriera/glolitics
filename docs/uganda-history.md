@@ -1,6 +1,6 @@
 # Uganda governing history
 
-Uganda is 79th in the project’s surface-area research queue. This initial review starts in 1526 and treats the territory of modern Uganda as a geographic reference. It follows named kingdoms, local councils, colonial and national offices, and governing claims when a source establishes the jurisdiction or office. The published rows include approximate and open bounds. They preserve overlapping roles and dated claims. [Coverage procedure](world-history.md)
+Uganda is 79th in the project’s surface-area research queue. This initial review starts in 1526 and treats the territory of modern Uganda as a geographic reference. It follows named kingdoms, local councils, colonial and national offices, and governing claims when a source establishes the jurisdiction or office. The published rows include approximate and open bounds. They preserve overlapping roles and dated claims. [Coverage procedure](world-history.md) The [Uganda political compass and institutional review](uganda-compass-review.md) covers sixteen features from 1800 through 6 December 2026.
 
 ## Territorial and governing authorities
 
