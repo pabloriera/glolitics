@@ -256,9 +256,9 @@ def export_network(territories, last_year, compass, priors, geography, features,
         # Imperial boundaries cover separately assessed Polish territories and institutions.
         if 1816 <= year <= 1917:
             covered.discard("POL")
-        # V-Dem measures the Byelorussian SSR in 1990 before a dated Belarus polygon exists.
+        # V-Dem records separate Byelorussian and Tajik SSR institutions before their independent outlines.
         if year == 1990:
-            covered.discard("BLR")
+            covered.difference_update(("BLR", "TJK"))
         # The Ottoman outline includes the local provinces and the post-Ottoman administration.
         if year <= 1919:
             covered.discard("SYR")

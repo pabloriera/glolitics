@@ -2557,3 +2557,10 @@ Follow up on Ottoman and mandate local policy evidence, legislative operation un
 - [x] Verify the 1828 treaty boundary, actual 1985 elected transfer, and 2026 estimate and programme in desktop Chromium.
 - [x] Integrate the verified Uruguay decisions into the published atlas.
 - [ ] Extend locally scoped Indigenous, colonial and rival-authority measures, verify additional economic policy domains before 1945, and reassess institutional continuity with the next direct source release. [Uruguay political feature review](docs/uruguay-compass-review.md)
+
+### Tajikistan political compass review from 1800
+
+- [x] Reconcile governing jurisdictions, historical atlas geography and original global evidence. [Tajikistan political compass review](docs/tajikistan-compass-review.md)
+- [ ] Review all 16 features and implemented economic and institutional measures through 6 December 2026.
+- [ ] Verify the exact decisions in SQLite, the README and both atlas exports, and check both map views in Playwright.
+- [ ] Integrate the verified decisions into the published atlas.
