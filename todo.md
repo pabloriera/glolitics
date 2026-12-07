@@ -1850,7 +1850,7 @@
 - [x] Stage Guyana and Belarus and verify 316,688 feature-years in Territory and Network. Check the original 1953 Guyana election readings, the separate 1990 Byelorussian SSR observation and the implemented policy evidence through 6 December 2026. Verify SQLite and README.
 - [x] Integrate Guyana, Belarus and Senegal in surface-area order. Verify 320,320 feature-years in Territory and Network, including the original colonial suffrage observations and the separate Senegal component of the Mali Federation. Rebuild SQLite and verify the README summary.
 - [x] Verify the combined register, geographic references, SQLite and README. Pass ten focused desktop and mobile Playwright cases and thirteen production release checks in both atlas views on desktop and mobile.
-- [ ] Publish the thirtieth release and verify the source merge on `main` and the live atlas files.
+- [x] Publish the thirtieth release and verify the source merge on `main`. Match the live register, application, boundary files and sixteen Network frames to the audited build. Pass thirteen local release checks and six public release checks in both atlas views on desktop and mobile. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
 - [x] Stage Syria and verify 323,952 feature-years in Territory and Network. Check the original mandate and United Arab Republic readings, Golan boundary dates and the 2026 transition estimate. Verify SQLite and README.
 - [x] Stage Cambodia and verify 327,584 feature-years in Territory and Network. Check the original wartime geography, the separate Phnom Penh reference, the three withheld institutional readings and the 2026 economic coordinate and authority estimate. Verify SQLite and README.
 - [ ] Integrate Syria, Cambodia and Uruguay in surface-area order. Verify mandate, protectorate, war and rival governing scopes, and preserve the original source observations and gaps.
@@ -2511,14 +2511,14 @@
 - [x] Validate the exact decisions in both annual exports, SQLite and README coverage.
 - [x] Verify Guyana’s colonial reference, award boundary and feature parity in desktop Chromium.
 - [ ] Extend locally scoped historical features and independently comparable current institutional evidence. [Guyana feature review](docs/guyana-compass-review.md)
-- [ ] Integrate the verified review and preserve open evidence gaps.
+- [x] Integrate the verified Guyana decisions into the published atlas.
 
 ### Belarus political compass review from 1800
 
 - [x] Separate regional, imperial, occupation and national observations at their documented dates. [Belarus political feature review](docs/belarus-compass-review.md)
 - [x] Review all 16 features and the evidence for implemented economic and institutional measures through 6 December 2026.
 - [x] Verify the exact decisions in both atlas exports, SQLite and the README, and check the evidence panels in Playwright.
-- [ ] Integrate the verified decisions into the published atlas.
+- [x] Integrate the verified Belarus decisions into the published atlas.
 
 ### Senegal political compass review from 1800
 
@@ -2526,7 +2526,7 @@
 - [x] Evaluate local sources against the original global readings and verify recent implemented economic policies and institutional changes.
 - [x] Verify all 3,632 feature-years in both atlas exports, SQLite and README coverage.
 - [x] Check the 1956 suffrage transition, 1959 Federation component and 2026 programme and authority estimate in desktop Playwright.
-- [ ] Integrate the verified decisions into the published atlas.
+- [x] Integrate the verified Senegal decisions into the published atlas.
 - [ ] Develop separately scoped earlier institutional measures, verify further economic domains for 2020 and 2022–2025, and check direct 2026 institutions when comparable sources are available. [Senegal political feature review](docs/senegal-compass-review.md)
 
 ### Syria political feature review from 1800
