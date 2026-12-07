@@ -1895,7 +1895,7 @@
 - [x] Integrate the South Korea, Hungary and Portugal reviews in surface-area order. Verify 403,856 feature-years, exact SQLite intervals with original and disputed observations, and geographic scopes in all 227 frames. Preserve the earlier 54,158 decision intervals and the original boundaries and retained links.
 - [x] Verify the combined register, geographic references, SQLite and README. Pass 21 Python checks and 18 focused production Playwright cases across desktop and mobile, including shared features, uninterrupted playback and the Hungary overlay.
 - [ ] Publish the thirty-eighth release and verify the source merge on `main`, public atlas files and production browser cases.
-- [ ] Verify and stage Jordan, Serbia and Azerbaijan historical geography and governing scope. Preserve the original boundaries and dated links and document any changes to reference geography.
+- [x] Stage Jordan, Serbia and Azerbaijan historical geography. Verify all 227 frames, the original boundary shapes and dated links, separate West Bank and Kosovo scopes, the 1990 Azerbaijan reference, and all 403,856 published feature-years. Remove 816 present-day reference links from frames that lack corresponding historical adjacency.
 - [ ] Integrate the Jordan, Serbia and Azerbaijan feature reviews in surface-area order, including their different institutional and territorial scopes and contemporary changes.
 - [ ] Verify the combined register, geographic references and original boundaries, rebuild SQLite and README, and check both views on desktop and mobile.
 - [ ] Publish the thirty-ninth release and verify the source merge on `main`, public atlas files and production browser cases.
@@ -2773,7 +2773,7 @@ Follow up on early local scopes and economic evidence, the final date of the 201
 
 ### Jordan political feature review from 1800
 
-- [ ] Verify Ottoman, customary, occupation, Emirate, kingdom and West Bank governing scopes and geographic joins.
+- [x] Verify Ottoman, customary, occupation, Emirate, kingdom and West Bank governing scopes and geographic joins.
 - [ ] Audit all sixteen annual features through 6 December 2026 with original source readings and unresolved evidence preserved.
 - [ ] Check implemented economic policy around the 2020–2021 boundary and under the current government, and verify 2026 dates and authority.
 - [ ] Verify the exact SQLite and atlas exports, README coverage and focused desktop and mobile checks.
