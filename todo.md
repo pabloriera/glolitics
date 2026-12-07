@@ -2128,3 +2128,10 @@
 - [x] Verify the database, README summary, and dated Somaliland source join, and validate all 7,264 feature-years in both atlas exports.
 - [x] Integrate the verified Somalia and Somaliland decisions into both atlas exports.
 - [ ] Find comparable 2024 year-end implementation and pre-1960 economic evidence, comparable 2026 institutional readings, and cross-source geographic links and scopes for separately governed and disputed areas.
+
+### Madagascar political compass review from 1800
+
+- [x] Verify regional, imperial, protectorate, colonial and sovereign jurisdictions across all 16 features.
+- [x] Compare economic evidence around the 2020 source cutoff and through 6 December 2026.
+- [x] Verify the database, README coverage and both atlas exports.
+- [ ] Research comparable local economic and institutional measurements, 2009–2015 programmes and 2026 institutional source updates. [Madagascar compass review](docs/madagascar-compass-review.md)
