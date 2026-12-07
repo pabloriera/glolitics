@@ -2717,3 +2717,11 @@ Follow up on early local scopes and economic evidence, the final date of the 201
 - [ ] Check comparable implemented economic policies through the current cutoff and dated authority evidence.
 - [ ] Verify exact atlas exports, SQLite, README coverage and focused desktop and mobile checks.
 - [ ] Integrate the verified Cuba review in the atlas.
+
+### Guatemala political compass review from 1800
+
+- [x] Verify the Captaincy General, provisional provinces, Mexican affiliation, federation, separate state and local governing scope in both views.
+- [ ] Review all 16 features through 6 December 2026 against original comparisons and dated Guatemalan records.
+- [ ] Verify implemented annual economic measures and institutional continuity with independent and primary sources.
+- [ ] Check the exact decisions in both atlas exports, SQLite, README coverage and Playwright.
+- [ ] Integrate the verified Guatemala review into the published atlas.
