@@ -2702,6 +2702,6 @@ Follow up on early local scopes and economic evidence, the final date of the 201
 ### Bulgaria political compass review from 1800
 
 - [x] Reconcile Ottoman jurisdictions, the principality and Eastern Rumelia, the wartime authorities and the national comparative series with atlas geography. [Bulgaria political compass review](docs/bulgaria-compass-review.md)
-- [ ] Review all 16 features and independently documented policy implementation through 6 December 2026.
+- [x] Review all 16 features and independently documented policy implementation through 6 December 2026.
 - [ ] Verify the exact decisions in SQLite, the README and both atlas exports, and check both map views in Playwright.
 - [ ] Integrate the verified decisions into the published atlas.
