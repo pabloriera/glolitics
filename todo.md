@@ -2226,3 +2226,10 @@
 - [x] Verify the exact decisions in both atlas exports, the database build and README summary.
 - [x] Integrate the verified Uzbekistan decisions into both atlas exports.
 - [ ] Find additional early local institutional measurements, 2022–2024 programme implementation and comparable 2026 auxiliary data.
+
+### Germany political compass review from 1800
+
+- [x] Register the dated Prussian, federal, occupation and historical republican scopes. [Germany political compass review](docs/germany-compass-review.md)
+- [ ] Verify all 16 features for the applicable Prussian, imperial, republic, occupation, East German, West German and reunified scopes.
+- [ ] Compare dated government programmes around 2020–2021 and the 2025 change of federal government through 6 December 2026.
+- [ ] Validate the dated choices, both atlas views, database build and README summary.
