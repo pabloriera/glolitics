@@ -4,6 +4,8 @@ from collections import Counter, defaultdict
 FIRST_YEAR = 1800
 MALAYSIAN_BORNEO_FIRST_FEATURE_YEAR = 1964
 REFERENCES_IN_PLACE_OF_DATED_BOUNDARIES = {
+    # The December treaty timestamp precedes the Havana transfer in January 1899.
+    "40": ((1898,), ("CUB",)),
     # The pinned Nicaragua outline includes the separately administered Mosquito Reserve.
     "93": (range(1886, 1894), ("NIC",)),
     # The early colonial outline already uses the boundary established by the 1899 award.
@@ -334,6 +336,13 @@ def export_network(territories, last_year, compass, priors, geography, features,
             label, capital, point, seat_info = capital_override(seats, key, year, label, capital, point, "reference")
             result = node(reading["units"], features, priors[year], year, key, f"ref:{key}", area, label, capital, point,
                           "reference", seat_info)
+            if key == "CUB" and year == 1898:
+                result["label"] = "Cuba geographic reference during the 1898 transfer"
+                result["seriesNote"] = [
+                    "The dated outline switches at the 10 December Treaty of Paris. The Havana handover took place on 1 January 1899. "
+                    "Spanish, United States and Cuban liberation authorities had different governing reach. The original published reading describes the transition year.",
+                    METHOD.rsplit("/", 1)[0] + "/cuba-compass-review.md",
+                ]
             if key == "BEN" and year < 1900:
                 result["label"] = "Benin geographic reference"
                 if year < 1892:
