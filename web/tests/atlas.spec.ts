@@ -1082,6 +1082,47 @@ test('keeps separately scoped Polish readings through partitions and occupation'
   await expect(evidence(page).getByText('Present-day geographic reference', { exact: true })).toBeVisible();
 });
 
+test('preserves Laos’s historical sovereignty and independence evidence in both views', async ({ page }) => {
+  const graph = governmentEvidence(page);
+  const territory = evidence(page);
+
+  await openAtlas(page, '?year=1892&view=network&node=ref:LAO&feature=sovereignty');
+  await expect(graph.getByRole('heading', { name: 'Laos · historical geographic reference', exact: true })).toBeVisible();
+  await expect(graph.getByText('Area locator · seat undocumented')).toBeVisible();
+  await expect(graph.locator('[data-feature="sovereignty"] dd')).toHaveText('—');
+  await graph.getByText('Territory review', { exact: true }).click();
+  await expect(graph.getByText('Original source value').locator('..')).toHaveText('Original source value · 1.00');
+  await page.getByRole('button', { name: 'Territory', exact: true }).click();
+  await expect(territory.locator('[data-feature="sovereignty"] dd')).toHaveText('—');
+  await territory.getByText('Territory review', { exact: true }).click();
+  await expect(territory.getByText('Original source value').locator('..')).toHaveText('Original source value · 1.00');
+
+  await openAtlas(page, '?year=1953&view=network&node=gw:812&feature=sovereignty');
+  await expect(graph.getByRole('heading', { name: 'Independent Kingdom of Laos', exact: true })).toBeVisible();
+  await expect(graph.locator('[data-feature="economic"] dd')).toHaveText('0.75');
+  await expect(graph.locator('[data-feature="sovereignty"] dd')).toHaveText('—');
+  await graph.getByText('Territory review', { exact: true }).click();
+  await expect(graph.getByText('Original source value').locator('..')).toHaveText('Original source value · 0.00');
+  await page.getByRole('button', { name: 'Territory', exact: true }).click();
+  await expect(territory.locator('[data-feature="sovereignty"] dd')).toHaveText('—');
+  await yearField(page).press('ArrowRight');
+  await expect(territory.locator('[data-feature="sovereignty"] dd')).toHaveText('1.00');
+});
+
+test('uses Laos’s reviewed 2026 estimate and implemented economic programme in both views', async ({ page }) => {
+  await openAtlas(page, '?year=2026&view=network&node=ref:LAO&feature=authority');
+  const graph = governmentEvidence(page);
+  const territory = evidence(page);
+  await expect(graph.getByRole('heading', { name: 'Lao PDR', exact: true })).toBeVisible();
+  await expect(graph.locator('[data-feature="economic"] dd')).toHaveText('-0.75');
+  await expect(graph.locator('[data-feature="authority"] dd')).toHaveText('≈0.27');
+  await graph.getByText('Territory review', { exact: true }).click();
+  await expect(graph.getByText(/Reviewed estimate from 2025/)).toBeVisible();
+  await page.getByRole('button', { name: 'Territory', exact: true }).click();
+  await expect(territory.locator('.compass-numbers strong').first()).toHaveText('-0.75');
+  await expect(territory.locator('.compass-numbers strong').nth(1)).toHaveText(/≈\+?0\.27/);
+});
+
 test('preserves Oman’s consultative Shura evidence across the 2011 lawmaking transition', async ({ page }) => {
   await openAtlas(page, '?year=2010&view=network&node=gw:698&feature=elected-legislature');
   const graph = governmentEvidence(page);
