@@ -2315,5 +2315,5 @@
 ### Côte d’Ivoire political compass review from 1800
 
 - [x] Check historical jurisdiction and global source scope, including precolonial authorities, colonial administration and competing civil-war governments.
-- [ ] Identify separately sourced implemented economic measures across 2020–2021 and through 6 December 2026.
+- [x] Identify separately sourced implemented economic measures across 2020–2021 and through 6 December 2026.
 - [ ] Verify the sixteen annual features in both atlas exports, check the database and README, and test the browser views.
