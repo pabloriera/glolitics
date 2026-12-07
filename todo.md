@@ -2034,3 +2034,10 @@
 - [x] Verify the database build, README coverage, and both atlas views.
 - [x] Integrate the Namibia intervals in both atlas exports.
 - [ ] Research earlier local and national economic programmes and comparable 2026 institutional evidence.
+
+### Chile political compass review from 1800
+
+- [x] Verify historical source boundaries, transitions and the scope of separately documented local authorities.
+- [x] Compare implemented economic policies around the 2020 source cutoff and under the successive presidencies.
+- [x] Validate the decisions against the shared database, README summary and both atlas exports. [Chile compass review](docs/chile-compass-review.md)
+- [ ] Verify comparable early economic programmes, local territorial measurements, the 2025 guarantee detail and 2026 institutional series.
