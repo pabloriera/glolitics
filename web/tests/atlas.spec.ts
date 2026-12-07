@@ -1211,3 +1211,35 @@ test('shows the Upper Volta source gap and the restored French territory in both
   await expect(graph.getByText('Ouagadougou', { exact: true })).toBeVisible();
   await expect(graph.locator('[data-feature="sovereignty"] dd')).toHaveText('0.00');
 });
+
+test('keeps New Zealand colonial features and documented seats in scope', async ({ page, request }) => {
+  test.setTimeout(90_000);
+  const dates = [1839, 1840, 1841, 1864, 1865, 1885, 1886, 1906, 1907, 1952, 1953, 2026];
+  const frames = new Map(await Promise.all(dates.map(async (year) => {
+    const response = await request.get(`data/network/${year}.json`);
+    expect(response.ok()).toBeTruthy();
+    return [year, await response.json() as NetworkFrame] as const;
+  })));
+  const early = [1839, 1840, 1841, 1864, 1865, 1885].map((year) =>
+    frames.get(year)!.nodes.find(({ id }) => id === 'ref:NZL'));
+  expect(early.map((node) => node?.seat)).toEqual([null, 'Ōkiato (Crown administration)', 'Auckland', 'Auckland', 'Wellington', 'Wellington']);
+  expect(early[2]?.evidence.vdem.record).toBe('185');
+  for (const year of [1886, 1906, 1907, 1952, 1953]) {
+    const frame = frames.get(year)!;
+    const node = frame.nodes.find(({ id }) => id === 'gw:920');
+    expect(node).toMatchObject({ unit: 'NZL', geography: 'cshapes', seat: 'Wellington' });
+    expect(node!.vector).toEqual(frame.coveredReferences!.NZL.vector);
+  }
+  expect(frames.get(1906)!.nodes.find(({ id }) => id === 'gw:920')?.label).toBe('Colony of New Zealand');
+  expect(frames.get(1907)!.nodes.find(({ id }) => id === 'gw:920')?.label).toBe('Dominion of New Zealand');
+  for (const unit of ['COK', 'NIU', 'TKL', 'WSM']) {
+    expect(frames.get(2026)!.nodes.find(({ id }) => id === `ref:${unit}`)?.unit).toBe(unit);
+  }
+
+  await openAtlas(page, '?year=1886&view=network&node=gw:920&feature=judicial-checks');
+  const graph = governmentEvidence(page);
+  await expect(graph.getByRole('heading', { name: 'Colony of New Zealand', exact: true })).toBeVisible();
+  await expect(graph.locator('[data-feature="judicial-checks"] dd')).toHaveText('0.92');
+  await page.getByRole('button', { name: 'Territory', exact: true }).click();
+  await expect(evidence(page).locator('[data-feature="judicial-checks"] dd')).toHaveText('0.92');
+});
