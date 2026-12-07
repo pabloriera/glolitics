@@ -2301,3 +2301,11 @@
 - [x] Verify all 3,632 feature-years in both atlas exports, the early reference boundaries, the SQLite build and README coverage.
 - [ ] Integrate the verified decisions into the published atlas.
 - [ ] Extend precolonial and locally contested institutional evidence, 2022–2024 economic assessment and national institutional measurements for 2026.
+
+### Finland political compass review from 1800
+
+- [x] Verify all 16 features within dated Swedish, Grand Duchy, provisional, republican and local jurisdictions. [Finland feature review](docs/finland-compass-review.md)
+- [x] Compare economic sources and implemented reforms through 6 December 2026.
+- [x] Verify all 3,632 feature-years in both atlas exports, SQLite and README. Playwright checks the 1906–1907 legal and legislative split and the original wartime party evidence in both atlas views.
+- [ ] Integrate the verified Finland decisions into the published atlas.
+- [ ] Expand historical programme evidence before 1917 and in the disputed wartime frames, complete independent local features and boundaries, and review the other 2026 features when comparable observations appear.
