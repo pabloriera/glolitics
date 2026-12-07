@@ -2256,8 +2256,9 @@
 
 ### Republic of the Congo political compass review from 1800
 
-- [ ] Verify the local, colonial, autonomous, independent and contested governing scopes and all 16 features through 6 December 2026.
+- [x] Verify the local, colonial, autonomous, independent and contested governing scopes and all 16 features through 6 December 2026. [Republic of the Congo review](docs/republic-of-the-congo-compass-review.md)
 - [x] Record documented Lisungi payments and public health insurance implementation.
-- [ ] Find comparable independently documented economic measures across 2020–2021 and through December 2026.
-- [ ] Verify the exact decisions in both atlas exports, the SQLite build and README summary.
+- [x] Verify comparable implemented economic measures for 2020, 2021, 2025 and 2026.
+- [x] Verify all 3,632 feature-years in both atlas exports, the early reference boundaries, the SQLite build and README coverage.
 - [ ] Integrate the verified decisions into the published atlas.
+- [ ] Extend precolonial and locally contested institutional evidence, 2022–2024 economic assessment and national institutional measurements for 2026.
