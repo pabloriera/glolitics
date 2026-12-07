@@ -2430,3 +2430,10 @@
 - [x] Review implemented economic policy and contemporary institutional evidence through 6 December 2026.
 - [x] Verify both staged atlas exports, the shared database and README.
 - [x] Integrate the verified Ecuador decisions into the published atlas.
+
+### Romania political compass review from 1800
+
+- [x] Reconcile the original Wallachian and national series with the union, warfare and changing territorial scope. [Romania political feature review](docs/romania-compass-review.md)
+- [ ] Review 16 political features across dated institutions and implemented economic policies through 6 December 2026.
+- [ ] Verify the exact decisions and original alternatives in Territory and Network, SQLite and README coverage.
+- [ ] Integrate the verified decisions into the published atlas.

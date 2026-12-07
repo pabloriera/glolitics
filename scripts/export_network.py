@@ -12,6 +12,8 @@ REFERENCES_IN_PLACE_OF_DATED_BOUNDARIES = {
     "820": (range(1963, 1965), ("MYS", "SGP")),
     # The prewar national outline spans several separately governed wartime areas.
     "290": (range(1939, 1945), ("POL",)),
+    # Romania’s published institutional geography differs from the pinned settlement and wartime shapes.
+    "360": ((1918, 1919, *range(1940, 1948)), ("ROU",)),
     # The same outline spans overlapping revolutionary and wartime administrations.
     "840": ((1898, 1899, 1942, 1943, 1944), ("PHL",)),
 }
@@ -237,6 +239,9 @@ def export_network(territories, last_year, compass, priors, geography, features,
         # Imperial boundaries cover separately assessed Polish territories and institutions.
         if 1816 <= year <= 1917:
             covered.discard("POL")
+        # Wallachia and the united principalities have observations before the first dated Romania polygon.
+        if 1816 <= year <= 1878:
+            covered.discard("ROU")
         # The unified kingdom has an annual observation one year before its first sourced polygon.
         if year == 1861:
             covered.discard("ITA")
