@@ -10,6 +10,8 @@ REFERENCES_IN_PLACE_OF_DATED_BOUNDARIES = {
     "484": (range(1886, 1906), ("COG",)),
     # The publisher reuses the independent outline while early colonial boundaries were forming.
     "438": (range(1894, 1919), ("GIN",)),
+    # Early Gold Coast geometry extends beyond the coastal source. The 1956 outline anticipates union.
+    "452": ((*range(1886, 1919), 1956), ("GHA",)),
     # Singapore has a separate institutional series while in the federation.
     "820": (range(1963, 1965), ("MYS", "SGP")),
     # The prewar national outline spans several separately governed wartime areas.
