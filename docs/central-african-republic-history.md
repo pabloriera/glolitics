@@ -17,6 +17,8 @@ The Constitutional Council’s reported final results for the **28 December 2025
 
 On **17 June 2026**, Bangui’s municipal council elected Prisca Roseline Mano as mayor by **30 votes to 29** over Adrienne Portia Deya-Abazène. Both candidates belonged to the Mouvement Cœurs Unis. Municipal authority has a separate scope from the governor and the subprefects appointed under the state’s territorial administration. [Municipal vote and succession](https://www.radiondekeluka.org/101595-municipalite-prisca-roseline-mano-elue-maire-de-bangui) · [2024 appointment decrees](https://oubanguimedias.com/2024/06/03/centrafrique-decrets-portant-nomination-des-gouverneurs-des-prefets-et-des-sous-prefets/) · [Bangui installation report](https://www.radiondekeluka.org/72828-centrafrique-installation-du-gouverneur-et-des-sous-prefets-de-la-region-de-bangui)
 
+The political feature review follows the dated jurisdictions from 1800, preserves the exact scopes of colonial and national comparative sources, and documents the verified 2023 economic programme and other open comparisons. [Central African Republic political feature review](central-african-republic-compass-review.md)
+
 ## Query concurrent local authority
 
 This query shows the October 2021 observations of local authority in Zémio. The attestation date identifies the source’s observation, while tenure dates remain open where the study gives no start or end.

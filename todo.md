@@ -2060,3 +2060,11 @@
 - [x] Verify the database build, README coverage, and both atlas views.
 - [x] Integrate the verified Türkiye decisions into both atlas exports.
 - [ ] Research Ottoman, early republican and local economic policy evidence, the GLI gaps, and comparable 2026 institutions.
+
+### Central African Republic political compass review from 1800
+
+- [x] Verify historical, colonial, imperial, transitional and local authority scopes for all 16 atlas features. [Central African Republic compass review](docs/central-african-republic-compass-review.md)
+- [x] Check enacted and implemented economic measures and distinguish local delivery from national policy through 6 December 2026.
+- [x] Validate the candidate decisions, both atlas views, the SQLite build and README coverage.
+- [ ] Integrate the verified Central African Republic decisions into both published atlas views.
+- [ ] Research early jurisdiction-specific measures, Ndoye cash transfers, operation of new mining companies, and comparable institutional features for 2026.
