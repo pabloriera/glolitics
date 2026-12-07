@@ -2163,3 +2163,11 @@
 - [x] Compare dated economic implementation and original alternatives around the 2020 source cutoff, using independently documented 2016–26 programme evidence.
 - [x] Verify the database, README coverage and all 3,632 annual decisions in both atlas exports.
 - [ ] Expand historical and local programme evidence and compare the 14 auxiliary features with future 2026 source releases. [France feature review](docs/france-compass-review.md)
+
+### Turkmenistan political compass review from 1800
+
+- [x] Verify all 16 features within the applicable local, imperial, Soviet and independent jurisdictions. [Turkmenistan feature review](docs/turkmenistan-compass-review.md)
+- [x] Compare economic evidence at the global source cutoff and document implemented policies through 6 December 2026.
+- [x] Verify the candidate decisions, both atlas exports, shared SQLite build and README summary.
+- [ ] Integrate the verified Turkmenistan decisions into the published atlas.
+- [ ] Find dated comparative evidence for earlier jurisdictions, the unresolved recent economic years and the remaining 2026 institutional features.
