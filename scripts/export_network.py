@@ -12,6 +12,8 @@ REFERENCES_IN_PLACE_OF_DATED_BOUNDARIES = {
     "820": (range(1963, 1965), ("MYS", "SGP")),
     # The prewar national outline spans several separately governed wartime areas.
     "290": (range(1939, 1945), ("POL",)),
+    # The same outline spans overlapping revolutionary and wartime administrations.
+    "840": ((1898, 1899, 1942, 1943, 1944), ("PHL",)),
 }
 METHOD = "https://github.com/pabloriera/glolitics/blob/main/docs/government-network.md"
 SOURCES = {
