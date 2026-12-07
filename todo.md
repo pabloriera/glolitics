@@ -2589,3 +2589,11 @@ Follow up on independent policy and institutional measures for early local autho
 - [ ] Compare original annual observations against scoped local institutions and verified implementation of recent policies.
 - [ ] Verify the exact decisions in both atlas exports, SQLite and README coverage.
 - [ ] Integrate the verified review into the published atlas.
+
+### Greece political compass review from 1800
+
+- [ ] Review all 16 features through 6 December 2026 against the documented regional, revolutionary, independent, occupying, military and national scopes.
+- [ ] Compare original global observations with historical evidence and implemented economic and institutional measures at the annual cutoff.
+- [ ] Verify exact decisions in both atlas exports, SQLite and README coverage.
+- [ ] Check scope and political feature parity in Playwright.
+- [ ] Integrate the verified Greece review into the published atlas.
