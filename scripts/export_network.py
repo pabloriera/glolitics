@@ -240,7 +240,8 @@ def export_network(territories, last_year, compass, priors, geography, features,
                 if unit != local.get("crosswalkUnit", local["unit"]):
                     raise ValueError(f"Conflicting historical series for {code}, {year}")
                 unit = local["unit"]
-            area = iso_to_area.get(unit, "")
+            area = local.get("area", "") if local else ""
+            area = area or iso_to_area.get(unit, "")
             if area:
                 covered.add(unit)
             name = historical_label(code, year, label) if source == "cshapes" else label
@@ -333,6 +334,12 @@ def export_network(territories, last_year, compass, priors, geography, features,
         if northern_korea_reference:
             # The peninsula-wide outline and institutional series have a broader historical scope.
             covered.discard("PRK")
+        serbian_reference = year <= 1878 or 1941 <= year <= 1944 or 1990 <= year <= 1992 or 1998 <= year <= 2007
+        kosovo_reference = 1999 <= year <= 2007
+        if serbian_reference:
+            covered.discard("SRB")
+        if kosovo_reference:
+            covered.discard("KOS")
         references = set(geography["references"]) - covered
         for key in sorted(references):
             area, label, capital, point, locator = geography["references"][key]
@@ -435,6 +442,23 @@ def export_network(territories, last_year, compass, priors, geography, features,
                     "Maryland in Liberia and the Indigenous administrations remain documented separately.",
                     METHOD.rsplit("/", 1)[0] + "/liberia-history.md",
                 ]
+            if key == "SRB" and serbian_reference:
+                if year <= 1878:
+                    scope = "The present-day outline locates the documented Serbian uprisings and principality. Ottoman fortress authority and Vojvodina have separate territorial histories. Serbia gained international recognition in 1878; its pinned dated outline starts in 1879."
+                elif year <= 1944:
+                    scope = "V-Dem unit 198 measures the Territory of the Military Commander in Serbia in 1941–44. The separate Yugoslav royal exile, partisan administrations, Axis administrations and prewar dated boundary cover different jurisdictions."
+                elif year <= 1992:
+                    scope = "V-Dem dates the removal of different republics from the federation’s country unit separately. This reference carries that original annual reading while the dated polygon follows the border chronology of Yugoslavia."
+                elif year >= 2006:
+                    scope = "The Serbian republican readings continue after the 2006 state union dissolution. The dated publisher boundary still includes Kosovo in 2006 and 2007. Its separate UN administration and institutions remain visible on their own reference."
+                else:
+                    scope = "From 1998 V-Dem measures the Serbian constituent republic. The federal comparator and its dated outline include Montenegro through the 2006 dissolution. Kosovo has a separate UN administration and institutional series from 1999."
+                result["seriesNote"] = [scope, METHOD.rsplit("/", 1)[0] + "/serbia-compass-review.md"]
+            if key == "KOS" and kosovo_reference:
+                result["seriesNote"] = [
+                    "UN Security Council Resolution 1244 established a separate interim administration in 1999. V-Dem code 43 measures institutions in Kosovo under that administration and the subsequent provisional framework. The dated federal or Serbian outline has broader scope.",
+                    METHOD.rsplit("/", 1)[0] + "/serbia-compass-review.md",
+                ]
             if key == "GTM" and year < 1886:
                 if year <= 1838:
                     scope = ("This modern geographic reference locates one part of the historical regional jurisdiction. "
@@ -468,6 +492,10 @@ def export_network(territories, last_year, compass, priors, geography, features,
             reference_areas_with_links.discard("PRK")
         if year < 1886:
             reference_areas_with_links.difference_update(("LBR", "GTM"))
+        if serbian_reference:
+            reference_areas_with_links.discard("SRB")
+        if kosovo_reference:
+            reference_areas_with_links.discard("KOS")
         links.extend([f"ref:{left}", f"ref:{right}", "reference"] for left, right in reference_links
                      if left in reference_areas_with_links and right in reference_areas_with_links)
         ids = {item["id"] for item in nodes}
