@@ -4,6 +4,8 @@ from collections import Counter, defaultdict
 FIRST_YEAR = 1800
 MALAYSIAN_BORNEO_FIRST_FEATURE_YEAR = 1964
 REFERENCES_IN_PLACE_OF_DATED_BOUNDARIES = {
+    # The early colonial outline already uses the boundary established by the 1899 award.
+    "110": (range(1886, 1899), ("GUY",)),
     # Sweden and Norway retained separate national institutions under the shared sovereign.
     "380": (range(1816, 1905), ("SWE", "NOR")),
     # Early French Congo geometry combines jurisdictions and changes extent before 1906.

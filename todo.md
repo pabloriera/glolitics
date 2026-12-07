@@ -2496,3 +2496,13 @@
 - [x] Review implemented policies and comparable institutional evidence through 6 December 2026.
 - [x] Verify both staged atlas exports, the shared database and README.
 - [ ] Integrate the verified Laos decisions into the published atlas.
+
+### Guyana political feature review from 1800
+
+- [x] Review all 16 atlas features through 6 December 2026 against separate Indigenous, Dutch, British and national governing scopes.
+- [x] Verify legislative and territorial boundary changes and current authority, with the competing claims over Essequibo and the New River Triangle.
+- [x] Compare implemented economic measures at every annual date from 2020 to 2026.
+- [x] Validate the exact decisions in both annual exports, SQLite and README coverage.
+- [x] Verify Guyana’s colonial reference, award boundary and feature parity in desktop Chromium.
+- [ ] Extend locally scoped historical features and independently comparable current institutional evidence. [Guyana feature review](docs/guyana-compass-review.md)
+- [ ] Integrate the verified review and preserve open evidence gaps.
