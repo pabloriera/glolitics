@@ -2314,8 +2314,9 @@
 
 ### Poland political feature review from 1800
 
-- [ ] Compare all 16 features through 6 December 2026 with the partition, independent, wartime and postwar governing scopes.
-- [ ] Check the dated territory and network joins against published observation scopes and preserve separately governed jurisdictions.
-- [ ] Verify implemented economic policies on both sides of the 2020–2021 and 2025–2026 anchors.
-- [ ] Validate the exact candidate in both atlas exports, SQLite and README coverage.
+- [x] Compare all 16 features through 6 December 2026 with the partition, independent, wartime and postwar governing scopes. [Poland political feature review](docs/poland-compass-review.md)
+- [x] Verify the dated scope and independent Danzig across the partition and wartime boundary transitions. Playwright verifies Polish institutional feature parity and geographic reference captions in both views.
+- [x] Verify the implemented 2020–2021 and 2025–2026 economic programmes, the official 1918 suffrage decree and the midyear date of the published 2023 party reading.
+- [x] Validate all 3,632 exact candidate feature-years in both atlas exports, the SQLite build and README coverage.
 - [ ] Integrate the verified decisions into the published atlas.
+- [ ] Research local governing institutions and election history, pre-1945 and 2023–2024 economic programmes, and comparable 2026 direct institutional readings.

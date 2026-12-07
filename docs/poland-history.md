@@ -2,6 +2,8 @@
 
 This is Poland’s initial review for the 1526–2026 collection window. The historical records follow the authority that held the office and the territory it governed or claimed at the time. The review includes mandates that began before 1526 and continued into the window. Cross-territory links connect the Commonwealth to the Grand Duchy of Lithuania and areas in present-day Lithuania, Belarus and Ukraine, and reuse existing records for Swedish Pomerania, Galicia and the German occupation of Galicia. These links support research across changing boundaries. [Poland chronology](https://www.worldstatesmen.org/Poland.htm) · [Commonwealth history](https://www.britannica.com/place/Poland/The-Commonwealth)
 
+The political feature review compares annual economic and institutional sources with the governing history from 1800 to 6 December 2026. [Poland political feature review](poland-compass-review.md)
+
 ## Authority and territory
 
 - The Crown, late Mazovian duchy, the 1569 union, the Commonwealth’s elected monarchs, interreges, and rival claimants have separate records. Anna Jagiellonka’s co-rule, the succession disputes and the three partitions are documented. [Polish History Museum on Mazovia](https://muzhp.pl/kalendarium/inkorporacja-mazowsza) · [Union of Lublin](https://www.britannica.com/event/Union-of-Lublin) · [Partitions](https://www.britannica.com/event/Partitions-of-Poland)
