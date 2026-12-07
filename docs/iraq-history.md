@@ -21,6 +21,8 @@ In the **11 November 2025** federal election, the official tables contain **261 
 
 The Kurdistan regional commission reported **92.73% yes** in the 2017 independence referendum, held in the Kurdistan Region and some disputed areas. Its published table reports 3,305,925 voters. The listed ballot categories add to 3,265,918. The database retains both numbers with their context. The Iraqi federal court subsequently ruled the referendum unconstitutional. The reported 2024 regional parliament allocation includes 39 seats for the KDP, 23 for the PUK and five reserved for minorities, out of 100. [Referendum return](https://austria.gov.krd/en/die-ergebnisse-des-referendums/) · [Federal ruling chronology](https://www.worldstatesmen.org/Iraq.htm) · [2024 regional results](https://shafaq.com/en/Kurdistan/IHEC-announces-final-results-of-Kurdistan-parliament-elections-Voter-turnout-exceeds-72)
 
+The [political compass and governing feature review](iraq-compass-review.md) connects the dated Iraqi jurisdictions from 1800 onward with the available institutional and economic measures. It documents the mandate geometry, the 2003 sovereignty discrepancy, and the evidence for the 2026 federal programme.
+
 ## Query the concurrent Erbil and Sulaymaniyah cabinets in 1999
 
 ```sql

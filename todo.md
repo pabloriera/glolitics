@@ -2242,3 +2242,11 @@
 - [x] Validate the database coverage and both atlas exports. Test the Swedish and Norwegian map and network transitions and the historical union outline in Chromium.
 - [ ] Integrate the verified decisions into the published atlas.
 - [ ] Extend comparable economic evidence for 2024 and earlier gaps, separately sourced Sámi and historical local features, and independent 2026 institutional observations.
+
+### Iraq political compass review from 1800
+
+- [x] Verify all 16 features across the dated local, Ottoman, mandate, national, federal and regional authorities. [Iraq feature review](docs/iraq-compass-review.md)
+- [x] Compare actual economic programmes and limits of source scope through 6 December 2026.
+- [x] Verify 3,632 feature-years in both atlas exports, the SQLite build and README summary. Test mandate authority and original sovereignty source evidence in both browser views.
+- [ ] Integrate the verified Iraq decisions into the published atlas.
+- [ ] Research comparable local institutions before 1920, additional implemented programmes for 2005–2025, dated regional and disputed-area features, and direct institutional coverage for 2026.
