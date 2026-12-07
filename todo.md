@@ -1798,7 +1798,9 @@
 - [x] Verify the sixteenth release on the public atlas and confirm the source merge on `main`. Match the live register to the verified build and pass the desktop and mobile Kenya, Madagascar, and Botswana checks, including the dated seats. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
 - [x] Verify all 182,848 annual feature decisions across both atlas exports, including France’s comparable 2016–2026 policy series and the retained global alternatives.
 - [x] Verify the seventeenth release on the public atlas and confirm the source merge on `main`. Match the live register to the verified build and pass the desktop and mobile France checks, including the 2020 alternatives, 2021 continuity, and the 2026 authority estimate. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
-- [ ] Continue with Yemen, Thailand, and Spain, then the remaining countries and other areas in the surface-area queue.
+- [x] Verify all 186,480 annual feature decisions across both atlas exports. Verify Yemen’s 72 pre-unification joins, all 30 unified dated frames, and the 2020 reference boundary.
+- [ ] Verify the eighteenth release on the public atlas and confirm the source merge on `main`.
+- [ ] Continue with Thailand, Spain, and Turkmenistan, then the remaining countries and other areas in the surface-area queue.
 - [x] Verify that Peru’s review register matches the documented 2022 and 2025 programme selections.
 
 ### Russia political compass review from 1800
@@ -2169,5 +2171,5 @@
 - [x] Verify dated regional, colonial, northern, southern and contemporary governing jurisdictions across all 16 atlas features. [Yemen compass review](docs/yemen-compass-review.md)
 - [x] Review actual economic measures and constraints on assigning national values through 6 December 2026.
 - [x] Validate candidate decisions, native and unified geography in both atlas views, and the SQLite and README checks.
-- [ ] Integrate the verified Yemen review into both published atlas views.
+- [x] Integrate the verified Yemen review into both atlas exports.
 - [ ] Research scoped wage payments, import and port activity, and a comparable institution snapshot for the separate recent administrations.
