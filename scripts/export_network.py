@@ -227,6 +227,8 @@ def export_network(territories, last_year, compass, priors, geography, features,
         geometry = geography["years"].get(str(year), {"nodes": [], "links": [], "covered": []})
         covered = set(geometry["covered"])
         nodes, links, dated = [], [], {}
+        hungary_wartime_extent = 1938 <= year <= 1946
+        hungary_foreground = 1816 <= year <= 1917 or hungary_wartime_extent
         for index in geometry["nodes"]:
             code, label, capital, point, _, _, source = geography["dated"][index]
             if references := replacement_reference_units(code, year):
@@ -238,6 +240,9 @@ def export_network(territories, last_year, compass, priors, geography, features,
                 if unit != local.get("crosswalkUnit", local["unit"]):
                     raise ValueError(f"Conflicting historical series for {code}, {year}")
                 unit = local["unit"]
+            unmeasured_hungary_extent = code == "310" and hungary_wartime_extent
+            if unmeasured_hungary_extent:
+                unit = None
             area = iso_to_area.get(unit, "")
             if area:
                 covered.add(unit)
@@ -257,6 +262,14 @@ def export_network(territories, last_year, compass, priors, geography, features,
                 result["institutionUnit"] = institution_unit
             if local:
                 result["seriesNote"] = [local["scope"], METHOD.rsplit("/", 1)[0] + "/" + local["history"]]
+            if unmeasured_hungary_extent:
+                result["label"] = "Hungary dated extent including wartime territorial changes"
+                result["seriesNote"] = [
+                    "V-Dem excludes the temporarily annexed territories. The separately labeled Hungary geographic reference carries the scoped observations. This dated outline preserves CShapes geography and adjacency.",
+                    METHOD.rsplit("/", 1)[0] + "/hungary-compass-review.md",
+                ]
+                result["vector"] = [None] * len(FEATURES)
+                result["compass"] = [None, None]
             nodes.append(result)
         links.extend([dated[left], dated[right], geography["dated"][left][-1]]
                      for left, right in geometry["links"] if left in dated and right in dated)
@@ -277,6 +290,8 @@ def export_network(territories, last_year, compass, priors, geography, features,
         if year < 1946:
             # Separate dated Borneo shapes cover the modern locator for Malaysia.
             covered.discard("MYS")
+        if hungary_foreground:
+            covered.discard("HUN")
         # Imperial boundaries cover separately assessed Polish territories and institutions.
         if 1816 <= year <= 1917:
             covered.discard("POL")
@@ -339,6 +354,17 @@ def export_network(territories, last_year, compass, priors, geography, features,
             label, capital, point, seat_info = capital_override(seats, key, year, label, capital, point, "reference")
             result = node(reading["units"], features, priors[year], year, key, f"ref:{key}", area, label, capital, point,
                           "reference", seat_info)
+            if key == "HUN" and (year <= 1917 or hungary_wartime_extent):
+                if hungary_wartime_extent:
+                    result["label"] = "Hungary geographic reference excluding wartime annexations"
+                    note = "This present-day outline locates the Hungarian source unit, which excludes territories temporarily annexed during the Second World War. The dated outline remains separately available."
+                elif year <= 1866:
+                    result["label"] = "Kingdom of Hungary under Habsburg rule geographic reference"
+                    note = "The Hungarian comparative series describes crown institutions, including historical lands outside the present-day geographic reference. Habsburg, revolutionary and imperial authorities have separate records."
+                else:
+                    result["label"] = "Hungarian half of the Dual Monarchy geographic reference"
+                    note = "The Hungarian institutional series describes Transleithania, including lands outside this present-day reference. The common Austro-Hungarian institutions and the combined dated outline remain separate."
+                result["seriesNote"] = [note, METHOD.rsplit("/", 1)[0] + "/hungary-compass-review.md"]
             if key == "BEN" and year < 1900:
                 result["label"] = "Benin geographic reference"
                 if year < 1892:
@@ -448,6 +474,8 @@ def export_network(territories, last_year, compass, priors, geography, features,
             reference_areas_with_links.discard("ERI")
         if northern_korea_reference:
             reference_areas_with_links.discard("PRK")
+        if year <= 1917 or hungary_wartime_extent:
+            reference_areas_with_links.discard("HUN")
         if year < 1886:
             reference_areas_with_links.discard("LBR")
         links.extend([f"ref:{left}", f"ref:{right}", "reference"] for left, right in reference_links
@@ -473,8 +501,9 @@ def export_network(territories, last_year, compass, priors, geography, features,
             attach_reviews(item, by_unit.get(unit), decisions)
         frame = {"version": 1, "year": year, "nodes": nodes, "links": links,
                  "coveredReferences": covered_references}
-        if eritrea_overlay:
-            frame["foregroundReferences"] = ["ERI"]
+        foreground_references = [unit for unit, visible in (("ERI", eritrea_overlay), ("HUN", hungary_foreground)) if visible]
+        if foreground_references:
+            frame["foregroundReferences"] = foreground_references
         write(f"network/{year}", frame)
         annual[year] = {"nodes": len(nodes), "seats": sum(bool(item["seat"]) for item in nodes),
                         "datedNodes": len(dated), "links": len(links), "datedLinks": len(geometry["links"]),
