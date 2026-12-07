@@ -223,6 +223,9 @@ def export_network(territories, last_year, compass, priors, geography, features,
         # Imperial boundaries cover separately assessed Polish territories and institutions.
         if 1816 <= year <= 1917:
             covered.discard("POL")
+        # The unified kingdom has an annual observation one year before its first sourced polygon.
+        if year == 1861:
+            covered.discard("ITA")
         # Italy's national outline surrounds the independent enclave established in 1929.
         if year >= 1929:
             covered.discard("VAT")

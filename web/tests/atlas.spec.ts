@@ -1124,8 +1124,8 @@ test('joins Piedmont–Sardinia within its dated source extent and retains separ
     expect(response.ok()).toBeTruthy();
     return response.json();
   };
-  const [restored, enlargement, unification, wartime] = await Promise.all([
-    frame(1816), frame(1859), frame(1861), frame(1944),
+  const [restored, enlargement, unification, capitalTransfer, wartime] = await Promise.all([
+    frame(1816), frame(1859), frame(1861), frame(1865), frame(1944),
   ]);
   expect(restored.nodes.find(({ id }) => id === 'gw:10023')).toMatchObject({
     label: 'Kingdom of Piedmont–Sardinia', unit: 'vdem-373', seat: 'Turin',
@@ -1134,8 +1134,11 @@ test('joins Piedmont–Sardinia within its dated source extent and retains separ
   expect(enlargement.nodes.some(({ id }) => id === 'gw:10023')).toBeFalsy();
   expect(frames[1859].units['vdem-373'].y[3]).toBe('SPD');
   expect(unification.nodes.some(({ id }) => id === 'gw:325')).toBeFalsy();
-  expect(unification.coveredReferences?.ITA?.vector[1]).toBe(-0.202);
+  const firstKingdom = unification.nodes.find(({ id }) => id === 'ref:ITA');
+  expect(firstKingdom).toMatchObject({ label: 'Kingdom of Italy', geography: 'reference', seat: 'Turin' });
+  expect(firstKingdom?.vector[1]).toBe(-0.202);
   expect(unification.nodes.find(({ id }) => id === 'gw:327')?.unit).toBe('VAT');
+  expect(capitalTransfer.nodes.find(({ id }) => id === 'gw:325')).toMatchObject({ seat: 'Florence' });
   expect(wartime.nodes.find(({ id }) => id === 'gw:325')).toMatchObject({
     unit: 'ITA', institutionUnit: 'ITA', label: 'Italy during divided wartime rule',
   });
