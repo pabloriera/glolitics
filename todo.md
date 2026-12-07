@@ -2311,3 +2311,11 @@
 - [x] Verify all 3,632 feature-years in both atlas exports, SQLite and README. Playwright checks the 1906–1907 legal and legislative split and the original wartime party evidence in both atlas views.
 - [ ] Integrate the verified Finland decisions into the published atlas.
 - [ ] Expand historical programme evidence before 1917 and in the disputed wartime frames, complete independent local features and boundaries, and review the other 2026 features when comparable observations appear.
+
+### Oman political compass review from 1800
+
+- [ ] Audit all 16 features across the Sultanate, interior imamate, Dhofar and separate maritime jurisdictions.
+- [x] Match the newly reviewed 1945–1970 sultanic leader readings through the dated geographic and institutional source identities while preserving the ordinary 1971 mapping.
+- [ ] Compare documented implemented economic policies through 6 December 2026.
+- [ ] Validate the staged audit in both atlas exports, SQLite and README.
+- [ ] Integrate the verified Oman decisions into the published atlas.
