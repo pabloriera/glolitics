@@ -1814,7 +1814,10 @@
 - [x] Stage Paraguay and verify 222,800 annual decisions in both atlas exports, including Francia’s scoped economic readings and the original 2020 GLI reading.
 - [x] Stage Zimbabwe and verify 226,432 annual decisions in both exports. Check the different governing scopes around December 1979 and confirm the same-scope interpolation still applies to Argentina in 2001.
 - [x] Pass desktop and mobile checks of Paraguay’s 1824 and 2020–21 economic readings and Zimbabwe’s 1979 and 2026 readings in both atlas views.
-- [ ] Continue with Paraguay, Zimbabwe, Japan and the remaining areas in the surface-area queue.
+- [x] Pass all 64 desktop and mobile Playwright cases with Paraguay and Zimbabwe staged.
+- [x] Verify all 230,064 feature-years across both exports for the Paraguay, Zimbabwe and Japan release. Check Japan’s seven occupation frames, 19 preserved LIED readings, 1952 transition and 2026 continuity estimate.
+- [ ] Verify the twenty-second release on the public atlas and confirm the source merge on `main`.
+- [ ] Continue with Germany, the Republic of the Congo, Finland and the remaining areas in the surface-area queue.
 - [x] Verify that Peru’s review register matches the documented 2022 and 2025 programme selections.
 
 ### Russia political compass review from 1800
@@ -2275,6 +2278,7 @@
 ### Japan political compass review from 1800
 
 - [x] Verify all 16 features across the dated shogunal, imperial, domain, occupation and postwar authorities. [Japan feature review](docs/japan-compass-review.md)
+- [ ] Resolve the dated island geography for the separately administered Amami, Ryukyu and Daito groups, and verify any readings against the jurisdiction at each reversion date. [Japan feature review](docs/japan-compass-review.md#allied-occupation-parliamentary-reform-and-return-of-sovereignty)
 - [x] Compare original policy implementation and competing economic evidence through 6 December 2026.
 - [x] Validate all 3,632 feature-years in both atlas exports, SQLite and README. Playwright verifies selected and original source values across the 1951 and 1952 year-end transition in both views.
 - [ ] Integrate the verified Japan review into the published atlas.
