@@ -2016,3 +2016,11 @@
 - [x] Compare locally documented economic measures and the 2026 succession against global source dates.
 - [x] Validate the decisions against the database, README coverage and both atlas views.
 - [ ] Research comparable prices, taxation and ownership in colonial and early republican jurisdictions, regional Gran Colombia institutions and comparable 2026 national institutional values.
+
+### Nigeria political compass review from 1800
+
+- [x] Verify the historical jurisdictions, military succession and 16 pinned features through 6 December 2026. [Nigeria compass and feature review](docs/nigeria-compass-review.md)
+- [x] Compare published leader categories with dated petrol and exchange-rate reforms, cash transfer delivery and student loan disbursements.
+- [x] Validate all annual selections and both atlas views, and verify the shared database and published coverage.
+- [ ] Integrate the verified Nigeria selections into the published atlas.
+- [ ] Research pre-amalgamation and 1993–1998 economic programmes, local and competing governing features and comparable 2026 institutional measurements.

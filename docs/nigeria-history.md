@@ -1,6 +1,6 @@
 # Nigeria authority history
 
-Nigeria ranks 32nd in the surface-area research queue. This initial review covers 1526 through November 2026. It adds local, colonial and federal authorities and uses the Sokoto Caliphate and Kanem–Bornu records already published with Niger and Chad.
+Nigeria ranks 32nd in the surface-area research queue. This initial review covers 1526 through November 2026. It adds local, colonial and federal authorities and uses the Sokoto Caliphate and Kanem–Bornu records already published with Niger and Chad. [Political compass and institutional review](nigeria-compass-review.md)
 
 | Period | Published authority coverage | Evidence and limits |
 | --- | --- | --- |
