@@ -66,22 +66,26 @@ def compass_values(unit, fallback):
     return vectors, proofs
 
 
-def node(reading, features, fallback, year, unit, identifier, area, name, capital, point, geography, seat_info):
+def node(reading, features, fallback, year, unit, identifier, area, name, capital, point, geography, seat_info,
+         institution_unit=None):
     return {"id": identifier, "area": area, "unit": unit, "label": name, "seat": capital,
             "point": point, "geography": geography, "seatSource": seat_info,
-            **feature_record(reading, features, fallback, year, unit)}
+            **feature_record(reading, features, fallback, year, unit, institution_unit)}
 
 
-def feature_record(reading, features, fallback, year, unit):
+def feature_record(reading, features, fallback, year, unit, institution_unit=None):
     measurements = reading.get(unit, {})
+    if institution_unit and (authority := reading.get(institution_unit, {}).get("y")):
+        measurements = {**measurements, "y": authority}
     vector, proof = compass_values(measurements, fallback)
+    institution_unit = institution_unit or unit
     direct = {}
     for source in ("vdem", "lied"):
-        row = features[source].get(str(year), {}).get(unit)
+        row = features[source].get(str(year), {}).get(institution_unit)
         width = sum(feature[-1] == source for feature in FEATURES)
         if row:
             if len(row[-1]) != width:
-                raise ValueError(f"Unexpected {source} feature count for {unit}, {year}")
+                raise ValueError(f"Unexpected {source} feature count for {institution_unit}, {year}")
             vector.extend(row[-1])
             direct[source] = {"scope": row[0], "record": "/".join(str(item) for item in row[1:-1] if item is not None)}
         else:
@@ -98,14 +102,15 @@ def feature_record(reading, features, fallback, year, unit):
 def reviewed_series(rows, features):
     groups = defaultdict(dict)
     for row in rows:
-        code, unit = row["code"], row["unit"]
+        code = row["code"]
+        institution_unit = row.get("institutionUnit", row["unit"])
         for year in range(row["from"], row["through"] + 1):
-            vdem = features["vdem"].get(str(year), {}).get(unit)
-            lied = features["lied"].get(str(year), {}).get(unit)
+            vdem = features["vdem"].get(str(year), {}).get(institution_unit)
+            lied = features["lied"].get(str(year), {}).get(institution_unit)
             if vdem and vdem[1] != row["vdem"]:
-                raise ValueError(f"V-Dem identity changed for {unit}, {year}")
+                raise ValueError(f"V-Dem identity changed for {institution_unit}, {year}")
             if lied and lied[1:3] != [row["cow"], row["vdem"]]:
-                raise ValueError(f"LIED identity changed for {unit}, {year}")
+                raise ValueError(f"LIED identity changed for {institution_unit}, {year}")
             if vdem or lied:
                 groups[year][code] = row
     return groups
@@ -158,8 +163,10 @@ def export_network(territories, last_year, compass, priors, geography, features,
             code, label, capital, point, _, _, source = geography["dated"][index]
             local = reviewed.get(year, {}).get(code) if source == "cshapes" else None
             unit = reading["gw"].get(code) or (local["unit"] if local else None)
-            if local and unit != local["unit"]:
-                raise ValueError(f"Conflicting historical series for {code}, {year}")
+            if local:
+                if unit != local.get("crosswalkUnit", local["unit"]):
+                    raise ValueError(f"Conflicting historical series for {code}, {year}")
+                unit = local["unit"]
             area = iso_to_area.get(unit, "")
             if area:
                 covered.add(unit)
@@ -168,7 +175,11 @@ def export_network(territories, last_year, compass, priors, geography, features,
                 name = local["label"]
             name, capital, point, seat_info = capital_override(seats, unit, year, name, capital, point, source)
             identifier = dated[index] = f"gw:{code}"
-            result = node(reading["units"], features, priors[year], year, unit, identifier, area, name, capital, point, source, seat_info)
+            institution_unit = local.get("institutionUnit") if local else None
+            result = node(reading["units"], features, priors[year], year, unit, identifier, area, name, capital, point,
+                          source, seat_info, institution_unit)
+            if institution_unit:
+                result["institutionUnit"] = institution_unit
             if local:
                 result["seriesNote"] = [local["scope"], METHOD.rsplit("/", 1)[0] + "/" + local["history"]]
             nodes.append(result)
@@ -199,7 +210,12 @@ def export_network(territories, last_year, compass, priors, geography, features,
         }
         by_unit = reviews.get(year, {})
         for item in nodes:
-            attach_reviews(item, by_unit.get(item["unit"]), decisions)
+            selections = by_unit.get(item["unit"], {})
+            if institution_unit := item.get("institutionUnit"):
+                institutional = {feature: identifier for feature, identifier in by_unit.get(institution_unit, {}).items()
+                                 if feature != "economic"}
+                selections = {**selections, **institutional}
+            attach_reviews(item, selections, decisions)
         for unit, item in covered_references.items():
             attach_reviews(item, by_unit.get(unit), decisions)
         frame = {"version": 1, "year": year, "nodes": nodes, "links": links,

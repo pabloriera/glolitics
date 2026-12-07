@@ -2128,3 +2128,11 @@
 - [x] Verify the database, README summary, and dated Somaliland source join, and validate all 7,264 feature-years in both atlas exports.
 - [x] Integrate the verified Somalia and Somaliland decisions into both atlas exports.
 - [ ] Find comparable 2024 year-end implementation and pre-1960 economic evidence, comparable 2026 institutional readings, and cross-source geographic links and scopes for separately governed and disputed areas.
+
+### Yemen political compass review from 1800
+
+- [x] Verify dated regional, colonial, northern, southern and contemporary governing jurisdictions across all 16 atlas features. [Yemen compass review](docs/yemen-compass-review.md)
+- [x] Review actual economic measures and constraints on assigning national values through 6 December 2026.
+- [x] Validate candidate decisions, native and unified geography in both atlas views, and the SQLite and README checks.
+- [ ] Integrate the verified Yemen review into both published atlas views.
+- [ ] Research scoped wage payments, import and port activity, and a comparable institution snapshot for the separate recent administrations.

@@ -474,8 +474,11 @@ export function App() {
   const datedUnit = datedNode?.unit;
   const unitId = datedUnit || (!datedNode ? referenceCode : '');
   const sourceUnit = unitId ? compassFrame?.units[unitId] : undefined;
+  const institutionUnit = datedNode?.institutionUnit;
+  const authority = institutionUnit ? compassFrame?.units[institutionUnit]?.y : undefined;
   const unit: CompassUnit | undefined = featureRecord ? {
     ...sourceUnit,
+    ...(authority ? { y: authority } : {}),
     m: { ...sourceUnit?.m, ...Object.fromEntries(featureRecord.compass.flatMap((proof, i) =>
       proof?.source === 'estimate' ? [[i === 0 ? 'x' : 'y', [featureRecord.vector[i], proof.strength, proof.record]]] : [])) },
   } : sourceUnit;
@@ -598,7 +601,8 @@ export function App() {
             )}
             {shared && feature?.[2] === -1 && <CompassEvidence key={`${selectedId}-${year}`} compass={atlas.compass}
               unit={unit} year={year} parties={electionParties} parlGovUrl={atlas.alignments.source.url}
-              modelEvidence={modelEvidence} reference={!datedNode} evidenceFailed={modelEvidenceFailed} />}
+              modelEvidence={modelEvidence} reference={!datedNode} evidenceFailed={modelEvidenceFailed}
+              authorityScope={institutionUnit ? datedNode?.seriesNote?.[0] : undefined} />}
             {shared && feature?.[2] === -1 && graph.index && featureRecord && <FeatureReviewEvidence index={graph.index} record={featureRecord} feature={feature[0]} />}
             {shared && feature?.[2] === 0 && graph.index && featureRecord && <FeatureEvidence index={graph.index} record={featureRecord} estimates={modelEvidence} feature={feature[0]} />}
             {!shared && layer !== 'territories' && layer !== 'alignment' && (
