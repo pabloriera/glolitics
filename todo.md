@@ -1883,7 +1883,7 @@
 - [x] Stage Honduras’s political feature review and verify 374,800 feature-years in Territory and Network. Check the restricted voting eligibility, original electoral observations, separately documented 2020 and 2022–2026 programmes and 2021 geographic estimate.
 - [x] Integrate the Honduras, Liberia and Bulgaria reviews in surface-area order. Verify 382,064 feature-years, exact SQLite intervals, separately governed jurisdictions, and original geometry and unaffected links in all 227 frames.
 - [x] Verify the combined register, exact decisions, historical references, SQLite and README. Pass 19 Python checks and 14 production Playwright checks on desktop and mobile, including disputed accessions and suffrage, the Bulgarian effective union, and observed versus estimated programme evidence.
-- [ ] Publish the thirty-sixth release and verify the source merge on `main`, public atlas files, and both views on desktop and mobile.
+- [x] Publish the thirty-sixth release and verify the source merge on `main`. Match the live register, application, boundary files and twenty-one Network frames to the audited build. Pass twelve production release cases and six public release cases in both atlas views on desktop and mobile. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
 - [x] Verify that Peru’s review register matches the documented 2022 and 2025 programme selections.
 
 ### Russia political compass review from 1800
@@ -2689,7 +2689,7 @@ Follow up on early local scopes and economic evidence, the final date of the 201
 - [x] Verify economic implementation around 2020/21 and following the 2026 presidential accession.
 - [x] Verify the exact registry, both atlas exports, SQLite and README coverage.
 - [x] Verify Honduran source readings and the 2026 programme in desktop and mobile Chromium.
-- [ ] Integrate the verified Honduras review in the atlas.
+- [x] Integrate the verified Honduras review in the atlas.
 
 ### Liberia political compass review from 1800
 
@@ -2697,11 +2697,11 @@ Follow up on early local scopes and economic evidence, the final date of the 201
 - [x] Compare original annual readings and verified civil government, election and economic policy implementation within their scope.
 - [x] Verify exact decisions in both atlas exports, SQLite and README coverage.
 - [x] Check the historical and recent feature evidence in Playwright.
-- [ ] Integrate the verified Liberia review into the published atlas.
+- [x] Integrate the verified Liberia review into the published atlas.
 
 ### Bulgaria political compass review from 1800
 
 - [x] Reconcile Ottoman jurisdictions, the principality and Eastern Rumelia, the wartime authorities and the national comparative series with atlas geography. [Bulgaria political compass review](docs/bulgaria-compass-review.md)
 - [x] Review all 16 features and independently documented policy implementation through 6 December 2026.
 - [x] Verify the exact decisions in SQLite, the README and both atlas exports, and check both map views in Playwright.
-- [ ] Integrate the verified decisions into the published atlas.
+- [x] Integrate the verified decisions into the published atlas.
