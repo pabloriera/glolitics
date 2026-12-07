@@ -1998,3 +1998,12 @@
 - [x] Validate all 3,632 feature-years, including early geographic coverage, the 2011 transition and the 2026 economic reading, and verify both atlas views, SQLite and README coverage.
 - [ ] Integrate the verified Egypt interval selections into the published atlas.
 - [ ] Resolve the LIED 1856 sovereignty shift, locate comparable historical and 2014–2025 economic programmes, and verify 2026 national institutional measures.
+
+### Tanzania political compass review from 1800
+
+- [x] Review mainland, Zanzibar, colonial and Union jurisdictions across all 16 atlas features through 6 December 2026. [Tanzania feature review](docs/tanzania-compass-review.md)
+- [x] Verify succession-era economic policy evidence and the 2026 evidence cutoff.
+- [x] Fix the national network node name, verify Dodoma from 2023 through 2026, and preserve the dated Zanzibar node.
+- [x] Verify the SQLite build, README coverage, and both atlas exports for supported readings and evidence gaps.
+- [ ] Integrate the verified Tanzania source intervals in both atlas views.
+- [ ] Research remaining local and historical programme and institutional readings, 2025 year-end economic evidence, and comparable 2026 institutional observations.
