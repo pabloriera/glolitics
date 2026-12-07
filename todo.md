@@ -1872,6 +1872,9 @@
 - [x] Integrate the Greece, Nicaragua and Eritrea feature reviews in surface-area order. Verify 360,272 feature-years in Territory and Network, including revolutionary, colonial, occupation, autonomous and contemporary authorities. Preserve the original boundaries and unaffected links in all 227 frames, including 41 separate Eritrean references above the combined Ethiopian dated outline.
 - [x] Verify the combined register, exact country decisions, geographic references, SQLite and README. Pass 19 Python checks and 14 production Playwright checks on desktop and mobile, including shared color controls, uninterrupted playback and the Eritrea overlay.
 - [ ] Publish the thirty-fourth release and verify the source merge on `main` and the live atlas files.
+- [ ] Integrate the North Korea, Malawi and Benin reviews in surface-area order. Verify the distinct historical jurisdictions and preserve original source values and unresolved intervals.
+- [ ] Validate the combined feature register, original boundaries and affected references in both atlas views, rebuild SQLite and README, and run production browser checks.
+- [ ] Publish the thirty-fifth release. Verify the source merge on `main`, compare the live files with the audited build, and check both views on desktop and mobile.
 - [x] Verify that Peru’s review register matches the documented 2022 and 2025 programme selections.
 
 ### Russia political compass review from 1800
