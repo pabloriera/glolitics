@@ -1826,6 +1826,7 @@
 - [x] Verify all 263,744 feature-years across both exports for Côte d’Ivoire, Poland and Oman. Check the Ivorian colonial and competing-authority readings, the Polish wartime geographic references and independent Danzig, and the Omani leadership and legislative transitions.
 - [x] Verify the twenty-fifth release on the public atlas and confirm the source merge on `main`. Match the live register, application files, boundary data and five Network frames to the audited build. Pass 10 focused Playwright tests and seven release checks in both atlas views on desktop and mobile. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
 - [ ] Continue with Italy, the Philippines, Burkina Faso and the remaining areas in the surface-area queue.
+- [x] Stage Italy and the Philippines and validate 273,104 feature-years in both exports. Check 2,096 separately scoped Piedmont–Sardinian, Modenese and Parmesan feature-years, and preserve the original 1945 Italian suffrage and Philippine legislature flags with their review evidence.
 - [ ] Integrate Italy, the Philippines and Burkina Faso in surface-area order. Reconcile the independent historical jurisdictions in both atlas views and preserve the original source observations alongside the reviewed decisions.
 - [ ] Validate the combined feature register, sampled historical transitions, SQLite database, README and production browser build.
 - [ ] Publish the twenty-sixth release and verify the source merge on `main` and the live atlas files.
