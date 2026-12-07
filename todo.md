@@ -1840,7 +1840,7 @@
 - [x] Verify the modern United Kingdom label and London seat in all seven reference frames from 2020 through 2026. Pass the focused desktop and mobile checks for the UK and Irish scopes.
 - [x] Integrate Guinea, the United Kingdom and Uganda in surface-area order. Verify 298,528 feature-years in Territory and Network, including Uganda’s original 1966–1970 executive-election values. Rebuild SQLite and verify the README summary.
 - [x] Pass eight focused desktop and mobile Playwright cases for Guinea’s colonial geography, the UK and Irish references, and Uganda’s protectorate and constitutional records.
-- [ ] Publish the twenty-eighth release and verify the source merge on `main` and the live atlas files.
+- [x] Publish the twenty-eighth release and verify the source merge on `main`. Match the live register, application, boundary files and ten Network frames to the audited build. Pass eight local release checks and five live release checks in both atlas views on desktop and mobile. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
 - [x] Verify that Peru’s review register matches the documented 2022 and 2025 programme selections.
 
 ### Russia political compass review from 1800
@@ -2445,7 +2445,7 @@
 - [x] Verify the economic evidence around 2020–2021 and current annual anchors.
 - [x] Validate exact decisions in both exports, SQLite and README coverage.
 - [ ] Recover separately scoped early institutional records, compare CNRD policy pairs for 2021–2024 and check the next annual sources for the constitutional government. [Guinea feature review](docs/guinea-compass-review.md)
-- [ ] Integrate the verified decisions into the published atlas.
+- [x] Integrate the verified decisions into the published atlas.
 
 ### United Kingdom political compass review from 1800
 
@@ -2453,11 +2453,11 @@
 - [x] Check the 16 features at dated transitions in rights, devolution and parliamentary government, with implemented economic programme evidence through 6 December 2026.
 - [x] Verify all 3,632 selected and original feature-year readings in both atlas exports, SQLite and README coverage.
 - [x] Verify partition geography, the modern national reference, the 2020–2021 programme and the 2026 evidence on desktop and mobile.
-- [ ] Integrate the verified decisions into the published atlas.
+- [x] Integrate the verified decisions into the published atlas.
 
 ### Uganda political compass review from 1800
 
 - [x] Audit sixteen features for Buganda, Bunyoro, other historical authorities, the protectorate and national Uganda.
 - [x] Review implemented economic policy and direct institutional evidence through 6 December 2026.
 - [x] Verify both staged atlas exports, the database and README.
-- [ ] Integrate the verified Uganda decisions into the published atlas.
+- [x] Integrate the verified Uganda decisions into the published atlas.
