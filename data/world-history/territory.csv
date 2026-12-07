@@ -5317,3 +5317,11 @@ to-constituency-vavau-14,Vavaʻu 14 People’s constituency,subnational-jurisdic
 to-constituency-vavau-15,Vavaʻu 15 People’s constituency,subnational-jurisdiction,Oceania,,,to-2025-revised-mandate-results-original.pdf,Revised election result full page 15
 to-constituency-vavau-16,Vavaʻu 16 People’s constituency,subnational-jurisdiction,Oceania,,,to-2025-revised-mandate-results-original.pdf,Revised election result full page 16
 to-constituency-ongo-niua-17,Ongo Niua 17 People’s constituency,subnational-jurisdiction,Oceania,,,to-2025-revised-mandate-results-original.pdf,Revised election result full page 17
+hist-mm-konbaung-upper,Upper Burma under the Konbaung court,historical-polity,Asia,,,ru-compass-vdem-countryunits,"V-Dem v16 §4.5.1, Kingdom of Burma and exclusion of Lower Burma 1824–1885"
+hist-mm-british-lower-burma,British-ruled Lower Burma before Upper Burma annexation,historical-polity,Asia,,,mm-compass-yandabo,Treaty of Yandabo cessions in February 1826; V-Dem excludes British Lower Burma from the 1824–1885 series
+hist-mm-british-india-burma,Burma as a province of British India,historical-polity,Asia,,,ru-compass-vdem-countryunits,"V-Dem v16 §4.5.1, combined Upper and Lower Burma; separately administered as a colony from 1937"
+hist-mm-separate-british-burma,Separately administered British Burma,historical-polity,Asia,,,mm-compass-ba-maw,Constitution separating Burma from British India took effect on 1 April 1937
+hist-mm-japanese-occupation,Wartime Burma under Japanese occupation,historical-polity,Asia,,,ru-compass-vdem-countryunits,"V-Dem v16 §4.5.1, Japanese occupation 1942–1945; distinct wartime and local authorities"
+hist-mm-british-restoration,British Burma after Japanese occupation,historical-polity,Asia,,,mm-compass-independence-act,"Burma Independence Act, section 1, transition to independence on 4 January 1948"
+hist-mm-military-administered,Myanmar areas administered by military-aligned authorities since 2021,subnational-jurisdiction,Asia,,,world-de-mm-icg,"October 2026 CrisisWatch, changing state and armed-group control in Rakhine; no fixed polygon implied"
+hist-mm-wartime-state-burma,Wartime State of Burma under Ba Maw,historical-polity,Asia,,,mm-compass-ba-maw,"Ba Maw as adipati, August 1943–May 1945, within the Japanese wartime occupation"

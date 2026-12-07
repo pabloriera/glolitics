@@ -2034,3 +2034,11 @@
 - [x] Verify the database build, README coverage, and both atlas views.
 - [x] Integrate the Namibia intervals in both atlas exports.
 - [ ] Research earlier local and national economic programmes and comparable 2026 institutional evidence.
+
+### Myanmar political compass review from 1800
+
+- [x] Review Konbaung and regional states, the British and wartime administrations, and independent and competing contemporary governments across all 16 atlas features. [Myanmar compass review](docs/myanmar-compass-review.md)
+- [x] Add the verified 2015 and 2020 economic policy baskets and keep the post-coup economic observations within their documented scope.
+- [x] Verify the database, README summary and all 3,632 reviewed feature-years in both atlas exports.
+- [ ] Integrate the Myanmar intervals in the published atlas.
+- [ ] Research dated historical local administrations and early economic programmes, independently document local authority and control after 2021, and establish comparable institutional readings through December 2026.
