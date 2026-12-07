@@ -2368,3 +2368,9 @@
 - [x] Validate all 3,632 feature-years in both atlas exports, SQLite and README. Desktop and mobile Playwright verify the selected and original Shura readings across the 2011 lawmaking transition.
 - [x] Integrate the verified Oman decisions into the published atlas.
 - [ ] Extend historical economy and inland or Dhofari comparisons, review further economic domains and compare direct 2026 institutional observations as they become available.
+
+### Gabon political compass review from 1800
+
+- [x] Match customary, French colonial and nationally governed scope to the original feature sources and dated map units.
+- [ ] Check independently documented enacted and implemented economic measures across 2020–2021, the 2023 political transition and through 6 December 2026.
+- [ ] Verify sixteen annual features in both atlas exports, SQLite and the README, including the colonial jurisdiction and recent programme evidence.
