@@ -2562,5 +2562,5 @@ Follow up on Ottoman and mandate local policy evidence, legislative operation un
 
 - [x] Reconcile governing jurisdictions, historical atlas geography and original global evidence. [Tajikistan political compass review](docs/tajikistan-compass-review.md)
 - [x] Review all 16 features and implemented economic and institutional measures through 6 December 2026.
-- [ ] Verify the exact decisions in SQLite, the README and both atlas exports, and check both map views in Playwright.
+- [x] Verify the exact decisions in SQLite, the README and both atlas exports, and check both map views in Playwright.
 - [ ] Integrate the verified decisions into the published atlas.
