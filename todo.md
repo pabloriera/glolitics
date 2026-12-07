@@ -1884,6 +1884,7 @@
 - [x] Integrate the Honduras, Liberia and Bulgaria reviews in surface-area order. Verify 382,064 feature-years, exact SQLite intervals, separately governed jurisdictions, and original geometry and unaffected links in all 227 frames.
 - [x] Verify the combined register, exact decisions, historical references, SQLite and README. Pass 19 Python checks and 14 production Playwright checks on desktop and mobile, including disputed accessions and suffrage, the Bulgarian effective union, and observed versus estimated programme evidence.
 - [ ] Publish the thirty-sixth release and verify the source merge on `main`, public atlas files, and both views on desktop and mobile.
+- [x] Stage Cuba’s historical geography and verify the Spanish, military and revolutionary references, including the 1898 treaty and 1899 transfer. Preserve all boundaries, dated links and earlier review decisions across the 227 frames.
 - [ ] Integrate the Cuba, Guatemala and Iceland reviews in surface-area order. Verify their colonial, federal, personal union, military and contemporary jurisdictions.
 - [ ] Verify the combined register, geographic references and original boundaries, rebuild SQLite and README, and check both views on desktop and mobile.
 - [ ] Publish the thirty-seventh release and verify the source merge on `main`, public atlas files and production browser cases.
