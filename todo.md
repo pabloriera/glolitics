@@ -2368,3 +2368,11 @@
 - [x] Validate all 3,632 feature-years in both atlas exports, SQLite and README. Desktop and mobile Playwright verify the selected and original Shura readings across the 2011 lawmaking transition.
 - [ ] Integrate the verified Oman decisions into the published atlas.
 - [ ] Extend historical economy and inland or Dhofari comparisons, review further economic domains and compare direct 2026 institutional observations as they become available.
+
+### Aotearoa New Zealand political feature review from 1800
+
+- [ ] Review all 16 features through 6 December 2026 with Māori, colonial, dominion, and modern governing scopes.
+- [ ] Verify historical geography and the separate status of associated states and dependencies in both atlas views.
+- [ ] Verify implemented economic policy evidence for 2020–2021 and the recent annual anchors.
+- [ ] Validate the exact candidate in both atlas exports, SQLite and README coverage.
+- [ ] Integrate the verified decisions into the published atlas.
