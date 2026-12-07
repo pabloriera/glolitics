@@ -2506,3 +2506,10 @@
 - [x] Verify Guyana’s colonial reference, award boundary and feature parity in desktop Chromium.
 - [ ] Extend locally scoped historical features and independently comparable current institutional evidence. [Guyana feature review](docs/guyana-compass-review.md)
 - [ ] Integrate the verified review and preserve open evidence gaps.
+
+### Belarus political compass review from 1800
+
+- [x] Separate regional, imperial, occupation and national observations at their documented dates. [Belarus political feature review](docs/belarus-compass-review.md)
+- [x] Review all 16 features and the evidence for implemented economic and institutional measures through 6 December 2026.
+- [x] Verify the exact decisions in both atlas exports, SQLite and the README, and check the evidence panels in Playwright.
+- [ ] Integrate the verified decisions into the published atlas.

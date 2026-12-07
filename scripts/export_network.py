@@ -250,6 +250,9 @@ def export_network(territories, last_year, compass, priors, geography, features,
         # Imperial boundaries cover separately assessed Polish territories and institutions.
         if 1816 <= year <= 1917:
             covered.discard("POL")
+        # V-Dem measures the Byelorussian SSR in 1990 before a dated Belarus polygon exists.
+        if year == 1990:
+            covered.discard("BLR")
         # Separate Irish institutions have a coded series before the treaty-date polygon.
         if 1919 <= year <= 1920:
             covered.discard("IRL")
