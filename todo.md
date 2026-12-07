@@ -2283,3 +2283,11 @@
 - [x] Validate all 3,632 feature-years in both atlas exports, SQLite and README. Playwright verifies selected and original source values across the 1951 and 1952 year-end transition in both views.
 - [ ] Integrate the verified Japan review into the published atlas.
 - [ ] Research domain, Ainu, Ryukyu and other regional programme evidence, economic programmes before 1946 and during 2024, and comparable direct 2026 institutional readings.
+
+### Norway political compass review from 1800
+
+- [x] Verify all 16 features within the Danish, constitutional, Swedish-union, occupation, exile and postwar governing scopes. [Norway feature review](docs/norway-compass-review.md)
+- [x] Compare enacted and implemented national economic evidence through 6 December 2026.
+- [ ] Validate both atlas exports, the shared SQLite build and README coverage.
+- [ ] Integrate the verified Norway decisions into the published atlas.
+- [ ] Research early economic programmes, comparable wartime policy, independent Svalbard, Jan Mayen and Sámi features, and newly released 2026 institutional observations.

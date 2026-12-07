@@ -18,6 +18,8 @@ Harald V’s reign ended on **28 August 2026** and Haakon VIII acceded the same 
 
 The **8 September 2025 Storting election** includes national and all **19 district** returns, with each published party list, advance and election-day votes, separately labelled blank ballots and presentation aggregates, and all **169 elected members**. The official JSON reports **3,246,318 counted ballots including 26,430 blanks**. Labour won **902,296 votes and 53 seats**, and the Progress Party won **767,903 votes and 47 seats**. The **Sámi Parliament** results are recorded at national and all **seven district** levels, covering **39 seats**. [Storting returns](https://valgresultat.no/valg/2025/st) · [Storting elected-member workbook](https://www.valg.no/globalassets/dokumenter-2025/om-valg/valgdata/valgte_kandidater_stortingsvalget_2025---komplett.xlsx) · [Sámi Parliament returns](https://valgresultat.no/valg/2025/sa)
 
+The [Norway political compass review](norway-compass-review.md) checks all 16 atlas features from 1800 through 2026, including the Norwegian legislature under the union, domestic occupation and recent economic programmes.
+
 ## Query overlapping wartime authority
 
 ```sql
