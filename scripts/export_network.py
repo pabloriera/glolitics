@@ -180,7 +180,7 @@ def export_network(territories, last_year, compass, priors, geography, features,
             if references := replacement_reference_units(code, year):
                 covered.difference_update(references)
                 continue
-            local = reviewed.get(year, {}).get(code) if source == "cshapes" else None
+            local = reviewed.get(year, {}).get(code)
             unit = reading["gw"].get(code) or (local["unit"] if local else None)
             if local:
                 if unit != local.get("crosswalkUnit", local["unit"]):
@@ -221,6 +221,9 @@ def export_network(territories, last_year, compass, priors, geography, features,
         # Imperial boundaries cover separately assessed Polish territories and institutions.
         if 1816 <= year <= 1917:
             covered.discard("POL")
+        # Italy's national outline surrounds the independent enclave established in 1929.
+        if year >= 1929:
+            covered.discard("VAT")
         references = set(geography["references"]) - covered
         for key in sorted(references):
             area, label, capital, point, locator = geography["references"][key]
