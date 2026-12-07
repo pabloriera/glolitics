@@ -7,6 +7,8 @@ REFERENCES_IN_PLACE_OF_DATED_BOUNDARIES = {
     "380": (range(1816, 1905), ("SWE", "NOR")),
     # Early French Congo geometry combines jurisdictions and changes extent before 1906.
     "484": (range(1886, 1906), ("COG",)),
+    # The same outline spans overlapping revolutionary and wartime administrations.
+    "840": ((1898, 1899, 1942, 1943, 1944), ("PHL",)),
 }
 METHOD = "https://github.com/pabloriera/glolitics/blob/main/docs/government-network.md"
 SOURCES = {
