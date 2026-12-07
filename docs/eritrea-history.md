@@ -2,6 +2,8 @@
 
 Eritrea ranks 96th in the [surface-area queue](world-history.md#research-order). The modern reference is `m49-232`. The first review follows named and collective authorities across the highlands, coastal ports and islands, and later colonial, federal and national institutions.
 
+The [Eritrea political feature review](eritrea-compass-review.md) documents the mapped readings, source conflicts and missing years, and compares observed economic measures through 6 December 2026.
+
 ## Historical and geographic coverage
 
 - **Highlands and the Dahlak islands.** The Bahr Negash governed from Debarwa and other highland centres, with changing ties to the Ethiopian crown and Tigrayan rulers. The record distinguishes Bahr Negash Yeshaq from the wider imperial claims he supported. Akele Guzai’s assembly and later Hamasen officeholders have separate entries. Dahlak’s malik Ahmad ibn Ismail held island authority and a separate governorship through Harar. [Highland authority](https://www.britannica.com/place/Eritrea/Transportation#ref37664) · [Dahlak](https://islamansiklopedisi.org.tr/dehlek) · [Ottoman-era chronology](https://islamansiklopedisi.org.tr/habes-eyaleti)
