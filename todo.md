@@ -2173,3 +2173,11 @@
 - [x] Validate candidate decisions, native and unified geography in both atlas views, and the SQLite and README checks.
 - [x] Integrate the verified Yemen review into both atlas exports.
 - [ ] Research scoped wage payments, import and port activity, and a comparable institution snapshot for the separate recent administrations.
+
+### Cameroon political compass review from 1800
+
+- [x] Review the 16 atlas features, local authorities, colonial and federal scopes, and the national source coverage through 6 December 2026. [Cameroon political compass review](docs/cameroon-compass-review.md)
+- [x] Verify national economic implementation for 2020, 2021 and 2026, preserve competing or uncertain readings, and reconcile the 1957–1959 elected legislature.
+- [x] Validate the database, README summary, and all 3,632 feature-years and dated federal geography labels in both atlas exports.
+- [ ] Integrate the verified decisions in the published atlas.
+- [ ] Extend early, 2022–2025 and region-specific economic evidence and independently observed 2026 institutions. Verify the appointment to the restored vice presidency from an official decree if issued.
