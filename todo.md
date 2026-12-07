@@ -2215,3 +2215,11 @@
 - [x] Validate the database, README summary, and all 3,632 feature-years and dated federal geography labels in both atlas exports.
 - [ ] Integrate the verified decisions in the published atlas.
 - [ ] Extend early, 2022–2025 and region-specific economic evidence and independently observed 2026 institutions. Verify the appointment to the restored vice presidency from an official decree if issued.
+
+### Uzbekistan political compass review from 1800
+
+- [x] Verify all 16 features within the applicable khanate, protectorate, imperial, Soviet and independent jurisdictions. [Uzbekistan feature review](docs/uzbekistan-compass-review.md)
+- [x] Compare enacted and implemented economic measures through 6 December 2026, including contrary evidence.
+- [x] Verify the exact decisions in both atlas exports, the database build and README summary.
+- [ ] Integrate the verified Uzbekistan decisions into the published atlas.
+- [ ] Find additional early local institutional measurements, 2022–2024 programme implementation and comparable 2026 auxiliary data.
