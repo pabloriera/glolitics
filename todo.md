@@ -1873,6 +1873,7 @@
 - [x] Verify the combined register, exact country decisions, geographic references, SQLite and README. Pass 19 Python checks and 14 production Playwright checks on desktop and mobile, including shared color controls, uninterrupted playback and the Eritrea overlay.
 - [ ] Publish the thirty-fourth release and verify the source merge on `main` and the live atlas files.
 - [x] Stage North Korean historical geography. Verify all 227 annual frames, including the peninsula-wide institutional series, the separate northern reference and the transition from occupation to the national series. Compare the original boundaries and dated edges.
+- [x] Stage Malawi and Benin historical geography. Verify the separate Zomba and Salisbury seats, French Dahomey and the coastal references, original boundary files, and unaffected links across all 227 annual frames. The 360,272 previously published decisions still match both atlas exports.
 - [ ] Integrate the North Korea, Malawi and Benin reviews in surface-area order. Verify the distinct historical jurisdictions and preserve original source values and unresolved intervals.
 - [ ] Validate the combined feature register, original boundaries and affected references in both atlas views, rebuild SQLite and README, and run production browser checks.
 - [ ] Publish the thirty-fifth release. Verify the source merge on `main`, compare the live files with the audited build, and check both views on desktop and mobile.
