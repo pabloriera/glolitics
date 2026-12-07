@@ -39,3 +39,5 @@ JOIN source s ON s.id = o.source_id
 WHERE o.id LIKE 'tm-mejlis-2023-constituency-%'
 ORDER BY o.id;
 ```
+
+The [Turkmenistan political feature review](turkmenistan-compass-review.md) documents the compass and related decisions from 1800 through 6 December 2026. The 1990 institutional readings describe the late Soviet republic. Independent national readings, locally reviewed policies, and historical estimates each retain their source scope and dates.
