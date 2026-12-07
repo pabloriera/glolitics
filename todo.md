@@ -2226,3 +2226,11 @@
 - [x] Verify the exact decisions in both atlas exports, the database build and README summary.
 - [x] Integrate the verified Uzbekistan decisions into both atlas exports.
 - [ ] Find additional early local institutional measurements, 2022–2024 programme implementation and comparable 2026 auxiliary data.
+
+### Japan political compass review from 1800
+
+- [x] Verify all 16 features across the dated shogunal, imperial, domain, occupation and postwar authorities. [Japan feature review](docs/japan-compass-review.md)
+- [x] Compare original policy implementation and competing economic evidence through 6 December 2026.
+- [ ] Validate the exact decisions across both atlas exports, SQLite and README.
+- [ ] Integrate the verified Japan review into the published atlas.
+- [ ] Research domain, Ainu, Ryukyu and other regional programme evidence, economic programmes before 1946 and during 2024, and comparable direct 2026 institutional readings.
