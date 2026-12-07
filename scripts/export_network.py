@@ -58,6 +58,20 @@ def seat_timeline(records):
     return index
 
 
+def upper_volta_reference(year):
+    # Dated French West African territories usually cover the modern locator in these gaps.
+    if 1895 <= year <= 1918:
+        return ("Upper Volta districts before 1919",
+                "This geographic reference covers districts with separate local or imperial authorities. "
+                "The Upper Volta colony had not yet been established, and the reference has no government seat.")
+    if 1932 <= year <= 1946:
+        return ("Upper Volta districts under partition",
+                "This geographic reference marks the territory affected by the September 1932 dissolution decree. "
+                "Côte d’Ivoire, French Sudan and Niger administered different districts after the handovers, "
+                "and the comparative sources have no common annual measure until reconstitution in 1947.")
+    return None
+
+
 def compass_values(unit, fallback):
     vectors, proofs = [], []
     for axis in ("x", "y"):
@@ -216,20 +230,28 @@ def export_network(territories, last_year, compass, priors, geography, features,
         if year < 1946:
             # Separate dated Borneo shapes cover the modern locator for Malaysia.
             covered.discard("MYS")
+        volta_reference = upper_volta_reference(year)
+        if volta_reference:
+            covered.discard("BFA")
         references = set(geography["references"]) - covered
         for key in sorted(references):
             area, label, capital, point, locator = geography["references"][key]
             if year < 2020:
                 capital, point = None, locator
             label, capital, point, seat_info = capital_override(seats, key, year, label, capital, point, "reference")
-            nodes.append(node(reading["units"], features, priors[year], year, key, f"ref:{key}", area, label, capital, point,
-                              "reference", seat_info))
+            result = node(reading["units"], features, priors[year], year, key, f"ref:{key}", area, label, capital, point,
+                          "reference", seat_info)
+            if key == "BFA" and volta_reference:
+                result["label"], scope = volta_reference
+                result["seriesNote"] = [scope, METHOD.rsplit("/", 1)[0] + "/burkina-faso-compass-review.md"]
+            nodes.append(result)
         reference_links = geography["referenceLinks"]
         if year < MALAYSIAN_BORNEO_FIRST_FEATURE_YEAR:
             reference_links = [pair for pair in reference_links if "MYS" not in pair or
                                all(unit not in pair for unit in ("BRN", "IDN"))]
+        reference_areas_with_links = references - {"BFA"} if volta_reference else references
         links.extend([f"ref:{left}", f"ref:{right}", "reference"] for left, right in reference_links
-                     if left in references and right in references)
+                     if left in reference_areas_with_links and right in reference_areas_with_links)
         ids = {item["id"] for item in nodes}
         if len(ids) != len(nodes) or any(left == right or left not in ids or right not in ids for left, right, _ in links):
             raise ValueError(f"Invalid graph for {year}")

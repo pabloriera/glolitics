@@ -16,7 +16,7 @@ class BurkinaFasoGeographyTest(unittest.TestCase):
             (1947, 'French Upper Volta'), (1957, 'French Upper Volta'),
             (1958, 'Autonomous Republic of Upper Volta'), (1959, 'Autonomous Republic of Upper Volta'),
             (1960, 'Republic of Upper Volta'), (1983, 'Republic of Upper Volta'),
-            (1984, 'Burkina Faso'),
+            (1984, 'Burkina Faso'), (2019, 'Burkina Faso'),
         ):
             with self.subTest(year=year):
                 row = series[year]['439']

@@ -962,3 +962,30 @@ test('preserves the 1941 Norwegian legislature source beside the withheld select
   await territory.getByText('Territory review', { exact: true }).click();
   await expect(territory.getByText('Original source value').locator('..')).toHaveText('Original source value · 0.73');
 });
+
+test('shows the Upper Volta source gap and the restored French territory in both views', async ({ page }) => {
+  await openAtlas(page, '?year=1946&view=network&node=ref:BFA&feature=authority');
+  const graph = governmentEvidence(page);
+  const partition = 'Upper Volta districts under partition';
+  await expect(graph.getByRole('heading', { name: partition })).toBeVisible();
+  await expect(graph.getByText('Area locator · seat undocumented')).toBeVisible();
+  await expect(graph.locator('[data-feature="authority"] dd')).toHaveText(/^≈-?\d+\.\d{2}$/);
+  await expect(graph.locator('[data-feature="sovereignty"] dd')).toHaveText('—');
+  await expect(graph.getByText('Land neighbors (0)')).toBeVisible();
+  await graph.getByText('Territory review', { exact: true }).click();
+  await expect(graph.getByText(/No pooled country-scale direct measure/)).toBeVisible();
+
+  await page.getByRole('button', { name: 'Territory', exact: true }).click();
+  const territory = evidence(page);
+  await expect(territory.getByRole('heading', { name: partition })).toBeVisible();
+  await territory.getByText('Territory review', { exact: true }).click();
+  await expect(territory.getByText(/No pooled country-scale direct measure/)).toBeVisible();
+
+  await openAtlas(page, '?year=1947&node=gw:439&feature=sovereignty');
+  await expect(territory.getByRole('heading', { name: 'French Upper Volta' })).toBeVisible();
+  await expect(territory.locator('[data-feature="sovereignty"] dd')).toHaveText('0.00');
+  await page.getByRole('button', { name: 'Network', exact: true }).click();
+  await expect(graph.getByRole('heading', { name: 'French Upper Volta' })).toBeVisible();
+  await expect(graph.getByText('Ouagadougou', { exact: true })).toBeVisible();
+  await expect(graph.locator('[data-feature="sovereignty"] dd')).toHaveText('0.00');
+});

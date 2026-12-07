@@ -2343,8 +2343,10 @@
 
 ### Burkina Faso political compass review from 1800
 
-- [ ] Audit all 16 features across local authorities, divided and reconstituted Upper Volta, independent governments and recent transitional regimes.
+- [x] Audit all 16 features across local authorities, divided and reconstituted Upper Volta, independent governments and recent transitional regimes. [Burkina Faso feature review](docs/burkina-faso-compass-review.md)
 - [x] Verify the dated source joins on both sides of the colonial partition, French Community autonomy, 1960 independence and 1984 renaming.
-- [ ] Compare documented implemented economic policies through 6 December 2026.
-- [ ] Validate the staged audit in both atlas exports, SQLite and README.
+- [x] Compare documented implemented economic policies through 6 December 2026.
+- [x] Preserve the dated French West Africa graph and expose a separate geographic reference for the Upper Volta source gaps.
+- [x] Validate all 3,632 feature-years in both atlas exports, SQLite and README. Desktop and mobile Playwright verify the source gap and the restored 1947 territory in Territory and Network.
 - [ ] Integrate the verified Burkina Faso decisions into the published atlas.
+- [ ] Extend local economic, labour and institutional research, add comparable programme evidence for 2022–2024, and check newly available 2026 institutional observations.
