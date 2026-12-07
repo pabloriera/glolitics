@@ -48,6 +48,62 @@ def join_somaliland_series(crosswalk, features):
             vdem["SOL"] = row
 
 
+def join_serbia_series(crosswalk, features):
+    for year in range(1918, 2006):
+        date = str(year)
+        lied = features["lied"][date]
+        republic = lied.pop("SRB")
+        label = "Yugoslavia" if year < 1992 else "Serbia-Montenegro"
+        if republic[:3] != [label, 345, 198] or "cow-345" in lied:
+            raise ValueError(f"Unexpected Yugoslav LIED identity in {year}")
+        lied["cow-345"] = republic
+        if year in (1942, 1943):
+            # The geographic identifier persists during the gap in the COW crosswalk.
+            row, = (row for row in crosswalk[date] if row[2] == "345")
+            if row != ["gw-345", "", "345", ""]:
+                raise ValueError(f"Unexpected wartime Yugoslav extent in {year}")
+            row[0] = "cow-345"
+        # The broad boundary preserves dated edges even when the source unit is narrower.
+        if 1941 <= year <= 1944 or 1990 <= year <= 1992 or year >= 1998:
+            continue
+        rows = {row[0]: row for row in crosswalk[date]}
+        vdem = features["vdem"][date]
+        republic = vdem.pop("SRB")
+        if (rows["SRB"] != ["SRB", "", "", "198"] or rows["cow-345"] != ["cow-345", "345", "345", ""]
+                or republic[1] != 198 or "cow-345" in vdem):
+            raise ValueError(f"Unexpected Yugoslav V-Dem identity in {year}")
+        rows["SRB"][3] = ""
+        rows["cow-345"][3] = "198"
+        vdem["cow-345"] = republic
+
+    # COW preserves code 345 while its underlying government changes to independent Serbia.
+    for year in range(2006, 2021):
+        rows = {row[0]: row for row in crosswalk[str(year)]}
+        if rows["SRB"] != ["SRB", "", "340", "198"] or rows["cow-345"][1] != "345":
+            raise ValueError(f"Unexpected independent Serbia GLI identity in {year}")
+        rows["cow-345"][1] = ""
+        rows["SRB"][1] = "345"
+        if year <= 2007:
+            # The dated Serbian outline still includes UN-administered Kosovo.
+            rows["SRB"][2] = ""
+
+    # The Kosovo observations remain separate from Serbian and federal domestic institutions.
+    for year in range(1999, 2026):
+        date = str(year)
+        source_unit = "cow-347" if 2008 <= year <= 2020 else "vdem-43"
+        row, = (row for row in crosswalk[date] if row[3] == "43")
+        vdem = features["vdem"][date]
+        if row[0] != source_unit or vdem[source_unit][1] != 43 or "KOS" in vdem:
+            raise ValueError(f"Unexpected Kosovo V-Dem identity in {year}")
+        row[0] = "KOS"
+        vdem["KOS"] = vdem.pop(source_unit)
+        if year >= 2008:
+            lied = features["lied"][date]
+            if lied[source_unit][1:3] != [347, 43] or "KOS" in lied:
+                raise ValueError(f"Unexpected Kosovo LIED identity in {year}")
+            lied["KOS"] = lied.pop(source_unit)
+
+
 def write(name, data):
     path = OUT / (name + ".json")
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -183,7 +239,7 @@ def geodata(territories):
         iso = HISTORICAL_CODES.get(code, ("", 0))[0]
         label = props["cntry_name"]
         feature["properties"] = {
-            "id": by_iso.get(iso, by_name.get(label.casefold(), "")),
+            "id": by_iso.get("SRB" if code == 345 else iso, by_name.get(label.casefold(), "")),
             "code": str(code), "label": label,
             "from": int(props["gwsdate"].replace("-", "")),
             "to": int(props["gwedate"].replace("-", "")),
@@ -256,6 +312,7 @@ def main():
     network_features = extract("network-features")
     crosswalk = extract("compass-crosswalk")
     join_somaliland_series(crosswalk, network_features)
+    join_serbia_series(crosswalk, network_features)
     for year, rows in crosswalk.items():
         for row in rows:
             if replacement_reference_units(row[2], int(year)):

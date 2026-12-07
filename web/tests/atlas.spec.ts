@@ -2804,3 +2804,31 @@ test('shows Korea’s 2026 programme alongside a separate regional authority est
   await expect(territory.locator('.compass-numbers strong').first()).toHaveText('-0.38');
   await expect(territory.locator('.compass-numbers strong').nth(1)).toHaveText(/^≈\s*\+0.15$/);
 });
+
+test('joins Serbia and Yugoslavia observations only to the matching geographic scopes', async ({ request }) => {
+  const years = [1878, 1879, 1917, 1918, 1942, 1945, 1999, 2006, 2008, 2020];
+  const frames = await Promise.all(years.map(async (year) => {
+    const response = await request.get(`data/network/${year}.json`);
+    expect(response.ok()).toBeTruthy();
+    return (await response.json()) as NetworkFrame;
+  }));
+  const node = (frame: number, id: string) => frames[frame].nodes.find((record) => record.id === id);
+  expect(node(0, 'ref:SRB')?.label).toContain('international recognition');
+  expect(node(1, 'gw:340')?.label).toBe('Independent Principality of Serbia');
+  expect(node(2, 'gw:340')?.seriesNote?.[0]).toContain('occupation zones');
+  expect(node(3, 'gw:345')?.evidence).toMatchObject({ vdem: { record: '198' }, lied: { scope: 'Yugoslavia' } });
+  expect(node(4, 'gw:345')?.evidence).toEqual({ lied: { record: '345/198', scope: 'Yugoslavia' } });
+  expect(node(4, 'ref:SRB')?.evidence).toEqual({ vdem: { record: '198', scope: 'Serbia' } });
+  expect(frames[4].links.some(([left, right]) => left === 'gw:345' || right === 'gw:345')).toBe(true);
+  expect(frames[4].links.some(([left, right]) => left === 'ref:SRB' || right === 'ref:SRB')).toBe(false);
+  expect(node(5, 'gw:345')?.vector.slice(0, 2)).toEqual([-0.75, 0.732]);
+  expect(node(6, 'gw:345')?.evidence.lied.scope).toBe('Serbia-Montenegro');
+  expect(node(6, 'ref:KOS')?.evidence.vdem.record).toBe('43');
+  expect(node(6, 'ref:SRB')?.evidence.vdem.record).toBe('198');
+  expect(node(7, 'gw:340')?.evidence).toEqual({});
+  expect(node(7, 'ref:SRB')?.vector.slice(0, 2)).toEqual([0.75, -0.64]);
+  expect(node(8, 'gw:347')?.unit).toBe('KOS');
+  expect(node(8, 'gw:347')?.evidence).toMatchObject({ vdem: { record: '43' }, lied: { record: '347/43' } });
+  expect(node(9, 'ref:KOS')?.vector[1]).toBe(-0.406);
+  expect(node(9, 'ref:SRB')?.vector[1]).toBe(-0.14);
+});

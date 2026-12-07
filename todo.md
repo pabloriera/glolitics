@@ -2778,3 +2778,10 @@ Follow up on early local scopes and economic evidence, the final date of the 201
 - [ ] Check implemented economic policy around the 2020–2021 boundary and under the current government, and verify 2026 dates and authority.
 - [ ] Verify the exact SQLite and atlas exports, README coverage and focused desktop and mobile checks.
 - [ ] Integrate the verified Jordan review in the atlas.
+
+### Serbia political compass review from 1800
+
+- [x] Reconcile Ottoman, Serbian, Yugoslav, regional and succession authorities with the original series and dated atlas geography.
+- [ ] Review all 16 features and independently documented policy implementation through 6 December 2026.
+- [ ] Verify the exact decisions in SQLite, the README and both atlas exports, and check both map views in Playwright.
+- [ ] Integrate the verified decisions into the published atlas.
