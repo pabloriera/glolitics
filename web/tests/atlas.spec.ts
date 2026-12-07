@@ -820,3 +820,38 @@ test('makes Grand Duchy of Finland readings accessible alongside the Russian Emp
   await page.getByLabel('Color by').selectOption('authority');
   await expect(territory.getByText('Present-day geographic reference', { exact: true })).toBeVisible();
 });
+
+test('keeps Philippine features aligned across colonial and occupation boundaries', async ({ page, request }) => {
+  test.setTimeout(90_000);
+  const dates = [1897, 1898, 1899, 1900, 1901, 1935, 1941, 1942, 1943, 1944, 1945, 1946];
+  const frames = new Map(await Promise.all(dates.map(async (year) => {
+    const response = await request.get(`data/network/${year}.json`);
+    expect(response.ok()).toBeTruthy();
+    return [year, await response.json() as NetworkFrame] as const;
+  })));
+  for (const year of [1898, 1899, 1942, 1943, 1944]) {
+    const nodes = frames.get(year)!.nodes;
+    expect(nodes.find(({ id }) => id === 'ref:PHL')).toMatchObject({ unit: 'PHL', geography: 'reference', seat: null });
+    expect(nodes.some(({ id }) => id === 'gw:840')).toBe(false);
+  }
+  for (const year of [1897, 1900, 1901, 1935, 1941, 1945, 1946]) {
+    const frame = frames.get(year)!;
+    const node = frame.nodes.find(({ id }) => id === 'gw:840');
+    expect(node).toMatchObject({ unit: 'PHL', geography: 'cshapes' });
+    expect(node!.vector).toEqual(frame.coveredReferences!.PHL.vector);
+  }
+  expect(frames.get(1900)!.nodes.find(({ id }) => id === 'gw:840')?.label).toBe('Philippine Islands under U.S. military administration');
+  expect(frames.get(1901)!.nodes.find(({ id }) => id === 'gw:840')?.label).toBe('U.S. Insular Government of the Philippine Islands');
+  expect(frames.get(1945)!.nodes.find(({ id }) => id === 'gw:840')?.label).toBe('Restored Commonwealth of the Philippines');
+
+  await openAtlas(page, '?year=1944&view=network&node=ref:PHL&feature=civil-liberties');
+  const graph = governmentEvidence(page);
+  await expect(graph.getByRole('heading', { name: 'Philippine Islands during occupation and Commonwealth restoration', exact: true })).toBeVisible();
+  await expect(graph.getByText('Area locator · seat undocumented')).toBeVisible();
+  await expect(graph.locator('[data-feature="civil-liberties"] dd')).toHaveText('0.07');
+  await page.getByRole('button', { name: 'Territory', exact: true }).click();
+  const area = evidence(page);
+  await expect(area.locator('[data-feature="civil-liberties"] dd')).toHaveText('0.07');
+  await page.getByLabel('Color by').selectOption('authority');
+  await expect(area.getByText('Present-day geographic reference', { exact: true })).toBeVisible();
+});
