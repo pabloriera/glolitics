@@ -1,6 +1,6 @@
 # Senegal governing history
 
-Senegal is 85th in the surface-area research queue. This initial review covers 1526 onward and retains original dates for tenures that cross that boundary. The modern territory links to historical jurisdictions that covered different areas and sometimes governed concurrently. [Worldwide coverage procedure](world-history.md)
+Senegal is 85th in the surface-area research queue. This initial review covers 1526 onward and retains original dates for tenures that cross that boundary. The modern territory links to historical jurisdictions that covered different areas and sometimes governed concurrently. [Worldwide coverage procedure](world-history.md) · [Senegal political feature review](senegal-compass-review.md)
 
 ## Local kingdoms and territorial change
 
