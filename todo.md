@@ -1890,7 +1890,7 @@
 - [x] Stage Cuba’s political feature review and verify 385,696 feature-years in Territory and Network. Check the original franchise and electoral readings, implemented policy from 2021 onward, and the reviewed authority estimate.
 - [x] Integrate the Cuba, Guatemala and Iceland reviews in surface-area order. Verify 392,960 feature-years, exact SQLite intervals, colonial, federal, personal union and contemporary scopes, unchanged boundaries and retained dated links in all 227 frames.
 - [x] Verify the combined register, exact decisions, geographic references, original boundaries, SQLite and README. Pass 19 Python checks and 14 production Playwright checks on desktop and mobile, including the Cuba transfer, Guatemalan accessions, Icelandic institutional scope and contemporary authority estimates.
-- [ ] Publish the thirty-seventh release and verify the source merge on `main`, public atlas files and production browser cases.
+- [x] Publish the thirty-seventh release and verify the source merge on `main`. Match the live register, application, original boundaries, Iceland authority file and twenty-one Network frames to the audited build. Pass twelve production release cases and six public release cases in both atlas views on desktop and mobile. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
 - [x] Verify that Peru’s review register matches the documented 2022 and 2025 programme selections.
 
 ### Russia political compass review from 1800
@@ -2720,7 +2720,7 @@ Follow up on early local scopes and economic evidence, the final date of the 201
 - [x] Check comparable implemented economic policies through the current cutoff and dated authority evidence.
 - [x] Verify exact atlas exports, SQLite and README coverage.
 - [x] Check the dated scopes and reviewed evidence on desktop and mobile Chromium.
-- [ ] Integrate the verified Cuba review in the atlas.
+- [x] Integrate the verified Cuba review in the atlas.
 
 ### Guatemala political compass review from 1800
 
@@ -2729,11 +2729,11 @@ Follow up on early local scopes and economic evidence, the final date of the 201
 - [x] Verify implemented annual economic measures and institutional continuity with independent and primary sources.
 - [x] Check the exact decisions in both atlas exports, SQLite and README coverage.
 - [x] Check both atlas views in desktop and mobile Playwright.
-- [ ] Integrate the verified Guatemala review into the published atlas.
+- [x] Integrate the verified Guatemala review into the published atlas.
 
 ### Iceland political compass review from 1800
 
 - [x] Reconcile Danish rule, home rule, the personal union, wartime authorities and the republic with the original political series and atlas geometry. [Iceland political compass review](docs/iceland-compass-review.md)
 - [x] Review all 16 features and independently documented policy implementation through 6 December 2026.
 - [x] Verify the exact decisions in SQLite, the README and both atlas exports, and check both map views in Playwright.
-- [ ] Integrate the verified decisions into the published atlas.
+- [x] Integrate the verified decisions into the published atlas.
