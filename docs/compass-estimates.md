@@ -27,7 +27,7 @@ The economic reference pool uses the published GLI and ParlGov series plus docum
 
 The institutional proxy draws on LIED electoral, liberty, and sovereignty fields. When a review withholds one of those inputs, the atlas skips the proxy and nearby-year interpolation for that locality and year. It retains any independently observed V-Dem coordinate and preserves the original LIED value in the evidence panel. A reference estimate remains available when the selected scope lacks a suitable reading.
 
-A territory review can limit an unresolved compass axis to a reference prior when dated evidence makes a local extrapolation unsuitable. The source and rationale for that decision appear beside the estimate in both atlas views.
+A territory review can limit an unresolved compass axis to a reference prior when dated evidence makes a local extrapolation unsuitable. The atlas also uses a reference prior for a withheld economic year if both neighboring observations have explicit reviews assigning them to different governing scopes. The affected year keeps its withheld observation in the evidence panel. The source and rationale for the review appear beside the estimate in both atlas views.
 
 ## Research sources and coverage audit
 
