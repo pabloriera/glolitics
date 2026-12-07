@@ -1790,7 +1790,7 @@
 - [x] Verify all 146,528 annual feature decisions across both atlas exports, including Chile, Zambia, and Myanmar. Check Zambia’s federation scope and Myanmar’s documented limits on post-coup readings.
 - [x] Verify the thirteenth batch on the public atlas and confirm the source merge on `main`. Match the live register to the verified build and pass the desktop and mobile Chile, Zambia, and Myanmar checks in both atlas views. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
 - [x] Stage South Sudan and Afghanistan in both atlas exports and verify 153,792 annual decisions. Check both countries on desktop and mobile, including the scope of South Sudan’s regional estimates and the evidence shown for Afghanistan’s 2026 readings.
-- [ ] Verify the fourteenth release on the public atlas and confirm the source merge on `main`.
+- [x] Verify the fourteenth release on the public atlas and confirm the source merge on `main`. Match the live register to the verified build and pass the desktop and mobile South Sudan and Afghanistan checks in both atlas views. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
 - [ ] Continue with Somalia, Central African Republic, and Ukraine, then the remaining countries and other areas in the surface-area queue.
 - [x] Verify that Peru’s review register matches the documented 2022 and 2025 programme selections.
 
