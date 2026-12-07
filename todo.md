@@ -2663,3 +2663,11 @@ Follow up on early local scopes and economic evidence, the final date of the 201
 - [ ] Review all 16 features and independently documented policy implementation through 6 December 2026.
 - [ ] Verify the exact decisions in SQLite, the README and both atlas exports, and check both map views in Playwright.
 - [ ] Integrate the verified decisions into the published atlas.
+
+### Benin political feature review from 1800
+
+- [ ] Verify regional courts, coastal jurisdictions and the scopes of the colonial, autonomous and national observations.
+- [ ] Audit sixteen features through 6 December 2026 and preserve the published alternatives and gaps.
+- [ ] Check comparable 2020–2026 implemented economic measures and the 2026 institutional succession.
+- [ ] Verify the decisions in both atlas views, SQLite and README coverage.
+- [ ] Integrate the verified Benin review in the atlas.
