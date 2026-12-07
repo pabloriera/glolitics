@@ -149,7 +149,7 @@ function Legend({ layer, year, count, estimateCount, datedCount, historical, occ
         historical ? <>
           <div className="legend-swatches"><span><i className="direct" />Direct territory</span>{occupied && <span><i className="occupied" />Military occupation</span>}</div>
           <div className="legend-note">Historical snapshot · {year}</div>
-        </> : <div className="legend-note">{reichEnded ? 'German surrender · 1945' : focused ? `No episode snapshot for ${year}` : year < 1886 ? 'Dated polygons unavailable' : year <= lastHistoricalYear ? 'Boundaries on 1 January' : 'Present-day reference outlines'}</div>
+        </> : <div className="legend-note">{reichEnded ? 'German surrender · 1945' : focused ? `No episode snapshot for ${year}` : year < 1886 && !datedCount ? 'Dated polygons unavailable' : year <= lastHistoricalYear ? 'Boundaries on 1 January' : 'Present-day reference outlines'}</div>
       ) : (
         <>
           <div className="legend-swatches">
@@ -464,7 +464,9 @@ export function App() {
   }, [frame, feature, column, networkMode]);
   const through = year === atlas?.catalog.lastYear ? atlas.catalog.checkedThrough : `${year}-12-31`;
   const date = shared || layer === 'alignment' ? Number(through.replaceAll('-', '')) : year * 10000 + 101;
-  const visibleShapes = atlas?.geodata.boundaries.features.filter(({ properties }) => properties.from <= date && properties.to >= date && (shared || properties.from >= 18860101)) ?? [];
+  const visibleShapes = atlas?.geodata.boundaries.features.filter(({ properties }) =>
+    properties.from <= date && properties.to >= date &&
+    (properties.territoryOnly ? layer === 'territories' && !shared : shared || properties.from >= 18860101)) ?? [];
   const matchingShapes = visibleShapes.filter(({ properties }) => selection?.code && !selection.reference
     ? properties.code === selection.code : Boolean(selectedId && properties.id === selectedId));
   const selectedShape = matchingShapes.length === 1 ? matchingShapes[0].properties : undefined;
@@ -504,7 +506,8 @@ export function App() {
   const classified = networkMode ? frame?.nodes.filter((node) => node.vector[column] != null).length ?? 0
     : shared ? mappedReference.length : visibleShapes.filter(({ properties }) =>
       layer === 'alignment' ? alignment[properties.code] : scores[properties.code]?.[index] != null).length;
-  const datedCount = visibleShapes.filter(({ properties }) => Object.hasOwn(styles.dated, properties.code)).length;
+  const datedCount = layer === 'territories' ? visibleShapes.length
+    : visibleShapes.filter(({ properties }) => Object.hasOwn(styles.dated, properties.code)).length;
   const snapshots = layer === 'territories'
     ? atlas?.historical.features.filter(({ properties }) => properties.year === year && (!focus || properties.episode === focus.id)) ?? []
     : [];

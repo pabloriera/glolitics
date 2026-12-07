@@ -1,4 +1,5 @@
 import { expect, test, type Page } from '@playwright/test';
+import type { Compass } from '../src/data';
 import type { NetworkFrame } from '../src/network';
 
 async function openAtlas(page: Page, query = '?') {
@@ -575,4 +576,61 @@ test('shows the Bukharan protectorate reading in both atlas views', async ({ pag
   await expect(territory.getByText('Reported uncertainty +0.81 to +0.95')).toBeVisible();
   await territory.getByText('Territory review', { exact: true }).click();
   await expect(territory.getByText(/surviving Bukharan emirate/)).toBeVisible();
+});
+
+test('keeps the union extent separate from Swedish and Norwegian institution readings', async ({ page, request }) => {
+  const years = [1815, 1816, 1904, 1905];
+  const frames: NetworkFrame[] = await Promise.all(years.map(async (year) => {
+    const response = await request.get(`data/network/${year}.json`);
+    expect(response.ok()).toBeTruthy();
+    return response.json();
+  }));
+  const response = await request.get('data/compass.json');
+  expect(response.ok()).toBeTruthy();
+  const compass: Compass = await response.json();
+  expect(compass.frames[1816].gw['380']).toBeUndefined();
+  expect(compass.frames[1904].gw['380']).toBeUndefined();
+  expect(compass.frames[1905].gw['380']).toBe('SWE');
+
+  for (const frame of frames.slice(1, 3)) {
+    expect(frame.nodes.some(({ id }) => id === 'gw:380')).toBe(false);
+    expect(frame.nodes.find(({ id }) => id === 'ref:SWE')).toMatchObject({
+      unit: 'SWE', seat: 'Stockholm', geography: 'reference', evidence: { vdem: { record: '5' } },
+    });
+    expect(frame.nodes.find(({ id }) => id === 'ref:NOR')).toMatchObject({
+      unit: 'NOR', seat: frame.year === 1816 ? 'Christiania' : 'Kristiania',
+      geography: 'reference', evidence: { vdem: { record: '186' } },
+    });
+    expect(frame.links).toContainEqual(['ref:NOR', 'ref:SWE', 'reference']);
+    expect(frame.links.some(([left, right]) => left === 'gw:380' || right === 'gw:380')).toBe(false);
+  }
+  expect(frames[0].nodes.find(({ id }) => id === 'ref:SWE')?.geography).toBe('reference');
+  expect(frames[0].nodes.some(({ id }) => id === 'gw:380')).toBe(false);
+  expect(frames[3].nodes.find(({ id }) => id === 'gw:380')).toMatchObject({ unit: 'SWE', geography: 'cshapes' });
+  expect(frames[3].nodes.find(({ id }) => id === 'gw:385')).toMatchObject({ unit: 'NOR', geography: 'cshapes' });
+  expect(frames[3].links.some(([left, right, source]) =>
+    [left, right].includes('gw:380') && [left, right].includes('gw:385') && source === 'cshapes')).toBe(true);
+
+  await openAtlas(page, '?year=1816&view=network&node=ref:NOR&feature=authority');
+  const network = governmentEvidence(page);
+  await expect(network.getByRole('heading', { name: 'Norway', exact: true })).toBeVisible();
+  await expect(network.getByText('Christiania', { exact: true })).toBeVisible();
+  await expect(network.getByRole('button', { name: 'Sweden', exact: true })).toBeVisible();
+  const reading = await network.locator('[data-feature="authority"] dd').innerText();
+  await page.getByRole('button', { name: 'Territory', exact: true }).click();
+  const territory = evidence(page);
+  await expect(territory.getByRole('heading', { name: 'Norway', exact: true })).toBeVisible();
+  await expect(territory.getByText('Present-day geographic reference', { exact: true })).toBeVisible();
+  await expect(territory.locator('.compass-numbers strong').nth(1)).toHaveText(reading.startsWith('-') ? reading : `+${reading}`);
+
+  await page.getByLabel('Color by').selectOption('territories');
+  await clickMapPoint(page, 10.665, 60.795);
+  await expect(territory.getByRole('heading', { name: 'Sweden–Norway', exact: true })).toBeVisible();
+  await expect(territory.locator('.compass-numbers')).toHaveCount(0);
+  await page.getByLabel('Color by').selectOption('authority');
+  await expect(territory.getByText('Present-day geographic reference', { exact: true })).toBeVisible();
+  await expect(async () => {
+    await clickMapPoint(page, 10.665, 60.795);
+    await expect(territory.getByRole('heading', { name: 'Norway', exact: true })).toBeVisible({ timeout: 1_000 });
+  }).toPass({ timeout: 10_000 });
 });

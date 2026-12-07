@@ -12,7 +12,7 @@ from pathlib import Path
 from build_world_history import build
 from export_compass import export_compass, known_date
 from export_feature_reviews import export_review_progress, load_reviews
-from export_network import export_network
+from export_network import SWEDEN_NORWAY_COMBINED_BOUNDARY_YEARS, export_network
 from export_recent_coverage import CHECKED_THROUGH, audit
 from prepare_atlas_sources import HISTORICAL_CODES, REFERENCE
 
@@ -223,6 +223,10 @@ def main():
     network_features = extract("network-features")
     crosswalk = extract("compass-crosswalk")
     join_somaliland_series(crosswalk, network_features)
+    for year in SWEDEN_NORWAY_COMBINED_BOUNDARY_YEARS:
+        for row in crosswalk.get(str(year), ()):
+            if row[2] == "380":
+                row[2] = ""
     last_score_year = max(map(int, scores))
     latest = CHECKED_THROUGH.year
     with tempfile.TemporaryDirectory() as working:
@@ -245,7 +249,12 @@ def main():
                    seats, joins, decisions, reviews, write)
     write("index", {"lastYear": latest, "checkedThrough": CHECKED_THROUGH.isoformat(), "lastScoreYear": last_score_year, "territories": territories})
     world = geodata(territories)
-    world["boundaries"]["features"].extend(extract("compass-europe-geography")["features"])
+    boundaries = world["boundaries"]["features"]
+    boundaries.extend(extract("compass-europe-geography")["features"])
+    for feature in boundaries:
+        properties = feature["properties"]
+        if properties["code"] == "380" and properties["from"] // 10000 in SWEDEN_NORWAY_COMBINED_BOUNDARY_YEARS:
+            properties.update(label="Sweden–Norway", territoryOnly=True)
     write("world", world)
     write("compass-reference", reference)
     write("scores", scores)

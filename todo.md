@@ -2232,3 +2232,11 @@
 - [x] Compare actual economic policy implementation across the 2020 dataset cutoff and the 2021 and 2026 cabinet changes.
 - [x] Verify the database, README coverage and all 3,632 annual decisions in both atlas exports.
 - [ ] Extend historical local economic evidence and compare the remaining institutional features when new 2026 releases are available. [Morocco feature review](docs/morocco-compass-review.md)
+
+### Sweden political compass review from 1800
+
+- [x] Verify the Swedish, Finnish and Norwegian scope boundaries, franchise reforms and all 16 features through 6 December 2026. [Sweden political compass review](docs/sweden-compass-review.md)
+- [x] Record the 4 December cabinet transition, verify policy readings for 2020, 2021, 2025 and 2026, and preserve competing party and leader readings.
+- [x] Validate the database coverage and both atlas exports. Test the Swedish and Norwegian map and network transitions and the historical union outline in Chromium.
+- [ ] Integrate the verified decisions into the published atlas.
+- [ ] Extend comparable economic evidence for 2024 and earlier gaps, separately sourced Sámi and historical local features, and independent 2026 institutional observations.
