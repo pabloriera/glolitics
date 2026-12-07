@@ -1801,7 +1801,9 @@
 - [x] Verify all 186,480 annual feature decisions across both atlas exports. Verify Yemen’s 72 pre-unification joins, all 30 unified dated frames, and the 2020 reference boundary.
 - [x] Verify the eighteenth release on the public atlas and confirm the source merge on `main`. Match the live register to the verified build and pass the desktop and mobile Yemen checks, including independent 1989 readings, the 1990 join, and the 2026 estimate. Pass all 56 Playwright tests. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
 - [x] Stage Thailand and Spain in both atlas exports and verify 193,744 annual decisions. Check their dated institutions, source alternatives and estimates on desktop and mobile.
-- [ ] Continue with Thailand, Spain, and Turkmenistan, then the remaining countries and other areas in the surface-area queue.
+- [x] Verify all 197,376 annual feature decisions across both atlas exports, including Thailand, Spain, and Turkmenistan. Recheck Yemen’s dated series joins after the new data.
+- [ ] Verify the nineteenth release on the public atlas and confirm the source merge on `main`.
+- [ ] Continue with Cameroon, Papua New Guinea, and Uzbekistan, then the remaining countries and other areas in the surface-area queue.
 - [x] Verify that Peru’s review register matches the documented 2022 and 2025 programme selections.
 
 ### Russia political compass review from 1800
@@ -2180,7 +2182,7 @@
 - [x] Verify Siamese boundaries, historical and regional jurisdictions, constitutional transitions and all 16 features through 6 December 2026. [Thailand political compass review](docs/thailand-compass-review.md)
 - [x] Reconcile comparable economic evidence for 2020, 2021, 2025 and 2026, and verify the dates of elected institutions and the 2026 ballot ruling.
 - [x] Validate the database, README coverage and 3,632 feature-years in both atlas exports, including dated network labels and source readings withheld from the feature vector.
-- [ ] Integrate the verified decisions in the published atlas.
+- [x] Integrate the verified Thailand decisions into both atlas exports.
 - [ ] Find comparable historical economic observations, review the effective-leadership discrepancies for 1945 and 1957, and extend the independent 2026 institutional and regional evidence.
 
 ### Spain political compass review from 1800
@@ -2195,5 +2197,5 @@
 - [x] Verify all 16 features within the applicable local, imperial, Soviet and independent jurisdictions. [Turkmenistan feature review](docs/turkmenistan-compass-review.md)
 - [x] Compare economic evidence at the global source cutoff and document implemented policies through 6 December 2026.
 - [x] Verify the candidate decisions, both atlas exports, shared SQLite build and README summary.
-- [ ] Integrate the verified Turkmenistan decisions into the published atlas.
+- [x] Integrate the verified Turkmenistan decisions into both atlas exports.
 - [ ] Find dated comparative evidence for earlier jurisdictions, the unresolved recent economic years and the remaining 2026 institutional features.
