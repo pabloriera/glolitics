@@ -368,6 +368,10 @@ def export_network(territories, last_year, compass, priors, geography, features,
             covered.discard("SRB")
         if kosovo_reference:
             covered.discard("KOS")
+        azerbaijan_reference = year <= 1990
+        if azerbaijan_reference:
+            # Historical polygons for Russia and the Soviet Union include the Azerbaijani locator.
+            covered.discard("AZE")
         references = set(geography["references"]) - covered
         for key in sorted(references):
             area, label, capital, point, locator = geography["references"][key]
@@ -526,6 +530,24 @@ def export_network(territories, last_year, compass, priors, geography, features,
                     "The earlier jurisdiction and local authorities have separate geographic records.",
                     METHOD.rsplit("/", 1)[0] + "/south-korea-history.md",
                 ]
+            if key == "AZE":
+                if year <= 1917:
+                    scope = ("The reference locates several former khanates, provinces and local jurisdictions. "
+                             "Persian, Russian and local administrations have separately dated authority. "
+                             "There is no directly observed common political series for this reference before 1990.")
+                elif year <= 1990:
+                    scope = ("This present-day geographic reference locates the dated Azerbaijan Democratic Republic or "
+                             "Azerbaijan Soviet Socialist Republic alongside larger imperial and union outlines. "
+                             "V-Dem begins its separate Azerbaijani institutional series in 1990 under the Azerbaijan SSR.")
+                elif year <= 2022:
+                    scope = ("The November 2020 agreement and subsequent district transfers changed actual territorial reach. "
+                             "V-Dem includes transferred districts and continues to exclude the separately administered "
+                             "breakaway region through this phase. The map uses a present-day national reference.")
+                else:
+                    scope = ("Azerbaijani territorial control changed in September 2023. Displacement, subsequent "
+                             "local administration and external claims have distinct dated records. "
+                             "The national feature readings describe national institutions.")
+                result["seriesNote"] = [scope, METHOD.rsplit("/", 1)[0] + "/azerbaijan-history.md"]
             nodes.append(result)
         reference_links = geography["referenceLinks"]
         if year < MALAYSIAN_BORNEO_FIRST_FEATURE_YEAR:
@@ -560,6 +582,8 @@ def export_network(territories, last_year, compass, priors, geography, features,
             reference_areas_with_links.discard("SRB")
         if kosovo_reference:
             reference_areas_with_links.discard("KOS")
+        if azerbaijan_reference:
+            reference_areas_with_links.discard("AZE")
         links.extend([f"ref:{left}", f"ref:{right}", "reference"] for left, right in reference_links
                      if left in reference_areas_with_links and right in reference_areas_with_links)
         ids = {item["id"] for item in nodes}
@@ -583,7 +607,7 @@ def export_network(territories, last_year, compass, priors, geography, features,
             attach_reviews(item, by_unit.get(unit), decisions)
         frame = {"version": 1, "year": year, "nodes": nodes, "links": links,
                  "coveredReferences": covered_references}
-        foreground_references = [unit for unit, visible in (("ERI", eritrea_overlay), ("HUN", hungary_foreground)) if visible]
+        foreground_references = [unit for unit, visible in (("ERI", eritrea_overlay), ("HUN", hungary_foreground), ("AZE", year == 1990)) if visible]
         if foreground_references:
             frame["foregroundReferences"] = foreground_references
         write(f"network/{year}", frame)
