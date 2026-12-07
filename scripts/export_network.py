@@ -285,6 +285,10 @@ def export_network(territories, last_year, compass, priors, geography, features,
         # Senegal's independent institutional series covers only its component of the Federation.
         if year == 1959:
             covered.discard("SEN")
+        bengal_reference = 1886 <= year <= 1970
+        if bengal_reference:
+            # Preserve the larger British Indian or Pakistani geometry and expose the eastern reference.
+            covered.discard("BGD")
         references = set(geography["references"]) - covered
         for key in sorted(references):
             area, label, capital, point, locator = geography["references"][key]
@@ -302,6 +306,13 @@ def export_network(territories, last_year, compass, priors, geography, features,
                     "The separately dated Mali Federation boundary includes the Sudanese Republic as well.",
                     METHOD.rsplit("/", 1)[0] + "/senegal-history.md",
                 ]
+            if key == "BGD" and bengal_reference:
+                result["seriesNote"] = [
+                    "The eastern reference identifies the historic jurisdiction in this area. "
+                    "The dated British Indian or Pakistani extent has its own scope and edges. "
+                    "The comparative Bangladesh series begins in 1971.",
+                    METHOD.rsplit("/", 1)[0] + "/bangladesh-history.md",
+                ]
             nodes.append(result)
         reference_links = geography["referenceLinks"]
         if year < MALAYSIAN_BORNEO_FIRST_FEATURE_YEAR:
@@ -312,6 +323,8 @@ def export_network(territories, last_year, compass, priors, geography, features,
             reference_areas_with_links.discard("BFA")
         if year == 1959:
             reference_areas_with_links.discard("SEN")
+        if bengal_reference:
+            reference_areas_with_links.discard("BGD")
         links.extend([f"ref:{left}", f"ref:{right}", "reference"] for left, right in reference_links
                      if left in reference_areas_with_links and right in reference_areas_with_links)
         ids = {item["id"] for item in nodes}

@@ -2581,3 +2581,10 @@ Follow up on independent policy and institutional measures for early local autho
 - [x] Review all 16 features and implemented economic and institutional evidence through 6 December 2026.
 - [x] Verify SQLite, the README and both atlas exports, then check both map views in Playwright.
 - [ ] Integrate the verified decisions into the published atlas.
+
+### Bangladesh political compass review from 1800
+
+- [ ] Review the 16 features through 6 December 2026 within the documented Bengal, East Pakistan, independent, military, caretaker and interim jurisdictions.
+- [ ] Compare original annual observations against scoped local institutions and verified implementation of recent policies.
+- [ ] Verify the exact decisions in both atlas exports, SQLite and README coverage.
+- [ ] Integrate the verified review into the published atlas.
