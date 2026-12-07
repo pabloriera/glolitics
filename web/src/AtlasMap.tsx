@@ -230,9 +230,11 @@ export function AtlasMap({ data, history, reference, year, date, layer, scores, 
       fill = colorsFor(datedStyles);
       map.setPaintProperty(referenceFill, 'fill-color', colorsFor(referenceStyles));
       map.setPaintProperty(referenceDots, 'circle-color', colorsFor(referenceStyles));
-      map.setFilter('reference-weak', weak(referenceStyles));
+      const activeReference: ExpressionSpecification = ['<=', ['coalesce', ['get', 'referenceFrom'], 0], year];
+      for (const id of [referenceFill, 'reference-line', referenceDots]) map.setFilter(id, activeReference);
+      map.setFilter('reference-weak', ['all', activeReference, weak(referenceStyles)]);
       map.setFilter('jurisdiction-weak', ['all', drawn, weak(datedStyles)]);
-      map.setFilter('reference-selection', ['==', ['get', 'id'], selected || 'none']);
+      map.setFilter('reference-selection', ['all', activeReference, ['==', ['get', 'id'], selected || 'none']]);
     } else if (layer === 'alignment') {
       fill = propertyMatch('code', Object.entries(alignment).map(([iso, value]) => [iso, alignmentColors[value.category]]), unscored);
     } else if (layer !== 'territories') {

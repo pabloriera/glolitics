@@ -472,7 +472,8 @@ export function App() {
   const selectedShape = matchingShapes.length === 1 ? matchingShapes[0].properties : undefined;
   const datedNode = !selection?.reference && selectedShape ? nodes.get(`gw:${selectedShape.code}`) : undefined;
   const referenceCode = (selection?.reference && selection.code) || territory?.iso || territory?.id || '';
-  const featureRecord = datedNode ?? nodes.get(`ref:${referenceCode}`) ?? frame?.coveredReferences?.[referenceCode];
+  const referenceNode = nodes.get(`ref:${referenceCode}`);
+  const featureRecord = datedNode ?? referenceNode ?? frame?.coveredReferences?.[referenceCode];
   const datedUnit = datedNode?.unit;
   const unitId = datedUnit || (!datedNode ? referenceCode : '');
   const sourceUnit = unitId ? compassFrame?.units[unitId] : undefined;
@@ -517,6 +518,7 @@ export function App() {
   const reichEnded = layer === 'territories' && focus?.id === 'nazi-germany' && year === reichEndYear;
   const selectedLabel = focus?.territory === selectedId && layer === 'territories'
     ? focus.label : datedNode?.label || (selection?.code && selectedShape && !selection.reference ? selectedShape.label : '')
+      || (selection?.reference ? selection.label || referenceNode?.label : '')
       || territory?.name || exactNode?.label || selection?.label || '';
   const allRecords = records?.area === selectedId ? records.entries : undefined;
   const active = useMemo(() => recordsInYear(allRecords ?? [], year, through), [allRecords, year, through]);

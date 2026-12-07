@@ -2,6 +2,8 @@
 
 Malaysia is 66th in the surface-area queue. This initial review covers 1526–2026 across the peninsula, northern Borneo and the federal government. Portuguese officials whose terms cross the start of the window retain their original dates. The database uses `m49-458` for federal Malaysia from 1963 and a separate scope for the prior Federation of Malaya. [WorldStatesmen, Malaysia](https://www.worldstatesmen.org/Malaysia.htm) · [Archontology, Polity Style](https://www.archontology.org/nations/malaysia/01_polity.php)
 
+The political feature review follows the territory’s historical scopes and evaluates the annual institutional and economic evidence from 1800 through 6 December 2026. [Malaysia political feature review](malaysia-compass-review.md)
+
 ## Authorities and territorial scope
 
 | Period and scope | Records and evidence |
