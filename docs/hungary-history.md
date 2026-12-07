@@ -1,6 +1,6 @@
 # Hungary authority history
 
-Hungary is 107th in the surface-area research queue. This initial review adds 321 authority records and 49 historical and subnational scopes from 1526 onward. It keeps earlier starts for terms that continue across the boundary and links to the existing Transylvanian, Banat and Ottoman records. [Research scope](world-history.md#research-order)
+Hungary is 107th in the surface-area research queue. This initial review adds 321 authority records and 49 historical and subnational scopes from 1526 onward. It keeps earlier starts for terms that continue across the boundary and links to the existing Transylvanian, Banat and Ottoman records. [Research scope](world-history.md#research-order) · [Political feature review for 1800–2026](hungary-compass-review.md)
 
 ## Historical and regional authority
 
