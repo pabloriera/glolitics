@@ -2696,7 +2696,7 @@ Follow up on early local scopes and economic evidence, the final date of the 201
 - [x] Review all 16 features through 6 December 2026 against the documented Indigenous, Commonwealth, national and transitional jurisdictions.
 - [x] Compare original annual readings and verified civil government, election and economic policy implementation within their scope.
 - [x] Verify exact decisions in both atlas exports, SQLite and README coverage.
-- [ ] Check the historical and recent feature evidence in Playwright.
+- [x] Check the historical and recent feature evidence in Playwright.
 - [ ] Integrate the verified Liberia review into the published atlas.
 
 ### Bulgaria political compass review from 1800

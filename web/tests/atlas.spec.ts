@@ -2273,3 +2273,53 @@ test('shows Honduras’s scoped institutions and implemented 2026 programme in b
   await expect(territory.getByText(/2,452 drought-affected households/)).toBeVisible();
   await expect(territory.getByText(/L94.1 million and MSMEs received L108.9 million/)).toBeVisible();
 });
+
+test('keeps Liberia’s settlement, Commonwealth and early Republic dates distinct', async ({ page }) => {
+  await openAtlas(page, '?year=1822&view=network&node=ref:LBR&feature=authority');
+  const graph = governmentEvidence(page);
+  const territory = evidence(page);
+  await expect(graph.getByText('Christopolis (Monrovia)', { exact: true })).toBeVisible();
+
+  await yearField(page).fill('1846');
+  await yearField(page).press('Enter');
+  await expect(graph.getByRole('heading', { name: 'Commonwealth of Liberia', exact: true })).toBeVisible();
+  await yearField(page).press('ArrowRight');
+  const name = 'Republic of Liberia before Maryland’s incorporation';
+  await expect(graph.getByRole('heading', { name, exact: true })).toBeVisible();
+  await page.getByRole('button', { name: 'Territory', exact: true }).click();
+  await expect(territory.getByRole('heading', { name, exact: true })).toBeVisible();
+});
+
+test('keeps Liberia’s 2005 election alternative alongside the transitional office dates', async ({ page }) => {
+  await openAtlas(page, '?year=2005&view=network&node=gw:450&feature=elected-executive');
+  const graph = governmentEvidence(page);
+  const territory = evidence(page);
+  const executive = '[data-feature="elected-executive"] dd';
+  for (const [mode, panel] of [['Network', graph], ['Territory', territory]] as const) {
+    await page.getByRole('button', { name: mode, exact: true }).click();
+    await expect(panel.getByRole('heading', { name: 'Liberia during the postwar election transition', exact: true })).toBeVisible();
+    await expect(panel.locator(executive)).toHaveText('—');
+    await panel.getByText('Territory review', { exact: true }).click();
+    await expect(panel.getByText('Original source value').locator('..')).toHaveText('Original source value · 1.00');
+    await expect(panel.getByText(/16 January 2006 presidential swearing-in/)).toBeVisible();
+  }
+  await yearField(page).press('ArrowRight');
+  await expect(territory.locator(executive)).toHaveText('1.00');
+  await page.getByRole('button', { name: 'Network', exact: true }).click();
+  await expect(graph.locator(executive)).toHaveText('1.00');
+});
+
+test('shows Liberia’s modeled economic fallback and reviewed authority continuation', async ({ page }) => {
+  await openAtlas(page, '?year=2026&view=network&node=ref:LBR&feature=economic');
+  const graph = governmentEvidence(page);
+  const territory = evidence(page);
+  await expect(graph.locator('[data-feature="economic"] dd')).toHaveText(/^≈\s*-0.38$/);
+  await expect(graph.locator('[data-feature="authority"] dd')).toHaveText(/^≈\s*-0.31$/);
+  for (const [mode, panel] of [['Network', graph], ['Territory', territory]] as const) {
+    await page.getByRole('button', { name: mode, exact: true }).click();
+    await panel.getByText('Territory review', { exact: true }).click();
+    await expect(panel.getByText(/Continuation of the same price constraint/)).toBeVisible();
+  }
+  await expect(territory.locator('.compass-numbers strong').first()).toHaveText(/^≈\s*-0.38$/);
+  await expect(territory.locator('.compass-numbers strong').nth(1)).toHaveText(/^≈\s*-0.31$/);
+});
