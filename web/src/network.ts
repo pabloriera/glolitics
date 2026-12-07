@@ -27,6 +27,7 @@ export type NetworkNode = FeatureRecord & {
 export type NetworkFrame = {
   version: number; year: number; nodes: NetworkNode[]; links: [string, string, NetworkNode['geography']][];
   coveredReferences?: Record<string, FeatureRecord>;
+  foregroundReferences?: string[];
 };
 
 export type FeatureStyle = { color: string; strength: number };

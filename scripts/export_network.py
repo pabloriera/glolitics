@@ -32,6 +32,9 @@ REFERENCES_IN_PLACE_OF_DATED_BOUNDARIES = {
     "840": ((1898, 1899, 1942, 1943, 1944), ("PHL",)),
     # The protectorate outline retains western districts transferred to Thai rule during the war.
     "811": (range(1941, 1947), ("KHM",)),
+    # The modern-size 1889 outline predates the civil colony. The same geometry
+    # omits adjoining districts of the later Eritrea Governorate.
+    "531": ((1889, *range(1936, 1941)), ("ERI",)),
 }
 METHOD = "https://github.com/pabloriera/glolitics/blob/main/docs/government-network.md"
 SOURCES = {
@@ -175,6 +178,8 @@ def capital_override(seats, unit, year, label, seat, point, source):
 
 
 def historical_label(code, year, label):
+    if code == "531" and 1886 <= year <= 1888:
+        return "Italian coastal concessions at Assab"
     if code == "365":
         if year <= 1916:
             return "Russian Empire"
@@ -295,6 +300,10 @@ def export_network(territories, last_year, compass, priors, geography, features,
         if early_greek_reference:
             # The Ottoman geometry overlaps a separately observed revolutionary jurisdiction.
             covered.discard("GRC")
+        # V-Dem also measures Eritrea separately within this Ethiopian extent.
+        eritrea_overlay = 1952 <= year <= 1992
+        if eritrea_overlay:
+            covered.discard("ERI")
         references = set(geography["references"]) - covered
         for key in sorted(references):
             area, label, capital, point, locator = geography["references"][key]
@@ -326,6 +335,18 @@ def export_network(territories, last_year, compass, priors, geography, features,
                     "Its dated outline starts in 1829, and Ottoman authority is recorded separately.",
                     METHOD.rsplit("/", 1)[0] + "/greece-history.md",
                 ]
+            if key == "ERI" and (eritrea_overlay or replacement_reference_units("531", year)):
+                if year == 1889:
+                    scope = "This present-day reference locates Italian expansion before the Eritrean civil colony was established on 1 January 1890. Different areas remained under separate local authorities."
+                elif 1936 <= year <= 1940:
+                    scope = "The institutional source describes the Eritrea Governorate in Italian East Africa. This present-day geographic reference omits adjoining districts that it administered."
+                elif year <= 1961:
+                    scope = "This present-day reference shows the separately observed Eritrean member institutions. The larger dated Ethiopian outline includes both federal components."
+                elif year <= 1990:
+                    scope = "This present-day reference shows the separately observed Eritrean territorial institutions after the federation ended in November 1962. The dated Ethiopian extent and its broader observations remain available."
+                else:
+                    scope = "The Eritrean provisional government exercised authority from May 1991. This present-day reference locates that jurisdiction. V-Dem's publisher classification continues the Ethiopian territorial phase until formal independence in 1993."
+                result["seriesNote"] = [scope, METHOD.rsplit("/", 1)[0] + "/eritrea-compass-review.md"]
             nodes.append(result)
         reference_links = geography["referenceLinks"]
         if year < MALAYSIAN_BORNEO_FIRST_FEATURE_YEAR:
@@ -340,6 +361,8 @@ def export_network(territories, last_year, compass, priors, geography, features,
             reference_areas_with_links.discard("BGD")
         if early_greek_reference:
             reference_areas_with_links.discard("GRC")
+        if eritrea_overlay:
+            reference_areas_with_links.discard("ERI")
         links.extend([f"ref:{left}", f"ref:{right}", "reference"] for left, right in reference_links
                      if left in reference_areas_with_links and right in reference_areas_with_links)
         ids = {item["id"] for item in nodes}
@@ -363,6 +386,8 @@ def export_network(territories, last_year, compass, priors, geography, features,
             attach_reviews(item, by_unit.get(unit), decisions)
         frame = {"version": 1, "year": year, "nodes": nodes, "links": links,
                  "coveredReferences": covered_references}
+        if eritrea_overlay:
+            frame["foregroundReferences"] = ["ERI"]
         write(f"network/{year}", frame)
         annual[year] = {"nodes": len(nodes), "seats": sum(bool(item["seat"]) for item in nodes),
                         "datedNodes": len(dated), "links": len(links), "datedLinks": len(geometry["links"]),
