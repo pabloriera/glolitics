@@ -2316,4 +2316,6 @@
 
 - [x] Check historical jurisdiction and global source scope, including precolonial authorities, colonial administration and competing civil-war governments.
 - [x] Identify separately sourced implemented economic measures across 2020–2021 and through 6 December 2026.
-- [ ] Verify the sixteen annual features in both atlas exports, check the database and README, and test the browser views.
+- [x] Verify all 3,632 feature-years in both atlas exports, check SQLite and the README, and test colonial sovereignty, the 2010 source alternatives and 2020–2021 evidence on desktop and mobile.
+- [ ] Integrate the verified Côte d’Ivoire decisions into the published atlas.
+- [ ] Expand comparable precolonial and colonial programme evidence, dated local wartime administration, and direct national institutional measurements for 2026.

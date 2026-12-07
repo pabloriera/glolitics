@@ -820,3 +820,57 @@ test('makes Grand Duchy of Finland readings accessible alongside the Russian Emp
   await page.getByLabel('Color by').selectOption('authority');
   await expect(territory.getByText('Present-day geographic reference', { exact: true })).toBeVisible();
 });
+
+test('follows Côte d’Ivoire’s dated colonial scope and competing national administrations', async ({ request }) => {
+  const compass = await request.get('data/compass.json');
+  expect(compass.ok()).toBeTruthy();
+  const { frames } = await compass.json();
+  const govt = async (year: number) => {
+    const response = await request.get(`data/network/${year}.json`);
+    expect(response.ok()).toBeTruthy();
+    const frame: NetworkFrame = await response.json();
+    return frame.nodes.find(({ id }) => id === 'gw:437');
+  };
+
+  const [protectorate, colony, federation, autonomy, republic, crisis] = await Promise.all([
+    govt(1892), govt(1893), govt(1933), govt(1959), govt(1960), govt(2010),
+  ]);
+  expect(protectorate?.unit).toBeNull();
+  expect(colony?.unit).toBe('CIV');
+  expect(colony?.vector[10]).toBe(0);
+  expect(federation?.label).toBe('Côte d’Ivoire within French West Africa');
+  expect(federation?.vector[1]).toBe(frames[1933].units.CIV.y[0]);
+  expect(autonomy?.vector[10]).toBe(0);
+  expect(republic?.vector[10]).toBe(1);
+  expect(crisis?.compass[0]).toMatchObject({ source: 'estimate' });
+  expect(crisis?.economicAlternatives).toEqual(expect.arrayContaining([expect.arrayContaining([-0.75, 'gli', 'Laurent Gbagbo'])]));
+  expect(frames[2010].units.CIV.x).toBeUndefined();
+});
+
+test('shows Ivorian colonial sovereignty evidence in both atlas views', async ({ page }) => {
+  test.setTimeout(90_000);
+  await page.goto('?year=1959&view=network&node=gw:437&feature=sovereignty');
+  const graph = governmentEvidence(page);
+  await expect(graph.getByRole('heading', { name: 'Autonomous Republic of Côte d’Ivoire' })).toBeVisible({ timeout: 45_000 });
+  await expect(graph.locator('[data-feature="sovereignty"] dd')).toHaveText('0.00');
+  await page.getByRole('button', { name: 'Territory', exact: true }).click();
+  const territory = evidence(page);
+  await expect(territory.getByRole('heading', { name: 'Autonomous Republic of Côte d’Ivoire' })).toBeVisible();
+  await territory.getByText('Territory review', { exact: true }).click();
+  await expect(territory.getByText(/External sovereignty remains zero/)).toBeVisible();
+});
+
+test('keeps Côte d’Ivoire’s reviewed economic coordinate comparable across 2020 and 2021', async ({ page }) => {
+  test.setTimeout(90_000);
+  await page.goto('?year=2020&area=m49-384&feature=economic');
+  const territory = evidence(page);
+  await expect(territory.locator('.compass-numbers strong').first()).toHaveText('0.00', { timeout: 45_000 });
+  await territory.getByText('Territory review', { exact: true }).click();
+  await expect(territory.getByText('Alternative economic reading').locator('..')).toHaveText('Alternative economic reading · 0.00 · Ouattara');
+  await yearField(page).fill('2021');
+  await yearField(page).press('Enter');
+  await expect(territory.locator('.compass-numbers strong').first()).toHaveText('0.00');
+  await expect(territory.getByText('Patrick Achi', { exact: true }).first()).toBeVisible();
+  const compassEvidence = territory.getByRole('region', { name: 'Political compass evidence' });
+  await expect(compassEvidence.getByRole('link', { name: /November 2021 implementation report/ })).toBeVisible();
+});
