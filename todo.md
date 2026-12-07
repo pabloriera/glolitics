@@ -2480,8 +2480,9 @@
 ### Romania political compass review from 1800
 
 - [x] Reconcile the original Wallachian and national series with the union, warfare and changing territorial scope. [Romania political feature review](docs/romania-compass-review.md)
-- [ ] Review 16 political features across dated institutions and implemented economic policies through 6 December 2026.
-- [ ] Verify the exact decisions and original alternatives in Territory and Network, SQLite and README coverage.
+- [x] Review 16 political features across dated institutions and implemented economic policies through 6 December 2026.
+- [x] Verify the exact 3,632 feature-year decisions and original alternatives in both atlas exports, SQLite and the README.
+- [ ] Check wartime scope and recent programme evidence in Territory and Network on desktop and mobile.
 - [ ] Integrate the verified decisions into the published atlas.
 
 

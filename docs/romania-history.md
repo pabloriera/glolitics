@@ -2,6 +2,8 @@
 
 Romania ranks 81st in the surface-area research queue. Modern Romania is `m49-642` in the shared `data/world-history` database. Its initial review includes historical territories now divided among several countries, joint governments, foreign occupations and contested authority. Early rows retain terms that began before 1526 when they carried into the research window.
 
+The [Romania political feature review](romania-compass-review.md) links the applicable governing jurisdictions to the original and reviewed atlas features from 1800.
+
 ## Historical scope
 
 - **Wallachia and Moldavia.** The princely records include Radu of Afumați and Ștefăniță at the start of the window, successive Ottoman-era dynasties and Phanariot appointments, and the 1859 double election of Alexandru Ioan Cuza. The two principalities kept their institutions during the personal union, before their united institutions began operating in 1862. The historic Moldavian scope crosses the present borders of Romania, Moldova and Ukraine. The data link to the shared Bukovyna record for the northern region annexed by the Habsburgs. Russian and Austrian administration has a separate scope. [Wallachia](https://www.britannica.com/place/Walachia) · [Moldavia](https://www.britannica.com/place/Moldavia) · [Political and legal chronology](https://www.archontology.org/nations/romania/01_polity.php)
