@@ -1082,6 +1082,40 @@ test('keeps separately scoped Polish readings through partitions and occupation'
   await expect(evidence(page).getByText('Present-day geographic reference', { exact: true })).toBeVisible();
 });
 
+test('shows Uganda’s pre-independence features on the protectorate in both views', async ({ page }) => {
+  await openAtlas(page, '?year=1894&view=network&node=gw:500&feature=sovereignty');
+  const graph = governmentEvidence(page);
+  const area = evidence(page);
+  await expect(graph.getByRole('heading', { name: 'Uganda Protectorate', exact: true })).toBeVisible();
+  await expect(graph.getByText('Kampala', { exact: true })).toBeVisible();
+  await expect(graph.locator('[data-feature="sovereignty"] dd')).toHaveText('0.00');
+  await expect(graph.locator('[data-feature="civil-liberties"] dd')).toHaveText('—');
+  await page.getByRole('button', { name: 'Territory', exact: true }).click();
+  await expect(area.getByRole('heading', { name: 'Uganda Protectorate', exact: true })).toBeVisible();
+  await expect(area.locator('[data-feature="sovereignty"] dd')).toHaveText('0.00');
+  await expect(area.locator('[data-feature="civil-liberties"] dd')).toHaveText('—');
+});
+
+test('retains Uganda’s originals during Obote’s constitutional takeover in both views', async ({ page }) => {
+  await openAtlas(page, '?year=1966&view=network&node=gw:500&feature=electoral-index');
+  const graph = governmentEvidence(page);
+  const area = evidence(page);
+  const field = (panel: typeof graph, feature: string) => panel.locator(`[data-feature="${feature}"] dd`);
+  await expect(field(graph, 'electoral-index')).toHaveText('—');
+  await expect(field(graph, 'elected-executive')).toHaveText('—');
+  await expect(field(graph, 'elected-legislature')).toHaveText('0.00');
+  await graph.getByText('Territory review', { exact: true }).click();
+  await expect(graph.getByText('Original source value').locator('..')).toHaveText('Original source value · 0.17');
+  await page.getByRole('button', { name: 'Territory', exact: true }).click();
+  await expect(field(area, 'electoral-index')).toHaveText('—');
+  await expect(field(area, 'elected-executive')).toHaveText('—');
+  await area.getByText('Territory review', { exact: true }).click();
+  await expect(area.getByText('Original source value').locator('..')).toHaveText('Original source value · 0.17');
+  await yearField(page).press('ArrowRight');
+  await expect(area.getByText('Original source value').locator('..')).toHaveText('Original source value · 0.50');
+  await expect(field(area, 'elected-legislature')).toHaveText('1.00');
+});
+
 test('preserves Oman’s consultative Shura evidence across the 2011 lawmaking transition', async ({ page }) => {
   await openAtlas(page, '?year=2010&view=network&node=gw:698&feature=elected-legislature');
   const graph = governmentEvidence(page);
