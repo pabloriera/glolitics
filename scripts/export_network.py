@@ -270,7 +270,7 @@ def export_network(territories, last_year, compass, priors, geography, features,
                 result["label"] = "Hungary dated extent including wartime territorial changes"
                 result["seriesNote"] = [
                     "V-Dem excludes the temporarily annexed territories. The separately labeled Hungary geographic reference carries the scoped observations. This dated outline preserves CShapes geography and adjacency.",
-                    METHOD.rsplit("/", 1)[0] + "/hungary-compass-review.md",
+                    METHOD.rsplit("/", 1)[0] + "/hungary-history.md",
                 ]
                 result["vector"] = [None] * len(FEATURES)
                 result["compass"] = [None, None]
@@ -375,7 +375,7 @@ def export_network(territories, last_year, compass, priors, geography, features,
                 else:
                     result["label"] = "Hungarian half of the Dual Monarchy geographic reference"
                     note = "The Hungarian institutional series describes Transleithania, including lands outside this present-day reference. The common Austro-Hungarian institutions and the combined dated outline remain separate."
-                result["seriesNote"] = [note, METHOD.rsplit("/", 1)[0] + "/hungary-compass-review.md"]
+                result["seriesNote"] = [note, METHOD.rsplit("/", 1)[0] + "/hungary-history.md"]
             if key == "BEN" and year < 1900:
                 result["label"] = "Benin geographic reference"
                 if year < 1892:

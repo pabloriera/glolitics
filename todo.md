@@ -1891,6 +1891,7 @@
 - [x] Integrate the Cuba, Guatemala and Iceland reviews in surface-area order. Verify 392,960 feature-years, exact SQLite intervals, colonial, federal, personal union and contemporary scopes, unchanged boundaries and retained dated links in all 227 frames.
 - [x] Verify the combined register, exact decisions, geographic references, original boundaries, SQLite and README. Pass 19 Python checks and 14 production Playwright checks on desktop and mobile, including the Cuba transfer, Guatemalan accessions, Icelandic institutional scope and contemporary authority estimates.
 - [x] Publish the thirty-seventh release and verify the source merge on `main`. Match the live register, application, original boundaries, Iceland authority file and twenty-one Network frames to the audited build. Pass twelve production release cases and six public release cases in both atlas views on desktop and mobile. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
+- [x] Stage South Korea, Hungary and Portugal historical geography. Verify the Seoul and provisional Busan seats, separate Hungarian imperial and wartime scopes, and Portugal’s European regency and divided mainland. Compare the original boundaries and retained links across all 227 frames, and pass the focused Portugal case and six historical cases in both views on desktop and mobile.
 - [ ] Integrate the South Korea, Hungary and Portugal feature reviews in surface-area order. Verify their imperial, occupation, divided, postwar and contemporary jurisdictions.
 - [ ] Verify the combined register, geographic references and original boundaries, rebuild SQLite and README, and check both views on desktop and mobile.
 - [ ] Publish the thirty-eighth release and verify the source merge on `main`, public atlas files and production browser cases.
@@ -2751,7 +2752,7 @@ Follow up on early local scopes and economic evidence, the final date of the 201
 
 ### Hungary political feature review from 1800
 
-- [ ] Verify the Habsburg, Dual Monarchy, 1918–1920, occupation, 1956 and modern governing and geographic scopes.
+- [x] Verify the Habsburg, Dual Monarchy, 1918–1920, occupation, 1956 and modern governing and geographic scopes.
 - [ ] Audit all sixteen features through 6 December 2026 with the original sources and uncertainties preserved.
 - [ ] Check implemented economic measures at the 2020–2021 coverage boundary and under the 2026 government.
 - [ ] Verify exact atlas exports, SQLite, README coverage and desktop and mobile checks.
