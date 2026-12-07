@@ -1831,6 +1831,9 @@
 - [x] Integrate Italy, the Philippines and Burkina Faso in surface-area order. Reconcile the independent historical jurisdictions in both atlas views and preserve the original source observations alongside the reviewed decisions.
 - [x] Validate 276,736 feature-years, preserved colonial graph links across the Upper Volta partition, SQLite and README. Pass 14 focused desktop and mobile Playwright cases covering Italy, the Philippines and Burkina Faso, plus Poland and Malaysia regressions.
 - [ ] Publish the twenty-sixth release and verify the source merge on `main` and the live atlas files.
+- [ ] Integrate the New Zealand, Gabon and Ecuador feature reviews in surface-area order, preserving scoped readings for earlier jurisdictions, the original source alternatives and current evidence gaps.
+- [ ] Validate the combined feature register and historical joins in Territory and Network, rebuild SQLite and README, and run production browser checks.
+- [ ] Publish the twenty-seventh release and verify the source merge on `main` and the live atlas files.
 - [x] Verify that Peru’s review register matches the documented 2022 and 2025 programme selections.
 
 ### Russia political compass review from 1800
