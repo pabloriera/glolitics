@@ -2340,3 +2340,11 @@
 - [x] Validate all 3,632 feature-years in both atlas exports, SQLite and README. Playwright verifies Norway’s 1905 independence frame and the selected and original 1941 legislative evidence in both atlas views.
 - [ ] Integrate the verified Norway decisions into the published atlas.
 - [ ] Research early economic programmes, comparable wartime policy, independent Svalbard, Jan Mayen and Sámi features, and newly released 2026 institutional observations.
+
+### Côte d’Ivoire political compass review from 1800
+
+- [x] Check historical jurisdiction and global source scope, including precolonial authorities, colonial administration and competing civil-war governments.
+- [x] Identify separately sourced implemented economic measures across 2020–2021 and through 6 December 2026.
+- [x] Verify all 3,632 feature-years in both atlas exports, check SQLite and the README, and test colonial sovereignty, the 2010 source alternatives and 2020–2021 evidence on desktop and mobile.
+- [ ] Integrate the verified Côte d’Ivoire decisions into the published atlas.
+- [ ] Expand comparable precolonial and colonial programme evidence, dated local wartime administration, and direct national institutional measurements for 2026.
