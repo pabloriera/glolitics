@@ -1841,6 +1841,9 @@
 - [x] Integrate Guinea, the United Kingdom and Uganda in surface-area order. Verify 298,528 feature-years in Territory and Network, including Uganda’s original 1966–1970 executive-election values. Rebuild SQLite and verify the README summary.
 - [x] Pass eight focused desktop and mobile Playwright cases for Guinea’s colonial geography, the UK and Irish references, and Uganda’s protectorate and constitutional records.
 - [x] Publish the twenty-eighth release and verify the source merge on `main`. Match the live register, application, boundary files and ten Network frames to the audited build. Pass eight local release checks and five live release checks in both atlas views on desktop and mobile. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
+- [ ] Integrate Ghana, Romania and Laos in surface-area order. Verify their historical jurisdiction and boundary transitions and preserve the original source observations and gaps.
+- [ ] Validate the combined feature register and geographic references in Territory and Network, rebuild SQLite and README, and run production browser checks.
+- [ ] Publish the twenty-ninth release and verify the source merge on `main` and the live atlas files.
 - [x] Verify that Peru’s review register matches the documented 2022 and 2025 programme selections.
 
 ### Russia political compass review from 1800
