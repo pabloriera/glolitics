@@ -2199,3 +2199,10 @@
 - [x] Verify the candidate decisions, both atlas exports, shared SQLite build and README summary.
 - [x] Integrate the verified Turkmenistan decisions into both atlas exports.
 - [ ] Find dated comparative evidence for earlier jurisdictions, the unresolved recent economic years and the remaining 2026 institutional features.
+
+### Morocco political compass review from 1800
+
+- [x] Review the Sultanate, separate protectorates and Tangier, the independent Kingdom and Western Sahara across all 16 source features.
+- [x] Compare actual economic policy implementation across the 2020 dataset cutoff and the 2021 and 2026 cabinet changes.
+- [x] Verify the database, README coverage and all 3,632 annual decisions in both atlas exports.
+- [ ] Extend historical local economic evidence and compare the remaining institutional features when new 2026 releases are available. [Morocco feature review](docs/morocco-compass-review.md)
