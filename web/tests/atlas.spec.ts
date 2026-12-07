@@ -1353,3 +1353,53 @@ test('preserves the national UK node through the Irish transition and on the mod
     id: 'ref:GBR', seat: 'London', label: 'United Kingdom of Great Britain and Northern Ireland',
   });
 });
+
+test('preserves Senegal’s colonial suffrage readings and originals across 1956', async ({ page }) => {
+  await openAtlas(page, '?year=1955&view=network&node=gw:433&feature=female-suffrage');
+  const graph = governmentEvidence(page);
+  const territory = evidence(page);
+  const femaleSuffrage = '[data-feature="female-suffrage"] dd';
+  await expect(graph.getByRole('heading', { name: 'French overseas territory of Senegal' })).toBeVisible();
+  await expect(graph.getByText('Saint-Louis (Senegal administration)', { exact: true })).toBeVisible();
+  await expect(graph.locator(femaleSuffrage)).toHaveText('—');
+  await graph.getByText('Territory review', { exact: true }).click();
+  await expect(graph.getByText('Original source value').locator('..')).toHaveText('Original source value · 1.00');
+  await page.getByRole('button', { name: 'Territory', exact: true }).click();
+  await expect(territory.locator(femaleSuffrage)).toHaveText('—');
+  await territory.getByText('Territory review', { exact: true }).click();
+  await expect(territory.getByText('Original source value').locator('..')).toHaveText('Original source value · 1.00');
+  await yearField(page).press('ArrowRight');
+  await expect(territory.locator(femaleSuffrage)).toHaveText('1.00');
+  await page.getByRole('button', { name: 'Network', exact: true }).click();
+  await expect(graph.locator(femaleSuffrage)).toHaveText('1.00');
+});
+
+test('exposes Senegal’s 1959 component separately from the Mali Federation', async ({ page }) => {
+  await openAtlas(page, '?year=1959&view=network&node=ref:SEN&feature=authority');
+  const graph = governmentEvidence(page);
+  const territory = evidence(page);
+  const name = 'Senegal component of the Mali Federation';
+  await expect(graph.getByRole('heading', { name, exact: true })).toBeVisible();
+  await expect(graph.getByText('Dakar (Senegal component)', { exact: true })).toBeVisible();
+  await expect(graph.locator('[data-feature="authority"] dd')).toHaveText('0.37');
+  await expect(graph.getByText('Land neighbors (0)', { exact: true })).toBeVisible();
+  await page.getByRole('button', { name: 'Territory', exact: true }).click();
+  await expect(territory.getByRole('heading', { name, exact: true })).toBeVisible();
+  await expect(territory.locator('.compass-numbers strong').nth(1)).toHaveText('+0.37');
+});
+
+test('uses Senegal’s reviewed 2026 policy and labeled authority estimate in both views', async ({ page }) => {
+  await openAtlas(page, '?year=2026&view=network&node=ref:SEN&feature=economic');
+  const graph = governmentEvidence(page);
+  const territory = evidence(page);
+  await expect(graph.getByRole('heading', { name: 'Senegal', exact: true })).toBeVisible();
+  await expect(graph.locator('[data-feature="economic"] dd')).toHaveText('-0.38');
+  await expect(graph.locator('[data-feature="authority"] dd')).toHaveText(/^≈/);
+  await graph.getByText('Territory review', { exact: true }).click();
+  await expect(graph.getByText(/nationwide groundnut price floor in use/)).toBeVisible();
+  await page.getByRole('button', { name: 'Territory', exact: true }).click();
+  await expect(territory.locator('.compass-numbers strong').first()).toHaveText('-0.38');
+  await expect(territory.locator('.compass-numbers strong').nth(1)).toHaveText(/^≈/);
+  await territory.getByText('Territory review', { exact: true }).click();
+  await expect(territory.getByText(/nationwide groundnut price floor in use/)).toBeVisible();
+});

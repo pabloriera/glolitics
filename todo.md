@@ -2464,7 +2464,9 @@
 
 ### Senegal political compass review from 1800
 
-- [ ] Match all 16 features to the documented local, colonial, federal and independent authorities through 6 December 2026.
-- [ ] Evaluate local sources against the original global readings and verify recent implemented economic policies and institutional changes.
-- [ ] Verify the exact decisions in both atlas exports, SQLite and README coverage.
+- [x] Match all 16 features to the documented local, colonial, federal and independent authorities through 6 December 2026.
+- [x] Evaluate local sources against the original global readings and verify recent implemented economic policies and institutional changes.
+- [x] Verify all 3,632 feature-years in both atlas exports, SQLite and README coverage.
+- [x] Check the 1956 suffrage transition, 1959 Federation component and 2026 programme and authority estimate in desktop Playwright.
 - [ ] Integrate the verified decisions into the published atlas.
+- [ ] Develop separately scoped earlier institutional measures, verify further economic domains for 2020 and 2022–2025, and check direct 2026 institutions when comparable sources are available. [Senegal political feature review](docs/senegal-compass-review.md)
