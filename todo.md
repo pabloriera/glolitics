@@ -2135,3 +2135,11 @@
 - [x] Compare economic evidence around the 2020 source cutoff and through 6 December 2026.
 - [x] Verify the database, README coverage and both atlas exports.
 - [ ] Research comparable local economic and institutional measurements, 2009–2015 programmes and 2026 institutional source updates. [Madagascar compass review](docs/madagascar-compass-review.md)
+
+### Kenya political compass review from 1800
+
+- [x] Verify dated coastal, protectorate, colonial, national and county jurisdictions across all 16 atlas features. [Kenya compass review](docs/kenya-compass-review.md)
+- [x] Review implemented national economic measures and competing evidence through 6 December 2026.
+- [x] Validate the candidate decisions, both atlas views, the SQLite build and README coverage.
+- [ ] Integrate the verified Kenya decisions into both published atlas views.
+- [ ] Research early local institutions, a comparable second 2022 economic domain, and direct 2026 institutional measurements.
