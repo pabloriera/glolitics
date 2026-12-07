@@ -2,6 +2,8 @@
 
 This is the initial review for the Democratic People’s Republic of Korea, ranked 97th by surface area. It covers the period from 1526 onward. Pre-partition authorities have geographic links to both modern Korean states, so the Republic of Korea review can reuse them. The geographic links describe the scope of the historical sources and the dates reflect the governing offices or control recorded by each source. [Research scope](world-history.md#research-order)
 
+The [North Korea political feature review](north-korea-compass-review.md) records comparative source choices and local implementation evidence from 1800 through 6 December 2026.
+
 ## Historical and subnational authorities
 
 - The Joseon royal chronology begins with Jungjong, whose reign crosses 1526. It includes named regents and distinguishes Gojong’s royal and imperial roles. The 1907 records distinguish the crown prince’s delegated authority, the effective change of ruler and his subsequent formal enthronement. [Annals of the Joseon Dynasty](https://sillok.history.go.kr/) · [Joseon kings](https://archontology.org/nations/korea/00_1392_1897_s.php) · [Korean emperors](https://www.archontology.org/nations/korea/00_1897_1910_s.php)

@@ -2617,8 +2617,9 @@ Follow up on early local scopes and economic evidence, the final date of the 201
 
 ### North Korea political compass review from 1800
 
-- [ ] Review all 16 features through 6 December 2026 across the recorded Korean, colonial, occupation and national jurisdictions.
-- [ ] Compare source observations against civilian policy implementation, documented government changes, and scope of access.
-- [ ] Verify all feature-year decisions in both atlas exports, SQLite and README coverage.
+- [x] Review all 16 features through 6 December 2026 across the recorded Korean, colonial, occupation and national jurisdictions.
+- [x] Compare source observations against civilian policy implementation, documented government changes, and scope of access.
+- [x] Verify all 3,632 feature-year decisions in both atlas exports, SQLite and README coverage.
 - [ ] Check scoped reference and feature parity in Playwright.
 - [ ] Integrate the verified review into the published atlas.
+- [ ] Extend northern local measures before partition and verified region-specific implementation and current institutional data. [North Korea political feature review](docs/north-korea-compass-review.md)
