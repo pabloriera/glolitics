@@ -289,6 +289,10 @@ def export_network(territories, last_year, compass, priors, geography, features,
         if bengal_reference:
             # Preserve the larger British Indian or Pakistani geometry and expose the eastern reference.
             covered.discard("BGD")
+        northern_korea_reference = year <= 1944
+        if northern_korea_reference:
+            # The peninsula-wide outline and institutional series have a broader historical scope.
+            covered.discard("PRK")
         references = set(geography["references"]) - covered
         for key in sorted(references):
             area, label, capital, point, locator = geography["references"][key]
@@ -313,6 +317,13 @@ def export_network(territories, last_year, compass, priors, geography, features,
                     "The comparative Bangladesh series begins in 1971.",
                     METHOD.rsplit("/", 1)[0] + "/bangladesh-history.md",
                 ]
+            if key == "PRK" and northern_korea_reference:
+                result["seriesNote"] = [
+                    "The geographic reference locates the northern portion of the Korean peninsula. "
+                    "The earlier observed series describes the combined Korean jurisdiction. "
+                    "Separate directly measured northern institutions begin during the 1945 occupation.",
+                    METHOD.rsplit("/", 1)[0] + "/north-korea-history.md",
+                ]
             nodes.append(result)
         reference_links = geography["referenceLinks"]
         if year < MALAYSIAN_BORNEO_FIRST_FEATURE_YEAR:
@@ -325,6 +336,8 @@ def export_network(territories, last_year, compass, priors, geography, features,
             reference_areas_with_links.discard("SEN")
         if bengal_reference:
             reference_areas_with_links.discard("BGD")
+        if northern_korea_reference:
+            reference_areas_with_links.discard("PRK")
         links.extend([f"ref:{left}", f"ref:{right}", "reference"] for left, right in reference_links
                      if left in reference_areas_with_links and right in reference_areas_with_links)
         ids = {item["id"] for item in nodes}

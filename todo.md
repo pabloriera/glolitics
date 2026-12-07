@@ -2614,3 +2614,11 @@ Follow up on early local scopes and economic evidence, the final date of the 201
 - [x] Review all 16 features and implemented economic and institutional measures through 6 December 2026.
 - [x] Verify the exact decisions in SQLite, the README and both atlas exports, and check both map views in Playwright.
 - [x] Integrate the verified Tajikistan decisions into the published atlas.
+
+### North Korea political compass review from 1800
+
+- [ ] Review all 16 features through 6 December 2026 across the recorded Korean, colonial, occupation and national jurisdictions.
+- [ ] Compare source observations against civilian policy implementation, documented government changes, and scope of access.
+- [ ] Verify all feature-year decisions in both atlas exports, SQLite and README coverage.
+- [ ] Check scoped reference and feature parity in Playwright.
+- [ ] Integrate the verified review into the published atlas.
