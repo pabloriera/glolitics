@@ -2,6 +2,8 @@
 
 Greece ranks 94th in the surface-area research queue. Its modern geographic reference is `m49-300`. This initial review starts in 1526 and preserves the original start dates of tenures already in progress. Historical authorities are attached to the territory they governed. Ottoman and Venetian records keep their regional scope, while the shared imperial and republic records provide wider context.
 
+The [Greece political feature review](greece-compass-review.md) evaluates 16 features across the documented governing jurisdictions from 1800 to 6 December 2026.
+
 ## Authority and geographic coverage
 
 - **Mainland and Aegean authorities.** The Ottoman Morea, Mani beys, Thessaly and Selanik walis, Yanya pashalik, Western Thrace and the Duchy of the Archipelago have separate records. Yanya also links to Albania. Early interregional officeholders are recorded under the relevant Ottoman or Venetian administration. The Morea military conquest began in 1685, its Venetian civil administration has a separate succession, and Ottoman control returned in 1715. [Mainland and island chronology](https://www.worldstatesmen.org/Greece.html) · [Ottoman rule](https://www.britannica.com/place/Greece/Greece-under-Ottoman-rule)
