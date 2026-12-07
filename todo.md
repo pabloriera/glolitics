@@ -2311,3 +2311,12 @@
 - [x] Verify all 3,632 feature-years in both atlas exports, SQLite and README. Playwright checks the 1906–1907 legal and legislative split and the original wartime party evidence in both atlas views.
 - [ ] Integrate the verified Finland decisions into the published atlas.
 - [ ] Expand historical programme evidence before 1917 and in the disputed wartime frames, complete independent local features and boundaries, and review the other 2026 features when comparable observations appear.
+
+### Viet Nam political compass review from 1800
+
+- [x] Verify historic map and source identities for the Vietnamese Indochina component and the divided and unified state. [Viet Nam political compass review](docs/viet-nam-compass-review.md)
+- [x] Verify the 16 features against dynastic, colonial, competing occupation and republic jurisdictions, and post-unification sources.
+- [x] Compare national implemented economic programmes across the 2020 source boundary and through 6 December 2026.
+- [x] Verify both atlas views, the exact decisions and README summary.
+- [ ] Integrate the verified Viet Nam decisions into the published atlas.
+- [ ] Research comparable local and colonial measurements before 1945, separately scoped contested and provincial authorities, and direct nationwide institutional measurements for 2026.

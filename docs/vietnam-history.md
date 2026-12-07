@@ -21,6 +21,8 @@ For the **15 March 2026** election, Resolution 232/NQ-HĐBCQG lists 500 elected 
 
 Trần Thanh Mẫn was re-elected as National Assembly chair on **6 April 2026**. The Assembly elected Tô Lâm state president and Lê Minh Hưng prime minister the following day. Tô Lâm’s re-election as Communist Party general secretary in January is a separate record. Lê Minh Hưng’s April statements set out priorities for the state and private sectors, infrastructure and a green transition, and pledged investment in education and grassroots health care. The database records those as announced priorities. An earlier entry associates the 1986 adoption of Đổi Mới with the Sixth Party Congress. [2026 officeholders](https://en.baochinhphu.vn/top-four-leaders-of-viet-nam-111260408095328246.htm) · [April program](https://en.baochinhphu.vn/new-prime-minister-promises-to-build-incorruptible-disciplined-steadfast-and-responsible-government-11126040716520149.htm) · [Đổi Mới](https://link.springer.com/chapter/10.1007/978-3-030-49974-7_2)
 
+The political feature follow-up documents the historical source scopes, divided governments and modern economic evidence from 1800 to 6 December 2026. [Viet Nam political compass review](viet-nam-compass-review.md)
+
 ## Query three concurrent governments in 1970
 
 ```sql
