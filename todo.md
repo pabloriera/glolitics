@@ -1858,6 +1858,7 @@
 - [x] Verify the combined register, geographic references, SQLite and README. Pass ten focused desktop and mobile Playwright cases and twelve production release checks in both atlas views on desktop and mobile.
 - [x] Publish the thirty-first release and verify the source merge on `main`. Match the live register, application, boundary files and nineteen Network frames to the audited build. Pass twelve local release checks and six public release checks in both atlas views on desktop and mobile. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
 - [x] Stage Suriname and verify 334,848 feature-years in Territory and Network. Check the original colonial and 1987 electoral readings, the Tigri boundary evidence, comparable 2020–2021 programmes and the 2026 estimate. Rebuild SQLite and verify README.
+- [x] Stage Tunisia and verify 338,480 feature-years in Territory and Network. Check the original 1881 sovereignty flag, the separately scoped 1942 wartime institutions, the independent monarchy and the consistent recent economic programme. Verify SQLite and README.
 - [ ] Integrate Suriname, Tunisia and Bangladesh in surface-area order. Verify the colonial, protectorate, partition and independence scopes and preserve original source observations and gaps.
 - [ ] Validate the combined feature register and geographic references in Territory and Network, rebuild SQLite and README, and run production browser checks.
 - [ ] Publish the thirty-second release and verify the source merge on `main` and the live atlas files.
