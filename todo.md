@@ -1821,7 +1821,9 @@
 - [x] Verify all 241,616 feature-years across both exports for Germany, the Republic of the Congo and Finland. Check all 108 Grand Duchy frames, the 1812 capital change, the 1917 transition and the preserved Russian imperial network connections.
 - [x] Verify the twenty-third release on the public atlas and confirm the source merge on `main`. Match the live register and sampled files to the build. Pass 18 focused Playwright cases and ten live cases on desktop and mobile covering Germany, the Republic of the Congo and Finland in both views. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
 - [x] Stage Viet Nam and Malaysia and verify 249,216 annual decisions in both exports. Check the separate northern reference and southern readings, the 1975 boundary transition, and the distinct Malaysian and Singaporean cases in the federation.
-- [ ] Continue with Viet Nam, Malaysia, Norway and the remaining areas in the surface-area queue.
+- [x] Verify all 252,848 feature-years across both exports for Viet Nam, Malaysia and Norway. Check the original Norwegian 1941 reading, all five occupation frames, the independent Norwegian institution readings during the union, and the 2026 continuity estimate.
+- [ ] Verify the twenty-fourth release on the public atlas and confirm the source merge on `main`.
+- [ ] Continue with Côte d’Ivoire, Poland, Oman and the remaining areas in the surface-area queue.
 - [x] Verify that Peru’s review register matches the documented 2022 and 2025 programme selections.
 
 ### Russia political compass review from 1800
