@@ -1863,6 +1863,9 @@
 - [x] Integrate the Suriname and Tunisia feature reviews in surface-area order and verify 338,480 feature-years in Territory and Network. Include the verified Bangladesh historical geography. Continue the Bangladesh feature review with the next release.
 - [x] Verify the combined register, geographic references, SQLite and README. Pass four focused desktop and mobile Playwright cases and eleven production release checks in both atlas views on desktop and mobile.
 - [ ] Publish the thirty-second release and verify the source merge on `main` and the live atlas files.
+- [ ] Integrate the Bangladesh, Nepal and Tajikistan feature reviews in surface-area order. Verify separately scoped colonial, royal, Soviet and contemporary authorities and preserve original source observations and gaps.
+- [ ] Validate the combined feature register and geographic references in Territory and Network, rebuild SQLite and README, and run production browser checks.
+- [ ] Publish the thirty-third release and verify the source merge on `main` and the live atlas files.
 - [x] Verify that Peru’s review register matches the documented 2022 and 2025 programme selections.
 
 ### Russia political compass review from 1800
