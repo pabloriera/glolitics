@@ -6,6 +6,8 @@ MALAYSIAN_BORNEO_FIRST_FEATURE_YEAR = 1964
 REFERENCES_IN_PLACE_OF_DATED_BOUNDARIES = {
     # The early colonial outline already uses the boundary established by the 1899 award.
     "110": (range(1886, 1899), ("GUY",)),
+    # This outline combines separately administered mandate states and omits Alexandretta.
+    "652": (range(1920, 1939), ("SYR",)),
     # Sweden and Norway retained separate national institutions under the shared sovereign.
     "380": (range(1816, 1905), ("SWE", "NOR")),
     # Early French Congo geometry combines jurisdictions and changes extent before 1906.
@@ -255,6 +257,9 @@ def export_network(territories, last_year, compass, priors, geography, features,
         # V-Dem measures the Byelorussian SSR in 1990 before a dated Belarus polygon exists.
         if year == 1990:
             covered.discard("BLR")
+        # The Ottoman outline includes the local provinces and the post-Ottoman administration.
+        if year <= 1919:
+            covered.discard("SYR")
         # Separate Irish institutions have a coded series before the treaty-date polygon.
         if 1919 <= year <= 1920:
             covered.discard("IRL")

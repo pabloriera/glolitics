@@ -2526,3 +2526,15 @@
 - [x] Check the 1956 suffrage transition, 1959 Federation component and 2026 programme and authority estimate in desktop Playwright.
 - [ ] Integrate the verified decisions into the published atlas.
 - [ ] Develop separately scoped earlier institutional measures, verify further economic domains for 2020 and 2022–2025, and check direct 2026 institutions when comparable sources are available. [Senegal political feature review](docs/senegal-compass-review.md)
+
+### Syria political feature review from 1800
+
+- [x] Review all 16 atlas features through 6 December 2026 against Ottoman, mandate, united, independent and concurrent governing scopes.
+- [x] Restore and test the published 1945 and 1959–1960 Syrian effective-leader readings.
+- [x] Verify the dates and geographic reach of the published institutional and leader readings.
+- [x] Compare actually implemented economic programmes at the 2020–2021 and recent annual anchors and check the 2026 authority evidence.
+- [x] Validate exact decisions in both atlas views, SQLite and README coverage.
+- [x] Run the focused Syria Chromium case against the exact staged candidate.
+- [ ] Integrate the verified review and retain open scope and evidence gaps.
+
+Follow up on Ottoman and mandate local policy evidence, legislative operation under the early Federation and mandate, 2022–2024 programme implementation, and 2026 institution and exercise-of-authority evidence in individual districts. See [Syria political feature review](docs/syria-compass-review.md).
