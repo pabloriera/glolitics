@@ -2442,7 +2442,7 @@
 
 ### Laos political compass review from 1800
 
-- [ ] Audit sixteen features for the separately governed kingdoms, protectorate, wartime authorities and national governments.
-- [ ] Review implemented policies and comparable institutional evidence through 6 December 2026.
-- [ ] Verify both staged atlas exports, the shared database and README.
+- [x] Audit sixteen features for the separately governed kingdoms, protectorate, wartime authorities and national governments.
+- [x] Review implemented policies and comparable institutional evidence through 6 December 2026.
+- [x] Verify both staged atlas exports, the shared database and README.
 - [ ] Integrate the verified Laos decisions into the published atlas.
