@@ -210,6 +210,9 @@ def export_network(territories, last_year, compass, priors, geography, features,
         # The imperial outline covers Finland, whose Grand Duchy institutions have a separate series.
         if 1816 <= year <= 1916 and "y" in reading["units"].get("FIN", {}):
             covered.discard("FIN")
+        # A combined dated outline includes areas outside the northern Viet Nam source series.
+        if (1945 <= year <= 1953 or year == 1975) and "y" in reading["units"].get("VNM", {}):
+            covered.discard("VNM")
         if year < 1946:
             # Separate dated Borneo shapes cover the modern locator for Malaysia.
             covered.discard("MYS")

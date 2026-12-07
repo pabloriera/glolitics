@@ -814,7 +814,7 @@ test('makes Grand Duchy of Finland readings accessible alongside the Russian Emp
 
   await page.getByRole('button', { name: 'Territory', exact: true }).click();
   const territory = evidence(page);
-  await expect(territory.getByRole('heading', { name: 'Finland', exact: true })).toBeVisible();
+  await expect(territory.getByRole('heading', { name: 'Grand Duchy of Finland', exact: true })).toBeVisible();
   await expect(territory.locator('[data-feature="elected-legislature"] dd')).toHaveText('—');
   await expect(territory.locator('[data-feature="sovereignty"] dd')).toHaveText('0.00');
   await page.getByLabel('Color by').selectOption('authority');
@@ -839,7 +839,8 @@ test('joins Vietnamese institutions only to the matching dated geography', async
   expect(node(colonial, '815')?.compass[1]).toMatchObject({ source: 'vdem' });
   expect(node(parallel, '815')?.unit).toBeNull();
   expect(node(parallel, '815')?.compass[1]).toMatchObject({ source: 'estimate' });
-  expect(parallel.coveredReferences?.VNM?.vector[1]).toBe(frames[1949].units.VNM.y[0]);
+  expect(parallel.nodes.find(({ id }) => id === 'ref:VNM')).toMatchObject({ unit: 'VNM', geography: 'reference', seat: null });
+  expect(parallel.nodes.find(({ id }) => id === 'ref:VNM')?.vector[1]).toBe(frames[1949].units.VNM.y[0]);
   expect(frames[1949].units['vdem-35'].y[0]).toBe(0.624);
 
   expect(node(divided, '816')?.label).toBe('Democratic Republic of Viet Nam');
@@ -848,6 +849,7 @@ test('joins Vietnamese institutions only to the matching dated geography', async
   expect(node(divided, '817')?.vector[1]).toBe(frames[1954].units['cow-817'].y[0]);
   expect(node(transition, '816')?.unit).toBeNull();
   expect(node(transition, '817')).toBeUndefined();
+  expect(transition.nodes.find(({ id }) => id === 'ref:VNM')?.vector[1]).toBe(frames[1975].units.VNM.y[0]);
   expect(frames[1975].units['cow-817'].y[0]).toBe(0.056);
   expect(node(unified, '816')?.label).toBe('Socialist Republic of Viet Nam');
   expect(node(unified, '816')?.vector[1]).toBe(frames[1976].units.VNM.y[0]);
@@ -865,7 +867,11 @@ test('shows the separate northern score in both Viet Nam map views', async ({ pa
 });
 
 test('opens a reference panel for Viet Nam during the competing 1949 governments', async ({ page }) => {
-  await openAtlas(page, '?year=1949&area=m49-704&feature=authority');
+  await openAtlas(page, '?year=1949&view=network&node=ref:VNM&feature=authority');
+  const graph = governmentEvidence(page);
+  await expect(graph.getByRole('heading', { name: 'Democratic Republic of Viet Nam (geographic reference)', exact: true })).toBeVisible();
+  await expect(graph.locator('[data-feature="authority"] dd')).toHaveText('0.39');
+  await page.getByRole('button', { name: 'Territory', exact: true }).click();
   const territory = evidence(page);
   await expect(territory.locator('.compass-numbers strong').nth(1)).toHaveText('+0.39');
   await expect(territory.getByText('Present-day geographic reference', { exact: true })).toBeVisible();
