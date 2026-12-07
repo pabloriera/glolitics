@@ -1835,6 +1835,9 @@
 - [x] Integrate the New Zealand, Gabon and Ecuador feature reviews in surface-area order, preserving scoped readings for earlier jurisdictions, the original source alternatives and current evidence gaps.
 - [x] Verify 287,632 feature-years, historical joins, SQLite and README. Pass four focused desktop and mobile Playwright cases for the New Zealand Crown seats and Ecuador’s withheld 1978 suffrage observations.
 - [x] Publish the twenty-seventh release and verify the source merge on `main`. Match the live register, application, boundary files and nine Network frames to the audited build. Pass ten local release checks and five live release checks in both atlas views on desktop and mobile. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
+- [ ] Integrate Guinea, the United Kingdom and Uganda in surface-area order. Verify their colonial, transitional and constitutional scopes and preserve the original source alternatives.
+- [ ] Validate the combined feature register and geographic references in Territory and Network, rebuild SQLite and README, and run production browser checks.
+- [ ] Publish the twenty-eighth release and verify the source merge on `main` and the live atlas files.
 - [x] Verify that Peru’s review register matches the documented 2022 and 2025 programme selections.
 
 ### Russia political compass review from 1800
