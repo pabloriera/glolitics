@@ -2438,3 +2438,11 @@
 - [ ] Compare actual economic measures under the 2020–2021 and 2025–2026 governments and check the current institutional scope.
 - [ ] Validate dated geography, the feature decisions in both atlas views, SQLite and README coverage.
 - [ ] Integrate the verified review and preserve unresolved years or scopes for follow-up.
+
+
+### Laos political compass review from 1800
+
+- [ ] Audit sixteen features for the separately governed kingdoms, protectorate, wartime authorities and national governments.
+- [ ] Review implemented policies and comparable institutional evidence through 6 December 2026.
+- [ ] Verify both staged atlas exports, the shared database and README.
+- [ ] Integrate the verified Laos decisions into the published atlas.
