@@ -2060,3 +2060,11 @@
 - [x] Verify the database build, README coverage, and both atlas views.
 - [x] Integrate the verified Türkiye decisions into both atlas exports.
 - [ ] Research Ottoman, early republican and local economic policy evidence, the GLI gaps, and comparable 2026 institutions.
+
+### Somalia political compass review from 1800
+
+- [x] Review the governing scopes and all 16 atlas features for Somalia and the separate Somaliland reference. [Somalia and Somaliland compass review](docs/somalia-compass-review.md)
+- [x] Verify implemented economic policies, institutional transitions and limits of geographic attribution through 6 December 2026.
+- [x] Verify the database, README summary, and dated Somaliland source join, and validate all 7,264 feature-years in both atlas exports.
+- [ ] Integrate the verified Somalia and Somaliland decisions in the published atlas.
+- [ ] Find comparable 2024 year-end implementation and pre-1960 economic evidence, comparable 2026 institutional readings, and cross-source geographic links and scopes for separately governed and disputed areas.

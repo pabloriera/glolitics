@@ -6,6 +6,7 @@ import sqlite3
 import tempfile
 from collections import defaultdict
 from contextlib import closing
+from itertools import chain
 from pathlib import Path
 
 from build_world_history import build
@@ -22,6 +23,29 @@ OUT = ROOT / "web/public/data"
 def extract(name):
     with gzip.open(REFERENCE / (name + ".json.gz"), "rt", encoding="utf-8") as source:
         return json.load(source)
+
+
+def join_somaliland_series(crosswalk, features):
+    # V-Dem v16 §2.2.12 and LIED v6.9 COW 521 use a separate series outside the union.
+    # The pinned V-Dem observations stop before the 1960 union and resume in 1991.
+    for year in chain(range(1887, 1960), range(1991, 2026)):
+        date = str(year)
+        source_unit = "lied-cow-521" if year < 1900 else "vdem-139"
+        lied = features["lied"].get(date, {})
+        if (row := lied.get(source_unit)) is None or row[1:3] != [521, 139] or "SOL" in lied:
+            raise ValueError(f"Unexpected Somaliland LIED identity in {year}")
+        lied["SOL"] = row
+
+        if year >= 1900:
+            vdem = features["vdem"].get(date, {})
+            rows = crosswalk.get(date, [])
+            identities = [index for index, row in enumerate(rows) if row[0] == source_unit or row[3] == "139"]
+            if (len(identities) != 1 or rows[identities[0]] != [source_unit, "", "", "139"]
+                    or any(row[0] == "SOL" for row in rows)
+                    or (row := vdem.get(source_unit)) is None or row[1] != 139 or "SOL" in vdem):
+                raise ValueError(f"Unexpected Somaliland V-Dem identity in {year}")
+            rows[identities[0]] = ["SOL", "", "", "139"]
+            vdem["SOL"] = row
 
 
 def write(name, data):
@@ -197,6 +221,8 @@ def main():
     scores = extract("scores")
     alignment = extract("alignment")
     network_features = extract("network-features")
+    crosswalk = extract("compass-crosswalk")
+    join_somaliland_series(crosswalk, network_features)
     last_score_year = max(map(int, scores))
     latest = CHECKED_THROUGH.year
     with tempfile.TemporaryDirectory() as working:
@@ -209,7 +235,7 @@ def main():
             decisions, reviews = load_reviews(db, latest, supplemental)
             compass, priors = export_compass(
                 db, territories, CHECKED_THROUGH, extract, write, economic, institutional, supplemental, alignment,
-                decisions, reviews, network_features,
+                decisions, reviews, network_features, crosswalk,
             )
             export_review_progress(db, decisions, latest, supplemental, write)
             write(f"coverage-{latest}", audit(db, territories, authorities, compass, last_score_year, alignment))
