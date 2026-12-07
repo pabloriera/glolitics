@@ -2283,3 +2283,11 @@
 - [x] Validate all 3,632 feature-years in both atlas exports, SQLite and README. Playwright verifies selected and original source values across the 1951 and 1952 year-end transition in both views.
 - [ ] Integrate the verified Japan review into the published atlas.
 - [ ] Research domain, Ainu, Ryukyu and other regional programme evidence, economic programmes before 1946 and during 2024, and comparable direct 2026 institutional readings.
+
+### Malaysia political compass review from 1800
+
+- [ ] Verify all 16 features across local authorities, colonial arrangements, wartime occupation, Malaya and federal Malaysia through 6 December 2026.
+- [x] Verify Malaya and Singapore reference geography in both atlas views at the historical boundaries. Reuse the separately committed Congo reference helper.
+- [ ] Verify implemented economic policy evidence across the 2020–2021 and 2025–2026 anchors.
+- [ ] Verify the exact decisions in both atlas exports, the SQLite build and README coverage.
+- [ ] Integrate the verified decisions into the published atlas.
