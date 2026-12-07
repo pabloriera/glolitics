@@ -2225,3 +2225,10 @@
 - [x] Verify the exact decisions in both atlas exports, the database build and README summary.
 - [x] Integrate the verified Uzbekistan decisions into both atlas exports.
 - [ ] Find additional early local institutional measurements, 2022–2024 programme implementation and comparable 2026 auxiliary data.
+
+### Paraguay political compass review from 1800
+
+- [x] Verify the 16 features across late Spanish rule, the Paraguayan republic, wartime and other overlapping jurisdictions.
+- [x] Compare economic implementation at the 2020 cutoff and through 6 December 2026.
+- [x] Verify all 3,632 annual feature decisions in both atlas exports, the database build and README summary.
+- [ ] Find the original 2026 Senate decision, comparable 2026 institutional measurements, local governance evidence, and comparable economic evidence for early regimes and the 1880s land sales. [Paraguay political compass review](docs/paraguay-compass-review.md)
