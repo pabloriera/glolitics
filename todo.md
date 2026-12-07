@@ -2086,3 +2086,10 @@
 - [x] Verify the database, README summary and all 3,632 reviewed feature-years in both atlas exports.
 - [x] Integrate the verified Myanmar decisions into both atlas exports.
 - [ ] Research dated historical local administrations and early economic programmes, independently document local authority and control after 2021, and establish comparable institutional readings through December 2026.
+
+### Ukraine political compass review from 1800
+
+- [x] Verify the imperial, competing independence-era, Soviet, independent and occupied jurisdictions across all 16 features.
+- [x] Compare economic evidence around the 2020 source cutoff and through 6 December 2026.
+- [x] Verify the database, README coverage and both atlas exports.
+- [ ] Research pre-independence institutional measures, 1994–2004 economic programmes and locality-level features for occupation jurisdictions. [Ukraine compass review](docs/ukraine-compass-review.md)

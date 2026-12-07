@@ -1380,7 +1380,7 @@ def verify(db):
     check(db.execute("""
         SELECT a.authority_basis, a.start_display, x.attested_year, x.source_id
         FROM authority_tenure a
-        LEFT JOIN authority_attestation x ON x.tenure_id = a.id
+        LEFT JOIN authority_attestation x ON x.tenure_id = a.id AND x.attested_year = 2025
         WHERE a.id IN ('ua-donetsk-ukraine-constitutional', 'ua-donetsk-russian-claim',
                        'ua-donetsk-russian-occupation')
         ORDER BY a.authority_basis
