@@ -333,6 +333,10 @@ def export_network(territories, last_year, compass, priors, geography, features,
         if northern_korea_reference:
             # The peninsula-wide outline and institutional series have a broader historical scope.
             covered.discard("PRK")
+        azerbaijan_reference = year <= 1990
+        if azerbaijan_reference:
+            # Historical polygons for Russia and the Soviet Union include the Azerbaijani locator.
+            covered.discard("AZE")
         references = set(geography["references"]) - covered
         for key in sorted(references):
             area, label, capital, point, locator = geography["references"][key]
@@ -444,6 +448,24 @@ def export_network(territories, last_year, compass, priors, geography, features,
                     scope = ("The reference locates the sovereign Guatemalan State and subsequent Republic before the first dated "
                              "CShapes frame. Los Altos and locally exercised authority have separate geographic and governing histories.")
                 result["seriesNote"] = [scope, METHOD.rsplit("/", 1)[0] + "/guatemala-history.md"]
+            if key == "AZE":
+                if year <= 1917:
+                    scope = ("The reference locates several former khanates, provinces and local jurisdictions. "
+                             "Persian, Russian and local administrations have separately dated authority. "
+                             "There is no directly observed common political series for this reference before 1990.")
+                elif year <= 1990:
+                    scope = ("This present-day geographic reference locates the dated Azerbaijan Democratic Republic or "
+                             "Azerbaijan Soviet Socialist Republic alongside larger imperial and union outlines. "
+                             "V-Dem begins its separate Azerbaijani institutional series in 1990 under the Azerbaijan SSR.")
+                elif year <= 2022:
+                    scope = ("The November 2020 agreement and subsequent district transfers changed actual territorial reach. "
+                             "V-Dem includes transferred districts and continues to exclude the separately administered "
+                             "breakaway region through this phase. The map uses a present-day national reference.")
+                else:
+                    scope = ("Azerbaijani territorial control changed in September 2023. Displacement, subsequent "
+                             "local administration and external claims have distinct dated records. "
+                             "The national feature readings describe national institutions.")
+                result["seriesNote"] = [scope, METHOD.rsplit("/", 1)[0] + "/azerbaijan-history.md"]
             nodes.append(result)
         reference_links = geography["referenceLinks"]
         if year < MALAYSIAN_BORNEO_FIRST_FEATURE_YEAR:
@@ -468,6 +490,8 @@ def export_network(territories, last_year, compass, priors, geography, features,
             reference_areas_with_links.discard("PRK")
         if year < 1886:
             reference_areas_with_links.difference_update(("LBR", "GTM"))
+        if azerbaijan_reference:
+            reference_areas_with_links.discard("AZE")
         links.extend([f"ref:{left}", f"ref:{right}", "reference"] for left, right in reference_links
                      if left in reference_areas_with_links and right in reference_areas_with_links)
         ids = {item["id"] for item in nodes}
@@ -493,6 +517,8 @@ def export_network(territories, last_year, compass, priors, geography, features,
                  "coveredReferences": covered_references}
         if eritrea_overlay:
             frame["foregroundReferences"] = ["ERI"]
+        if year == 1990:
+            frame["foregroundReferences"] = ["AZE"]
         write(f"network/{year}", frame)
         annual[year] = {"nodes": len(nodes), "seats": sum(bool(item["seat"]) for item in nodes),
                         "datedNodes": len(dated), "links": len(links), "datedLinks": len(geometry["links"]),

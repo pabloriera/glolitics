@@ -2737,3 +2737,11 @@ Follow up on early local scopes and economic evidence, the final date of the 201
 - [x] Review all 16 features and independently documented policy implementation through 6 December 2026.
 - [x] Verify the exact decisions in SQLite, the README and both atlas exports, and check both map views in Playwright.
 - [x] Integrate the verified decisions into the published atlas.
+
+### Azerbaijan political compass review from 1800
+
+- [x] Check the khanates, imperial transfers, republic, Soviet and national geographic frames and maintain separate Nakhchivan and Karabakh scopes.
+- [ ] Review all 16 features through 6 December 2026 against original comparative sources and dated local governing institutions.
+- [ ] Verify implemented economic measures, original alternative readings and recent institutional changes.
+- [ ] Check the exact decisions in both atlas exports, SQLite, README coverage and desktop and mobile Playwright.
+- [ ] Integrate the verified Azerbaijan review into the published atlas.
