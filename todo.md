@@ -1823,7 +1823,9 @@
 - [x] Stage Viet Nam and Malaysia and verify 249,216 annual decisions in both exports. Check the separate northern reference and southern readings, the 1975 boundary transition, and the distinct Malaysian and Singaporean cases in the federation.
 - [x] Verify all 252,848 feature-years across both exports for Viet Nam, Malaysia and Norway. Check the original Norwegian 1941 reading, all five occupation frames, the independent Norwegian institution readings during the union, and the 2026 continuity estimate.
 - [ ] Verify the twenty-fourth release on the public atlas and confirm the source merge on `main`.
-- [ ] Continue with Côte d’Ivoire, Poland, Oman and the remaining areas in the surface-area queue.
+- [x] Verify all 263,744 feature-years across both exports for Côte d’Ivoire, Poland and Oman. Check the Ivorian colonial and competing-authority readings, the Polish wartime geographic references and independent Danzig, and the Omani leadership and legislative transitions.
+- [ ] Verify the twenty-fifth release on the public atlas and confirm the source merge on `main`.
+- [ ] Continue with Italy, the Philippines, Burkina Faso and the remaining areas in the surface-area queue.
 - [x] Verify that Peru’s review register matches the documented 2022 and 2025 programme selections.
 
 ### Russia political compass review from 1800
