@@ -1300,3 +1300,22 @@ test('keeps Guinea source scope aligned through colonial and independent geograp
   await page.getByLabel('Color by').selectOption('authority');
   await expect(area.getByText('Present-day geographic reference', { exact: true })).toBeVisible();
 });
+
+test('preserves the national UK node through the Irish transition and on the modern reference', async ({ request }) => {
+  const frames = await Promise.all([1920, 1922, 1924, 2026].map(async (year) => {
+    const response = await request.get(`data/network/${year}.json`);
+    expect(response.ok()).toBeTruthy();
+    return await response.json() as NetworkFrame;
+  }));
+  const [union, partition, afterPartition, modern] = frames;
+  expect(union.nodes.find(({ unit }) => unit === 'GBR')).toMatchObject({ id: 'gw:200' });
+  expect(union.nodes.find(({ unit }) => unit === 'IRL')).toMatchObject({ id: 'ref:IRL', seat: 'Dublin' });
+  expect(partition.nodes.find(({ unit }) => unit === 'GBR')).toMatchObject({
+    id: 'ref:GBR', seat: 'London', label: 'United Kingdom institutions during the Irish transition',
+  });
+  expect(partition.nodes.find(({ unit }) => unit === 'IRL')).toMatchObject({ id: 'gw:205', seat: 'Dublin' });
+  expect(afterPartition.nodes.find(({ unit }) => unit === 'GBR')).toMatchObject({ id: 'gw:200' });
+  expect(modern.nodes.find(({ unit }) => unit === 'GBR')).toMatchObject({
+    id: 'ref:GBR', seat: 'London', label: 'United Kingdom of Great Britain and Northern Ireland',
+  });
+});

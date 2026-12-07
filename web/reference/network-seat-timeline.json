@@ -60,5 +60,6 @@
   {"unit":"GBR","from":1800,"through":1800,"label":"Kingdom of Great Britain","seat":"London","point":[-0.11667,51.5],"title":"UK Parliament · 1707 Act of Union","url":"https://www.parliament.uk/about/living-heritage/evolutionofparliament/legislativescrutiny/act-of-union-1707/"},
   {"unit":"GBR","from":1801,"through":1920,"label":"United Kingdom of Great Britain and Ireland","seat":"London","point":[-0.11667,51.5],"title":"Union with Ireland Act 1800, articles I–II","url":"https://www.legislation.gov.uk/apgb/Geo3/39-40/67/contents"},
   {"unit":"GBR","from":1921,"through":1923,"label":"United Kingdom institutions during the Irish transition","seat":"London","point":[-0.11667,51.5],"title":"V-Dem coding units · United Kingdom and Ireland","url":"https://www.v-dem.net/documents/72/countryunit_v16.pdf"},
+  {"unit":"GBR","from":1927,"through":2026,"label":"United Kingdom of Great Britain and Northern Ireland","seat":"London","point":[-0.11867,51.50194],"title":"UK Parliament · post-partition parliamentary title","url":"https://www.legislation.gov.uk/ukpga/Geo5/17-18/4/enacted"},
   {"unit":"IRL","from":1919,"through":1920,"label":"Ireland during the revolutionary period","seat":"Dublin","point":[-6.2614,53.343],"title":"V-Dem coding units · Ireland (81)","url":"https://www.v-dem.net/documents/72/countryunit_v16.pdf"}
 ]
