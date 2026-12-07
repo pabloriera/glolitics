@@ -343,6 +343,17 @@ def export_network(territories, last_year, compass, priors, geography, features,
                 else:
                     scope = "This present-day reference locates the colonial series during territorial consolidation. French administration, regional royal authorities and distinct coastal jurisdictions had different geographic reach."
                 result["seriesNote"] = [scope, METHOD.rsplit("/", 1)[0] + "/benin-compass-review.md"]
+            if key == "HND" and year < 1886:
+                if year < 1824:
+                    result["label"] = "Honduras geographic reference"
+                    scope = "This present-day reference locates separate Honduran provincial and coastal authorities. Published Guatemala observations for the wider jurisdiction do not measure these local authorities individually."
+                elif year < 1838:
+                    result["label"] = "State of Honduras in the Central American federation"
+                    scope = "This present-day reference locates the Honduran constituent state. The wider federation and its separately recorded government have a different geographic scope."
+                else:
+                    result["label"] = "Independent Honduras geographic reference"
+                    scope = "This present-day reference locates the independent Honduran institutional series. Separate authority over and claims to islands and coastal territory changed during these years."
+                result["seriesNote"] = [scope, METHOD.rsplit("/", 1)[0] + "/honduras-compass-review.md"]
             if key == "BFA" and volta_reference:
                 result["label"], scope = volta_reference
                 result["seriesNote"] = [scope, METHOD.rsplit("/", 1)[0] + "/burkina-faso-compass-review.md"]
