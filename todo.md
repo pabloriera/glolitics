@@ -2375,8 +2375,10 @@
 ### Italy political compass review from 1800
 
 - [x] Verify source scope and dated geography for pre-unification and unified Italy, the wartime kingdom and competing administrations, the republic and neighboring sovereign states.
-- [ ] Compare enacted and implemented Italian programmes at the 2020–2021 source gap, the 2022 cabinet change and through 6 December 2026.
-- [ ] Verify the sixteen annual features in both atlas exports, the SQLite database and README.
+- [x] Compare enacted and implemented Italian programmes at the 2020–2021 source gap, the 2022 cabinet change and through 6 December 2026.
+- [x] Verify 5,728 national and supplemental feature-years in both atlas exports, SQLite and README. Check wartime scope, independent microstates and the 1945 suffrage evidence with Playwright on desktop and mobile.
+- [ ] Integrate the verified Italy decisions into the published atlas.
+- [ ] Extend historical economic programme evidence, separately dated wartime control boundaries and comparable 2026 institutional observations.
 
 ### Philippines political feature review from 1800
 
