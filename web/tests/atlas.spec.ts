@@ -1264,3 +1264,44 @@ test('keeps New Zealand colonial features and documented seats in scope', async 
   await page.getByRole('button', { name: 'Territory', exact: true }).click();
   await expect(evidence(page).locator('[data-feature="judicial-checks"] dd')).toHaveText('0.92');
 });
+
+test('keeps Ghana coastal and colonial features distinct from the Togoland union', async ({ page, request }) => {
+  test.setTimeout(90_000);
+  const years = [1885, 1886, 1901, 1902, 1918, 1919, 1955, 1956, 1957];
+  const frames = new Map(await Promise.all(years.map(async (year) => {
+    const response = await request.get(`data/network/${year}.json`);
+    expect(response.ok()).toBeTruthy();
+    return [year, await response.json() as NetworkFrame] as const;
+  })));
+  for (const year of [1885, 1886, 1901, 1902, 1918, 1956]) {
+    const frame = frames.get(year)!;
+    expect(frame.nodes.find(({ id }) => id === 'ref:GHA')).toMatchObject({ unit: 'GHA', geography: 'reference' });
+    expect(frame.nodes.some(({ id }) => id === 'gw:452')).toBe(false);
+  }
+  expect(frames.get(1901)!.nodes.find(({ id }) => id === 'ref:GHA')?.seat).toBeNull();
+  expect(frames.get(1902)!.nodes.find(({ id }) => id === 'ref:GHA')).toMatchObject({
+    label: 'Coastal Gold Coast administration', seat: 'Accra (British colonial administration)',
+    evidence: { vdem: { record: '7' } },
+  });
+  expect(frames.get(1956)!.nodes.find(({ id }) => id === 'ref:GHA')?.label)
+    .toBe('Gold Coast before union with British Togoland');
+  for (const [year, label] of [[1919, 'Gold Coast colonial administration'], [1955, 'Gold Coast colonial administration'], [1957, 'Ghana']] as const) {
+    const frame = frames.get(year)!;
+    const node = frame.nodes.find(({ id }) => id === 'gw:452');
+    expect(node).toMatchObject({ unit: 'GHA', label, geography: 'cshapes' });
+    expect(node!.vector).toEqual(frame.coveredReferences!.GHA.vector);
+  }
+  for (const year of [1955, 1956, 1957]) {
+    expect(frames.get(year)!.nodes.find(({ id }) => id === 'gw:461')?.unit).not.toBe('GHA');
+  }
+
+  await openAtlas(page, '?year=1902&view=network&node=ref:GHA&feature=civil-liberties');
+  const graph = governmentEvidence(page);
+  await expect(graph.getByRole('heading', { name: 'Coastal Gold Coast administration' })).toBeVisible();
+  await expect(graph.locator('[data-feature="civil-liberties"] dd')).toHaveText('0.51');
+  await page.getByRole('button', { name: 'Territory', exact: true }).click();
+  const area = evidence(page);
+  await expect(area.locator('[data-feature="civil-liberties"] dd')).toHaveText('0.51');
+  await page.getByLabel('Color by').selectOption('authority');
+  await expect(area.getByText('Present-day geographic reference', { exact: true })).toBeVisible();
+});
