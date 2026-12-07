@@ -10,6 +10,8 @@ REFERENCES_IN_PLACE_OF_DATED_BOUNDARIES = {
     "484": (range(1886, 1906), ("COG",)),
     # Singapore has a separate institutional series while in the federation.
     "820": (range(1963, 1965), ("MYS", "SGP")),
+    # The prewar national outline spans several separately governed wartime areas.
+    "290": (range(1939, 1945), ("POL",)),
 }
 METHOD = "https://github.com/pabloriera/glolitics/blob/main/docs/government-network.md"
 SOURCES = {
@@ -216,6 +218,9 @@ def export_network(territories, last_year, compass, priors, geography, features,
         if year < 1946:
             # Separate dated Borneo shapes cover the modern locator for Malaysia.
             covered.discard("MYS")
+        # Imperial boundaries cover separately assessed Polish territories and institutions.
+        if 1816 <= year <= 1917:
+            covered.discard("POL")
         references = set(geography["references"]) - covered
         for key in sorted(references):
             area, label, capital, point, locator = geography["references"][key]

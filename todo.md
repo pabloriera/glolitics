@@ -2348,3 +2348,12 @@
 - [x] Verify all 3,632 feature-years in both atlas exports, check SQLite and the README, and test colonial sovereignty, the 2010 source alternatives and 2020–2021 evidence on desktop and mobile.
 - [ ] Integrate the verified Côte d’Ivoire decisions into the published atlas.
 - [ ] Expand comparable precolonial and colonial programme evidence, dated local wartime administration, and direct national institutional measurements for 2026.
+
+### Poland political feature review from 1800
+
+- [x] Compare all 16 features through 6 December 2026 with the partition, independent, wartime and postwar governing scopes. [Poland political feature review](docs/poland-compass-review.md)
+- [x] Verify the dated scope and independent Danzig across the partition and wartime boundary transitions. Playwright verifies Polish institutional feature parity and geographic reference captions in both views.
+- [x] Verify the implemented 2020–2021 and 2025–2026 economic programmes, the official 1918 suffrage decree and the midyear date of the published 2023 party reading.
+- [x] Validate all 3,632 exact candidate feature-years in both atlas exports, the SQLite build and README coverage.
+- [ ] Integrate the verified decisions into the published atlas.
+- [ ] Research local governing institutions and election history, pre-1945 and 2023–2024 economic programmes, and comparable 2026 direct institutional readings.
