@@ -2368,3 +2368,10 @@
 - [x] Validate all 3,632 feature-years in both atlas exports, SQLite and README. Desktop and mobile Playwright verify the selected and original Shura readings across the 2011 lawmaking transition.
 - [x] Integrate the verified Oman decisions into the published atlas.
 - [ ] Extend historical economy and inland or Dhofari comparisons, review further economic domains and compare direct 2026 institutional observations as they become available.
+
+### Ecuador political compass review from 1800
+
+- [ ] Audit 16 features across Indigenous and colonial authorities, Gran Colombia, the independent republic and recent succession.
+- [ ] Review implemented economic policy and contemporary institutional evidence through 6 December 2026.
+- [ ] Verify both staged atlas exports, the shared database and README.
+- [ ] Integrate the verified Ecuador decisions into the published atlas.
