@@ -2111,3 +2111,10 @@
 - [x] Validate the candidate decisions, both atlas views, the SQLite build and README coverage.
 - [ ] Integrate the verified Central African Republic decisions into both published atlas views.
 - [ ] Research early jurisdiction-specific measures, Ndoye cash transfers, operation of new mining companies, and comparable institutional features for 2026.
+
+### Ukraine political compass review from 1800
+
+- [x] Verify the imperial, competing independence-era, Soviet, independent and occupied jurisdictions across all 16 features.
+- [x] Compare economic evidence around the 2020 source cutoff and through 6 December 2026.
+- [x] Verify the database, README coverage and both atlas exports.
+- [ ] Research pre-independence institutional measures, 1994–2004 economic programmes and locality-level features for occupation jurisdictions. [Ukraine compass review](docs/ukraine-compass-review.md)

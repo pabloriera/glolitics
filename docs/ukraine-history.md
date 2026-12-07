@@ -17,6 +17,8 @@ The Central Election Commission’s final protocol for the **21 April 2019** pre
 
 Ukraine’s Constitution sets out the separate jurisdictions of the Autonomous Republic of Crimea and the city of Sevastopol. The UN Secretary-General’s report describes occupation authorities in Crimea, Sevastopol and certain areas of Donetsk, Kherson, Luhansk and Zaporizhzhia Oblasts in the second half of 2025. Its statements about administration apply to the areas described in each citation. The dates of the declarations of annexation and dated attestations of effective control are distinct fields. [Ukraine’s Constitution, arts. 133–139](https://www.constituteproject.org/constitution/Ukraine_2019) · [UN report A/HRC/62/59](https://ukraine.ohchr.org/sites/default/files/2026-06/A_HRC_62_59-EN.pdf)
 
+The UN monitoring mission’s October 2026 assessment separately identifies occupation property procedures in parts of four oblasts, Crimea and Sevastopol. The political compass review records how national feature sources limit their coverage to applicable Ukrainian institutions and publishes the recent policy evidence separately. [UN occupation property report, November 2026](https://ukraine.ohchr.org/sites/default/files/2026-11/Illegal%20confiscation%20of%20property%20in%20occupied%20territory%20of%20Ukraine.pdf) · [Ukraine political compass review](ukraine-compass-review.md)
+
 ## Query the sources for authority in Donetsk Oblast
 
 This query retrieves the Ukrainian constitutional jurisdiction, a Russian claim, and a dated report of effective Russian administration in parts of the oblast. The report preserves a bounded observation with open tenure dates.

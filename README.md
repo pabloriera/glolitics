@@ -44,7 +44,7 @@ The 2026 audit checks authority records through 6 December. All 195 sovereign co
 | Distinct collective governing bodies | 1,285 | 1,359 |
 | Ongoing governing tenures | 2,438 | 2,438 |
 | Claims to authority | 824 | 832 |
-| Cited source versions | 4,909 | 5,019 |
+| Cited source versions | 4,910 | 5,020 |
 | Average governing tenure | 3.7 years (25,878 tenures) | 3.8 years (25,929 tenures) |
 | Average collective governing tenure | 6.0 years (735 tenures) | 6.0 years (735 tenures) |
 
