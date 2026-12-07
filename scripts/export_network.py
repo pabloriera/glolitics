@@ -14,6 +14,8 @@ REFERENCES_IN_PLACE_OF_DATED_BOUNDARIES = {
     "484": (range(1886, 1906), ("COG",)),
     # The publisher reuses the independent outline while early colonial boundaries were forming.
     "438": (range(1894, 1919), ("GIN",)),
+    # A larger publisher outline appears during the settlement and colonial consolidation.
+    "434": ((1898, 1899), ("BEN",)),
     # Early Gold Coast geometry extends beyond the coastal source. The 1956 outline anticipates union.
     "452": ((*range(1886, 1919), 1956), ("GHA",)),
     # Singapore has a separate institutional series while in the federation.
@@ -173,6 +175,13 @@ def capital_override(seats, unit, year, label, seat, point, source):
 
 
 def historical_label(code, year, label):
+    if code == "434":
+        if 1895 <= year <= 1897:
+            return "French Dahomey and dependencies, partial dated extent"
+        if 1960 <= year <= 1974:
+            return "Republic of Dahomey"
+        if 1975 <= year <= 1989:
+            return "People’s Republic of Benin"
     if code == "365":
         if year <= 1916:
             return "Russian Empire"
@@ -297,6 +306,15 @@ def export_network(territories, last_year, compass, priors, geography, features,
             label, capital, point, seat_info = capital_override(seats, key, year, label, capital, point, "reference")
             result = node(reading["units"], features, priors[year], year, key, f"ref:{key}", area, label, capital, point,
                           "reference", seat_info)
+            if key == "BEN" and year < 1900:
+                result["label"] = "Benin geographic reference"
+                if year < 1892:
+                    scope = "This present-day reference contains distinct historical courts and coastal administrations. The comparative observations begin in 1892."
+                elif year <= 1894:
+                    scope = "This present-day reference locates French military and colonial expansion. The original LIED series is coded for the emerging colonial area. The contemporaneous royal and coastal authorities have distinct jurisdiction."
+                else:
+                    scope = "This present-day reference locates the colonial series during territorial consolidation. French administration, regional royal authorities and distinct coastal jurisdictions had different geographic reach."
+                result["seriesNote"] = [scope, METHOD.rsplit("/", 1)[0] + "/benin-compass-review.md"]
             if key == "BFA" and volta_reference:
                 result["label"], scope = volta_reference
                 result["seriesNote"] = [scope, METHOD.rsplit("/", 1)[0] + "/burkina-faso-compass-review.md"]
@@ -319,6 +337,8 @@ def export_network(territories, last_year, compass, priors, geography, features,
             reference_links = [pair for pair in reference_links if "MYS" not in pair or
                                all(unit not in pair for unit in ("BRN", "IDN"))]
         reference_areas_with_links = set(references)
+        if year < 1900:
+            reference_areas_with_links.discard("BEN")
         if volta_reference:
             reference_areas_with_links.discard("BFA")
         if year == 1959:
