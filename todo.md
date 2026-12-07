@@ -2728,7 +2728,7 @@ Follow up on early local scopes and economic evidence, the final date of the 201
 - [x] Review all 16 features through 6 December 2026 against original comparisons and dated Guatemalan records.
 - [x] Verify implemented annual economic measures and institutional continuity with independent and primary sources.
 - [x] Check the exact decisions in both atlas exports, SQLite and README coverage.
-- [ ] Check both atlas views in desktop and mobile Playwright.
+- [x] Check both atlas views in desktop and mobile Playwright.
 - [ ] Integrate the verified Guatemala review into the published atlas.
 
 ### Iceland political compass review from 1800
