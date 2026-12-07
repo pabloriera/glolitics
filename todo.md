@@ -2311,3 +2311,9 @@
 - [x] Verify all 3,632 feature-years in both atlas exports, SQLite and README. Playwright checks the 1906–1907 legal and legislative split and the original wartime party evidence in both atlas views.
 - [ ] Integrate the verified Finland decisions into the published atlas.
 - [ ] Expand historical programme evidence before 1917 and in the disputed wartime frames, complete independent local features and boundaries, and review the other 2026 features when comparable observations appear.
+
+### Côte d’Ivoire political compass review from 1800
+
+- [x] Check historical jurisdiction and global source scope, including precolonial authorities, colonial administration and competing civil-war governments.
+- [ ] Identify separately sourced implemented economic measures across 2020–2021 and through 6 December 2026.
+- [ ] Verify the sixteen annual features in both atlas exports, check the database and README, and test the browser views.
