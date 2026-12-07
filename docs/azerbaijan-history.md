@@ -2,6 +2,8 @@
 
 Azerbaijan is rank 111 in the surface-area research queue (`m49-031`). This initial review covers authorities in or affecting the present territory from 1526 through 2 December 2026. A reign already in progress in 1526 keeps its original start. The modern boundary is a geographic reference. Historical borders and effective control changed across the period. [World Statesmen](https://www.worldstatesmen.org/Azerbaijan.html) · [Encyclopaedia Iranica](https://www.iranicaonline.org/articles/azerbaijan-iv/) · [Archontology](https://www.archontology.org/nations/azerbaijan/)
 
+The separate political feature review follows national and local evidence from 1800 through 6 December 2026. [Azerbaijan political feature review](azerbaijan-compass-review.md)
+
 ## Territorial and institutional succession
 
 - The late Shirvanshah court, Safavid provinces of Shirvan and Qarabagh, Ottoman occupations and the regional khanates, sultanates, qadis and Armenian melikdoms have separate scopes. The local rosters give named khans and regents, split authorities at Shamakha and provincial governors where the evidence supports them. The Iranian and Ottoman central rulers are reused through geographic links. [Encyclopaedia Iranica](https://www.iranicaonline.org/articles/azerbaijan-iv/) · [World Statesmen](https://www.worldstatesmen.org/Azerbaijan.html)
