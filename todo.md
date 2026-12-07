@@ -2206,3 +2206,11 @@
 - [x] Examine the 2020 source cutoff, the 2026 horizon and actual delivery across independent policy domains. Verify and record the December vote and contradictory official accounts.
 - [x] Verify the database, README coverage and all 3,632 annual decisions in both atlas exports.
 - [ ] Trace the final Bougainville division record, extend early local measures and review the next 2026 institutional source releases. [Papua New Guinea review](docs/papua-new-guinea-compass-review.md)
+
+### Cameroon political compass review from 1800
+
+- [x] Review the 16 atlas features, local authorities, colonial and federal scopes, and the national source coverage through 6 December 2026. [Cameroon political compass review](docs/cameroon-compass-review.md)
+- [x] Verify national economic implementation for 2020, 2021 and 2026, preserve competing or uncertain readings, and reconcile the 1957–1959 elected legislature.
+- [x] Validate the database, README summary, and all 3,632 feature-years and dated federal geography labels in both atlas exports.
+- [ ] Integrate the verified decisions in the published atlas.
+- [ ] Extend early, 2022–2025 and region-specific economic evidence and independently observed 2026 institutions. Verify the appointment to the restored vice presidency from an official decree if issued.

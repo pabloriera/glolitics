@@ -1,6 +1,6 @@
 # Cameroon governing history
 
-Cameroon is **53rd** in the surface-area queue. This initial review covers **1526 onward** and follows political jurisdictions that intersect the modern country. Where a source supports an original accession before the cutoff, the database keeps that date. French and German histories and Wikidata helped identify place names, chiefdoms, and archives. [Shared tables](../data/world-history/) · [Coverage register](../data/world-history/coverage_review.csv) · [French discovery chronology](https://fr.wikipedia.org/wiki/Histoire_du_Cameroun) · [German discovery chronology](https://de.wikipedia.org/wiki/Kamerun_(Kolonie)) · [Wikidata](https://www.wikidata.org/wiki/Q1009)
+Cameroon is **53rd** in the surface-area queue. This initial review covers **1526 onward** and follows political jurisdictions that intersect the modern country. Where a source supports an original accession before the cutoff, the database keeps that date. French and German histories and Wikidata helped identify place names, chiefdoms, and archives. [Shared tables](../data/world-history/) · [Coverage register](../data/world-history/coverage_review.csv) · [Political compass and institutional review](cameroon-compass-review.md) · [French discovery chronology](https://fr.wikipedia.org/wiki/Histoire_du_Cameroun) · [German discovery chronology](https://de.wikipedia.org/wiki/Kamerun_(Kolonie)) · [Wikidata](https://www.wikidata.org/wiki/Q1009)
 
 | Period or jurisdiction | Evidence in the database | Research still open |
 | --- | --- | --- |
