@@ -557,3 +557,35 @@ test('shows the same northern Yemeni authority reading and source in both atlas 
   await expect(graph.getByRole('heading', { name: 'Republic of Yemen' })).toBeVisible();
   await expect(graph.locator('[data-feature="authority"] dd')).toHaveText('0.39');
 });
+
+test('shows the same mandate-era Iraqi authority reading in both atlas views', async ({ page }) => {
+  await openAtlas(page, '?year=1931&view=network&node=gw:645&feature=authority');
+  const heading = 'Iraq under British supervision';
+  const graph = governmentEvidence(page);
+  await expect(graph.getByRole('heading', { name: heading })).toBeVisible();
+  await expect(graph.locator('[data-feature="authority"] dd')).toHaveText('-0.15');
+  await expect(graph.locator('[data-feature="sovereignty"] dd')).toHaveText('0.00');
+  await graph.getByText('Territory review', { exact: true }).click();
+  await expect(graph.getByText(/separate 1926 frontier treaty concerning Mosul/)).toBeVisible();
+
+  await page.getByRole('button', { name: 'Territory', exact: true }).click();
+  const territory = evidence(page);
+  await expect(territory.getByRole('heading', { name: heading })).toBeVisible();
+  await expect(territory.locator('.compass-numbers strong').nth(1)).toHaveText('-0.15');
+  await territory.getByText('Territory review', { exact: true }).click();
+  await expect(territory.getByText(/separate 1926 frontier treaty concerning Mosul/)).toBeVisible();
+});
+
+test('shows the original Iraqi sovereignty field separately from the 2003 selection', async ({ page }) => {
+  await openAtlas(page, '?year=2003&view=network&node=gw:645&feature=sovereignty');
+  const graph = governmentEvidence(page);
+  await expect(graph.locator('[data-feature="sovereignty"] dd')).toHaveText('—');
+  await graph.getByText('Territory review', { exact: true }).click();
+  await expect(graph.getByText('Original source value').locator('..')).toHaveText('Original source value · 1.00');
+
+  await page.getByRole('button', { name: 'Territory', exact: true }).click();
+  const territory = evidence(page);
+  await expect(territory.locator('[data-feature="sovereignty"] dd')).toHaveText('—');
+  await territory.getByText('Territory review', { exact: true }).click();
+  await expect(territory.getByText('Original source value').locator('..')).toHaveText('Original source value · 1.00');
+});

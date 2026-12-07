@@ -2199,3 +2199,11 @@
 - [x] Verify the candidate decisions, both atlas exports, shared SQLite build and README summary.
 - [x] Integrate the verified Turkmenistan decisions into both atlas exports.
 - [ ] Find dated comparative evidence for earlier jurisdictions, the unresolved recent economic years and the remaining 2026 institutional features.
+
+### Iraq political compass review from 1800
+
+- [x] Verify all 16 features across the dated local, Ottoman, mandate, national, federal and regional authorities. [Iraq feature review](docs/iraq-compass-review.md)
+- [x] Compare actual economic programmes and limits of source scope through 6 December 2026.
+- [x] Verify 3,632 feature-years in both atlas exports, the SQLite build and README summary. Test mandate authority and original sovereignty source evidence in both browser views.
+- [ ] Integrate the verified Iraq decisions into the published atlas.
+- [ ] Research comparable local institutions before 1920, additional implemented programmes for 2005–2025, dated regional and disputed-area features, and direct institutional coverage for 2026.
