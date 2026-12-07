@@ -2644,3 +2644,11 @@ Follow up on early local scopes and economic evidence, the final date of the 201
 - [x] Verify the exact decisions in both atlas exports, SQLite and README coverage.
 - [x] Verify browser selection of Eritrea above overlapping dated Ethiopian geometry.
 - [x] Integrate the verified Eritrea review with source alternatives and unresolved questions available.
+
+### Honduras political feature review from 1800
+
+- [ ] Verify historical provincial, federal, independent and competing authority scopes.
+- [ ] Audit all sixteen political features through 6 December 2026, retaining original sources and unresolved years.
+- [ ] Verify economic implementation around 2020/21 and following the 2026 presidential accession.
+- [ ] Verify the exact registry, both atlas exports, SQLite and README coverage, and focused browser checks.
+- [ ] Integrate the verified Honduras review in the atlas.
