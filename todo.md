@@ -1800,6 +1800,7 @@
 - [x] Verify the seventeenth release on the public atlas and confirm the source merge on `main`. Match the live register to the verified build and pass the desktop and mobile France checks, including the 2020 alternatives, 2021 continuity, and the 2026 authority estimate. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
 - [x] Verify all 186,480 annual feature decisions across both atlas exports. Verify Yemen’s 72 pre-unification joins, all 30 unified dated frames, and the 2020 reference boundary.
 - [ ] Verify the eighteenth release on the public atlas and confirm the source merge on `main`.
+- [x] Stage Thailand and Spain in both atlas exports and verify 193,744 annual decisions. Check their dated institutions, source alternatives and estimates on desktop and mobile.
 - [ ] Continue with Thailand, Spain, and Turkmenistan, then the remaining countries and other areas in the surface-area queue.
 - [x] Verify that Peru’s review register matches the documented 2022 and 2025 programme selections.
 
