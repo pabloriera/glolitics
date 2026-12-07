@@ -1888,7 +1888,7 @@
 - [x] Stage Guatemala’s historical geography and verify the Captaincy General, federal capital transfer, separate state and national geometry. Verify all 227 frames, retained dated links and original observations, and remove 344 present-day links from years without dated Guatemalan geography.
 - [x] Stage Iceland’s historical geography and verify 134 dated frames and 93 references, including home rule, personal union and wartime civil authority. Correct the archived 1941 agreement citation. Pass the focused Iceland request case and six historical geography cases in both views on desktop and mobile.
 - [x] Stage Cuba’s political feature review and verify 385,696 feature-years in Territory and Network. Check the original franchise and electoral readings, implemented policy from 2021 onward, and the reviewed authority estimate.
-- [ ] Integrate the Cuba, Guatemala and Iceland reviews in surface-area order. Verify their colonial, federal, personal union, military and contemporary jurisdictions.
+- [x] Integrate the Cuba, Guatemala and Iceland reviews in surface-area order. Verify 392,960 feature-years, exact SQLite intervals, colonial, federal, personal union and contemporary scopes, unchanged boundaries and retained dated links in all 227 frames.
 - [ ] Verify the combined register, geographic references and original boundaries, rebuild SQLite and README, and check both views on desktop and mobile.
 - [ ] Publish the thirty-seventh release and verify the source merge on `main`, public atlas files and production browser cases.
 - [x] Verify that Peru’s review register matches the documented 2022 and 2025 programme selections.
