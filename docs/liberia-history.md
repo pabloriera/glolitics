@@ -2,6 +2,8 @@
 
 Liberia is 101st in the surface-area queue. This initial review adds 445 authority records in the national and 44 related jurisdictions, with 42 sources. The research window begins in 1526. A dated coastal reference reaches 1588 and named officeholders are documented from 1820 onward. Modern borders provide geographic references for earlier authorities whose jurisdictions changed or overlapped. [Research scope](world-history.md#research-order)
 
+The [political compass review](liberia-compass-review.md) compares the annual atlas features with local and international sources from 1800 through 6 December 2026.
+
 ## Historical and local authority
 
 - Indigenous entries cover Dei, Bassa, Gola and Condo, Vai and Gallinas, Grebo and Kru authorities. The Kru reference from 1588 attests a coastal designation. The surviving December 1821 Cape Mesurado deed names six local leaders. The records use the deed date as an attestation of their roles and reserve accession dates for independently dated evidence. The 1875 Grebo correspondence records competing readings of the earlier Cape Palmas agreement and of chiefs’ power to bind their successors. [Kru history](https://www.cambridge.org/core/journals/journal-of-african-history/article/for-king-and-empire-the-changing-political-economic-and-cultural-identities-of-kru-mariners-in-atlantic-africa-14601945/8FD9979C9404CDB26496AC92156C65AB) · [Cape Mesurado deed account](https://www.smithsonianmag.com/history/liberias-founding-document-located-180980339/) · [1875 correspondence](https://history.state.gov/historicaldocuments/frus1875v02/d94)
