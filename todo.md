@@ -1958,3 +1958,12 @@
 - [x] Verify the SQLite build, README coverage and both atlas exports for the reviewed readings and evidence gaps.
 - [x] Integrate the verified South Africa source intervals in both atlas views.
 - [ ] Research early local and national economic programmes, apartheid territorial institutions and comparable 2026 institutional readings.
+
+### Tanzania political compass review from 1800
+
+- [x] Review mainland, Zanzibar, colonial and Union jurisdictions across all 16 atlas features through 6 December 2026. [Tanzania feature review](docs/tanzania-compass-review.md)
+- [x] Verify succession-era economic policy evidence and the 2026 evidence cutoff.
+- [x] Fix the national network node name, verify Dodoma from 2023 through 2026, and preserve the dated Zanzibar node.
+- [x] Verify the SQLite build, README coverage, and both atlas exports for supported readings and evidence gaps.
+- [ ] Integrate the verified Tanzania source intervals in both atlas views.
+- [ ] Research remaining local and historical programme and institutional readings, 2025 year-end economic evidence, and comparable 2026 institutional observations.

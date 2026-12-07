@@ -80,7 +80,10 @@ def refs(places, cache):
         groups[feature["properties"]["code"]].append(feature)
     nodes, geometries = {}, {}
     for code, features in sorted(groups.items()):
-        props = features[0]["properties"]
+        props = next(
+            (feature["properties"] for feature in features if feature["properties"]["sourceUnit"] == code),
+            features[0]["properties"],
+        )
         geometry = union_all([polygon(feature["geometry"]) for feature in features])
         geometries[code] = geometry
         candidates = {}
