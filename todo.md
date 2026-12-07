@@ -1784,7 +1784,9 @@
 - [x] Verify all 124,736 feature-years in both atlas exports, including Venezuela, Nigeria, and Namibia. Check Venezuela’s withheld 1958 readings and Nigeria’s separate 1993–98 transition estimates.
 - [x] Verify the eleventh batch on the public atlas and confirm the source merge on `main`. Match the live register to the verified build and pass the desktop and mobile Venezuela, Nigeria, and Namibia checks. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
 - [x] Stage Mozambique and Pakistan in both atlas exports and verify 132,000 annual decisions. Check both countries on desktop and mobile.
-- [ ] Continue with Mozambique, Pakistan, and Türkiye, then the remaining countries and other areas in the surface-area queue.
+- [x] Verify all 135,632 annual feature decisions across both atlas exports, including Mozambique, Pakistan, and Türkiye. Preserve the original value alongside Türkiye’s withheld 1930–1933 national-suffrage reading.
+- [ ] Verify the twelfth batch on the public atlas and confirm the source merge on `main`.
+- [ ] Continue with Chile, Zambia, and Myanmar, then the remaining countries and other areas in the surface-area queue.
 - [x] Verify that Peru’s review register matches the documented 2022 and 2025 programme selections.
 
 ### Russia political compass review from 1800
@@ -2048,7 +2050,7 @@
 - [x] Verify earlier governing jurisdictions, Partition and 1971 transitions, and all 16 pinned features through 6 December 2026. [Pakistan compass and feature review](docs/pakistan-compass-review.md)
 - [x] Check implemented Ehsaas and BISP payments and verify separate dated tariff, subsidy and consumer cost directions.
 - [x] Verify the shared SQLite build, README coverage and agreement in both atlas views.
-- [ ] Integrate the verified Pakistan decisions into the published atlas.
+- [x] Integrate the verified Pakistan decisions into both atlas exports.
 - [ ] Find comparable economic measures across earlier regional authorities, verify additional 2020 and 2025 programme scope, and seek comparable December 2026 market and institutional evidence.
 
 ### Türkiye political compass review from 1800
@@ -2056,5 +2058,5 @@
 - [x] Review Ottoman, regional, Ankara, Istanbul and republican scopes across all 16 atlas features through 6 December 2026. [Türkiye compass review](docs/turkiye-compass-review.md)
 - [x] Compare 2020 and 2021 policy evidence and verify applicable economic measures through the evidence cutoff.
 - [x] Verify the database build, README coverage, and both atlas views.
-- [ ] Integrate the verified Türkiye institutional and economic intervals in both atlas views.
+- [x] Integrate the verified Türkiye decisions into both atlas exports.
 - [ ] Research Ottoman, early republican and local economic policy evidence, the GLI gaps, and comparable 2026 institutions.
