@@ -204,6 +204,9 @@ def export_network(territories, last_year, compass, priors, geography, features,
         # From 1991 the separate institutional source supports a selectable node there.
         if year >= 1991 and "y" in reading["units"].get("SOL", {}):
             covered.discard("SOL")
+        # The imperial outline covers Finland, whose Grand Duchy institutions have a separate series.
+        if 1816 <= year <= 1916 and "y" in reading["units"].get("FIN", {}):
+            covered.discard("FIN")
         references = set(geography["references"]) - covered
         for key in sorted(references):
             area, label, capital, point, locator = geography["references"][key]

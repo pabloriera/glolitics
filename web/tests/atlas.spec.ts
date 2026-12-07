@@ -786,3 +786,35 @@ test('distinguishes Finnish franchise reform from the first elected Parliament',
   await expect(territory.locator('[data-feature="elected-legislature"] dd')).toHaveText('1.00');
   await expect(territory.locator('[data-feature="sovereignty"] dd')).toHaveText('0.00');
 });
+
+test('makes Grand Duchy of Finland readings accessible alongside the Russian Empire', async ({ page, request }) => {
+  const frames: NetworkFrame[] = await Promise.all([1811, 1812, 1816, 1916, 1917].map(async (year) => {
+    const response = await request.get(`data/network/${year}.json`);
+    expect(response.ok()).toBeTruthy();
+    return response.json();
+  }));
+  expect(frames.slice(0, 4).map(({ nodes }) => nodes.find(({ id }) => id === 'ref:FIN')?.seat))
+    .toEqual(['Turku', 'Helsinki', 'Helsinki', 'Helsinki']);
+  for (const { nodes } of frames.slice(2, 4)) {
+    expect(nodes.find(({ id }) => id === 'ref:FIN')).toMatchObject({
+      unit: 'FIN', label: 'Grand Duchy of Finland', geography: 'reference', evidence: { vdem: { record: '163' } },
+    });
+    expect(nodes.some(({ id }) => id === 'gw:365')).toBe(true);
+    expect(nodes.some(({ id }) => id === 'gw:375')).toBe(false);
+  }
+  expect(frames[4].nodes.some(({ id }) => id === 'ref:FIN')).toBe(false);
+  expect(frames[4].nodes.find(({ id }) => id === 'gw:375')).toMatchObject({ unit: 'FIN', geography: 'cshapes' });
+
+  await openAtlas(page, '?year=1906&view=network&node=ref:FIN&feature=elected-legislature');
+  const graph = governmentEvidence(page);
+  await expect(graph.getByRole('heading', { name: 'Grand Duchy of Finland', exact: true })).toBeVisible();
+  await expect(graph.locator('.network-seat').getByText('Helsinki', { exact: true })).toBeVisible();
+  await expect(graph.locator('[data-feature="elected-legislature"] dd')).toHaveText('—');
+  await expect(graph.locator('[data-feature="sovereignty"] dd')).toHaveText('0.00');
+
+  await page.getByRole('button', { name: 'Territory', exact: true }).click();
+  const territory = evidence(page);
+  await expect(territory.getByText('Present-day geographic reference', { exact: true })).toBeVisible();
+  await expect(territory.locator('[data-feature="elected-legislature"] dd')).toHaveText('—');
+  await expect(territory.locator('[data-feature="sovereignty"] dd')).toHaveText('0.00');
+});

@@ -18,5 +18,7 @@
   {"unit":"BWA","from":1965,"through":1965,"label":"Self-governing Bechuanaland Protectorate","seat":"Gaberones (Gaborone)","point":[25.91195,-24.64639],"title":"Britannica · seat of government transferred to Gaborone in 1965","url":"https://www.britannica.com/place/Gaborone"},
   {"unit":"SWE","from":1816,"through":1904,"label":"Sweden","seat":"Stockholm","point":[18.07452,59.3399],"title":"World Statesmen · Swedish capital","url":"https://www.worldstatesmen.org/Sweden.html"},
   {"unit":"NOR","from":1816,"through":1876,"label":"Norway","seat":"Christiania","point":[10.75225,59.91387],"title":"World Statesmen · Norwegian capital and historical names","url":"https://www.worldstatesmen.org/Norway.htm"},
-  {"unit":"NOR","from":1877,"through":1904,"label":"Norway","seat":"Kristiania","point":[10.75225,59.91387],"title":"World Statesmen · Norwegian capital and historical names","url":"https://www.worldstatesmen.org/Norway.htm"}
+  {"unit":"NOR","from":1877,"through":1904,"label":"Norway","seat":"Kristiania","point":[10.75225,59.91387],"title":"World Statesmen · Norwegian capital and historical names","url":"https://www.worldstatesmen.org/Norway.htm"},
+  {"unit":"FIN","from":1809,"through":1811,"label":"Grand Duchy of Finland","seat":"Turku","point":[22.2666,60.4518],"title":"Britannica · Transfer of the capital from Turku in 1812","url":"https://www.britannica.com/place/Turku"},
+  {"unit":"FIN","from":1812,"through":1916,"label":"Grand Duchy of Finland","seat":"Helsinki","point":[24.9384,60.1699],"title":"Finland.fi · Helsinki designated the Grand Duchy’s capital in 1812","url":"https://finland.fi/life-society/main-outlines-of-finnish-history/"}
 ]
