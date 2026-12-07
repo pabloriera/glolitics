@@ -2675,3 +2675,11 @@ Follow up on early local scopes and economic evidence, the final date of the 201
 - [x] Verify the decisions in both atlas views, SQLite and README coverage.
 - [x] Check the scoped Benin evidence in desktop and mobile Chromium.
 - [x] Integrate the verified Benin review in the atlas. The 2026 review retains one confirmed programme domain and geographic priors.
+
+### Guatemala political compass review from 1800
+
+- [x] Verify the Captaincy General, provisional provinces, Mexican affiliation, federation, separate state and local governing scope in both views.
+- [ ] Review all 16 features through 6 December 2026 against original comparisons and dated Guatemalan records.
+- [ ] Verify implemented annual economic measures and institutional continuity with independent and primary sources.
+- [ ] Check the exact decisions in both atlas exports, SQLite, README coverage and Playwright.
+- [ ] Integrate the verified Guatemala review into the published atlas.

@@ -394,6 +394,15 @@ def export_network(territories, last_year, compass, priors, geography, features,
                     "Separate directly measured northern institutions begin during the 1945 occupation.",
                     METHOD.rsplit("/", 1)[0] + "/north-korea-history.md",
                 ]
+            if key == "GTM" and year < 1886:
+                if year <= 1838:
+                    scope = ("This modern geographic reference locates one part of the historical regional jurisdiction. "
+                             "V-Dem 78 and LIED 90 describe the dated Captaincy General, provincial affiliation or federation. "
+                             "The constituent State and locally exercised authorities have separate histories.")
+                else:
+                    scope = ("The reference locates the sovereign Guatemalan State and subsequent Republic before the first dated "
+                             "CShapes frame. Los Altos and locally exercised authority have separate geographic and governing histories.")
+                result["seriesNote"] = [scope, METHOD.rsplit("/", 1)[0] + "/guatemala-history.md"]
             nodes.append(result)
         reference_links = geography["referenceLinks"]
         if year < MALAYSIAN_BORNEO_FIRST_FEATURE_YEAR:
@@ -414,6 +423,8 @@ def export_network(territories, last_year, compass, priors, geography, features,
             reference_areas_with_links.discard("ERI")
         if northern_korea_reference:
             reference_areas_with_links.discard("PRK")
+        if year < 1886:
+            reference_areas_with_links.discard("GTM")
         links.extend([f"ref:{left}", f"ref:{right}", "reference"] for left, right in reference_links
                      if left in reference_areas_with_links and right in reference_areas_with_links)
         ids = {item["id"] for item in nodes}
