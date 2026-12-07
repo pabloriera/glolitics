@@ -2560,3 +2560,15 @@ Follow up on Ottoman and mandate local policy evidence, legislative operation un
 - [x] Verify the 1828 treaty boundary, actual 1985 elected transfer, and 2026 estimate and programme in desktop Chromium.
 - [ ] Integrate the verified decisions into the published atlas.
 - [ ] Extend locally scoped Indigenous, colonial and rival-authority measures, verify additional economic policy domains before 1945, and reassess institutional continuity with the next direct source release. [Uruguay political feature review](docs/uruguay-compass-review.md)
+
+### Suriname political feature review from 1800
+
+- [x] Verify Dutch, British, autonomous and independent map joins, seat dates and scope, including the publisher’s treatment of the New River Triangle.
+- [x] Compare published source definitions with concurrent Maroon and Indigenous evidence and the separate colonial and national institutions.
+- [x] Review all sixteen annual features through 6 December 2026 and resolve matching source and governance dates.
+- [x] Compare implemented economic measures around 2020–2021 and through the 2026 cutoff and verify recent institutions.
+- [x] Verify all 3,632 feature-years across both atlas exports, the SQLite build, the production build and README coverage.
+- [x] Run the focused Chromium case against the exact staging build.
+- [ ] Integrate verified Suriname decisions while preserving original source values and unresolved areas.
+
+Follow up on independent policy and institutional measures for early local authorities, first-hand Colonial States voting records, district-level delivery of contemporary support, and practical judicial changes. See [Suriname political feature review](docs/suriname-compass-review.md).
