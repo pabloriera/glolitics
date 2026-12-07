@@ -2557,3 +2557,11 @@ Follow up on Ottoman and mandate local policy evidence, legislative operation un
 - [x] Verify the 1828 treaty boundary, actual 1985 elected transfer, and 2026 estimate and programme in desktop Chromium.
 - [ ] Integrate the verified decisions into the published atlas.
 - [ ] Extend locally scoped Indigenous, colonial and rival-authority measures, verify additional economic policy domains before 1945, and reassess institutional continuity with the next direct source release. [Uruguay political feature review](docs/uruguay-compass-review.md)
+
+### Nepal political feature review from 1800
+
+- [ ] Check source identities, historic governing jurisdictions, seat dates and territorial scope.
+- [ ] Review sixteen annual features through 6 December 2026, including royal, parliamentary, transitional and federal authority.
+- [ ] Compare implemented economic measures under the governments active at each 2020–2026 annual anchor.
+- [ ] Verify the exact registry in both atlas views, SQLite, README coverage and focused cross-view tests.
+- [ ] Integrate verified Nepal decisions with original observations and unresolved evidence available.
