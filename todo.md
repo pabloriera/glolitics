@@ -1848,7 +1848,7 @@
 - [x] Pass eight focused desktop and mobile Playwright cases for Ghana’s colonial geography, Romania’s political and territorial transitions, and Laos’s historical and 2026 readings.
 - [x] Publish the twenty-ninth release and verify the source merge on `main`. Match the live register, application, boundary files and eleven Network frames to the audited build. Pass nine local release checks and five public release checks in both atlas views on desktop and mobile. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
 - [x] Stage Guyana and Belarus and verify 316,688 feature-years in Territory and Network. Check the original 1953 Guyana election readings, the separate 1990 Byelorussian SSR observation and the implemented policy evidence through 6 December 2026. Verify SQLite and README.
-- [ ] Integrate Guyana, Belarus and Senegal in surface-area order. Verify their colonial, late-imperial, federal and national scopes and preserve original source readings and gaps.
+- [x] Integrate Guyana, Belarus and Senegal in surface-area order. Verify 320,320 feature-years in Territory and Network, including the original colonial suffrage observations and the separate Senegal component of the Mali Federation. Rebuild SQLite and verify the README summary.
 - [ ] Validate the combined feature register and geographic references in Territory and Network, rebuild SQLite and README, and run production browser checks.
 - [ ] Publish the thirtieth release and verify the source merge on `main` and the live atlas files.
 - [x] Verify that Peru’s review register matches the documented 2022 and 2025 programme selections.
