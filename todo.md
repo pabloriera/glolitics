@@ -1983,3 +1983,11 @@
 - [x] Verify the SQLite build, README coverage and both atlas exports.
 - [x] Integrate the verified Bolivia source intervals in both atlas views.
 - [ ] Verify local and historical programme and institutional readings, an additional 2025 year-end policy domain, and comparable 2026 institutional observations.
+
+### Nigeria political compass review from 1800
+
+- [x] Verify the historical jurisdictions, military succession and 16 pinned features through 6 December 2026. [Nigeria compass and feature review](docs/nigeria-compass-review.md)
+- [x] Compare published leader categories with dated petrol and exchange-rate reforms, cash transfer delivery and student loan disbursements.
+- [x] Validate all annual selections and both atlas views, and verify the shared database and published coverage.
+- [ ] Integrate the verified Nigeria selections into the published atlas.
+- [ ] Research pre-amalgamation and 1993–1998 economic programmes, local and competing governing features and comparable 2026 institutional measurements.
