@@ -1816,7 +1816,7 @@
 - [x] Pass desktop and mobile checks of Paraguay’s 1824 and 2020–21 economic readings and Zimbabwe’s 1979 and 2026 readings in both atlas views.
 - [x] Pass all 64 desktop and mobile Playwright cases with Paraguay and Zimbabwe staged.
 - [x] Verify all 230,064 feature-years across both exports for the Paraguay, Zimbabwe and Japan release. Check Japan’s seven occupation frames, 19 preserved LIED readings, 1952 transition and 2026 continuity estimate.
-- [ ] Verify the twenty-second release on the public atlas and confirm the source merge on `main`.
+- [x] Verify the twenty-second release on the public atlas and confirm the source merge on `main`. Match the live register and sampled files to the build. Pass 10 locally targeted Playwright cases and eight live cases on desktop and mobile covering Paraguay, Zimbabwe and Japan in both views. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
 - [ ] Continue with Germany, the Republic of the Congo, Finland and the remaining areas in the surface-area queue.
 - [x] Verify that Peru’s review register matches the documented 2022 and 2025 programme selections.
 
