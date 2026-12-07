@@ -1854,5 +1854,6 @@ test('keeps Nepal’s Shah, Rana and constitutional scopes consistent across bot
   await expect(graph.locator('[data-feature="civil-liberties"] dd')).toHaveText('0.11');
   await page.getByRole('button', { name: 'Territory', exact: true }).click();
   await expect(evidence(page).locator('[data-feature="civil-liberties"] dd')).toHaveText('0.11');
+  await page.getByLabel('Color by').selectOption('authority');
   await expect(evidence(page).getByText('Present-day geographic reference', { exact: true })).toBeVisible();
 });
