@@ -18,6 +18,8 @@ The 2023 parliamentary records cover **13 electoral districts and the national t
 
 Åland’s autonomous legislature and executive operate alongside the Finnish state governor. The regional 2023 election returned 30 legislators from 14,044 valid votes. The database preserves each list’s advance and election-day votes and seat totals. The Sámi Parliament and its predecessor are documented as distinct institutions for cultural self-government and representation. [Åland Parliament](https://www.lagtinget.ax/alands-lagting-parliament-aland) · [Åland election report](https://www.asub.ax/sv/statistik/lagtings-och-kommunalvalet-2023) · [Sámi Parliament](https://samediggi.fi/en/the-sami-parliament/)
 
+The [Finland political compass review](finland-compass-review.md) checks all 16 atlas features from 1800 through 2026. It documents the Grand Duchy’s electoral transition, wartime cabinet-source conflicts and recent programme assessments.
+
 ## Query the Civil War governments
 
 ```sql

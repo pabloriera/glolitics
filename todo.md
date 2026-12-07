@@ -2253,3 +2253,11 @@
 - [x] Verify 3,632 feature-years in both atlas exports, the SQLite build and README summary. Test mandate authority and original sovereignty source evidence in both browser views.
 - [ ] Integrate the verified Iraq decisions into the published atlas.
 - [ ] Research comparable local institutions before 1920, additional implemented programmes for 2005–2025, dated regional and disputed-area features, and direct institutional coverage for 2026.
+
+### Finland political compass review from 1800
+
+- [x] Verify all 16 features within dated Swedish, Grand Duchy, provisional, republican and local jurisdictions. [Finland feature review](docs/finland-compass-review.md)
+- [x] Compare economic sources and implemented reforms through 6 December 2026.
+- [ ] Verify both atlas exports, the SQLite build and README coverage.
+- [ ] Integrate the verified Finland decisions into the published atlas.
+- [ ] Expand historical programme evidence before 1917 and in the disputed wartime frames, complete independent local features and boundaries, and review the other 2026 features when comparable observations appear.
