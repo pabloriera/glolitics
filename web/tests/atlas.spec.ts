@@ -814,7 +814,9 @@ test('makes Grand Duchy of Finland readings accessible alongside the Russian Emp
 
   await page.getByRole('button', { name: 'Territory', exact: true }).click();
   const territory = evidence(page);
-  await expect(territory.getByText('Present-day geographic reference', { exact: true })).toBeVisible();
+  await expect(territory.getByRole('heading', { name: 'Finland', exact: true })).toBeVisible();
   await expect(territory.locator('[data-feature="elected-legislature"] dd')).toHaveText('—');
   await expect(territory.locator('[data-feature="sovereignty"] dd')).toHaveText('0.00');
+  await page.getByLabel('Color by').selectOption('authority');
+  await expect(territory.getByText('Present-day geographic reference', { exact: true })).toBeVisible();
 });
