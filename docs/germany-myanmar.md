@@ -10,6 +10,8 @@ The German Democratic Republic has a separate governing scope. The initial Counc
 
 The 1949–present federal roster gives year-level bounds for most terms. Exact transition dates, acting chancellors, cabinet parties, and provincial leadership require their own evidence. The Federal Returning Officer's 2021 results provide an official starting point for ingesting parliamentary contests and linking them to government formation. [2021 federal election results](https://www.bundeswahlleiterin.de/en/bundestagswahlen/2021/ergebnisse/bund-99.html)
 
+The follow-up review provides Germany’s 16 atlas features, independently scoped East and West observations, and documented federal economic programmes through 6 December 2026. [Germany political compass review](germany-compass-review.md)
+
 ## Myanmar
 
 The historical scope for the Alaungpaya (Konbaung) dynasty is separate from modern Myanmar. Its records extend back to Alaungpaya in 1752 and include eight reigns, among them those of Hsinbyushin, Mindon, and Thibaw. The sources describe a shrinking late-dynasty territory and distinguish the occupation that ended Thibaw’s reign in 1885 from formal annexation in 1886. The country link provides a geographic starting point for research. [Dynasty account](https://www.britannica.com/topic/Alaungpaya-Dynasty), [Alaungpaya](https://www.britannica.com/biography/Alaungpaya), [Mindon](https://www.britannica.com/biography/Mindon), [Thibaw](https://www.britannica.com/biography/Thibaw)

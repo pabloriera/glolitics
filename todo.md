@@ -2230,6 +2230,7 @@
 ### Germany political compass review from 1800
 
 - [x] Register the dated Prussian, federal, occupation and historical republican scopes. [Germany political compass review](docs/germany-compass-review.md)
-- [ ] Verify all 16 features for the applicable Prussian, imperial, republic, occupation, East German, West German and reunified scopes.
-- [ ] Compare dated government programmes around 2020–2021 and the 2025 change of federal government through 6 December 2026.
-- [ ] Validate the dated choices, both atlas views, database build and README summary.
+- [x] Verify all 16 features for the applicable Prussian, imperial, republic, occupation, East German, West German and reunified scopes.
+- [x] Compare dated government programmes around 2020–2021 and the 2025 change of federal government through 6 December 2026.
+- [x] Validate the dated choices, both atlas views, database build and README summary.
+- [ ] Obtain comparable 2026 institutional readings, earlier Prussian and imperial economic programmes, and independently coded occupation zone and local GDR features. Verify the specific exercise of effective party and state authority at the end of 1989. [Germany political compass review](docs/germany-compass-review.md)
