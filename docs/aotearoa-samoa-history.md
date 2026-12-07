@@ -2,6 +2,8 @@
 
 This batch adds 170 authority records across nine scopes. It extends the Kīngitanga chronology from the first two Māori kings to the current queen and adds colonial, Indigenous, and national authorities alongside one another. The public coverage register records the bounds and remaining research for each scope. [Coverage register](../data/world-history/coverage_review.csv)
 
+The national feature review follows Māori and Crown governing scopes from 1800 to 6 December 2026. [Aotearoa New Zealand political feature review](new-zealand-compass-review.md)
+
 ## Aotearoa New Zealand
 
 - He Whakaputanga records a collective assertion by the rangatira who signed the declaration beginning on 28 October 1835. The record concerns the participating communities. The declaration’s starting date anchors the assertion, and earlier Te Whakaminenga meetings need their own evidence and dates. [NZ History](https://nzhistory.govt.nz/culture/declaration-of-independence-taming-the-frontier)
