@@ -1863,6 +1863,7 @@
 - [x] Integrate the Suriname and Tunisia feature reviews in surface-area order and verify 338,480 feature-years in Territory and Network. Include the verified Bangladesh historical geography. Continue the Bangladesh feature review with the next release.
 - [x] Verify the combined register, geographic references, SQLite and README. Pass four focused desktop and mobile Playwright cases and eleven production release checks in both atlas views on desktop and mobile.
 - [ ] Publish the thirty-second release and verify the source merge on `main` and the live atlas files.
+- [x] Stage Bangladesh and verify 342,112 feature-years in Territory and Network. Check the original 1987, 1990, 2006 and 2008 electoral observations, the separately scoped interim administration, and the 2026 implemented programme and authority estimate. Verify SQLite and README.
 - [ ] Integrate the Bangladesh, Nepal and Tajikistan feature reviews in surface-area order. Verify separately scoped colonial, royal, Soviet and contemporary authorities and preserve original source observations and gaps.
 - [ ] Validate the combined feature register and geographic references in Territory and Network, rebuild SQLite and README, and run production browser checks.
 - [ ] Publish the thirty-third release and verify the source merge on `main` and the live atlas files.
