@@ -20,5 +20,7 @@
   {"unit":"NOR","from":1816,"through":1876,"label":"Norway","seat":"Christiania","point":[10.75225,59.91387],"title":"World Statesmen · Norwegian capital and historical names","url":"https://www.worldstatesmen.org/Norway.htm"},
   {"unit":"NOR","from":1877,"through":1904,"label":"Norway","seat":"Kristiania","point":[10.75225,59.91387],"title":"World Statesmen · Norwegian capital and historical names","url":"https://www.worldstatesmen.org/Norway.htm"},
   {"unit":"FIN","from":1809,"through":1811,"label":"Grand Duchy of Finland","seat":"Turku","point":[22.2666,60.4518],"title":"Britannica · Transfer of the capital from Turku in 1812","url":"https://www.britannica.com/place/Turku"},
-  {"unit":"FIN","from":1812,"through":1916,"label":"Grand Duchy of Finland","seat":"Helsinki","point":[24.9384,60.1699],"title":"Finland.fi · Helsinki designated the Grand Duchy’s capital in 1812","url":"https://finland.fi/life-society/main-outlines-of-finnish-history/"}
+  {"unit":"FIN","from":1812,"through":1916,"label":"Grand Duchy of Finland","seat":"Helsinki","point":[24.9384,60.1699],"title":"Finland.fi · Helsinki designated the Grand Duchy’s capital in 1812","url":"https://finland.fi/life-society/main-outlines-of-finnish-history/"},
+  {"unit":"OMN","from":1800,"through":1820,"label":"Sultanate of Muscat","seat":"Muscat","point":[58.59333,23.61333],"title":"Britannica · Muscat and the separate principal court on Zanzibar","url":"https://www.britannica.com/biography/Said-ibn-Sultan"},
+  {"unit":"OMN","from":1821,"through":1885,"label":"Sultanate of Muscat and Oman","seat":"Muscat","point":[58.59333,23.61333],"title":"Britannica · Muscat and the separate principal court on Zanzibar","url":"https://www.britannica.com/biography/Said-ibn-Sultan"}
 ]

@@ -2,6 +2,8 @@
 
 Oman is **70th** in the surface-area research queue. This initial review covers **1526 onward**. The Muscat command began before the window, and its original date remains in the database. Separate scopes identify authorities that governed different parts of the present territory at the same time and link the maritime domains outside present Oman. [Shared tables](../data/world-history/) · [Coverage register](../data/world-history/coverage_review.csv) · [Foreign Ministry history](https://www.fm.gov.om/en/about-oman/state/history/) · [Wikidata](https://www.wikidata.org/wiki/Q842)
 
+The [political compass review](oman-compass-review.md) follows the comparative sources and their jurisdictional boundaries from 1800 through 6 December 2026.
+
 | Jurisdiction or period | Evidence in the database | Research still open |
 | --- | --- | --- |
 | Early Muscat and the inland authorities | Portuguese command and selected captains at Muscat, links to the existing Hormuz scopes, selected Nabhani rule at Bahla, the Yaʿruba imamate from 1624 and the recovery of Muscat in 1650. The succession disputes and Persian expeditions have separate records. | Verify early holders and dates, coastal interventions, the reach of the Nabhani dynasty and the practical boundaries of competing authorities. |

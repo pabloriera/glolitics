@@ -2314,8 +2314,9 @@
 
 ### Oman political compass review from 1800
 
-- [ ] Audit all 16 features across the Sultanate, interior imamate, Dhofar and separate maritime jurisdictions.
+- [x] Audit all 16 features across the Sultanate, interior imamate, Dhofar and separate maritime jurisdictions. [Oman feature review](docs/oman-compass-review.md)
 - [x] Match the newly reviewed 1945–1970 sultanic leader readings through the dated geographic and institutional source identities while preserving the ordinary 1971 mapping.
-- [ ] Compare documented implemented economic policies through 6 December 2026.
-- [ ] Validate the staged audit in both atlas exports, SQLite and README.
+- [x] Compare documented implemented economic policies through 6 December 2026.
+- [x] Validate all 3,632 feature-years in both atlas exports, SQLite and README. Desktop and mobile Playwright verify the selected and original Shura readings across the 2011 lawmaking transition.
 - [ ] Integrate the verified Oman decisions into the published atlas.
+- [ ] Extend historical economy and inland or Dhofari comparisons, review further economic domains and compare direct 2026 institutional observations as they become available.

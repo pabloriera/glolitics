@@ -820,3 +820,22 @@ test('makes Grand Duchy of Finland readings accessible alongside the Russian Emp
   await page.getByLabel('Color by').selectOption('authority');
   await expect(territory.getByText('Present-day geographic reference', { exact: true })).toBeVisible();
 });
+
+test('preserves Oman’s consultative Shura evidence across the 2011 lawmaking transition', async ({ page }) => {
+  await openAtlas(page, '?year=2010&view=network&node=gw:698&feature=elected-legislature');
+  const graph = governmentEvidence(page);
+  await expect(graph.locator('[data-feature="elected-legislature"] dd')).toHaveText('—');
+  await expect(graph.locator('[data-feature="female-suffrage"] dd')).toHaveText('1.00');
+  await graph.getByText('Territory review', { exact: true }).click();
+  await expect(graph.getByText('Original source value').locator('..')).toHaveText('Original source value · 1.00');
+
+  await page.getByRole('button', { name: 'Territory', exact: true }).click();
+  const territory = evidence(page);
+  await expect(territory.locator('[data-feature="elected-legislature"] dd')).toHaveText('—');
+  await territory.getByText('Territory review', { exact: true }).click();
+  await expect(territory.getByText('Original source value').locator('..')).toHaveText('Original source value · 1.00');
+  await yearField(page).press('ArrowRight');
+  await expect(territory.locator('[data-feature="elected-legislature"] dd')).toHaveText('1.00');
+  await page.getByRole('button', { name: 'Network', exact: true }).click();
+  await expect(graph.locator('[data-feature="elected-legislature"] dd')).toHaveText('1.00');
+});
