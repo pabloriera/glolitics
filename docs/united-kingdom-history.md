@@ -2,6 +2,8 @@
 
 The United Kingdom is 78th in the surface-area research queue. This initial review covers 1526–2026 across the jurisdictions that became the present United Kingdom. It also documents historical Irish offices where they help explain shared authority, partition and the 1922 change in borders. Independence-era Ireland has its own entry in the research queue. [UK governing chronology](https://www.worldstatesmen.org/United_Kingdom.html) · [Irish governing chronology](https://www.worldstatesmen.org/Ireland.htm)
 
+The [United Kingdom political feature review](united-kingdom-compass-review.md) links these jurisdictions and authorities to observed and reviewed atlas features from 1800.
+
 ## Separate Crowns, unions and territorial change
 
 - The batch reuses England’s existing Crown tenures and supplements them with Tudor joint rule, regency and concurrent authorities during the Civil Wars. Scotland has its own Crown record, including regents, the 1603 personal union, rival Commonwealth and royal authority, the Restoration and the 1707 parliamentary union. The Scottish Crown and Parliament retained their institutional identity after James VI of Scotland also became James I of England. The later Acts of Union created Great Britain with effect from 1 May 1707. Scottish and English dates in early timelines can use different calendar conventions. [Royal Household, Scottish Crown](https://www.royal.uk/scottish-monarchs-ad400-1603) · [UK Parliament, 1707 Act of Union](https://www.parliament.uk/about/living-heritage/evolutionofparliament/legislativescrutiny/act-of-union-1707/) · [Early chronologies](https://www.worldstatesmen.org/United_Kingdom.html)

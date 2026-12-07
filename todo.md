@@ -2444,3 +2444,11 @@
 - [x] Validate exact decisions in both exports, SQLite and README coverage.
 - [ ] Recover separately scoped early institutional records, compare CNRD policy pairs for 2021–2024 and check the next annual sources for the constitutional government. [Guinea feature review](docs/guinea-compass-review.md)
 - [ ] Integrate the verified decisions into the published atlas.
+
+### United Kingdom political compass review from 1800
+
+- [x] Reconcile Great Britain, the 1801 union and the 1919–1923 Irish transition with the original political and boundary sources. [United Kingdom political feature review](docs/united-kingdom-compass-review.md)
+- [x] Check the 16 features at dated transitions in rights, devolution and parliamentary government, with implemented economic programme evidence through 6 December 2026.
+- [x] Verify all 3,632 selected and original feature-year readings in both atlas exports, SQLite and README coverage.
+- [ ] Check the partition geography and the 2020–2021 and recent evidence panels on desktop and mobile.
+- [ ] Integrate the verified decisions into the published atlas.

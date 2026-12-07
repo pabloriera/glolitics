@@ -14,6 +14,8 @@ REFERENCES_IN_PLACE_OF_DATED_BOUNDARIES = {
     "820": (range(1963, 1965), ("MYS", "SGP")),
     # The prewar national outline spans several separately governed wartime areas.
     "290": (range(1939, 1945), ("POL",)),
+    # The pinned UK institutional scope includes Ireland after the treaty-date geometry changes.
+    "200": (range(1921, 1924), ("GBR",)),
     # The same outline spans overlapping revolutionary and wartime administrations.
     "840": ((1898, 1899, 1942, 1943, 1944), ("PHL",)),
 }
@@ -239,6 +241,9 @@ def export_network(territories, last_year, compass, priors, geography, features,
         # Imperial boundaries cover separately assessed Polish territories and institutions.
         if 1816 <= year <= 1917:
             covered.discard("POL")
+        # Separate Irish institutions have a coded series before the treaty-date polygon.
+        if 1919 <= year <= 1920:
+            covered.discard("IRL")
         # The unified kingdom has an annual observation one year before its first sourced polygon.
         if year == 1861:
             covered.discard("ITA")
