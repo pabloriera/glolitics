@@ -16,6 +16,8 @@ REFERENCES_IN_PLACE_OF_DATED_BOUNDARIES = {
     "290": (range(1939, 1945), ("POL",)),
     # The pinned UK institutional scope includes Ireland after the treaty-date geometry changes.
     "200": (range(1921, 1924), ("GBR",)),
+    # Romania’s published institutional geography differs from the pinned settlement and wartime shapes.
+    "360": ((1918, 1919, *range(1940, 1948)), ("ROU",)),
     # The same outline spans overlapping revolutionary and wartime administrations.
     "840": ((1898, 1899, 1942, 1943, 1944), ("PHL",)),
 }
@@ -247,6 +249,9 @@ def export_network(territories, last_year, compass, priors, geography, features,
         # The earlier covered locator has a separate company or provisional Uganda scope.
         if 1891 <= year <= 1893:
             covered.discard("UGA")
+        # Wallachia and the united principalities have observations before the first dated Romania polygon.
+        if 1816 <= year <= 1878:
+            covered.discard("ROU")
         # The unified kingdom has an annual observation one year before its first sourced polygon.
         if year == 1861:
             covered.discard("ITA")
