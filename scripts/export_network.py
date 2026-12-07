@@ -22,6 +22,8 @@ REFERENCES_IN_PLACE_OF_DATED_BOUNDARIES = {
     "360": ((1918, 1919, *range(1940, 1948)), ("ROU",)),
     # The same outline spans overlapping revolutionary and wartime administrations.
     "840": ((1898, 1899, 1942, 1943, 1944), ("PHL",)),
+    # The protectorate outline retains western districts transferred to Thai rule during the war.
+    "811": (range(1941, 1947), ("KHM",)),
 }
 METHOD = "https://github.com/pabloriera/glolitics/blob/main/docs/government-network.md"
 SOURCES = {
