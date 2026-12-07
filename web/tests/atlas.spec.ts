@@ -1566,3 +1566,65 @@ test('uses Senegal’s reviewed 2026 policy and labeled authority estimate in bo
   await territory.getByText('Territory review', { exact: true }).click();
   await expect(territory.getByText(/nationwide groundnut price floor in use/)).toBeVisible();
 });
+
+test('keeps Bangladesh’s East Pakistan reference separate from its independence geometry', async ({ page }) => {
+  await openAtlas(page, '?year=1970&view=network&node=ref:BGD&feature=sovereignty');
+  const graph = governmentEvidence(page);
+  const territory = evidence(page);
+  await expect(graph.getByRole('heading', { name: 'East Pakistan', exact: true })).toBeVisible();
+  await expect(graph.getByText('Dhaka (provincial seat)', { exact: true })).toBeVisible();
+  await expect(graph.getByText('Land neighbors (0)', { exact: true })).toBeVisible();
+  await expect(graph.locator('[data-feature="sovereignty"] dd')).toHaveText('—');
+  await page.getByRole('button', { name: 'Territory', exact: true }).click();
+  await expect(territory.getByRole('heading', { name: 'East Pakistan', exact: true })).toBeVisible();
+  await expect(territory.locator('[data-feature="sovereignty"] dd')).toHaveText('—');
+  await territory.getByText('Territory review', { exact: true }).click();
+  await expect(territory.getByText(/The wider British India or Pakistan measurement/)).toBeVisible();
+
+  await openAtlas(page, '?year=1971&view=network&node=gw:771&feature=sovereignty');
+  await expect(graph.getByRole('heading', { name: 'Bangladesh at independence', exact: true })).toBeVisible();
+  await expect(graph.getByText('Dhaka', { exact: true })).toBeVisible();
+  await expect(graph.locator('[data-feature="sovereignty"] dd')).toHaveText('1.00');
+  await page.getByRole('button', { name: 'Territory', exact: true }).click();
+  await expect(territory.getByRole('heading', { name: 'Bangladesh at independence', exact: true })).toBeVisible();
+  await expect(territory.locator('[data-feature="sovereignty"] dd')).toHaveText('1.00');
+});
+
+test('preserves Bangladesh’s 2008 election reading beside the caretaker scope', async ({ page }) => {
+  await openAtlas(page, '?year=2008&view=network&node=gw:771&feature=elected-legislature');
+  const graph = governmentEvidence(page);
+  const territory = evidence(page);
+  const legislature = '[data-feature="elected-legislature"] dd';
+  const name = 'Bangladesh under the emergency caretaker government';
+
+  for (const [mode, panel] of [['Network', graph], ['Territory', territory]] as const) {
+    await page.getByRole('button', { name: mode, exact: true }).click();
+    await expect(panel.getByRole('heading', { name, exact: true })).toBeVisible();
+    await expect(panel.locator(legislature)).toHaveText('—');
+    await expect(panel.locator('[data-feature="authority"] dd')).toHaveText('0.43');
+    await panel.getByText('Territory review', { exact: true }).click();
+    await expect(panel.getByText('Original source value').locator('..')).toHaveText('Original source value · 1.00');
+  }
+
+  await yearField(page).press('ArrowRight');
+  await expect(territory.locator(legislature)).toHaveText('1.00');
+  await page.getByRole('button', { name: 'Network', exact: true }).click();
+  await expect(graph.locator(legislature)).toHaveText('1.00');
+});
+
+test('shows Bangladesh’s implemented 2026 programme and estimated authority in both views', async ({ page }) => {
+  await openAtlas(page, '?year=2026&view=network&node=ref:BGD&feature=economic');
+  const graph = governmentEvidence(page);
+  const territory = evidence(page);
+  await expect(graph.getByRole('heading', { name: 'Bangladesh', exact: true })).toBeVisible();
+  await expect(graph.locator('[data-feature="economic"] dd')).toHaveText('-0.75');
+  await expect(graph.locator('[data-feature="authority"] dd')).toHaveText(/^≈/);
+  await graph.getByText('Territory review', { exact: true }).click();
+  await expect(graph.getByText(/Actual Family Card cash receipts/)).toBeVisible();
+
+  await page.getByRole('button', { name: 'Territory', exact: true }).click();
+  await expect(territory.locator('.compass-numbers strong').first()).toHaveText('-0.75');
+  await expect(territory.locator('.compass-numbers strong').nth(1)).toHaveText(/^≈/);
+  await territory.getByText('Territory review', { exact: true }).click();
+  await expect(territory.getByText(/Actual Family Card cash receipts/)).toBeVisible();
+});
