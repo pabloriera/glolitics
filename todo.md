@@ -2009,3 +2009,10 @@
 - [x] Verify the SQLite build, README coverage, and both atlas exports for supported readings and evidence gaps.
 - [x] Integrate the verified Tanzania source intervals in both atlas views.
 - [ ] Research remaining local and historical programme and institutional readings, 2025 year-end economic evidence, and comparable 2026 institutional observations.
+
+### Venezuela political compass review from 1800
+
+- [x] Verify source scope for the colonial, independence, Gran Colombia and republican periods, including disputed authority.
+- [x] Compare locally documented economic measures and the 2026 succession against global source dates.
+- [x] Validate the decisions against the database, README coverage and both atlas views.
+- [ ] Research comparable prices, taxation and ownership in colonial and early republican jurisdictions, regional Gran Colombia institutions and comparable 2026 national institutional values.
