@@ -2034,3 +2034,11 @@
 - [x] Verify the database build, README coverage, and both atlas views.
 - [x] Integrate the Namibia intervals in both atlas exports.
 - [ ] Research earlier local and national economic programmes and comparable 2026 institutional evidence.
+
+### Zambia political compass review from 1800
+
+- [x] Verify the precolonial, chartered, territorial and federal governing scopes across the 16 pinned features. [Zambia compass and feature review](docs/zambia-compass-review.md)
+- [x] Verify national cash delivery and separate applicable market directions, and audit the successor programme, fuel VAT and contested mining ownership.
+- [x] Check the candidate registry in both atlas views, the shared SQLite build and README coverage.
+- [ ] Integrate the verified Zambia source intervals into the published atlas.
+- [ ] Resolve the federal versus territorial attribution of the LIED electoral readings, and research comparable early, 2025 and December 2026 feature evidence.
