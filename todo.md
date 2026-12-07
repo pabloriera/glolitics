@@ -2675,3 +2675,10 @@ Follow up on early local scopes and economic evidence, the final date of the 201
 - [x] Verify the decisions in both atlas views, SQLite and README coverage.
 - [x] Check the scoped Benin evidence in desktop and mobile Chromium.
 - [x] Integrate the verified Benin review in the atlas. The 2026 review retains one confirmed programme domain and geographic priors.
+
+### Iceland political compass review from 1800
+
+- [x] Reconcile Danish rule, home rule, the personal union, wartime authorities and the republic with the original political series and atlas geometry. [Iceland political compass review](docs/iceland-compass-review.md)
+- [ ] Review all 16 features and independently documented policy implementation through 6 December 2026.
+- [ ] Verify the exact decisions in SQLite, the README and both atlas exports, and check both map views in Playwright.
+- [ ] Integrate the verified decisions into the published atlas.
