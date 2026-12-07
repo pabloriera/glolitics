@@ -1851,6 +1851,7 @@
 - [x] Integrate Guyana, Belarus and Senegal in surface-area order. Verify 320,320 feature-years in Territory and Network, including the original colonial suffrage observations and the separate Senegal component of the Mali Federation. Rebuild SQLite and verify the README summary.
 - [x] Verify the combined register, geographic references, SQLite and README. Pass ten focused desktop and mobile Playwright cases and thirteen production release checks in both atlas views on desktop and mobile.
 - [ ] Publish the thirtieth release and verify the source merge on `main` and the live atlas files.
+- [x] Stage Syria and verify 323,952 feature-years in Territory and Network. Check the original mandate and United Arab Republic readings, Golan boundary dates and the 2026 transition estimate. Verify SQLite and README.
 - [ ] Integrate Syria, Cambodia and Uruguay in surface-area order. Verify mandate, protectorate, war and rival governing scopes, and preserve the original source observations and gaps.
 - [ ] Validate the combined feature register and geographic references in Territory and Network, rebuild SQLite and README, and run production browser checks.
 - [ ] Publish the thirty-first release and verify the source merge on `main` and the live atlas files.
