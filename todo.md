@@ -1824,7 +1824,7 @@
 - [x] Verify all 252,848 feature-years across both exports for Viet Nam, Malaysia and Norway. Check the original Norwegian 1941 reading, all five occupation frames, the independent Norwegian institution readings during the union, and the 2026 continuity estimate.
 - [x] Verify the twenty-fourth release on the public atlas and confirm the source merge on `main`. Match the live register and sampled files to the build. Pass 16 focused serial Playwright cases, ten local release cases, and five live cases on desktop and mobile in both views. The broader concurrent run was interrupted after rendering timeouts. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
 - [x] Verify all 263,744 feature-years across both exports for Côte d’Ivoire, Poland and Oman. Check the Ivorian colonial and competing-authority readings, the Polish wartime geographic references and independent Danzig, and the Omani leadership and legislative transitions.
-- [ ] Verify the twenty-fifth release on the public atlas and confirm the source merge on `main`.
+- [x] Verify the twenty-fifth release on the public atlas and confirm the source merge on `main`. Match the live register, application files, boundary data and five Network frames to the audited build. Pass 10 focused Playwright tests and seven release checks in both atlas views on desktop and mobile. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
 - [ ] Continue with Italy, the Philippines, Burkina Faso and the remaining areas in the surface-area queue.
 - [x] Verify that Peru’s review register matches the documented 2022 and 2025 programme selections.
 
@@ -2348,7 +2348,7 @@
 - [x] Check historical jurisdiction and global source scope, including precolonial authorities, colonial administration and competing civil-war governments.
 - [x] Identify separately sourced implemented economic measures across 2020–2021 and through 6 December 2026.
 - [x] Verify all 3,632 feature-years in both atlas exports, check SQLite and the README, and test colonial sovereignty, the 2010 source alternatives and 2020–2021 evidence on desktop and mobile.
-- [ ] Integrate the verified Côte d’Ivoire decisions into the published atlas.
+- [x] Integrate the verified Côte d’Ivoire decisions into the published atlas.
 - [ ] Expand comparable precolonial and colonial programme evidence, dated local wartime administration, and direct national institutional measurements for 2026.
 
 ### Poland political feature review from 1800
@@ -2357,7 +2357,7 @@
 - [x] Verify the dated scope and independent Danzig across the partition and wartime boundary transitions. Playwright verifies Polish institutional feature parity and geographic reference captions in both views.
 - [x] Verify the implemented 2020–2021 and 2025–2026 economic programmes, the official 1918 suffrage decree and the midyear date of the published 2023 party reading.
 - [x] Validate all 3,632 exact candidate feature-years in both atlas exports, the SQLite build and README coverage.
-- [ ] Integrate the verified decisions into the published atlas.
+- [x] Integrate the verified decisions into the published atlas.
 - [ ] Research local governing institutions and election history, pre-1945 and 2023–2024 economic programmes, and comparable 2026 direct institutional readings.
 
 ### Oman political compass review from 1800
@@ -2366,5 +2366,5 @@
 - [x] Match the newly reviewed 1945–1970 sultanic leader readings through the dated geographic and institutional source identities while preserving the ordinary 1971 mapping.
 - [x] Compare documented implemented economic policies through 6 December 2026.
 - [x] Validate all 3,632 feature-years in both atlas exports, SQLite and README. Desktop and mobile Playwright verify the selected and original Shura readings across the 2011 lawmaking transition.
-- [ ] Integrate the verified Oman decisions into the published atlas.
+- [x] Integrate the verified Oman decisions into the published atlas.
 - [ ] Extend historical economy and inland or Dhofari comparisons, review further economic domains and compare direct 2026 institutional observations as they become available.
