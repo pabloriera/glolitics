@@ -2311,3 +2311,11 @@
 - [x] Verify all 3,632 feature-years in both atlas exports, SQLite and README. Playwright checks the 1906–1907 legal and legislative split and the original wartime party evidence in both atlas views.
 - [ ] Integrate the verified Finland decisions into the published atlas.
 - [ ] Expand historical programme evidence before 1917 and in the disputed wartime frames, complete independent local features and boundaries, and review the other 2026 features when comparable observations appear.
+
+### Poland political feature review from 1800
+
+- [ ] Compare all 16 features through 6 December 2026 with the partition, independent, wartime and postwar governing scopes.
+- [ ] Check the dated territory and network joins against published observation scopes and preserve separately governed jurisdictions.
+- [ ] Verify implemented economic policies on both sides of the 2020–2021 and 2025–2026 anchors.
+- [ ] Validate the exact candidate in both atlas exports, SQLite and README coverage.
+- [ ] Integrate the verified decisions into the published atlas.
