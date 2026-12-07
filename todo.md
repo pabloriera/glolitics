@@ -1787,7 +1787,9 @@
 - [x] Verify all 135,632 annual feature decisions across both atlas exports, including Mozambique, Pakistan, and Türkiye. Preserve the original value alongside Türkiye’s withheld 1930–1933 national-suffrage reading.
 - [x] Verify the twelfth batch on the public atlas and confirm the source merge on `main`. Match the live register to the verified build and pass the desktop and mobile Mozambique, Pakistan, and Türkiye checks in both atlas views. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
 - [x] Stage Chile and Zambia in both atlas exports and verify 142,896 annual decisions. Check both countries on desktop and mobile.
-- [ ] Continue with Chile, Zambia, and Myanmar, then the remaining countries and other areas in the surface-area queue.
+- [x] Verify all 146,528 annual feature decisions across both atlas exports, including Chile, Zambia, and Myanmar. Check Zambia’s federation scope and Myanmar’s documented limits on post-coup readings.
+- [ ] Verify the thirteenth batch on the public atlas and confirm the source merge on `main`.
+- [ ] Continue with South Sudan, Afghanistan, and Somalia, then the remaining countries and other areas in the surface-area queue.
 - [x] Verify that Peru’s review register matches the documented 2022 and 2025 programme selections.
 
 ### Russia political compass review from 1800
@@ -2067,7 +2069,7 @@
 - [x] Verify the precolonial, chartered, territorial and federal governing scopes across the 16 pinned features. [Zambia compass and feature review](docs/zambia-compass-review.md)
 - [x] Verify national cash delivery and separate applicable market directions, and audit the successor programme, fuel VAT and contested mining ownership.
 - [x] Check the candidate registry in both atlas views, the shared SQLite build and README coverage.
-- [ ] Integrate the verified Zambia source intervals into the published atlas.
+- [x] Integrate the verified Zambia decisions into both atlas exports.
 - [ ] Resolve the federal versus territorial attribution of the LIED electoral readings, and research comparable early, 2025 and December 2026 feature evidence.
 
 ### Chile political compass review from 1800
@@ -2082,5 +2084,5 @@
 - [x] Review Konbaung and regional states, the British and wartime administrations, and independent and competing contemporary governments across all 16 atlas features. [Myanmar compass review](docs/myanmar-compass-review.md)
 - [x] Add the verified 2015 and 2020 economic policy baskets and keep the post-coup economic observations within their documented scope.
 - [x] Verify the database, README summary and all 3,632 reviewed feature-years in both atlas exports.
-- [ ] Integrate the Myanmar intervals in the published atlas.
+- [x] Integrate the verified Myanmar decisions into both atlas exports.
 - [ ] Research dated historical local administrations and early economic programmes, independently document local authority and control after 2021, and establish comparable institutional readings through December 2026.
