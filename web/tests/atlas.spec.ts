@@ -2390,3 +2390,28 @@ test('checks Bulgaria’s comparable economic programmes and current authority i
   await expect(graph.locator('[data-feature="authority"] dd')).toHaveText('≈-0.65');
   await expect(graph.locator('[data-feature="legislative-checks"] dd')).toHaveText('—');
 });
+
+test('keeps Iceland’s Home Rule, personal union and wartime civil authorities on their dated island scope', async ({ request }) => {
+  const years = [1844, 1885, 1886, 1904, 1918, 1940, 1941, 1942, 1944];
+  const cases = await Promise.all(years.map(async (year) => {
+    const response = await request.get(`data/network/${year}.json`);
+    expect(response.ok()).toBeTruthy();
+    const frame: NetworkFrame = await response.json();
+    const node = frame.nodes.find(({ unit }) => unit === 'ISL');
+    expect(node?.evidence?.lied).toMatchObject({ record: '395/168' });
+    expect(frame.links.some(([left, right]) => left === node?.id || right === node?.id)).toBe(false);
+    return node;
+  }));
+  expect(cases.map((node) => node?.id)).toEqual([
+    'ref:ISL', 'ref:ISL', 'gw:395', 'gw:395', 'gw:395', 'gw:395', 'gw:395', 'gw:395', 'gw:395',
+  ]);
+  expect(cases[0]?.seat).toBeNull();
+  expect(cases[2]?.seat).toBe('Reykjavík (Alþingi seat)');
+  expect(cases[3]?.label).toBe('Iceland under Home Rule');
+  expect(cases[3]?.vector[1]).toBe(-0.696);
+  expect(cases[4]?.label).toContain('personal union');
+  expect(cases[5]?.label).toContain('British occupation');
+  expect(cases[6]?.seriesNote?.[0]).toContain('protected Icelandic sovereignty');
+  expect(cases[7]?.label).toContain('US military command');
+  expect(cases[8]?.label).toBe('Republic of Iceland');
+});
