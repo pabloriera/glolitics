@@ -2619,5 +2619,5 @@ Follow up on early local scopes and economic evidence, the final date of the 201
 
 - [x] Reconcile local, protectorate, federal and national jurisdictions with the comparative observations and atlas geography. [Malawi political compass review](docs/malawi-compass-review.md)
 - [x] Review all 16 features and independently documented policy implementation through 6 December 2026.
-- [ ] Verify the exact decisions in SQLite, the README and both atlas exports, and check both map views in Playwright.
+- [x] Verify the exact decisions in SQLite, the README and both atlas exports, and check both map views in Playwright.
 - [ ] Integrate the verified decisions into the published atlas.
