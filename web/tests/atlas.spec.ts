@@ -963,6 +963,27 @@ test('preserves the 1941 Norwegian legislature source beside the withheld select
   await expect(territory.getByText('Original source value').locator('..')).toHaveText('Original source value · 0.73');
 });
 
+test('preserves Ecuador’s 1978 suffrage originals until the new constitution takes effect', async ({ page }) => {
+  await openAtlas(page, '?year=1978&view=network&node=gw:130&feature=female-suffrage');
+  const graph = governmentEvidence(page);
+  const territory = evidence(page);
+
+  for (const [mode, panel] of [['Network', graph], ['Territory', territory]] as const) {
+    await page.getByRole('button', { name: mode, exact: true }).click();
+    await expect(panel.locator('[data-feature="female-suffrage"] dd')).toHaveText('—');
+    await expect(panel.locator('[data-feature="male-suffrage"] dd')).toHaveText('—');
+    await panel.getByText('Territory review', { exact: true }).click();
+    await expect(panel.getByText('Original source value').locator('..')).toHaveText('Original source value · 1.00');
+  }
+
+  await yearField(page).press('ArrowRight');
+  await expect(territory.locator('[data-feature="female-suffrage"] dd')).toHaveText('1.00');
+  await expect(territory.locator('[data-feature="male-suffrage"] dd')).toHaveText('1.00');
+  await page.getByRole('button', { name: 'Network', exact: true }).click();
+  await expect(graph.locator('[data-feature="female-suffrage"] dd')).toHaveText('1.00');
+  await expect(graph.locator('[data-feature="male-suffrage"] dd')).toHaveText('1.00');
+});
+
 test('follows Côte d’Ivoire’s dated colonial scope and competing national administrations', async ({ request }) => {
   const compass = await request.get('data/compass.json');
   expect(compass.ok()).toBeTruthy();
