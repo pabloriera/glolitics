@@ -2,6 +2,8 @@
 
 The Republic of Korea ranks 106th in the [surface-area queue](world-history.md#research-order) and uses the geographic reference `m49-410`. This is an initial review of the 500-year research window. It reuses the eight shared Korean scopes already linked to the present-day south. Their records cover Joseon, the Korean Empire, the Japanese protectorate and colony, the provisional and people’s republic claims, wartime occupation and the armistice. [Shared Korean records](north-korea-history.md)
 
+The [political compass review](south-korea-compass-review.md) compares the annual political and institutional features with dated sources from 1800 through 6 December 2026.
+
 ## Historical and institutional coverage
 
 - **Joseon, regional authorities and empire.** The shared royal and regency records are supplemented by named chief state councillors and late Joseon and Korean Empire premiers. The southern Imjin War records distinguish Joseon’s Jeolla and combined naval commands from Japanese occupation near Busan. The Donghak local institutions in Jeolla have their own scope alongside the royal government. People also recorded in the shared histories retain their existing identities. [Korean chronology](https://www.worldstatesmen.org/Korea_South.htm) · [Yi Sun-sin](https://www.britannica.com/biography/Yi-Sun-shin) · [Imjin War](https://www.worldhistory.org/article/1398/the-japanese-invasion-of-korea-1592-8-ce/) · [Donghak institutions](https://encykorea.aks.ac.kr/Article/E0016865)
