@@ -1,6 +1,7 @@
 """Publish decisions about individual sources in the territorial research queue."""
 from collections import Counter, defaultdict
 
+from estimate_compass import nearby_points
 from export_network import FEATURES
 
 
@@ -58,6 +59,8 @@ def reviewed_estimates(frames, decisions, network_features):
     estimates = defaultdict(dict)
     evidence = {}
     reference_only = set()
+    withheld_economic = defaultdict(set)
+    economic_scopes = defaultdict(dict)
     axes = {"economic": "x", "authority": "y"}
 
     def coordinate(year, unit, axis):
@@ -73,6 +76,7 @@ def reviewed_estimates(frames, decisions, network_features):
                 unit_data = frames.get(str(year), {}).get("units", {}).get(unit, {})
                 if "x" in unit_data or not unit_data.get("economicAlternatives"):
                     raise ValueError(f"Withholding must apply to an incompatible existing source: {identifier}, {year}")
+                withheld_economic[unit].add(year)
                 continue
             if method == REFERENCE_ONLY:
                 if coordinate(year, unit, axis) is not None:
@@ -102,6 +106,17 @@ def reviewed_estimates(frames, decisions, network_features):
                 valid = row is not None and row[-1][columns.index(feature)] is not None
             if not valid:
                 raise ValueError(f"Reviewed source coordinate is missing for {identifier}, {year}")
+            if feature == "economic":
+                economic_scopes[unit][year] = decision["scopeId"]
+
+    for unit, years in withheld_economic.items():
+        scopes = economic_scopes[unit]
+        observed = sorted((int(year), scopes.get(int(year))) for year, frame in frames.items()
+                          if "x" in frame["units"].get(unit, {}))
+        for year in years:
+            before, after = nearby_points(observed, year)
+            if before and after and before[1] and after[1] and before[1] != after[1]:
+                reference_only.add((year, unit, "x"))
     return estimates, evidence, reference_only
 
 

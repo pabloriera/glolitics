@@ -2261,3 +2261,11 @@
 - [x] Compare economic implementation at the 2020 cutoff and through 6 December 2026.
 - [x] Verify all 3,632 annual feature decisions in both atlas exports, the database build and README summary.
 - [ ] Find the original 2026 Senate decision, comparable 2026 institutional measurements, local governance evidence, and comparable economic evidence for early regimes and the 1880s land sales. [Paraguay political compass review](docs/paraguay-compass-review.md)
+
+### Zimbabwe political compass review from 1800
+
+- [x] Verify locally documented authorities, colonial and effective administration, institutions and all 16 features through 6 December 2026. [Zimbabwe feature review](docs/zimbabwe-compass-review.md)
+- [x] Verify implemented economic measures and preserve uncertainty and conflicting observations.
+- [x] Validate the database, README summary and decisions in both atlas exports.
+- [ ] Integrate the verified decisions into the published atlas.
+- [ ] Find additional local evidence on precolonial political institutions, 2022–2024 economic programmes and comparable 2026 institutional measurements.
