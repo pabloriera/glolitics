@@ -1842,6 +1842,7 @@
 - [x] Pass eight focused desktop and mobile Playwright cases for Guinea’s colonial geography, the UK and Irish references, and Uganda’s protectorate and constitutional records.
 - [x] Publish the twenty-eighth release and verify the source merge on `main`. Match the live register, application, boundary files and ten Network frames to the audited build. Pass eight local release checks and five live release checks in both atlas views on desktop and mobile. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
 - [x] Stage Ghana and verify 302,160 feature-years in both exports. Check the original 1992 electoral readings, the 1952–1956 Gold Coast leader observations and the separate Gold Coast and Togoland geography.
+- [x] Verify the early Romanian geographic references and the 1951–1952 Laos leader observations alongside the staged Ghana review. Confirm the pre-protectorate Laos reference preserves Siam’s dated connections.
 - [ ] Integrate Ghana, Romania and Laos in surface-area order. Verify their historical jurisdiction and boundary transitions and preserve the original source observations and gaps.
 - [ ] Validate the combined feature register and geographic references in Territory and Network, rebuild SQLite and README, and run production browser checks.
 - [ ] Publish the twenty-ninth release and verify the source merge on `main` and the live atlas files.
