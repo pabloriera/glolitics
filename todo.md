@@ -1780,7 +1780,7 @@
 - [x] Verify all 102,944 feature-years in both atlas exports, including Colombia, Ethiopia, and Bolivia. Verify regional estimates for Colombia’s 1957 junta and the years after the temporary measures expired.
 - [x] Verify the ninth batch on the public atlas and confirm the source merge on `main`. Match the live register to the verified build and pass the desktop and mobile Colombia, Ethiopia, and Bolivia checks. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
 - [x] Verify all 113,840 feature-years in both atlas exports, including Mauritania, Egypt, and Tanzania. Verify the Tanzania reference label and documented Dodoma seat from 2023.
-- [ ] Verify the tenth batch on the public atlas and confirm the source merge on `main`.
+- [x] Verify the tenth batch on the public atlas and confirm the source merge on `main`. Match the live register to the verified build and pass the desktop and mobile Mauritania, Egypt, and Tanzania checks. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
 - [ ] Continue with Venezuela, Nigeria, and Namibia, then the remaining countries and other areas in the surface-area queue.
 - [x] Verify that Peru’s review register matches the documented 2022 and 2025 programme selections.
 
