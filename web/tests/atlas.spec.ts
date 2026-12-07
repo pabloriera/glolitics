@@ -1884,3 +1884,65 @@ test('shows Tajik Soviet evidence separately before the dated independent bounda
   expect(nationalNode?.vector[1]).toBe(0.450);
   expect(nationalNode?.vector[10]).toBe(1);
 });
+
+test('keeps the Korean peninsula’s colonial shift and historical capital names paired', async ({ page }) => {
+  await openAtlas(page, '?year=1909&view=network&node=gw:730&feature=authority');
+  const graph = governmentEvidence(page);
+  const territory = evidence(page);
+  await expect(graph.getByRole('heading', { name: 'Korean Empire under Japanese treaty control', exact: true })).toBeVisible();
+  await expect(graph.getByText('Hanseong (Seoul)', { exact: true })).toBeVisible();
+  await expect(graph.locator('[data-feature="authority"] dd')).toHaveText('0.75');
+
+  await yearField(page).press('ArrowRight');
+  const name = 'Korea under Japanese colonial rule';
+  await expect(graph.getByRole('heading', { name, exact: true })).toBeVisible();
+  await expect(graph.getByText('Gyeongseong (Seoul)', { exact: true })).toBeVisible();
+  await expect(graph.locator('[data-feature="authority"] dd')).toHaveText('0.84');
+  await page.getByRole('button', { name: 'Territory', exact: true }).click();
+  await expect(territory.getByRole('heading', { name, exact: true })).toBeVisible();
+  await expect(territory.locator('.compass-numbers strong').nth(1)).toHaveText('+0.84');
+});
+
+test('shows North Korea’s measured Soviet occupation before the national electoral series', async ({ page }) => {
+  await openAtlas(page, '?year=1947&view=network&node=gw:731&feature=sovereignty');
+  const graph = governmentEvidence(page);
+  const territory = evidence(page);
+  const sovereignty = '[data-feature="sovereignty"] dd';
+  await expect(graph.getByRole('heading', { name: 'Northern Korea under Soviet occupation', exact: true })).toBeVisible();
+  await expect(graph.getByText('Pyongyang', { exact: true })).toBeVisible();
+  await expect(graph.locator('[data-feature="authority"] dd')).toHaveText('0.95');
+  await expect(graph.locator(sovereignty)).toHaveText('—');
+
+  await page.getByRole('button', { name: 'Territory', exact: true }).click();
+  await expect(territory.getByRole('heading', { name: 'Northern Korea under Soviet occupation', exact: true })).toBeVisible();
+  await expect(territory.locator(sovereignty)).toHaveText('—');
+  await yearField(page).press('ArrowRight');
+  await expect(territory.getByRole('heading', { name: 'Democratic People’s Republic of Korea at proclamation', exact: true })).toBeVisible();
+  await expect(territory.locator(sovereignty)).toHaveText('1.00');
+  await page.getByRole('button', { name: 'Network', exact: true }).click();
+  await expect(graph.locator(sovereignty)).toHaveText('1.00');
+});
+
+test('keeps North Korea’s recent programmes and estimates visually distinct', async ({ page }) => {
+  await openAtlas(page, '?year=2021&view=network&node=ref:PRK&feature=economic');
+  const graph = governmentEvidence(page);
+  const territory = evidence(page);
+  const economic = '[data-feature="economic"] dd';
+  await expect(graph.locator(economic)).toHaveText(/^≈\s*-0.75$/);
+  await graph.getByText('Territory review', { exact: true }).click();
+  await expect(graph.getByText('Territory review', { exact: true }).locator('..').getByText(/2020 GLI leader-category anchor/)).toBeVisible();
+  await yearField(page).press('ArrowRight');
+  await expect(graph.locator(economic)).toHaveText('-0.75');
+
+  await openAtlas(page, '?year=2026&view=network&node=ref:PRK&feature=authority');
+  await expect(graph.getByRole('heading', { name: 'Dem. Rep. Korea', exact: true })).toBeVisible();
+  await expect(graph.locator(economic)).toHaveText('-0.75');
+  await expect(graph.locator('[data-feature="authority"] dd')).toHaveText(/^≈\s*0.93$/);
+  await graph.getByText('Territory review', { exact: true }).click();
+  await expect(graph.getByText('Territory review', { exact: true }).locator('..').getByText(/removes the Assembly’s recall authority/)).toBeVisible();
+  await page.getByRole('button', { name: 'Territory', exact: true }).click();
+  await expect(territory.locator('.compass-numbers strong').first()).toHaveText('-0.75');
+  await expect(territory.locator('.compass-numbers strong').nth(1)).toHaveText(/^≈\s*\+0.93$/);
+  await territory.getByText('Territory review', { exact: true }).click();
+  await expect(territory.getByText('Territory review', { exact: true }).locator('..').getByText(/removes the Assembly’s recall authority/)).toBeVisible();
+});
