@@ -5325,3 +5325,11 @@ hist-mm-japanese-occupation,Wartime Burma under Japanese occupation,historical-p
 hist-mm-british-restoration,British Burma after Japanese occupation,historical-polity,Asia,,,mm-compass-independence-act,"Burma Independence Act, section 1, transition to independence on 4 January 1948"
 hist-mm-military-administered,Myanmar areas administered by military-aligned authorities since 2021,subnational-jurisdiction,Asia,,,world-de-mm-icg,"October 2026 CrisisWatch, changing state and armed-group control in Rakhine; no fixed polygon implied"
 hist-mm-wartime-state-burma,Wartime State of Burma under Ba Maw,historical-polity,Asia,,,mm-compass-ba-maw,"Ba Maw as adipati, August 1943–May 1945, within the Japanese wartime occupation"
+hist-de-prussia,Kingdom of Prussia,historical-polity,Europe,,,ru-compass-vdem-countryunits,"§5.5.7, V-Dem units covered by the German series through 1867"
+hist-de-north-german-confederation,North German Confederation,historical-polity,Europe,,,de-compass-brit-metternich,The 1860s: the triumphs of Bismarck and formation of the North German Confederation
+hist-de-weimar,Weimar Republic,historical-polity,Europe,,,de-compass-brit-general,"Germany from 1918 to 1945, the republic and the Weimar constitution"
+hist-de-nazi-reich,German Reich under the Nazi regime,historical-polity,Europe,,,de-compass-brit-general,"The Third Reich, 1933–45 and German foreign policy from 1933 to 1945"
+hist-de-allied-occupation,Allied occupation of Germany,historical-polity,Europe,,,de-compass-brit-partition,Allied occupation and the formation of the two Germanys
+hist-de-western-occupation-zones,Western Allied occupation zones in Germany,subnational-jurisdiction,Europe,,,de-compass-brit-partition,"American, British and French occupation zones"
+hist-de-soviet-occupation-zone,Soviet occupation zone in Germany,subnational-jurisdiction,Europe,,,de-compass-brit-partition,Soviet occupation zone and its separately documented institutions
+hist-de-berlin-sectors,Four-power sectors of occupied Berlin,subnational-jurisdiction,Europe,,,de-compass-brit-partition,Allied control and separately administered sectors of Berlin

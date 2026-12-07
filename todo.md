@@ -2283,3 +2283,11 @@
 - [x] Validate all 3,632 feature-years in both atlas exports, SQLite and README. Playwright verifies selected and original source values across the 1951 and 1952 year-end transition in both views.
 - [ ] Integrate the verified Japan review into the published atlas.
 - [ ] Research domain, Ainu, Ryukyu and other regional programme evidence, economic programmes before 1946 and during 2024, and comparable direct 2026 institutional readings.
+
+### Germany political compass review from 1800
+
+- [x] Register the dated Prussian, federal, occupation and historical republican scopes. [Germany political compass review](docs/germany-compass-review.md)
+- [x] Verify all 16 features for the applicable Prussian, imperial, republic, occupation, East German, West German and reunified scopes.
+- [x] Compare dated government programmes around 2020–2021 and the 2025 change of federal government through 6 December 2026.
+- [x] Validate the dated choices, both atlas views, database build and README summary.
+- [ ] Obtain comparable 2026 institutional readings, earlier Prussian and imperial economic programmes, and independently coded occupation zone and local GDR features. Verify the specific exercise of effective party and state authority at the end of 1989. [Germany political compass review](docs/germany-compass-review.md)
