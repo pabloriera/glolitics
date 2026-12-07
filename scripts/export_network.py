@@ -4,6 +4,8 @@ from collections import Counter, defaultdict
 FIRST_YEAR = 1800
 MALAYSIAN_BORNEO_FIRST_FEATURE_YEAR = 1964
 REFERENCES_IN_PLACE_OF_DATED_BOUNDARIES = {
+    # Rival Liberal and Miguelist governments divided the mainland during these years.
+    "235": ((1832, 1833), ("PRT",)),
     # The outlines omit Eastern Rumelia after effective union and parts of wartime Dobruja.
     "355": ((1885, *range(1916, 1920)), ("BGR",)),
     # The pinned Nicaragua outline includes the separately administered Mosquito Reserve.
@@ -397,6 +399,12 @@ def export_network(territories, last_year, compass, priors, geography, features,
                     "and Western Thrace. The original outlines omit part of the geography described by the V-Dem guide."
                 )
                 result["seriesNote"] = [scope, METHOD.rsplit("/", 1)[0] + "/bulgaria-compass-review.md"]
+            if key == "PRT" and replacement_reference_units("235", year):
+                result["seriesNote"] = [
+                    "Liberal and Miguelist authorities held different parts of mainland Portugal. "
+                    "V-Dem codes the European Portuguese unit, and the original mainland outline does not separate the rival jurisdictions.",
+                    METHOD.rsplit("/", 1)[0] + "/portugal-compass-review.md",
+                ]
             if key == "ERI" and (assab_scope or eritrea_overlay or replacement_reference_units("531", year)):
                 if assab_scope:
                     result["label"] = "Eritrea geographic reference during Italian coastal expansion"
@@ -442,6 +450,8 @@ def export_network(territories, last_year, compass, priors, geography, features,
             reference_areas_with_links.discard("BGD")
         if early_greek_reference:
             reference_areas_with_links.discard("GRC")
+        if year < 1816 or replacement_reference_units("235", year):
+            reference_areas_with_links.discard("PRT")
         if year <= 1878 or replacement_reference_units("355", year):
             reference_areas_with_links.discard("BGR")
         if eritrea_overlay or assab_scope:

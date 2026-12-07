@@ -2390,3 +2390,32 @@ test('checks Bulgaria’s comparable economic programmes and current authority i
   await expect(graph.locator('[data-feature="authority"] dd')).toHaveText('≈-0.65');
   await expect(graph.locator('[data-feature="legislative-checks"] dd')).toHaveText('—');
 });
+
+test('keeps Portugal’s European regency and divided Liberal Wars institutions in their documented scopes', async ({ request }) => {
+  const years = [1807, 1810, 1816, 1829, 1832, 1833, 1834, 1910, 1933, 1974];
+  const cases = await Promise.all(years.map(async (year) => {
+    const response = await request.get(`data/network/${year}.json`);
+    expect(response.ok()).toBeTruthy();
+    const frame: NetworkFrame = await response.json();
+    const node = frame.nodes.find(({ unit }) => unit === 'PRT');
+    expect(node?.evidence).toMatchObject({ vdem: { record: '21' }, lied: { record: '235/21' } });
+    if (node?.id === 'ref:PRT') {
+      expect(frame.links.some(([left, right]) => left === node.id || right === node.id)).toBe(false);
+    }
+    return node;
+  }));
+  expect(cases.map((node) => node?.id)).toEqual([
+    'ref:PRT', 'ref:PRT', 'gw:235', 'gw:235', 'ref:PRT', 'ref:PRT', 'gw:235', 'gw:235', 'gw:235', 'gw:235',
+  ]);
+  expect(cases[1]?.label).toContain('court sat in Rio');
+  expect(cases[2]?.seat).toBe('Lisbon (regency seat)');
+  expect(cases[2]?.seriesNote?.[0]).toContain('Rio de Janeiro');
+  expect(cases[3]?.seat).toBe('Lisbon (Miguelist seat)');
+  expect(cases[4]?.seat).toBeNull();
+  expect(cases[5]?.seriesNote?.[0]).toContain('different parts of mainland Portugal');
+  expect(cases[5]?.vector[1]).toBe(0.610);
+  expect(cases[6]?.label).toBe('Portuguese constitutional monarchy');
+  expect(cases[7]?.label).toContain('Provisional government');
+  expect(cases[8]?.label).toBe('Portuguese Estado Novo');
+  expect(cases[9]?.label).toBe('Portuguese revolutionary transition');
+});
