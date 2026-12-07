@@ -1854,7 +1854,7 @@
 - [x] Stage Syria and verify 323,952 feature-years in Territory and Network. Check the original mandate and United Arab Republic readings, Golan boundary dates and the 2026 transition estimate. Verify SQLite and README.
 - [x] Stage Cambodia and verify 327,584 feature-years in Territory and Network. Check the original wartime geography, the separate Phnom Penh reference, the three withheld institutional readings and the 2026 economic coordinate and authority estimate. Verify SQLite and README.
 - [x] Pass four focused desktop and mobile Playwright cases and six cross-view production checks on each device for the combined Syria and Cambodia stage. Confirm the original links across thirteen Uruguay geography frames.
-- [ ] Integrate Syria, Cambodia and Uruguay in surface-area order. Verify mandate, protectorate, war and rival governing scopes, and preserve the original source observations and gaps.
+- [x] Integrate Syria, Cambodia and Uruguay in surface-area order. Verify 331,216 feature-years in Territory and Network, including mandate, protectorate, war and rival governing scopes and the original source observations and gaps. Rebuild SQLite and verify the README summary.
 - [ ] Validate the combined feature register and geographic references in Territory and Network, rebuild SQLite and README, and run production browser checks.
 - [ ] Publish the thirty-first release and verify the source merge on `main` and the live atlas files.
 - [x] Verify that Peru’s review register matches the documented 2022 and 2025 programme selections.
