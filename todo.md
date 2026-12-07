@@ -2595,6 +2595,6 @@ Follow up on independent policy and institutional measures for early local autho
 - [x] Review all 16 features through 6 December 2026 against the documented regional, revolutionary, independent, occupying, military and national scopes.
 - [x] Compare original global observations with historical evidence and implemented economic and institutional measures at the annual cutoff.
 - [x] Verify all 3,632 feature-years in both atlas exports, SQLite and README coverage.
-- [ ] Check scope and political feature parity in Playwright.
+- [x] Check the 1828/1830 scope and sovereignty, 1944 original and 1946 restoration, and 2026 programme and authority estimate in Playwright.
 - [ ] Integrate the verified Greece review into the published atlas.
 - [ ] Develop separate measures for earlier regional authorities, confirm additional historical economic programmes, and verify directly observed 2026 institutional values when comparable evidence is available. [Greece political feature review](docs/greece-compass-review.md)

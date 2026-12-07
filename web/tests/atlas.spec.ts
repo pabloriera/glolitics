@@ -1753,3 +1753,65 @@ test('keeps Tunisia’s Beylik, divided wartime institutions and independent mon
   expect(republic.nodes.find(({ unit }) => unit === 'TUN')?.label).toBe('Tunisia during proclamation of the republic');
   expect(transition.nodes.find(({ unit }) => unit === 'TUN')?.vector[1]).toBe(-0.148);
 });
+
+test('distinguishes Greece’s Aegina reference and the 1830 sovereignty decision', async ({ page }) => {
+  await openAtlas(page, '?year=1828&view=network&node=ref:GRC&feature=sovereignty');
+  const graph = governmentEvidence(page);
+  const territory = evidence(page);
+  const sovereignty = '[data-feature="sovereignty"] dd';
+  await expect(graph.getByRole('heading', { name: 'Hellenic State under Kapodistrias', exact: true })).toBeVisible();
+  await expect(graph.getByText('Aegina', { exact: true })).toBeVisible();
+  await expect(graph.getByText('Land neighbors (0)', { exact: true })).toBeVisible();
+  await expect(graph.locator(sovereignty)).toHaveText('—');
+  await graph.getByText('Territory review', { exact: true }).click();
+  await expect(graph.getByText('Original source value').locator('..')).toHaveText('Original source value · 1.00');
+
+  await openAtlas(page, '?year=1829&view=network&node=gw:350&feature=sovereignty');
+  await expect(graph.getByRole('heading', { name: 'Hellenic State during independence negotiations', exact: true })).toBeVisible();
+  await expect(graph.getByText('Nauplion', { exact: true })).toBeVisible();
+  await expect(graph.locator(sovereignty)).toHaveText('—');
+  await page.getByRole('button', { name: 'Territory', exact: true }).click();
+  await expect(territory.locator(sovereignty)).toHaveText('—');
+  await yearField(page).press('ArrowRight');
+  await expect(territory.locator(sovereignty)).toHaveText('1.00');
+  await page.getByRole('button', { name: 'Network', exact: true }).click();
+  await expect(graph.locator(sovereignty)).toHaveText('1.00');
+});
+
+test('keeps Greece’s 1944 parliamentary source and independent authority reading', async ({ page }) => {
+  await openAtlas(page, '?year=1944&view=network&node=gw:350&feature=legislative-checks');
+  const graph = governmentEvidence(page);
+  const territory = evidence(page);
+  const check = '[data-feature="legislative-checks"] dd';
+  const name = 'Greece during liberation and rival government';
+  for (const [mode, panel] of [['Network', graph], ['Territory', territory]] as const) {
+    await page.getByRole('button', { name: mode, exact: true }).click();
+    await expect(panel.getByRole('heading', { name, exact: true })).toBeVisible();
+    await expect(panel.locator(check)).toHaveText('—');
+    await expect(panel.locator('[data-feature="authority"] dd')).toHaveText('0.65');
+    await panel.getByText('Territory review', { exact: true }).click();
+    await expect(panel.getByText('Original source value').locator('..')).toHaveText(/Original source value · 0.7[45]/);
+  }
+  await yearField(page).press('ArrowRight');
+  await expect(territory.locator(check)).toHaveText('—');
+  await yearField(page).press('ArrowRight');
+  await expect(territory.locator(check)).toHaveText('0.73');
+});
+
+test('shows Greece’s implemented 2026 programme and reviewed authority estimate', async ({ page }) => {
+  await openAtlas(page, '?year=2026&view=network&node=ref:GRC&feature=economic');
+  const graph = governmentEvidence(page);
+  const territory = evidence(page);
+  await expect(graph.getByRole('heading', { name: 'Greece', exact: true })).toBeVisible();
+  await expect(graph.getByText('Athens', { exact: true })).toBeVisible();
+  await expect(graph.locator('[data-feature="economic"] dd')).toHaveText('0.00');
+  await expect(graph.locator('[data-feature="authority"] dd')).toHaveText(/^≈\s*-0.48$/);
+  await graph.getByText('Territory review', { exact: true }).click();
+  await expect(graph.getByText(/higher annual €400 support/)).toBeVisible();
+
+  await page.getByRole('button', { name: 'Territory', exact: true }).click();
+  await expect(territory.locator('.compass-numbers strong').first()).toHaveText('0.00');
+  await expect(territory.locator('.compass-numbers strong').nth(1)).toHaveText(/^≈\s*-0.48$/);
+  await territory.getByText('Territory review', { exact: true }).click();
+  await expect(territory.getByText(/higher annual €400 support/)).toBeVisible();
+});
