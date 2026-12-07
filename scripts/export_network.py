@@ -184,6 +184,9 @@ def capital_override(seats, unit, year, label, seat, point, source):
 
 
 def historical_label(code, year, label):
+    if code == "6631":
+        return ("West Bank and East Jerusalem under Jordanian military control" if year < 1950
+                else "Jordanian administration in the West Bank and East Jerusalem")
     if code == "531" and 1886 <= year <= 1888:
         return "Italian coastal concessions at Assab"
     if code == "434":
@@ -259,6 +262,15 @@ def export_network(territories, last_year, compass, priors, geography, features,
                 result["institutionUnit"] = institution_unit
             if local:
                 result["seriesNote"] = [local["scope"], METHOD.rsplit("/", 1)[0] + "/" + local["history"]]
+            if code == "6631":
+                note = (
+                    "The dated outline includes East Jerusalem. The native West Bank institutional observation for 1948–1949 excludes East Jerusalem and is documented separately."
+                    if year < 1950 else
+                    "The West Bank and East Jerusalem had separate administrative records during the union. The Jordan country-year series includes the West Bank for this period. The broader national reading is documented on the Jordan node."
+                )
+                result["seriesNote"] = [note, METHOD.rsplit("/", 1)[0] + "/jordan-compass-review.md"]
+                result["vector"] = [None] * len(FEATURES)
+                result["compass"] = [None, None]
             nodes.append(result)
         links.extend([dated[left], dated[right], geography["dated"][left][-1]]
                      for left, right in geometry["links"] if left in dated and right in dated)
@@ -287,7 +299,7 @@ def export_network(territories, last_year, compass, priors, geography, features,
             covered.difference_update(("BLR", "TJK"))
         # The Ottoman outline includes the local provinces and the post-Ottoman administration.
         if year <= 1919:
-            covered.discard("SYR")
+            covered.difference_update(("SYR", "JOR"))
         # Separate Irish institutions have a coded series before the treaty-date polygon.
         if 1919 <= year <= 1920:
             covered.discard("IRL")
@@ -347,6 +359,12 @@ def export_network(territories, last_year, compass, priors, geography, features,
                     "The dated outline switches at the 10 December Treaty of Paris. The Havana handover took place on 1 January 1899. "
                     "Spanish, United States and Cuban liberation authorities had different governing reach. The original published reading describes the transition year.",
                     METHOD.rsplit("/", 1)[0] + "/cuba-compass-review.md",
+                ]
+            if key == "JOR" and year <= 1919:
+                result["label"] = "Jordan geographic reference before the Transjordan government"
+                result["seriesNote"] = [
+                    "This present-day locator includes separately documented districts, customary authorities and wartime jurisdictions. The Ottoman dated boundaries and edges remain distinct. The Jordan comparative series begins in 1922.",
+                    METHOD.rsplit("/", 1)[0] + "/jordan-compass-review.md",
                 ]
             if key == "BEN" and year < 1900:
                 result["label"] = "Benin geographic reference"
@@ -466,6 +484,8 @@ def export_network(territories, last_year, compass, priors, geography, features,
             reference_areas_with_links.discard("ERI")
         if northern_korea_reference:
             reference_areas_with_links.discard("PRK")
+        if year <= 1919:
+            reference_areas_with_links.discard("JOR")
         if year < 1886:
             reference_areas_with_links.difference_update(("LBR", "GTM"))
         links.extend([f"ref:{left}", f"ref:{right}", "reference"] for left, right in reference_links
