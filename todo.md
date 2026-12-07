@@ -2315,5 +2315,5 @@
 ### Italy political compass review from 1800
 
 - [x] Verify source scope and dated geography for pre-unification and unified Italy, the wartime kingdom and competing administrations, the republic and neighboring sovereign states.
-- [ ] Compare enacted and implemented Italian programmes at the 2020–2021 source gap, the 2022 cabinet change and through 6 December 2026.
+- [x] Compare enacted and implemented Italian programmes at the 2020–2021 source gap, the 2022 cabinet change and through 6 December 2026.
 - [ ] Verify the sixteen annual features in both atlas exports, the SQLite database and README.
