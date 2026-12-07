@@ -237,6 +237,9 @@ def export_network(territories, last_year, compass, priors, geography, features,
         # Imperial boundaries cover separately assessed Polish territories and institutions.
         if 1816 <= year <= 1917:
             covered.discard("POL")
+        # The earlier covered locator has a separate company or provisional Uganda scope.
+        if 1891 <= year <= 1893:
+            covered.discard("UGA")
         # The unified kingdom has an annual observation one year before its first sourced polygon.
         if year == 1861:
             covered.discard("ITA")

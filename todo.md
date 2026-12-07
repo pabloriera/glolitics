@@ -2400,3 +2400,10 @@
 - [x] Validate all 3,632 feature-years in both atlas exports, SQLite and README. Desktop and mobile Playwright verify the source gap and the restored 1947 territory in Territory and Network.
 - [x] Integrate the verified Burkina Faso decisions into the published atlas.
 - [ ] Extend local economic, labour and institutional research, add comparable programme evidence for 2022–2024, and check newly available 2026 institutional observations.
+
+### Uganda political compass review from 1800
+
+- [ ] Audit sixteen features for Buganda, Bunyoro, other historical authorities, the protectorate and national Uganda.
+- [ ] Review implemented economic policy and direct institutional evidence through 6 December 2026.
+- [ ] Verify both staged atlas exports, the database and README.
+- [ ] Integrate the verified Uganda decisions into the published atlas.
