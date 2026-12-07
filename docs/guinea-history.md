@@ -1,6 +1,6 @@
 # Guinea governing history
 
-Guinea is **77th** in the surface-area research queue. This initial review covers **1526 onward**. Early records distinguish the regional frontier of Kaabu from authorities documented within present Guinea. Named local officeholders and dated terms become more numerous from the eighteenth century. The batch reuses the linked Tukulor, Wassoulou and French West Africa scopes. [Shared tables](../data/world-history/) · [Coverage register](../data/world-history/coverage_review.csv) · [Guinea chronology](https://www.worldstatesmen.org/Guinea.html) · [Traditional states](https://www.worldstatesmen.org/Guinea_native.html)
+Guinea is **77th** in the surface-area research queue. This initial review covers **1526 onward**. Early records distinguish the regional frontier of Kaabu from authorities documented within present Guinea. Named local officeholders and dated terms become more numerous from the eighteenth century. The batch reuses the linked Tukulor, Wassoulou and French West Africa scopes. [Political feature review, 1800–2026](guinea-compass-review.md) · [Shared tables](../data/world-history/) · [Coverage register](../data/world-history/coverage_review.csv) · [Guinea chronology](https://www.worldstatesmen.org/Guinea.html) · [Traditional states](https://www.worldstatesmen.org/Guinea_native.html)
 
 | Jurisdiction or period | Evidence in the database | Research still open |
 | --- | --- | --- |

@@ -1264,3 +1264,39 @@ test('keeps New Zealand colonial features and documented seats in scope', async 
   await page.getByRole('button', { name: 'Territory', exact: true }).click();
   await expect(evidence(page).locator('[data-feature="judicial-checks"] dd')).toHaveText('0.92');
 });
+
+test('keeps Guinea source scope aligned through colonial and independent geography', async ({ page, request }) => {
+  test.setTimeout(90_000);
+  const years = [1893, 1894, 1897, 1898, 1900, 1918, 1919, 1957, 1958];
+  const frames = new Map(await Promise.all(years.map(async (year) => {
+    const response = await request.get(`data/network/${year}.json`);
+    expect(response.ok()).toBeTruthy();
+    return [year, await response.json() as NetworkFrame] as const;
+  })));
+  for (const year of [1893, 1894, 1897, 1898, 1900, 1918]) {
+    const nodes = frames.get(year)!.nodes;
+    expect(nodes.find(({ id }) => id === 'ref:GIN')).toMatchObject({ unit: 'GIN', geography: 'reference' });
+    expect(nodes.some(({ id }) => id === 'gw:438')).toBe(false);
+  }
+  expect(frames.get(1897)!.nodes.find(({ id }) => id === 'ref:GIN')?.seat).toBeNull();
+  expect(frames.get(1900)!.nodes.find(({ id }) => id === 'ref:GIN')).toMatchObject({
+    seat: 'Conakry (French colonial administration)', evidence: { vdem: { record: '63' } },
+  });
+  for (const year of [1919, 1957, 1958]) {
+    const frame = frames.get(year)!;
+    const node = frame.nodes.find(({ id }) => id === 'gw:438');
+    expect(node).toMatchObject({ unit: 'GIN', geography: 'cshapes' });
+    expect(node!.vector).toEqual(frame.coveredReferences!.GIN.vector);
+    expect(frame.nodes.find(({ id }) => id === 'gw:404')?.unit).not.toBe('GIN');
+  }
+
+  await openAtlas(page, '?year=1900&view=network&node=ref:GIN&feature=civil-liberties');
+  const graph = governmentEvidence(page);
+  await expect(graph.getByRole('heading', { name: 'French Guinea during colonial boundary changes', exact: true })).toBeVisible();
+  await expect(graph.locator('[data-feature="civil-liberties"] dd')).toHaveText('0.29');
+  await page.getByRole('button', { name: 'Territory', exact: true }).click();
+  const area = evidence(page);
+  await expect(area.locator('[data-feature="civil-liberties"] dd')).toHaveText('0.29');
+  await page.getByLabel('Color by').selectOption('authority');
+  await expect(area.getByText('Present-day geographic reference', { exact: true })).toBeVisible();
+});
