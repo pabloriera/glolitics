@@ -2086,3 +2086,11 @@
 - [x] Verify the database, README summary and all 3,632 reviewed feature-years in both atlas exports.
 - [x] Integrate the verified Myanmar decisions into both atlas exports.
 - [ ] Research dated historical local administrations and early economic programmes, independently document local authority and control after 2021, and establish comparable institutional readings through December 2026.
+
+### South Sudan political compass review from 1800
+
+- [x] Verify historical, autonomous, independent and concurrent authority scopes for all 16 pinned features. [South Sudan compass review](docs/south-sudan-compass-review.md)
+- [x] Compare independently documented implemented national and local economic measures through 6 December 2026.
+- [x] Validate candidate decisions, both atlas exports, the shared SQLite build and README coverage.
+- [ ] Integrate the verified South Sudan decisions into both published atlas views.
+- [ ] Research dated local historical measures, post-2020 economic programme alternatives, and comparable features for the September 2026 caretaker.

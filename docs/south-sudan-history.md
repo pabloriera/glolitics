@@ -17,6 +17,8 @@ The self-determination referendum of 9–15 January 2011 returned **98.83% for s
 
 Sources include compiled chronologies, the text and Arabic and English summaries of the September 2018 agreement, local English- and Arabic-language reporting, historical scholarship and the Rift Valley Institute’s Kafia Kingi study. The records preserve the two reported years of Emin Pasha’s appointment and leave several starts and ends open. Geography links identify documented overlap with modern territories, while the authority basis distinguishes a formal office, exercised control and a claim. [Lado Enclave](https://www.britannica.com/place/Lado-Enclave) · [South Sudan agreement and summaries](https://www.jmecsouthsudan.org/index.php/arcss-2015/agreement-summary) · [Kafia Kingi study](https://riftvalley.net/publication/kafia-kingi-enclave/)
 
+The political feature review follows these jurisdictions from 1800 and identifies the 2011 start of the national comparative series, the dates with verified economic measures, and unresolved comparisons. [South Sudan political feature review](south-sudan-compass-review.md)
+
 ## Query the supported authority
 
 The following query returns the presidency and caretaker executive, a local authority in Akobo and the distinct evidence for authority in the Ilemi Triangle. Each row includes the source URL and locator for the relevant role.
