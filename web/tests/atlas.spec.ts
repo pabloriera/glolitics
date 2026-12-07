@@ -668,3 +668,35 @@ test('shows the original Iraqi sovereignty field separately from the 2003 select
   await territory.getByText('Territory review', { exact: true }).click();
   await expect(territory.getByText('Original source value').locator('..')).toHaveText('Original source value · 1.00');
 });
+
+test('preserves the disputed Finnish wartime cabinet reading in both atlas views', async ({ page }) => {
+  await openAtlas(page, '?year=1938&view=network&node=gw:375&feature=economic');
+  const graph = governmentEvidence(page);
+  await expect(graph.getByRole('heading', { name: 'Finland', exact: true })).toBeVisible();
+  await expect(graph.locator('[data-feature="economic"] dd')).toHaveText('0.34');
+
+  await yearField(page).press('ArrowRight');
+  await expect(graph.locator('[data-feature="economic"] dd')).toHaveText('≈-0.20');
+  await graph.getByText('Territory review', { exact: true }).click();
+  await expect(graph.getByText('Alternative economic reading').locator('..')).toHaveText('Alternative economic reading · 0.34 · Cajander III');
+  await expect(graph.getByRole('link', { name: /Government.*Ryti/i })).toBeVisible();
+
+  await page.getByRole('button', { name: 'Territory', exact: true }).click();
+  const territory = evidence(page);
+  await expect(territory.getByRole('heading', { name: 'Finland', exact: true })).toBeVisible();
+  await territory.getByText('Territory review', { exact: true }).click();
+  await expect(territory.getByText('Alternative economic reading').locator('..')).toHaveText('Alternative economic reading · 0.34 · Cajander III');
+});
+
+test('distinguishes Finnish franchise reform from the first elected Parliament', async ({ page }) => {
+  await openAtlas(page, '?year=1906&area=m49-246&feature=elected-legislature');
+  const territory = evidence(page);
+  await expect(territory.locator('[data-feature="female-suffrage"] dd')).toHaveText('1.00');
+  await expect(territory.locator('[data-feature="elected-legislature"] dd')).toHaveText('—');
+  await territory.getByText('Territory review', { exact: true }).click();
+  await expect(territory.getByText('Original source value').locator('..')).toHaveText('Original source value · 1.00');
+
+  await yearField(page).press('ArrowRight');
+  await expect(territory.locator('[data-feature="elected-legislature"] dd')).toHaveText('1.00');
+  await expect(territory.locator('[data-feature="sovereignty"] dd')).toHaveText('0.00');
+});
