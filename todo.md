@@ -1876,7 +1876,7 @@
 - [x] Stage Malawi and Benin historical geography. Verify the separate Zomba and Salisbury seats, French Dahomey and the coastal references, original boundary files, and unaffected links across all 227 annual frames. The 360,272 previously published decisions still match both atlas exports. Pass the focused Nyasaland geography case and four historical browser cases in both views on desktop and mobile.
 - [x] Stage North Korea’s political feature review and verify 363,904 feature-years in Territory and Network. Check the historical Korean capital names, independently sourced economic programmes and the original legislative readings with their documented inactive interval.
 - [x] Integrate the North Korea, Malawi and Benin reviews in surface-area order. Verify 371,168 feature-years and compare all new intervals with SQLite. Preserve original source observations and unresolved intervals, and verify historical boundaries and unaffected links in all 227 frames.
-- [ ] Validate the combined feature register, original boundaries and affected references in both atlas views, rebuild SQLite and README, and run production browser checks.
+- [x] Verify the combined register, exact decisions, original boundaries, affected references, SQLite and README. Pass 19 Python checks and 14 production Playwright checks on desktop and mobile, including the Korean historical seats, Nyasaland federation scope, and Malawi and Benin source discrepancies.
 - [ ] Publish the thirty-fifth release. Verify the source merge on `main`, compare the live files with the audited build, and check both views on desktop and mobile.
 - [x] Verify that Peru’s review register matches the documented 2022 and 2025 programme selections.
 

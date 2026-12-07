@@ -2157,3 +2157,45 @@ test('joins Benin’s colonial and autonomous readings and preserves the modern 
   await page.getByRole('button', { name: 'Territory', exact: true }).click();
   await expect(evidence(page).locator('[data-feature="civil-liberties"] dd')).toHaveText('0.24');
 });
+
+test('preserves Malawi’s disputed 1964 sovereignty flag across both views', async ({ page }) => {
+  await openAtlas(page, '?year=1964&view=network&node=gw:553&feature=sovereignty');
+  const graph = governmentEvidence(page);
+  const territory = evidence(page);
+  const sovereignty = '[data-feature="sovereignty"] dd';
+  await expect(graph.getByRole('heading', { name: 'Independent Malawi under the Crown' })).toBeVisible();
+
+  for (const [view, panel] of [['Network', graph], ['Territory', territory]] as const) {
+    await page.getByRole('button', { name: view, exact: true }).click();
+    await expect(panel.locator(sovereignty)).toHaveText('—');
+    await panel.getByText('Territory review', { exact: true }).click();
+    await expect(panel.getByText('Original source value · 0.00')).toBeVisible();
+  }
+  await yearField(page).press('ArrowRight');
+  await expect(yearField(page)).toHaveValue('1965');
+  await expect(territory.locator(sovereignty)).toHaveText('1.00');
+});
+
+test('keeps Malawi’s recent programme and authority estimate paired across views', async ({ page }) => {
+  await openAtlas(page, '?year=2020&node=ref:MWI&feature=economic');
+  const graph = governmentEvidence(page);
+  const territory = evidence(page);
+  const compass = territory.locator('.compass-numbers strong');
+  await expect(compass.first()).toHaveText('-0.75');
+  await territory.getByText('Territory review', { exact: true }).click();
+  await expect(territory.getByText(/Alternative economic reading.*Chakewera/)).toBeVisible();
+
+  await yearField(page).press('ArrowRight');
+  await expect(yearField(page)).toHaveValue('2021');
+  await expect(compass.first()).toHaveText('-0.75');
+
+  await yearField(page).fill('2026');
+  await yearField(page).press('Enter');
+  await expect(territory.getByText('Reviewed government programme · 6 December 2026')).toBeVisible();
+  await expect(compass.first()).toHaveText('-0.75');
+  await expect(compass.nth(1)).toHaveText('≈-0.63');
+  await page.getByLabel('Color by').selectOption('authority');
+  await page.getByRole('button', { name: 'Network', exact: true }).click();
+  await expect(graph.locator('[data-feature="authority"] dd')).toHaveText('≈-0.63');
+  await expect(graph.locator('[data-feature="legislative-checks"] dd')).toHaveText('—');
+});
