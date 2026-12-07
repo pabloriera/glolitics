@@ -2009,3 +2009,11 @@
 - [x] Verify the SQLite build, README coverage, and both atlas exports for supported readings and evidence gaps.
 - [x] Integrate the verified Tanzania source intervals in both atlas views.
 - [ ] Research remaining local and historical programme and institutional readings, 2025 year-end economic evidence, and comparable 2026 institutional observations.
+
+### Türkiye political compass review from 1800
+
+- [x] Review Ottoman, regional, Ankara, Istanbul and republican scopes across all 16 atlas features through 6 December 2026. [Türkiye compass review](docs/turkiye-compass-review.md)
+- [x] Compare 2020 and 2021 policy evidence and verify applicable economic measures through the evidence cutoff.
+- [x] Verify the database build, README coverage, and both atlas views.
+- [ ] Integrate the verified Türkiye institutional and economic intervals in both atlas views.
+- [ ] Research Ottoman, early republican and local economic policy evidence, the GLI gaps, and comparable 2026 institutions.
