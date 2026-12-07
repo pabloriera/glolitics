@@ -8,6 +8,8 @@ REFERENCES_IN_PLACE_OF_DATED_BOUNDARIES = {
     "380": (range(1816, 1905), ("SWE", "NOR")),
     # Early French Congo geometry combines jurisdictions and changes extent before 1906.
     "484": (range(1886, 1906), ("COG",)),
+    # The publisher reuses the independent outline while early colonial boundaries were forming.
+    "438": (range(1894, 1919), ("GIN",)),
     # Singapore has a separate institutional series while in the federation.
     "820": (range(1963, 1965), ("MYS", "SGP")),
     # The prewar national outline spans several separately governed wartime areas.
