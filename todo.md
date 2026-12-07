@@ -1791,7 +1791,9 @@
 - [x] Verify the thirteenth batch on the public atlas and confirm the source merge on `main`. Match the live register to the verified build and pass the desktop and mobile Chile, Zambia, and Myanmar checks in both atlas views. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
 - [x] Stage South Sudan and Afghanistan in both atlas exports and verify 153,792 annual decisions. Check both countries on desktop and mobile, including the scope of South Sudan’s regional estimates and the evidence shown for Afghanistan’s 2026 readings.
 - [x] Verify the fourteenth release on the public atlas and confirm the source merge on `main`. Match the live register to the verified build and pass the desktop and mobile South Sudan and Afghanistan checks in both atlas views. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
-- [ ] Continue with Somalia, Central African Republic, and Ukraine, then the remaining countries and other areas in the surface-area queue.
+- [x] Verify all 168,320 annual feature decisions across both atlas exports, including Somalia, Central African Republic, Ukraine, and the supplemental Somaliland review. Pass the Somaliland source and dated-node join tests.
+- [ ] Verify the fifteenth release on the public atlas and confirm the source merge on `main`.
+- [ ] Continue with Kenya, Madagascar, and Botswana, then the remaining countries and other areas in the surface-area queue.
 - [x] Verify that Peru’s review register matches the documented 2022 and 2025 programme selections.
 
 ### Russia political compass review from 1800
@@ -2109,7 +2111,7 @@
 - [x] Verify historical, colonial, imperial, transitional and local authority scopes for all 16 atlas features. [Central African Republic compass review](docs/central-african-republic-compass-review.md)
 - [x] Check enacted and implemented economic measures and distinguish local delivery from national policy through 6 December 2026.
 - [x] Validate the candidate decisions, both atlas views, the SQLite build and README coverage.
-- [ ] Integrate the verified Central African Republic decisions into both published atlas views.
+- [x] Integrate the verified Central African Republic decisions into both atlas exports.
 - [ ] Research early jurisdiction-specific measures, Ndoye cash transfers, operation of new mining companies, and comparable institutional features for 2026.
 
 ### Ukraine political compass review from 1800
@@ -2124,5 +2126,5 @@
 - [x] Review the governing scopes and all 16 atlas features for Somalia and the separate Somaliland reference. [Somalia and Somaliland compass review](docs/somalia-compass-review.md)
 - [x] Verify implemented economic policies, institutional transitions and limits of geographic attribution through 6 December 2026.
 - [x] Verify the database, README summary, and dated Somaliland source join, and validate all 7,264 feature-years in both atlas exports.
-- [ ] Integrate the verified Somalia and Somaliland decisions in the published atlas.
+- [x] Integrate the verified Somalia and Somaliland decisions into both atlas exports.
 - [ ] Find comparable 2024 year-end implementation and pre-1960 economic evidence, comparable 2026 institutional readings, and cross-source geographic links and scopes for separately governed and disputed areas.
