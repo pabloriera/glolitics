@@ -1817,6 +1817,7 @@
 - [x] Pass all 64 desktop and mobile Playwright cases with Paraguay and Zimbabwe staged.
 - [x] Verify all 230,064 feature-years across both exports for the Paraguay, Zimbabwe and Japan release. Check Japan’s seven occupation frames, 19 preserved LIED readings, 1952 transition and 2026 continuity estimate.
 - [ ] Verify the twenty-second release on the public atlas and confirm the source merge on `main`.
+- [x] Stage Germany and the Republic of the Congo in both exports and verify 237,984 annual decisions. Check all 41 separately scoped East German frames, the 1990 join, the Congo scope transition, and preservation of the three early colonial outlines.
 - [ ] Continue with Germany, the Republic of the Congo, Finland and the remaining areas in the surface-area queue.
 - [x] Verify that Peru’s review register matches the documented 2022 and 2025 programme selections.
 
