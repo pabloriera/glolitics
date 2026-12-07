@@ -2,7 +2,12 @@
 from collections import Counter, defaultdict
 
 FIRST_YEAR = 1800
-SWEDEN_NORWAY_COMBINED_BOUNDARY_YEARS = range(1816, 1905)
+REFERENCES_IN_PLACE_OF_DATED_BOUNDARIES = {
+    # Sweden and Norway retained separate national institutions under the shared sovereign.
+    "380": (range(1816, 1905), ("SWE", "NOR")),
+    # Early French Congo geometry combines jurisdictions and changes extent before 1906.
+    "484": (range(1886, 1906), ("COG",)),
+}
 METHOD = "https://github.com/pabloriera/glolitics/blob/main/docs/government-network.md"
 SOURCES = {
     "cshapes": ["CShapes 2.0", "https://icr.ethz.ch/data/cshapes/", "CC BY-NC-SA 4.0"],
@@ -33,6 +38,11 @@ FEATURES = (
     ("male-suffrage", "Broad male citizen suffrage", 0, 1, "Absent", "Present", "lied"),
     ("female-suffrage", "Broad female citizen suffrage", 0, 1, "Absent", "Present", "lied"),
 )
+
+
+def replacement_reference_units(code, year):
+    years, units = REFERENCES_IN_PLACE_OF_DATED_BOUNDARIES.get(code, ((), ()))
+    return units if year in years else ()
 
 
 def seat_timeline(records):
@@ -160,13 +170,10 @@ def export_network(territories, last_year, compass, priors, geography, features,
         geometry = geography["years"].get(str(year), {"nodes": [], "links": [], "covered": []})
         covered = set(geometry["covered"])
         nodes, links, dated = [], [], {}
-        union_index = None
         for index in geometry["nodes"]:
             code, label, capital, point, _, _, source = geography["dated"][index]
-            if code == "380" and year in SWEDEN_NORWAY_COMBINED_BOUNDARY_YEARS:
-                # Both countries retained separate national institutions under the shared sovereign.
-                union_index = index
-                covered.difference_update(("SWE", "NOR"))
+            if references := replacement_reference_units(code, year):
+                covered.difference_update(references)
                 continue
             local = reviewed.get(year, {}).get(code) if source == "cshapes" else None
             unit = reading["gw"].get(code) or (local["unit"] if local else None)
@@ -191,7 +198,7 @@ def export_network(territories, last_year, compass, priors, geography, features,
                 result["seriesNote"] = [local["scope"], METHOD.rsplit("/", 1)[0] + "/" + local["history"]]
             nodes.append(result)
         links.extend([dated[left], dated[right], geography["dated"][left][-1]]
-                     for left, right in geometry["links"] if union_index not in (left, right))
+                     for left, right in geometry["links"] if left in dated and right in dated)
 
         # The dated Somali national extent includes Somaliland's reference location.
         # From 1991 the separate institutional source supports a selectable node there.
