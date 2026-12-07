@@ -1894,7 +1894,7 @@
 - [x] Stage South Korea, Hungary and Portugal historical geography. Verify the Seoul and provisional Busan seats, separate Hungarian imperial and wartime scopes, and Portugal’s European regency and divided mainland. Compare the original boundaries and retained links across all 227 frames, and pass the focused Portugal case and six historical cases in both views on desktop and mobile.
 - [x] Integrate the South Korea, Hungary and Portugal reviews in surface-area order. Verify 403,856 feature-years, exact SQLite intervals with original and disputed observations, and geographic scopes in all 227 frames. Preserve the earlier 54,158 decision intervals and the original boundaries and retained links.
 - [x] Verify the combined register, geographic references, SQLite and README. Pass 21 Python checks and 18 focused production Playwright cases across desktop and mobile, including shared features, uninterrupted playback and the Hungary overlay.
-- [ ] Publish the thirty-eighth release and verify the source merge on `main`, public atlas files and production browser cases.
+- [x] Publish the thirty-eighth release and verify the source merge on `main`. Match the live register, application, original boundaries, three authority files and twenty-three Network frames to the audited build. Pass six release cases in both atlas views on desktop and mobile locally and on the public site. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
 - [x] Verify that Peru’s review register matches the documented 2022 and 2025 programme selections.
 
 ### Russia political compass review from 1800
@@ -2750,7 +2750,7 @@ Follow up on early local scopes and economic evidence, the final date of the 201
 - [x] Verify implemented annual programmes around 2020–21 and the 2024–26 institutional and economic transitions.
 - [x] Validate the exact review in both atlas exports, SQLite and README coverage.
 - [x] Check both atlas views in desktop and mobile Playwright.
-- [ ] Integrate the verified Republic of Korea review into the published atlas.
+- [x] Integrate the verified Republic of Korea review into the published atlas.
 
 ### Hungary political feature review from 1800
 
@@ -2758,11 +2758,11 @@ Follow up on early local scopes and economic evidence, the final date of the 201
 - [x] Audit all sixteen features through 6 December 2026 with the original sources and uncertainties preserved.
 - [x] Check implemented economic measures at the 2020–2021 coverage boundary and under the 2026 government.
 - [x] Verify exact atlas exports, SQLite, README coverage and desktop and mobile checks.
-- [ ] Integrate the verified Hungary review in the atlas.
+- [x] Integrate the verified Hungary review in the atlas.
 
 ### Portugal political compass review from 1800
 
 - [x] Reconcile court, regency, competing mainland and island jurisdictions, and republican institutions with the original series and atlas geography. [Portugal political compass review](docs/portugal-compass-review.md)
 - [x] Review all 16 features and independently documented policy implementation through 6 December 2026.
 - [x] Verify the exact decisions in SQLite, the README and both atlas exports, and check both map views in Playwright.
-- [ ] Integrate the verified decisions into the published atlas.
+- [x] Integrate the verified decisions into the published atlas.
