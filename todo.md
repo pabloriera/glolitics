@@ -1779,7 +1779,9 @@
 - [x] Verify the eighth batch on the public atlas and confirm the source merge on `main`. Match the live register to the verified build and pass the desktop and mobile Angola, Mali, and South Africa checks. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
 - [x] Verify all 102,944 feature-years in both atlas exports, including Colombia, Ethiopia, and Bolivia. Verify regional estimates for Colombia’s 1957 junta and the years after the temporary measures expired.
 - [x] Verify the ninth batch on the public atlas and confirm the source merge on `main`. Match the live register to the verified build and pass the desktop and mobile Colombia, Ethiopia, and Bolivia checks. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
-- [ ] Continue with Mauritania, Egypt, and Tanzania, then the remaining countries and other areas in the surface-area queue.
+- [x] Verify all 113,840 feature-years in both atlas exports, including Mauritania, Egypt, and Tanzania. Verify the Tanzania reference label and documented Dodoma seat from 2023.
+- [ ] Verify the tenth batch on the public atlas and confirm the source merge on `main`.
+- [ ] Continue with Venezuela, Nigeria, and Namibia, then the remaining countries and other areas in the surface-area queue.
 - [x] Verify that Peru’s review register matches the documented 2022 and 2025 programme selections.
 
 ### Russia political compass review from 1800
@@ -1996,7 +1998,7 @@
 - [x] Check historical and concurrent governing scopes and all 16 pinned features through 6 December 2026. [Egypt compass and feature review](docs/egypt-compass-review.md)
 - [x] Verify public cash transfers and dated retail fuel decisions, and confirm independently supported economic directions at the 2026 cutoff.
 - [x] Validate all 3,632 feature-years, including early geographic coverage, the 2011 transition and the 2026 economic reading, and verify both atlas views, SQLite and README coverage.
-- [ ] Integrate the verified Egypt interval selections into the published atlas.
+- [x] Integrate the verified Egypt interval selections in both atlas exports.
 - [ ] Resolve the LIED 1856 sovereignty shift, locate comparable historical and 2014–2025 economic programmes, and verify 2026 national institutional measures.
 
 ### Tanzania political compass review from 1800
@@ -2005,5 +2007,5 @@
 - [x] Verify succession-era economic policy evidence and the 2026 evidence cutoff.
 - [x] Fix the national network node name, verify Dodoma from 2023 through 2026, and preserve the dated Zanzibar node.
 - [x] Verify the SQLite build, README coverage, and both atlas exports for supported readings and evidence gaps.
-- [ ] Integrate the verified Tanzania source intervals in both atlas views.
+- [x] Integrate the verified Tanzania source intervals in both atlas views.
 - [ ] Research remaining local and historical programme and institutional readings, 2025 year-end economic evidence, and comparable 2026 institutional observations.
