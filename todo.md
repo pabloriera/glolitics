@@ -2461,3 +2461,11 @@
 - [x] Review implemented economic policy and direct institutional evidence through 6 December 2026.
 - [x] Verify both staged atlas exports, the database and README.
 - [x] Integrate the verified Uganda decisions into the published atlas.
+
+### Guyana political feature review from 1800
+
+- [ ] Review all 16 atlas features through 6 December 2026 against separate Indigenous, Dutch, British and national governing scopes.
+- [ ] Verify legislative and territorial boundary changes and current authority, with the competing claims over Essequibo and the New River Triangle.
+- [ ] Compare implemented economic measures at the 2020–2021 and 2025–2026 annual dates.
+- [ ] Validate the exact decisions in both atlas views, SQLite and README coverage.
+- [ ] Integrate the verified review and preserve open evidence gaps.
