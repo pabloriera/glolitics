@@ -1862,7 +1862,7 @@
 - [x] Pass four focused desktop and mobile Playwright cases and eight cross-view production checks on each device for the combined Suriname and Tunisia stage. Verify the separate Bengali references and unchanged original links across all 227 annual frames.
 - [x] Integrate the Suriname and Tunisia feature reviews in surface-area order and verify 338,480 feature-years in Territory and Network. Include the verified Bangladesh historical geography. Continue the Bangladesh feature review with the next release.
 - [x] Verify the combined register, geographic references, SQLite and README. Pass four focused desktop and mobile Playwright cases and eleven production release checks in both atlas views on desktop and mobile.
-- [ ] Publish the thirty-second release and verify the source merge on `main` and the live atlas files.
+- [x] Publish the thirty-second release and verify the source merge on `main`. Match the live register, application, boundary files and twenty-one Network frames to the audited build. Pass eleven local release checks and six public release checks in both atlas views on desktop and mobile. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
 - [x] Stage Bangladesh and verify 342,112 feature-years in Territory and Network. Check the original 1987, 1990, 2006 and 2008 electoral observations, the separately scoped interim administration, and the 2026 implemented programme and authority estimate. Verify SQLite and README.
 - [ ] Integrate the Bangladesh, Nepal and Tajikistan feature reviews in surface-area order. Verify separately scoped colonial, royal, Soviet and contemporary authorities and preserve original source observations and gaps.
 - [ ] Validate the combined feature register and geographic references in Territory and Network, rebuild SQLite and README, and run production browser checks.
@@ -2576,7 +2576,7 @@ Follow up on Ottoman and mandate local policy evidence, legislative operation un
 - [x] Compare implemented economic measures around 2020–2021 and through the 2026 cutoff and verify recent institutions.
 - [x] Verify all 3,632 feature-years across both atlas exports, the SQLite build, the production build and README coverage.
 - [x] Run the focused Chromium case against the exact staging build.
-- [ ] Integrate verified Suriname decisions while preserving original source values and unresolved areas.
+- [x] Integrate the verified Suriname decisions into the published atlas.
 
 Follow up on independent policy and institutional measures for early local authorities, first-hand Colonial States voting records, district-level delivery of contemporary support, and practical judicial changes. See [Suriname political feature review](docs/suriname-compass-review.md).
 
@@ -2585,7 +2585,7 @@ Follow up on independent policy and institutional measures for early local autho
 - [x] Reconcile the Tunisian governing jurisdictions, historical atlas geography and original global source scopes. [Tunisia political compass review](docs/tunisia-compass-review.md)
 - [x] Review all 16 features and implemented economic and institutional evidence through 6 December 2026.
 - [x] Verify SQLite, the README and both atlas exports, then check both map views in Playwright.
-- [ ] Integrate the verified decisions into the published atlas.
+- [x] Integrate the verified Tunisia decisions into the published atlas.
 
 ### Bangladesh political compass review from 1800
 
