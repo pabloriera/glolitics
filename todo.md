@@ -2457,7 +2457,7 @@
 
 ### Uganda political compass review from 1800
 
-- [ ] Audit sixteen features for Buganda, Bunyoro, other historical authorities, the protectorate and national Uganda.
-- [ ] Review implemented economic policy and direct institutional evidence through 6 December 2026.
-- [ ] Verify both staged atlas exports, the database and README.
+- [x] Audit sixteen features for Buganda, Bunyoro, other historical authorities, the protectorate and national Uganda.
+- [x] Review implemented economic policy and direct institutional evidence through 6 December 2026.
+- [x] Verify both staged atlas exports, the database and README.
 - [ ] Integrate the verified Uganda decisions into the published atlas.
