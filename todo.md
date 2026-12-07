@@ -1819,7 +1819,7 @@
 - [x] Verify the twenty-second release on the public atlas and confirm the source merge on `main`. Match the live register and sampled files to the build. Pass 10 locally targeted Playwright cases and eight live cases on desktop and mobile covering Paraguay, Zimbabwe and Japan in both views. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
 - [x] Stage Germany and the Republic of the Congo in both exports and verify 237,984 annual decisions. Check all 41 separately scoped East German frames, the 1990 join, the Congo scope transition, and preservation of the three early colonial outlines.
 - [x] Verify all 241,616 feature-years across both exports for Germany, the Republic of the Congo and Finland. Check all 108 Grand Duchy frames, the 1812 capital change, the 1917 transition and the preserved Russian imperial network connections.
-- [ ] Verify the twenty-third release on the public atlas and confirm the source merge on `main`.
+- [x] Verify the twenty-third release on the public atlas and confirm the source merge on `main`. Match the live register and sampled files to the build. Pass 18 focused Playwright cases and ten live cases on desktop and mobile covering Germany, the Republic of the Congo and Finland in both views. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
 - [ ] Continue with Viet Nam, Malaysia, Norway and the remaining areas in the surface-area queue.
 - [x] Verify that Peru’s review register matches the documented 2022 and 2025 programme selections.
 
