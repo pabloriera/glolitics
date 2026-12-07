@@ -2461,3 +2461,10 @@
 - [x] Review implemented economic policy and direct institutional evidence through 6 December 2026.
 - [x] Verify both staged atlas exports, the database and README.
 - [x] Integrate the verified Uganda decisions into the published atlas.
+
+### Belarus political compass review from 1800
+
+- [x] Separate regional, imperial, occupation and national observations at their documented dates. [Belarus political feature review](docs/belarus-compass-review.md)
+- [ ] Review all 16 features and the evidence for implemented economic and institutional measures through 6 December 2026.
+- [ ] Verify the exact decisions in both atlas exports, SQLite and the README, and check the evidence panels in Playwright.
+- [ ] Integrate the verified decisions into the published atlas.
