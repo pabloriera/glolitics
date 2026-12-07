@@ -244,6 +244,9 @@ def export_network(territories, last_year, compass, priors, geography, features,
         # Separate Irish institutions have a coded series before the treaty-date polygon.
         if 1919 <= year <= 1920:
             covered.discard("IRL")
+        # The earlier covered locator has a separate company or provisional Uganda scope.
+        if 1891 <= year <= 1893:
+            covered.discard("UGA")
         # The unified kingdom has an annual observation one year before its first sourced polygon.
         if year == 1861:
             covered.discard("ITA")

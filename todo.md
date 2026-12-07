@@ -2454,3 +2454,10 @@
 - [x] Verify all 3,632 selected and original feature-year readings in both atlas exports, SQLite and README coverage.
 - [x] Verify partition geography, the modern national reference, the 2020–2021 programme and the 2026 evidence on desktop and mobile.
 - [ ] Integrate the verified decisions into the published atlas.
+
+### Uganda political compass review from 1800
+
+- [ ] Audit sixteen features for Buganda, Bunyoro, other historical authorities, the protectorate and national Uganda.
+- [ ] Review implemented economic policy and direct institutional evidence through 6 December 2026.
+- [ ] Verify both staged atlas exports, the database and README.
+- [ ] Integrate the verified Uganda decisions into the published atlas.
