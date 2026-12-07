@@ -2340,3 +2340,11 @@
 - [x] Validate all 3,632 feature-years in both atlas exports, SQLite and README. Playwright verifies Norway’s 1905 independence frame and the selected and original 1941 legislative evidence in both atlas views.
 - [ ] Integrate the verified Norway decisions into the published atlas.
 - [ ] Research early economic programmes, comparable wartime policy, independent Svalbard, Jan Mayen and Sámi features, and newly released 2026 institutional observations.
+
+### Burkina Faso political compass review from 1800
+
+- [ ] Audit all 16 features across local authorities, divided and reconstituted Upper Volta, independent governments and recent transitional regimes.
+- [x] Verify the dated source joins on both sides of the colonial partition, French Community autonomy, 1960 independence and 1984 renaming.
+- [ ] Compare documented implemented economic policies through 6 December 2026.
+- [ ] Validate the staged audit in both atlas exports, SQLite and README.
+- [ ] Integrate the verified Burkina Faso decisions into the published atlas.
