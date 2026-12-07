@@ -2573,3 +2573,10 @@ Follow up on Ottoman and mandate local policy evidence, legislative operation un
 - [ ] Integrate verified Suriname decisions while preserving original source values and unresolved areas.
 
 Follow up on independent policy and institutional measures for early local authorities, first-hand Colonial States voting records, district-level delivery of contemporary support, and practical judicial changes. See [Suriname political feature review](docs/suriname-compass-review.md).
+
+### Tunisia political compass review from 1800
+
+- [x] Reconcile the Tunisian governing jurisdictions, historical atlas geography and original global source scopes. [Tunisia political compass review](docs/tunisia-compass-review.md)
+- [x] Review all 16 features and implemented economic and institutional evidence through 6 December 2026.
+- [x] Verify SQLite, the README and both atlas exports, then check both map views in Playwright.
+- [ ] Integrate the verified decisions into the published atlas.

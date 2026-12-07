@@ -1731,3 +1731,25 @@ test('joins Suriname’s dated civilian institutions in both views', async ({ pa
   await page.getByRole('button', { name: 'Territory', exact: true }).click();
   await expect(evidence(page).locator('[data-feature="civil-liberties"] dd')).toHaveText('0.69');
 });
+
+test('keeps Tunisia’s Beylik, divided wartime institutions and independent monarchy geographically distinct', async ({ request }) => {
+  const [beylik, protectorate, occupation, restored, kingdom, republic, transition] = await Promise.all(
+    [1861, 1941, 1942, 1943, 1956, 1957, 2011].map(async (year) => {
+      const response = await request.get(`data/network/${year}.json`);
+      expect(response.ok()).toBeTruthy();
+      return await response.json() as NetworkFrame;
+    }),
+  );
+  expect(beylik.nodes.find(({ unit }) => unit === 'TUN')).toMatchObject({
+    id: 'ref:TUN', seat: 'Tunis', label: 'Husaynid Beylik of Tunis', evidence: { vdem: { record: '98' } },
+  });
+  expect(protectorate.nodes.find(({ unit }) => unit === 'TUN')?.id).toBe('gw:616');
+  expect(occupation.nodes.some(({ id }) => id === 'gw:616')).toBe(false);
+  const wartime = occupation.nodes.find(({ unit }) => unit === 'TUN');
+  expect(wartime).toMatchObject({ id: 'ref:TUN', geography: 'reference', label: 'Tunisia during divided wartime control' });
+  expect(wartime?.vector[1]).toBe(0.748);
+  expect(restored.nodes.find(({ unit }) => unit === 'TUN')?.id).toBe('gw:616');
+  expect(kingdom.nodes.find(({ unit }) => unit === 'TUN')?.label).toBe('Independent Kingdom of Tunisia');
+  expect(republic.nodes.find(({ unit }) => unit === 'TUN')?.label).toBe('Tunisia during proclamation of the republic');
+  expect(transition.nodes.find(({ unit }) => unit === 'TUN')?.vector[1]).toBe(-0.148);
+});
