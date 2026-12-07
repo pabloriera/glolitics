@@ -2286,8 +2286,9 @@
 
 ### Malaysia political compass review from 1800
 
-- [ ] Verify all 16 features across local authorities, colonial arrangements, wartime occupation, Malaya and federal Malaysia through 6 December 2026.
+- [x] Review all 16 features across local authorities, colonial arrangements, wartime occupation, Malaya and federal Malaysia through 6 December 2026. [Malaysia political feature review](docs/malaysia-compass-review.md)
 - [x] Verify Malaya and Singapore reference geography in both atlas views at the historical boundaries. Reuse the separately committed Congo reference helper.
-- [ ] Verify implemented economic policy evidence across the 2020–2021 and 2025–2026 anchors.
-- [ ] Verify the exact decisions in both atlas exports, the SQLite build and README coverage.
+- [x] Verify implemented economic policy evidence across the 2020–2021 and 2025–2026 anchors, including the distinction between the raw 2020 GLI fields.
+- [x] Verify all 3,632 feature-years in both atlas exports, the SQLite build and README coverage. Playwright checks the colonial, independence, federation and separation boundaries in both atlas views.
 - [ ] Integrate the verified decisions into the published atlas.
+- [ ] Research pre-independence and 2022–2024 economic evidence, independent local and wartime practices, and direct 2026 institutional readings.
