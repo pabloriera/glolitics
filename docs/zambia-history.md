@@ -1,6 +1,6 @@
 # Zambia authority history
 
-Zambia ranks 38th in the surface-area research queue. This first review covers 1526 through November 2026. It records customary, chartered, colonial, federal and republican authorities and identifies periods where the sources give only a partial chronology. [Coverage register](../data/world-history/coverage_review.csv) · [Traditional authorities and rosters](https://www.worldstatesmen.org/Zambia_native.html) · [Colonial history](https://www.britannica.com/place/Zambia/Colonial-rule)
+Zambia ranks 38th in the surface-area research queue. This first review covers 1526 through November 2026. It records customary, chartered, colonial, federal and republican authorities and identifies periods where the sources give only a partial chronology. [Coverage register](../data/world-history/coverage_review.csv) · [Political compass and institutional review](zambia-compass-review.md) · [Traditional authorities and rosters](https://www.worldstatesmen.org/Zambia_native.html) · [Colonial history](https://www.britannica.com/place/Zambia/Colonial-rule)
 
 | Period | Published authority coverage | Evidence and limits |
 | --- | --- | --- |
