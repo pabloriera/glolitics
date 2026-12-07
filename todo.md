@@ -1804,7 +1804,9 @@
 - [x] Verify all 197,376 annual feature decisions across both atlas exports, including Thailand, Spain, and Turkmenistan. Recheck Yemen’s dated series joins after the new data.
 - [x] Verify the nineteenth release on the public atlas and confirm the source merge on `main`. Match the live register to the verified build and pass the desktop and mobile Thailand, Spain, and Turkmenistan checks, including the dated names and 2026 estimates. [Public register](https://pabloriera.github.io/glolitics/data/feature-reviews.json)
 - [x] Stage Cameroon and Papua New Guinea in both atlas exports and verify 204,640 annual decisions. Check their 2026 readings, historical scopes and retained original source values on desktop and mobile.
-- [ ] Continue with Cameroon, Papua New Guinea, and Uzbekistan, then the remaining countries and other areas in the surface-area queue.
+- [x] Verify all 208,272 annual feature decisions across both atlas exports, including Cameroon, Papua New Guinea and Uzbekistan. Recheck Yemen’s dated joins and verify all 34 dated Bukhara joins, the 1920 boundary and independent Khiva.
+- [ ] Verify the twentieth release on the public atlas and confirm the source merge on `main`.
+- [ ] Continue with Morocco, Sweden, and Iraq, then the remaining countries and other areas in the surface-area queue.
 - [x] Verify that Peru’s review register matches the documented 2022 and 2025 programme selections.
 
 ### Russia political compass review from 1800
@@ -2213,7 +2215,7 @@
 - [x] Review the 16 atlas features, local authorities, colonial and federal scopes, and the national source coverage through 6 December 2026. [Cameroon political compass review](docs/cameroon-compass-review.md)
 - [x] Verify national economic implementation for 2020, 2021 and 2026, preserve competing or uncertain readings, and reconcile the 1957–1959 elected legislature.
 - [x] Validate the database, README summary, and all 3,632 feature-years and dated federal geography labels in both atlas exports.
-- [ ] Integrate the verified decisions in the published atlas.
+- [x] Integrate the verified Cameroon decisions into both atlas exports.
 - [ ] Extend early, 2022–2025 and region-specific economic evidence and independently observed 2026 institutions. Verify the appointment to the restored vice presidency from an official decree if issued.
 
 ### Uzbekistan political compass review from 1800
@@ -2221,5 +2223,5 @@
 - [x] Verify all 16 features within the applicable khanate, protectorate, imperial, Soviet and independent jurisdictions. [Uzbekistan feature review](docs/uzbekistan-compass-review.md)
 - [x] Compare enacted and implemented economic measures through 6 December 2026, including contrary evidence.
 - [x] Verify the exact decisions in both atlas exports, the database build and README summary.
-- [ ] Integrate the verified Uzbekistan decisions into the published atlas.
+- [x] Integrate the verified Uzbekistan decisions into both atlas exports.
 - [ ] Find additional early local institutional measurements, 2022–2024 programme implementation and comparable 2026 auxiliary data.
