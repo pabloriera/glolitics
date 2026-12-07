@@ -2829,3 +2829,25 @@ bo-rodrigo-paz-2025,bo-compass-config-fuel-dec2025,corroborating-evidence,bo-com
 bo-rodrigo-paz-2025,bo-compass-config-tariffs-2026,reported-implementation,bo-compass-ds5516-customs,"January National Customs circular 012/2026, published decree and schedules"
 bo-rodrigo-paz-2025,bo-compass-config-pepe-2026,corroborating-evidence,bo-compass-pepe-gestora,Payment eligibility query and programme routing
 bo-rodrigo-paz-2025,bo-compass-config-minimum-wage-2026,legislative-context,bo-compass-ds5516,"Supreme Decree 5516, article 24 on the minimum wage and its retroactive start"
+na-republic-geingob,na-compass-observation-credit-protections2020,enacted-during-tenure,na-compass-bon2020,"BID-33, §3.1(a) and §4"
+na-republic-geingob,na-compass-observation-credit-protections2021,enacted-during-tenure,na-compass-bon2021,"Notice 590, §§5.1(a) and 6, borrower protections and effective interval"
+na-republic-geingob,na-compass-observation-credit-protections2023,enacted-during-tenure,na-compass-bon2023,"Notice 162, §§5–6 and 9, borrower protection and effective date"
+na-republic-geingob,na-compass-observation-old-age-grants2020-22,reported-implementation,na-compass-year2023,"FY2023/24 Budget Statement, pp. 28–29, monthly pensions through the pandemic; July 2023 reported 2022 payment totals"
+na-republic-geingob,na-compass-observation-old-age-grants2023,enacted-during-tenure,na-compass-year2023,"FY2023/24 Budget Statement, p. 12, changes to welfare grants"
+na-republic-mbumba,na-compass-observation-old-age-grants2024,enacted-during-tenure,na-compass-year2024,"FY2024/25 Budget Statement, social welfare provision and effective date"
+na-republic-mbumba,na-compass-observation-vat-threshold-2024,enacted-during-tenure,na-compass-vat2024,"Act 5 of 2024, §§3–4 amending VAT registration; commencement Notice 281"
+na-republic-nandi-ndaitwah,na-compass-observation-vat-threshold-2025,reported-implementation,na-compass-vat-2025,"2025 Namibia Tax Reference and Rate Card, VAT thresholds"
+na-republic-nandi-ndaitwah,na-compass-observation-vat-threshold-2026,reported-implementation,na-compass-vat-2026,"May 2026 Namibia Tax Reference and Rate Card, VAT requirements"
+na-republic-nandi-ndaitwah,na-compass-observation-national-min-wage2025,legislative-context,na-compass-wage-order,"Government Notice 218, Schedule §§3–6, wage floor effective 1 January 2025"
+na-republic-nandi-ndaitwah,na-compass-observation-phased-min-wage2026,reported-implementation,na-compass-wage-2026,December 2025 Ministry implementation confirmation and Gazette Schedule §5(2)
+na-republic-geingob,na-compass-observation-eig2020,reported-implementation,na-compass-year2021,"FY2021/22 Budget Statement, para. 20, confirmed one-time emergency payments"
+na-republic-geingob,na-compass-observation-credit-protections2021,corroborating-evidence,na-compass-bon2021-release,The Brief reporting rollout of the 2021 changes
+na-republic-geingob,na-compass-observation-credit-protections2023,corroborating-evidence,na-compass-bon2023-release,The Namibian report on duration and April 2023 extension
+na-republic-geingob,na-compass-observation-old-age-grants2020-22,legislative-context,na-compass-pension-act,"National Pensions Act, registration, benefits and administration provisions"
+na-republic-geingob,na-compass-observation-old-age-grants2020-22,corroborating-evidence,na-compass-grant-policy,"Table 1, 2020/21 funding, and section 2.2.7, universal old-age pension"
+na-republic-geingob,na-compass-observation-old-age-grants2020-22,budgeted-during-tenure,na-compass-year2021,"FY2021/22 Budget Statement, safety net allocation"
+na-republic-geingob,na-compass-observation-old-age-grants2023,corroborating-evidence,na-compass-year2024,"FY2024/25 Statement, identifies N$1,400 as previous monthly amount"
+na-republic-mbumba,na-compass-observation-old-age-grants2024,corroborating-evidence,na-compass-grants2024-report,Coverage of the grant increase and onset date
+na-republic-mbumba,na-compass-observation-vat-threshold-2024,legislative-context,na-compass-vat-start,"Government Notice 281, commencement on 1 October 2024"
+na-republic-nandi-ndaitwah,na-compass-observation-phased-min-wage2026,legislative-context,na-compass-wage-order,"Notice 218, Schedule §5(2), phased sector minimum wages"
+na-republic-geingob,na-compass-observation-old-age-grants2020-22,documented-action,na-compass-grants2022,Payments to 192544 pensioners in 2022 according to the Ministry

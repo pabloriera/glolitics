@@ -1983,3 +1983,11 @@
 - [x] Verify the SQLite build, README coverage and both atlas exports.
 - [x] Integrate the verified Bolivia source intervals in both atlas views.
 - [ ] Verify local and historical programme and institutional readings, an additional 2025 year-end policy domain, and comparable 2026 institutional observations.
+
+### Namibia political compass review from 1800
+
+- [x] Assess Indigenous, colonial, mandate, transitional and independent jurisdictions across all 16 atlas features through 6 December 2026. [Namibia compass review](docs/namibia-compass-review.md)
+- [x] Compare 2020–2021 programme evidence and verify recent implemented economic measures under each successive government.
+- [x] Verify the database build, README coverage, and both atlas views.
+- [ ] Integrate the Namibia intervals in the published territory review.
+- [ ] Research earlier local and national economic programmes and comparable 2026 institutional evidence.
